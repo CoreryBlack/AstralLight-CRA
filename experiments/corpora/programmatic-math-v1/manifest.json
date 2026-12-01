@@ -1,0 +1,234 @@
+{
+  "bytes": {
+    "total": 48535070,
+    "train": 45796988,
+    "validation": 2738082
+  },
+  "counts": {
+    "total": 154200,
+    "train": 143700,
+    "validation": 10500
+  },
+  "experiment": "CRA-EXP-001",
+  "families": [
+    {
+      "count": 13500,
+      "id": "linear-equation",
+      "level": 1,
+      "split": "train",
+      "tags": [
+        "linear-equation"
+      ]
+    },
+    {
+      "count": 13500,
+      "id": "two-variable-system",
+      "level": 2,
+      "split": "train",
+      "tags": [
+        "linear-system"
+      ]
+    },
+    {
+      "count": 2700,
+      "id": "quadratic-integer-roots",
+      "level": 2,
+      "split": "train",
+      "tags": [
+        "quadratic",
+        "factorization"
+      ]
+    },
+    {
+      "count": 12000,
+      "id": "arithmetic-series",
+      "level": 2,
+      "split": "train",
+      "tags": [
+        "sequence",
+        "arithmetic-series"
+      ]
+    },
+    {
+      "count": 13500,
+      "id": "integer-inequality-count",
+      "level": 2,
+      "split": "train",
+      "tags": [
+        "inequality",
+        "integer-count"
+      ]
+    },
+    {
+      "count": 12000,
+      "id": "gcd-lcm",
+      "level": 1,
+      "split": "train",
+      "tags": [
+        "number-theory",
+        "gcd",
+        "lcm"
+      ]
+    },
+    {
+      "count": 12000,
+      "id": "modular-inverse",
+      "level": 2,
+      "split": "train",
+      "tags": [
+        "modular-arithmetic",
+        "inverse"
+      ]
+    },
+    {
+      "count": 12000,
+      "id": "polynomial-derivative",
+      "level": 2,
+      "split": "train",
+      "tags": [
+        "derivative",
+        "polynomial"
+      ]
+    },
+    {
+      "count": 10500,
+      "id": "definite-integral",
+      "level": 3,
+      "split": "train",
+      "tags": [
+        "integral",
+        "polynomial",
+        "exact-fraction"
+      ]
+    },
+    {
+      "count": 9000,
+      "id": "matrix-2x2-determinant",
+      "level": 1,
+      "split": "train",
+      "tags": [
+        "linear-algebra",
+        "determinant"
+      ]
+    },
+    {
+      "count": 12000,
+      "id": "system-then-expression",
+      "level": 3,
+      "split": "train",
+      "tags": [
+        "linear-system",
+        "substitution-evaluation"
+      ]
+    },
+    {
+      "count": 9000,
+      "id": "series-then-remainder",
+      "level": 3,
+      "split": "train",
+      "tags": [
+        "arithmetic-series",
+        "modular-arithmetic"
+      ]
+    },
+    {
+      "count": 12000,
+      "id": "repair-linear-proposal",
+      "level": 4,
+      "split": "train",
+      "tags": [
+        "linear-equation",
+        "error-correction"
+      ]
+    },
+    {
+      "count": 1050,
+      "id": "geometric-series",
+      "level": 2,
+      "split": "validation",
+      "tags": [
+        "sequence",
+        "geometric-series"
+      ]
+    },
+    {
+      "count": 450,
+      "id": "dice-sum-count",
+      "level": 2,
+      "split": "validation",
+      "tags": [
+        "probability",
+        "counting"
+      ]
+    },
+    {
+      "count": 9000,
+      "id": "matrix-3x3-determinant",
+      "level": 2,
+      "split": "validation",
+      "tags": [
+        "linear-algebra",
+        "determinant"
+      ]
+    }
+  ],
+  "files": {
+    "index.jsonl": {
+      "bytes": 40337604,
+      "sha256": "54b13492a343f42ff89a2d438d8a5c2b683407ff07b08b5a9cb82d0f4c9cea4e"
+    },
+    "train.text.jsonl": {
+      "bytes": 45796988,
+      "sha256": "a075c81b82c1e467a6719559693ceddf1fcd4920de67c91201e00a9b05b1e239"
+    },
+    "validation.text.jsonl": {
+      "bytes": 2738082,
+      "sha256": "c5c0b67d26403cee7430d7a2823244740903860934e624b7ac9b9b6e29a60a26"
+    }
+  },
+  "formal_admission": {
+    "retrieval": false,
+    "tokenizer_fit": false,
+    "training": false,
+    "validation": false
+  },
+  "generator": "programmatic-math-v1",
+  "held_out": {
+    "blind_test": "absent",
+    "exam": "absent",
+    "note": "a public deterministic generator cannot produce a blind bank; independent or withheld families and exam manifests are still required"
+  },
+  "levels": {
+    "1": 34500,
+    "2": 79235,
+    "3": 28465,
+    "4": 12000
+  },
+  "limitations": [
+    "template families bound diversity; this corpus is one component of the training mix",
+    "no open-ended L5 strategy-reconstruction family",
+    "no licensed textbook prose; mathematical knowledge coverage still depends on the admitted textbook corpus",
+    "prompts and worked solutions are generated, not human-authored"
+  ],
+  "metadata_policy": "family, level and knowledge tags stay in index.jsonl and never enter the model text",
+  "oracle_policy": "every emitted item is re-solved by an independent bounded enumeration or exact rational recomputation during generation; any disagreement aborts the bundle",
+  "scale": 1,
+  "schema_version": 1,
+  "seed": 4851011411456906312,
+  "status": "training_candidate_not_admitted",
+  "token_estimate": {
+    "formal_target_tokens": 268435456,
+    "method": "utf8 bytes divided by 3.5, with a 3.0 to 4.0 bytes-per-token range",
+    "pilot_fraction_mid": 0.8265473161424909,
+    "pilot_target_tokens": 16777216,
+    "tokens_high": 16178356,
+    "tokens_low": 12133767,
+    "tokens_mid": 13867162
+  },
+  "validation_families": [
+    "dice-sum-count",
+    "geometric-series",
+    "matrix-3x3-determinant"
+  ],
+  "validation_scale": 1
+}

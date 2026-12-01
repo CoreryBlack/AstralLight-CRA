@@ -1,9 +1,12 @@
 /target/
 /data/corpus-store/
 /data/al-mathcorpus-10gb.sparsebundle/
-# 生成语料：单文件最大约 400 MB，可重现；哈希与路径记录在 experiments/manifests
-/experiments/corpora/
-# 运行产物与检查点
+# 生成语料：数据文件不入库（单文件最大约 400 MB）；每个候选的 manifest.json 记录哈希与生成参数
+/experiments/corpora/*
+!/experiments/corpora/*/
+/experiments/corpora/*/*
+!/experiments/corpora/*/manifest.json
+# 运行产物与检查点（运行时创建）
 /experiments/checkpoints/
 /experiments/runs/
 /experiments/profiling/
