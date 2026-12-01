@@ -1,0 +1,113 @@
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> date -u
+Tue Dec  1 13:00:07 UTC 2026
++zsh:3> cargo build --release --offline --locked -p cra-data --bin corpus-eval-candidates --bin corpus-source-overlap --bin scaling-stream
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `release` profile [optimized] target(s) in 1.84s
++zsh:3> target/release/corpus-eval-candidates --verify experiments/corpora/programmatic-math-v2 experiments/corpora/programmatic-math-reserve-v2 experiments/evaluations/corpus-eval-candidates-v1
+{
+  "counts": {
+    "iid": 120,
+    "keep-revise": 96,
+    "length-depth": 96,
+    "unseen-composition": 64,
+    "unseen-math-structures": 56,
+    "unseen-parameters": 32,
+    "unseen-templates": 48
+  },
+  "items": 512,
+  "overlap": {
+    "digit_run_shape_matches_by_stratum": {
+      "iid": 120,
+      "keep-revise": 0,
+      "length-depth": 0,
+      "unseen-composition": 0,
+      "unseen-math-structures": 0,
+      "unseen-parameters": 32,
+      "unseen-templates": 0
+    },
+    "exact_prompt_hits": 0,
+    "new_namespace": "Do not interpret zero hash hits for novel namespaces as a test of mathematical equivalence.",
+    "seen_component_counts_hit_total": {
+      "base": [
+        64,
+        64
+      ],
+      "inverse": [
+        64,
+        64
+      ]
+    },
+    "v2_stem_comparable_by_stratum": {
+      "iid": 120,
+      "keep-revise": 0,
+      "length-depth": 0,
+      "unseen-composition": 0,
+      "unseen-math-structures": 0,
+      "unseen-parameters": 32,
+      "unseen-templates": 48
+    },
+    "whole_v2_stem_hits_among_comparable": 0
+  },
+  "relation_controls": {
+    "always_keep_verdict": {
+      "hits": 48,
+      "total": 96
+    },
+    "assignments_per_item_range": [
+      121,
+      361
+    ],
+    "clue_removal_checks": 256,
+    "copy_proposed_X": {
+      "correct_X": 48,
+      "total": 96
+    },
+    "crossed_block_count": 24,
+    "joint_only_count": 32,
+    "keep": 48,
+    "keep_or_revise_verdict_from_restricted_features": {
+      "numeric_surface_parity": {
+        "best_lookup_hits": 50,
+        "distinct_values": 2,
+        "total": 96
+      },
+      "prompt_utf8_bytes": {
+        "best_lookup_hits": 51,
+        "distinct_values": 4,
+        "total": 96
+      },
+      "proposal_and_anchor": {
+        "best_lookup_hits": 48,
+        "distinct_values": 48,
+        "total": 96
+      },
+      "proposal_and_replacement": {
+        "best_lookup_hits": 48,
+        "distinct_values": 48,
+        "total": 96
+      },
+      "replacement_residue_is_larger_than_anchor": {
+        "best_lookup_hits": 48,
+        "distinct_values": 2,
+        "total": 96
+      }
+    },
+    "limit": "Partial X proposal, not a full assignment. Lookup controls are for the verdict only and the listed feature views; no claim against every shortcut or algebraic solution.",
+    "pair_count": 48,
+    "revise": 48
+  },
+  "status": "public_candidate_not_formal"
+}
++zsh:3> target/release/corpus-source-overlap . experiments/verification/corpus-source-ledger-v1/ledger.json
++zsh:3> cmp - experiments/verification/corpus-source-overlap-v1.json
++zsh:3> target/release/scaling-stream --readiness .
++zsh:3> cmp - experiments/verification/scaling-readiness-v1.json
++zsh:3> target/release/scaling-stream --synthetic
++zsh:3> cmp - experiments/verification/scaling-synthetic-v1.json
++zsh:3> cd experiments/verification/corpus-source-ledger-v1
++zsh:3> shasum -a 256 -c SHA256SUMS
+ledger.json: OK
++zsh:3> date -u
+Tue Dec  1 13:00:18 UTC 2026

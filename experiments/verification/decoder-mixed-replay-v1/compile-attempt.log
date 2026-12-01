@@ -1,0 +1,14 @@
+Command: cargo test -p cra-models --test cuda_decoder --no-run --locked --offline
+Working directory: /Users/coreryblack/Code/AstralLight-CRA
+Exit: 101
+Original Cargo stderr excerpt from the tool transcript:
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+error: no rules expected `.`
+   --> crates/cra-models/tests/cuda_decoder/diagnostics.rs:383:45
+    |
+383 |                     "state_l2": [br, ar, fr].map(|r| r.values[6].iter().map(|v| v * v).sum::<f64>().sqrt()),
+    |                                             ^ no rules expected this token in macro call
+    |
+    = note: while trying to match end of macro
+
+error: could not compile `cra-models` (test "cuda_decoder") due to 1 previous error

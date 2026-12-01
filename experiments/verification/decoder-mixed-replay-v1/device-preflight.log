@@ -1,0 +1,7 @@
+operation=cra-exp001-decoder-mixed-replay-20261201-v1
+2026-12-01T11:53:57Z
+preflight=SSH strict pinned host check, batch mode, one attempt, no credential prompt or remote write
+No ED25519 host key is known for [fj02-ssh.gpuhome.cc]:30114 and you have requested strict checking.
+Host key verification failed.
+exit=255
+2026-12-01T11:53:57Z

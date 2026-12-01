@@ -1,0 +1,26 @@
+{
+  "policy_id": "cra-exp-001-verbatim-english-v1",
+  "language": "en",
+  "payload_policy": "verbatim_author_text_with_only_semantics_preserving_formatting",
+  "require_source_fields": ["book", "author", "edition", "volume", "section", "page", "original_url", "license", "source_span"],
+  "permanently_retired": [
+    {
+      "batch": "theorem-seed-v0.1",
+      "archive_path": "data/quarantine/retired-theorem-seed-v0.1",
+      "theorem_cards": 25,
+      "linked_problems_quarantined": 40,
+      "training": false,
+      "tokenizer_fit": false,
+      "knowledge_retrieval": false,
+      "derived_reentry": false
+    }
+  ],
+  "review_only": [
+    "data/corpus-store/processed/theorem-cards/basic-analysis-v6.3/review.jsonl",
+    "data/corpus-store/processed/theorem-cards/basic-analysis-v6.3-dependencies-v0.1/review.jsonl",
+    "data/corpus-store/processed/theorem-cards/open-logic-2e19d09-review-v0.1/review.json",
+    "data/corpus-store/processed/theorem-cards/open-logic-2e19d09-review-v0.1/payloads.json"
+  ],
+  "training_shards": [],
+  "knowledge_retrieval_shards": []
+}

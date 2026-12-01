@@ -1,0 +1,251 @@
+root@fj02-ssh.gpuhome.cc's password: 
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/source/snapshot.tar.gz: OK
+operation=cra-exp001-a100-fixed-fixture-20261201-v1 cwd=/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1
+start=2026-12-01T10:17:08Z
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/overlay.tgz: OK
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 40960
+causal-gradient-isolation.json: OK
+dual-read-rope.json: OK
+single-read.json: OK
+run.log: OK
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+0cc8013426646a46a211af7d14b34d5e49197884e1ac1215e51df4371e241344  reference/cuda/fixed_fixture.cu
+275f7527940296221290185b6770c09069b709393181c05aa9e9149b523a8aad  reference/cuda/fixture_device.cuh
+54490dd222a7ee38ed2b5d54c88d0d79099c62a67c7e43bf73a5f26e4dcadc81  reference/cuda/fixture_precision.cuh
+53bb4efa6357be061108e39b8a36b1a592ddd2828fbd4322fc02a93804a5860b  crates/cra-reference/tests/cuda_fixed.rs
+2c51b8b2f730d769f1b0a0343d722047194d7ce8b162497af89d4141435fdac1  crates/cra-reference/tests/cuda_fixed/precision_paths.rs
+phase=compile mode=f64
+ELF file    1: cuda-f64.1.sm_80.cubin
+ELF file    2: cuda-f64.2.sm_80.cubin
+efe58dfc7ab7e7bae383befcff10f73545d85cc33b506c9239d3be37fbecbc3f  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-f64
+phase=compile mode=f32
+ELF file    1: cuda-f32.1.sm_80.cubin
+ELF file    2: cuda-f32.2.sm_80.cubin
+d7c34c6f52459337c8e12bfe5556a6eed69fe6e6b39f03b0993667f0b02d1c00  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-f32
+phase=compile mode=bf16
+ELF file    1: cuda-bf16.1.sm_80.cubin
+ELF file    2: cuda-bf16.2.sm_80.cubin
+670eb8b52e59be32bc69f5bbdd062a02c05814364798a7fa2d6fc0646d8fd51f  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-bf16
+phase=compile mode=p3
+ELF file    1: cuda-p3.1.sm_80.cubin
+ELF file    2: cuda-p3.2.sm_80.cubin
+e0c933a1cbe4dc39000e13ae5b705a5d96233afe09a5f2143f1c25758d53fe3b  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-p3
+gpu_idle_check used_mib=0 utilization_pct= 0 compute_clients=0
+phase_start=2026-12-01T10:17:55Z
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling syn v3.0.10
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling memchr v2.8.3
+   Compiling serde_derive v1.0.229
+   Compiling itoa v1.0.19
+   Compiling cra-reference v0.1.0 (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/tree/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.36s
+     Running tests/cuda_fixed.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/target/debug/deps/cuda_fixed-21752abb27ed6280)
+
+running 1 test
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=582.446 owned_scratch_bytes=10556376 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40358182912 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: backend=cuda-sm80-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=2.775557562e-16 gradient=1.665334537e-16
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=279.18 owned_scratch_bytes=10556376 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40358182912 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: backend=cuda-sm80-f64, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=2.775557562e-16 gradient=1.665334537e-16
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=400.959 owned_scratch_bytes=10556376 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40358182912 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=401.682 owned_scratch_bytes=10556376 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40358182912 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=cuda-sm80-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=1.665334537e-16 trace=2.775557562e-16 gradient=9.714451465e-17
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 3.17s
+
+phase=baseline mode=f64 exit=0
+phase_start=2026-12-01T10:18:05Z
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/cuda_fixed.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/target/debug/deps/cuda_fixed-21752abb27ed6280)
+
+running 1 test
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=433.464 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: backend=cuda-sm80-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=5.972917178e-8 trace=1.193994751e-7 gradient=8.909489441e-8
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=230.714 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: backend=cuda-sm80-f32, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=8.968043519e-8 trace=1.189817505e-7 gradient=1.490088577e-7
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=327.045 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=327.135 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=cuda-sm80-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=5.972917178e-8 trace=1.193994751e-7 gradient=2.968504717e-8
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 2.73s
+
+phase=baseline mode=f32 exit=0
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/cuda_fixed.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/target/debug/deps/cuda_fixed-21752abb27ed6280)
+
+running 1 test
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=432.536 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=630.876 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=625.88 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=779.719 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+dual-read-rope: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+dual-read-rope: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+dual-read-rope: max_abs_output fixed_vs_fp32=1.193613000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=1.169086000e-3
+dual-read-rope: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+dual-read-rope: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275437000e-4
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=231.289 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=318.495 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=318.911 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=396.795 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+selection_shadow_projections=18 selection_shadow_tape_nodes=19225
+
+single-read: pair_lists=108 ordered_changed=0 membership_changed=0 reference_pair_overlap=0/0
+single-read: largest_autonomous_output_error index=26 row_component=2 fp32=2.831508520e-1 fixed=2.812652590e-1 autonomous=2.812652590e-1 fixed_minus_fp32=-1.885593000e-3 autonomous_minus_fixed=0.000000000e0 fixed_envelope=9.663017040e-3 all_fixed_output_in_envelope=true
+single-read: max_abs_output fixed_vs_fp32=1.885593000e-3 auto_vs_fixed=0.000000000e0 auto_vs_fp32=1.885593000e-3 fixed_vs_fp32_gradient=1.967922000e-3
+single-read: round=1 max_state_drift fixed_vs_fp32=1.693122100e-3 autonomous_vs_fixed=0.000000000e0
+single-read: round=2 max_state_drift fixed_vs_fp32=1.939358200e-3 autonomous_vs_fixed=0.000000000e0
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=327.612 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=477.717 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=473.957 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=627.096 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+causal-gradient-isolation: exact BF16 gradient zeros on 9 inaccessible rows
+causal-gradient-isolation: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+causal-gradient-isolation: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+causal-gradient-isolation: max_abs_output fixed_vs_fp32=1.193613000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=2.720654000e-4
+causal-gradient-isolation: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+causal-gradient-isolation: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275437000e-4
+cuda-sm80: autonomous BF16 changed pair lists in 2 archived cases
+test precision_paths::bf16_counterfactual_drift_only ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 9.83s
+
+phase=counterfactual_drift_only exit=0
+0, 40442, 99
+compute_clients_after=0
+end=2026-12-01T10:18:17Z

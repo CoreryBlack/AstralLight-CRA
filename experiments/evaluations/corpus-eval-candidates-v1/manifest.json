@@ -1,0 +1,291 @@
+{
+  "admission": {
+    "formal_evaluation": false,
+    "retrieval": false,
+    "tokenizer_fit": false,
+    "train": false
+  },
+  "blind": false,
+  "counts": {
+    "iid": 120,
+    "keep-revise": 96,
+    "length-depth": 96,
+    "unseen-composition": 64,
+    "unseen-math-structures": 56,
+    "unseen-parameters": 32,
+    "unseen-templates": 48
+  },
+  "coverage": {
+    "iid": {
+      "scope": "5 of 13 actual v2 training families; same generator, conditioned on absence of whole stems; exact IID and all-family coverage not established",
+      "status": "bounded_verified_proxy"
+    },
+    "keep-revise": {
+      "scope": "one replacement line changed; exhaustively checked joint answer and both omissions, balanced one-clue verdict lookup. Only bounded two-variable affine modular family and partial X proposals; full-assignment revision, causal model behavior and general shortcut resistance not established",
+      "status": "verified_partial_proposal_pairs"
+    },
+    "length-depth": {
+      "scope": "24 matched 2x2 groups, 7 operations and identical byte length across depths per rendering; long versions exceed v2 train problem-prompt max and differ only by prose padding; depth is parsed tree depth 3 vs 7, not minimum reasoning depth or a v2-worked-solution depth comparison. Token/context length not measured; grammar/wording also differ from v2",
+      "status": "verified_public_factorial_fixture_ood_incomplete"
+    },
+    "unseen-composition": {
+      "scope": "series to modular inverse and determinant to modular inverse absent as v2 schemas; arithmetic-series to remainder, system to substitution and related operations are seen. Base component identities intentionally seen; inverse overlap measured. Broader composition isolation and formal primary endpoint not established",
+      "status": "verified_v2_directed_edges_only"
+    },
+    "unseen-math-structures": {
+      "scope": "quadratic congruence and two-variable modular affine relations are absent as v2 train schemas; modular arithmetic, integer quadratics and two-variable linear systems are seen primitives. No claim of novelty to all training sources or algebraic representations",
+      "status": "verified_at_v2_family_schema_only"
+    },
+    "unseen-parameters": {
+      "scope": "linear coefficient 25..48 outside actual linear and repair supports; coprime coefficient/offset avoids rescaling. v2 wording retained; induced RHS magnitudes can shift",
+      "status": "verified_single_axis"
+    },
+    "unseen-templates": {
+      "scope": "two linear renderings, in-range seen coefficient/offset values, no digit-run skeleton collision; paraphrase or semantic isolation not claimed",
+      "status": "verified_surface_only"
+    }
+  },
+  "exclusion": "Reserve all exact prompt hashes and v2-normalized whole stems; new-scheme stems applicable only with matching normalizer. component_stem_sha256 is diagnostic, not whole item equality (base overlap deliberate).",
+  "families_by_stratum": {
+    "iid": {
+      "arithmetic-series": 24,
+      "gcd-lcm": 24,
+      "linear-equation": 24,
+      "matrix-2x2-determinant": 24,
+      "two-variable-system": 24
+    },
+    "keep-revise": {
+      "modular-affine-partial-proposal": 96
+    },
+    "length-depth": {
+      "parenthesized-integer-expression": 96
+    },
+    "unseen-composition": {
+      "determinant-then-inverse": 32,
+      "series-then-inverse": 32
+    },
+    "unseen-math-structures": {
+      "modular-affine-two-clue": 32,
+      "quadratic-congruence-roots": 24
+    },
+    "unseen-parameters": {
+      "linear-equation": 32
+    },
+    "unseen-templates": {
+      "linear-equation": 48
+    }
+  },
+  "files": {
+    "answers.jsonl": {
+      "bytes": 46438,
+      "sha256": "7af3009805a98776b5fb8dc24ccc7283d2fa84f676525d9fde31acef7017f9a0"
+    },
+    "cohorts.jsonl": {
+      "bytes": 251666,
+      "sha256": "a327d6e6cf387f72c7f89e6bd8bebe16e8a98a3728d906afffd81320dc5d7528"
+    },
+    "custodian-protocol.json": {
+      "bytes": 1810,
+      "sha256": "cd14eac556aff7112cb29b12b288b448089e179ffa798bdf63098d010a978e9e"
+    },
+    "exclusion-index.jsonl": {
+      "bytes": 206232,
+      "sha256": "d6565975633beaa44f4816f2daa5549ee9169a3c0aab4a2768e778d6a1b9443c"
+    },
+    "prompts.jsonl": {
+      "bytes": 144706,
+      "sha256": "166b1834efec7dfb4455a9eb0543d7c03a03fa8ab9bbb9b326974f18c48d0fe6"
+    }
+  },
+  "final_blind": {
+    "protocol": "custodian-protocol.json",
+    "status": "absent"
+  },
+  "formal_benchmark_ready": false,
+  "id": "corpus-eval-candidates-v1",
+  "items": 512,
+  "model_input": "Only prompt text from prompts.jsonl; IDs for offline joins only. Answers, cohorts, controls and exclusion identities never enter the model context.",
+  "overlap": {
+    "digit_run_shape_matches_by_stratum": {
+      "iid": 120,
+      "keep-revise": 0,
+      "length-depth": 0,
+      "unseen-composition": 0,
+      "unseen-math-structures": 0,
+      "unseen-parameters": 32,
+      "unseen-templates": 0
+    },
+    "exact_prompt_hits": 0,
+    "new_namespace": "Do not interpret zero hash hits for novel namespaces as a test of mathematical equivalence.",
+    "seen_component_counts_hit_total": {
+      "base": [
+        64,
+        64
+      ],
+      "inverse": [
+        64,
+        64
+      ]
+    },
+    "v2_stem_comparable_by_stratum": {
+      "iid": 120,
+      "keep-revise": 0,
+      "length-depth": 0,
+      "unseen-composition": 0,
+      "unseen-math-structures": 0,
+      "unseen-parameters": 32,
+      "unseen-templates": 48
+    },
+    "whole_v2_stem_hits_among_comparable": 0
+  },
+  "partition_unit": "Group IDs for paired rows and length/depth paraphrases; crossed_block_id for the two correlated Keep/Revise pairs. This pack is public; do not turn rerenderings into independent test examples.",
+  "prompt_utf8_bytes_min_max": {
+    "iid": [
+      37,
+      110
+    ],
+    "keep-revise": [
+      355,
+      358
+    ],
+    "length-depth": [
+      100,
+      486
+    ],
+    "unseen-composition": [
+      159,
+      210
+    ],
+    "unseen-math-structures": [
+      185,
+      217
+    ],
+    "unseen-parameters": [
+      39,
+      41
+    ],
+    "unseen-templates": [
+      82,
+      87
+    ]
+  },
+  "relation_controls": {
+    "always_keep_verdict": {
+      "hits": 48,
+      "total": 96
+    },
+    "assignments_per_item_range": [
+      121,
+      361
+    ],
+    "clue_removal_checks": 256,
+    "copy_proposed_X": {
+      "correct_X": 48,
+      "total": 96
+    },
+    "crossed_block_count": 24,
+    "joint_only_count": 32,
+    "keep": 48,
+    "keep_or_revise_verdict_from_restricted_features": {
+      "numeric_surface_parity": {
+        "best_lookup_hits": 50,
+        "distinct_values": 2,
+        "total": 96
+      },
+      "prompt_utf8_bytes": {
+        "best_lookup_hits": 51,
+        "distinct_values": 4,
+        "total": 96
+      },
+      "proposal_and_anchor": {
+        "best_lookup_hits": 48,
+        "distinct_values": 48,
+        "total": 96
+      },
+      "proposal_and_replacement": {
+        "best_lookup_hits": 48,
+        "distinct_values": 48,
+        "total": 96
+      },
+      "replacement_residue_is_larger_than_anchor": {
+        "best_lookup_hits": 48,
+        "distinct_values": 2,
+        "total": 96
+      }
+    },
+    "limit": "Partial X proposal, not a full assignment. Lookup controls are for the verdict only and the listed feature views; no claim against every shortcut or algebraic solution.",
+    "pair_count": 48,
+    "revise": 48
+  },
+  "schema_version": 1,
+  "score": "Exact canonical comma-separated answers; report per-stratum items, role-specific exact and verdict, paired both-exact and both-verdict, and crossed-block both-pairs exact. No model scores run.",
+  "status": "public_candidate_not_formal",
+  "training_reference": {
+    "boundary": "Union of pinned main and reserve v2 train splits only; validation indexes included in file hashes, validation texts and other training sources not compared",
+    "joined_rows": 1381000,
+    "linear_coefficient_max": 24,
+    "max_linear_solution_abs": 50,
+    "max_problem_prompt_utf8_bytes": 162,
+    "sources": {
+      "programmatic-math-reserve-v2": {
+        "index_sha256": "a8413c391b02e43d71e9be42b7c6cbf1707a64cba0b991306b33f8c002d4e05f",
+        "joined_train_rows": 1096000,
+        "manifest_sha256": "7393cf8b5e0cb13eecd4afd167d407e091589ef24cd1f0327e7ebc5001b35656",
+        "train_families": {
+          "arithmetic-series": 96000,
+          "definite-integral": 84000,
+          "gcd-lcm": 96000,
+          "integer-inequality-count": 108000,
+          "linear-equation": 108000,
+          "matrix-2x2-determinant": 72000,
+          "modular-inverse": 96000,
+          "polynomial-derivative": 52000,
+          "quadratic-integer-roots": 12000,
+          "repair-linear-proposal": 96000,
+          "series-then-remainder": 72000,
+          "system-then-expression": 96000,
+          "two-variable-system": 108000
+        },
+        "train_text_sha256": "95bfbd514f16dab53e18a07a289fd4a3fc78c022b105d703678d478cc8d4f7a7",
+        "validation_index_rows": 0
+      },
+      "programmatic-math-v2": {
+        "index_sha256": "dd0ae1f510b16a7c1e5e202e154bbedd34a286b45c946025cfea9620ac9a7d2e",
+        "joined_train_rows": 285000,
+        "manifest_sha256": "a56c44b6b8c4130e37c69d06c0deb13490b0550df9d0003cb06ce17144c941d9",
+        "train_families": {
+          "arithmetic-series": 24000,
+          "definite-integral": 21000,
+          "gcd-lcm": 24000,
+          "integer-inequality-count": 27000,
+          "linear-equation": 27000,
+          "matrix-2x2-determinant": 18000,
+          "modular-inverse": 24000,
+          "polynomial-derivative": 24000,
+          "quadratic-integer-roots": 3000,
+          "repair-linear-proposal": 24000,
+          "series-then-remainder": 18000,
+          "system-then-expression": 24000,
+          "two-variable-system": 27000
+        },
+        "train_text_sha256": "a47b71ab9c7ee2d05f0f98a92fb1e481dcb29cdd24bd916bf7d41c841f243b97",
+        "validation_index_rows": 10500
+      }
+    },
+    "train_families": {
+      "arithmetic-series": 120000,
+      "definite-integral": 105000,
+      "gcd-lcm": 120000,
+      "integer-inequality-count": 135000,
+      "linear-equation": 135000,
+      "matrix-2x2-determinant": 90000,
+      "modular-inverse": 120000,
+      "polynomial-derivative": 76000,
+      "quadratic-integer-roots": 15000,
+      "repair-linear-proposal": 120000,
+      "series-then-remainder": 90000,
+      "system-then-expression": 120000,
+      "two-variable-system": 135000
+    }
+  }
+}

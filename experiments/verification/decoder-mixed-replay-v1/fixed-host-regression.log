@@ -1,0 +1,111 @@
+2026-12-01T11:55:33Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> mode=f32
++zsh:3> case f32 (f32)
++zsh:3> flags=( ) 
++zsh:3> c++ -x c++ '-std=c++17' '-ffp-contract=off' -O2 -Wall -Wextra -Werror reference/cuda/fixed_fixture.cu -o target/cra-mixed-v1/fixed-host-f32
++zsh:3> mode=f64
++zsh:3> case f64 (f32)
++zsh:3> case f64 (f64)
++zsh:3> flags=( -DCRA_FIXTURE_FP64 ) 
++zsh:3> c++ -x c++ '-std=c++17' '-ffp-contract=off' -O2 -Wall -Wextra -Werror -DCRA_FIXTURE_FP64 reference/cuda/fixed_fixture.cu -o target/cra-mixed-v1/fixed-host-f64
++zsh:3> mode=bf16
++zsh:3> case bf16 (f32)
++zsh:3> case bf16 (f64)
++zsh:3> case bf16 (bf16)
++zsh:3> flags=( -DCRA_FIXTURE_BF16 ) 
++zsh:3> c++ -x c++ '-std=c++17' '-ffp-contract=off' -O2 -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 reference/cuda/fixed_fixture.cu -o target/cra-mixed-v1/fixed-host-bf16
++zsh:3> mode=bf16-fp32-selection
++zsh:3> case bf16-fp32-selection (f32)
++zsh:3> case bf16-fp32-selection (f64)
++zsh:3> case bf16-fp32-selection (bf16)
++zsh:3> case bf16-fp32-selection (*)
++zsh:3> flags=( -DCRA_FIXTURE_BF16 -DCRA_FIXTURE_FP32_SELECTION ) 
++zsh:3> c++ -x c++ '-std=c++17' '-ffp-contract=off' -O2 -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 -DCRA_FIXTURE_FP32_SELECTION reference/cuda/fixed_fixture.cu -o target/cra-mixed-v1/fixed-host-bf16-fp32-selection
++zsh:3> mode=f32
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/fixed-host-f32 CRA_FIXED_BACKEND=host-f32 CRA_FIXED_REPEATS=8 cargo test -p cra-reference --test cuda_fixed --locked --offline cuda_fixed_exec_l1_fixture_verification -- --ignored --nocapture '--test-threads=1'
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+test cuda_fixed_exec_l1_fixture_verification ... dual-read-rope: backend=host-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=6.009489439e-8
+single-read: backend=host-f32, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=6.002444458e-8 trace=6.009677123e-8 gradient=1.490088577e-7
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=2.968504717e-8
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.59s
+
++zsh:3> mode=f64
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/fixed-host-f64 CRA_FIXED_BACKEND=host-f64 CRA_FIXED_REPEATS=8 cargo test -p cra-reference --test cuda_fixed --locked --offline cuda_fixed_exec_l1_fixture_verification -- --ignored --nocapture '--test-threads=1'
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+test cuda_fixed_exec_l1_fixture_verification ... dual-read-rope: backend=host-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=1.665334537e-16
+single-read: backend=host-f64, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=1.665334537e-16
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=9.714451465e-17
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.31s
+
++zsh:3> CRA_PRECISION_PLATFORM=host CRA_FIXED_REPEATS=8 CRA_P1_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/fixed-host-f32 CRA_P2_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/fixed-host-bf16 CRA_P3_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/fixed-host-bf16-fp32-selection CRA_BF16_ORACLE_DIR=/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle cargo test -p cra-reference --test cuda_fixed --locked --offline bf16_fixed_pair_counterfactual_archived -- --ignored --nocapture '--test-threads=1'
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+test precision_paths::bf16_fixed_pair_counterfactual_archived ... dual-read-rope: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+dual-read-rope: oracle=pytorch-2.8.0 device=cpu
+dual-read-rope/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=3.774850844e-8 scalars=440
+dual-read-rope/fixed: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=3.768056107e-8 scalars=440
+dual-read-rope: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+dual-read-rope: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+dual-read-rope: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+dual-read-rope: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+dual-read-rope: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+dual-read-rope: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+dual-read-rope: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+dual-read-rope: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+dual-read-rope: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=1.169146000e-3
+dual-read-rope: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+dual-read-rope: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+single-read: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=19225
+
+single-read: oracle=pytorch-2.8.0 device=cpu
+single-read/autonomous: same_policy_abs_errors output=4.863281167e-10 trace=8.980526733e-8 gradients=4.506587220e-8 scalars=306
+single-read/fixed: same_policy_abs_errors output=4.863281167e-10 trace=8.980526733e-8 gradients=4.506587220e-8 scalars=306
+single-read: pair_lists=108 ordered_changed=0 membership_changed=0 reference_pair_overlap=0/0
+single-read: largest_autonomous_output_error index=26 row_component=2 fp32=2.831508220e-1 fixed=2.812652590e-1 autonomous=2.812652590e-1 fixed_minus_fp32=-1.885563000e-3 autonomous_minus_fixed=0.000000000e0 fixed_envelope=9.663016440e-3 all_fixed_output_in_envelope=true
+single-read: max_abs_output fixed_vs_fp32=1.885563000e-3 auto_vs_fixed=0.000000000e0 auto_vs_fp32=1.885563000e-3 fixed_vs_fp32_gradient=1.967892000e-3
+single-read: round=1 max_state_drift fixed_vs_fp32=1.693122100e-3 autonomous_vs_fixed=0.000000000e0
+single-read: round=2 max_state_drift fixed_vs_fp32=1.939358200e-3 autonomous_vs_fixed=0.000000000e0
+causal-gradient-isolation: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+causal-gradient-isolation: oracle=pytorch-2.8.0 device=cpu
+causal-gradient-isolation/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=1.861793671e-8 scalars=440
+causal-gradient-isolation/fixed: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=1.861793671e-8 scalars=440
+causal-gradient-isolation: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+causal-gradient-isolation: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+causal-gradient-isolation: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+causal-gradient-isolation: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+causal-gradient-isolation: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+causal-gradient-isolation: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+causal-gradient-isolation: exact BF16 gradient zeros on 9 inaccessible rows
+causal-gradient-isolation: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+causal-gradient-isolation: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+causal-gradient-isolation: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=2.720728000e-4
+causal-gradient-isolation: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+causal-gradient-isolation: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+host: autonomous BF16 changed pair lists in 2 archived cases
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.65s
+
++zsh:3> set +x
+exit=0
+2026-12-01T11:55:37Z

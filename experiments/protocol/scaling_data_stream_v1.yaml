@@ -1,0 +1,50 @@
+schema_version: 1
+experiment: CRA-EXP-001
+status: draft_data_protocol_not_training_authorization
+checkpoint_requests: [32000000, 64000000, 128000000, 268435456, 500000000, 1000000000]
+seed_candidates: [42, 43, 44]
+arms: [T0, L0, C0]
+identical_data_contract: same corpus snapshot, tokenizer, source weights, schedule, packing, target masks and cursor per seed for all arms
+budget:
+  formal_experiment_spec_unchanged: true
+  checkpoint_unit_proposed: loss_bearing_nonpadding_causal_target_edges
+  unit_approval_required_before_formal_execution: true
+  over_formal_anchor: design_only_requires_separate_budget_and_execution_approval
+  nonalignment: account full and partial gradient accumulation with explicit denominator at boundaries, identical for all arms
+inputs_required:
+  - hash-pinned formally admitted training-only document and source inventory
+  - blind and exam exclusion indexes with provenance and split disjointness
+  - exclusion of the separately pinned public diagnostic set in corpus_learning_evaluation_v1.yaml
+  - frozen common tokenizer and special token rules
+  - immutable encoded shard hashes and document token lengths mapped to corpus ids
+  - explicit frozen source weights, quality caps and any separately approved traversal budget
+ordering:
+  source_sort: ascending stable source_id, lexical tie break
+  document_order: source corpus ids canonical order before seed/source/pass-derived SHA256 and SplitMix64 Fisher-Yates
+  scheduling: choose active source with least cumulative delivered targets divided by declared positive weight; emit next document
+  traversal: exhaust unique material from all sources before entering an explicitly approved repeat round
+  default_passes_per_source: 1
+  on_exhaustion: report shortfall and stop; do not refill epochs or substitute unadmitted material
+  on_mix_drift: report realized ratio and exhausted sources; freeze allowed tolerance before any run; do not silently compensate
+  checkpoint: logical prefix can end within a document without changing later document order
+  packer_invariant: no cross-document loss, continuation context replay adds no duplicate target, padding excluded from target count
+  training_boundary: freeze all cutoff/masking and partial accumulation rules up front for all arms; prefix proof alone does not establish identical update trajectories with different packing or cutoffs
+  optimizer_schedule: evaluate checkpoints of one declared trajectory; do not retune warmup or cosine horizon for each prefix or equate separate horizons with the same experiment
+  mix_boundary: read the entire agreed source inventory before claiming an exact training-length checkpoint; a source-weight tie or a cut inside a document cannot change the next scheduled document
+  cursor: persist and hash corpus/tokenizer/scheduler/packing contracts, source and document/pass offsets, packed-edge offset, optimizer/scheduler counters and RNG state
+  resume: verify hashes and compare next batch and loss mask before continuing; no best-effort fallback
+measurement_per_seed_arm_checkpoint:
+  measured_unique_corpus_tokens: sum encoded document lengths once over the admitted extract; declare special-token inclusion
+  covered_unique_target_tokens: number of distinct document and offset identities actually consumed
+  actual_loss_bearing_target_tokens: denominator of accumulated causal loss across nonpadding positions including approved replays
+  actual_encoded_input_tokens: nonpadding positions delivered, including replayed context tokens
+  padded_input_positions: kernel shape positions for compute accounting, not quota credit
+  source_mix: report unique targets, delivered targets, repeated targets, full passes, full retraversals, partial pass work and realized target fraction per source
+  verification: plan prefix digest before execution; payload-and-mask stream digest measured at checkpoints by each arm must agree per seed
+  publish: checkpoint model, optimizer and data cursor digests and measured counts, or BLOCKED with null unmeasured fields
+local_evidence:
+  planner: ../../crates/cra-data/src/bin/scaling-stream.rs
+  synthetic: ../verification/scaling-synthetic-v1.json
+  readiness: ../verification/scaling-readiness-v1.json
+  scope: length/index scheduler prototype only; real encoded materializer, packer integration and accelerator restart not verified
+  production_sampler: not_enabled

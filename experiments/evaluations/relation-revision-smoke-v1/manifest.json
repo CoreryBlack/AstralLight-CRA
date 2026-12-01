@@ -1,0 +1,26 @@
+{
+  "blind": false,
+  "formal_benchmark_ready": false,
+  "groups": 170,
+  "id": "cra-exp-001-relation-revision-smoke-v1",
+  "limits": "two modular template families at two moduli; no proof, language-diversity, or blind-evaluation claim",
+  "model_input": "only prompt from prompts.jsonl; exclude IDs, answer files, and certificates",
+  "retrieval_admitted": false,
+  "sha256": {
+    "answers.jsonl": "a238132c42d8d5e0db0b47733daf78d625c3bc72d8e39040a61cd5304207f002",
+    "cohorts.jsonl": "fc907fd525b34a00b7764c20e13222ae2d7aea9c906dd36a2cb3ac543b1e68dc",
+    "prompts.jsonl": "9ab340f355dce61ede78610a1213a1dd04ba83654060f3cdd3c9217c013ba637"
+  },
+  "source_sha256": "425292dd3a313c5269da5c1bc1b8cf1be3f24aff55365885c82a3c6cf38461ef",
+  "split_unit": "group; do not split variants or use this public fixture as an independent holdout",
+  "splits": {
+    "public_eval_smoke": {
+      "joint": 170,
+      "keep": 170,
+      "revise": 170
+    }
+  },
+  "status": "public_smoke_only",
+  "tokenizer_fit_admitted": false,
+  "training_admitted": false
+}

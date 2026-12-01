@@ -1,0 +1,8 @@
+cbac697f61399e40144caf42965f92a4009d42750bc0de6a28678825b9c86f9e  target/cra-mixed-v1/host-f32
+05713c10681f15e8418d35d10255cd81dbf7679b34366d73690e7053177c8a41  target/cra-mixed-v1/host-f64
+9bf592ad9122345f179ab942a4850f075c9c66cd0349ab43b05cc5a6478a4ade  target/cra-mixed-v1/host-bf16
+c3a12d7ea5ef0c260b8c0429847c7161ca3b78c8eeaad75be550ced88d2395cc  target/cra-mixed-v1/host-bf16-fp32-selection
+387de82ff17757466973d6b45ecd2a396cbe09c24a38ae8d4fb574a3a67cf919  target/cra-mixed-v1/fixed-host-f32
+ca8c6f4d0b4ac69e33ffa9b029ecf131702233fddaba481e06b7f7d67237b6cd  target/cra-mixed-v1/fixed-host-f64
+525d2dd08427b15454d7bf845123e9647368a9dd12617355eea40dafa37278e5  target/cra-mixed-v1/fixed-host-bf16
+33a045a4fda72d187cb420cbb30b88a67b1d70a52bf6472ab345586cce929b5d  target/cra-mixed-v1/fixed-host-bf16-fp32-selection

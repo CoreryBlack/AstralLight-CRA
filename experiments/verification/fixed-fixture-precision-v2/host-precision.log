@@ -1,0 +1,11 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T08:58:27Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> shasum -a 256 reference/cuda/fixed_fixture.cu reference/cuda/fixture_precision.cuh reference/cuda/fixture_device.cuh crates/cra-reference/tests/cuda_fixed.rs
+0ec998dc72f91ce1c120eb58d59536fbdffb216f4584181193dd4497b4119bd9  reference/cuda/fixed_fixture.cu
+7c371dc67692680e76245d0fc65799f5641357b69ce740ee1edd8d68cc59cc7e  reference/cuda/fixture_precision.cuh
+275f7527940296221290185b6770c09069b709393181c05aa9e9149b523a8aad  reference/cuda/fixture_device.cuh
+f7a6cdfec4cfeadea4dd161c840bf1bdf37cb884665bb868b5e636402c280890  crates/cra-reference/tests/cuda_fixed.rs
++zsh:3> status=0 zsh:3: read-only variable: status
+

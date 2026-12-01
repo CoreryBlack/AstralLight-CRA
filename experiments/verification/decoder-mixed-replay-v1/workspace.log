@@ -1,0 +1,76 @@
+2026-12-01T11:59:33Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> cargo fmt --all -- --check
++zsh:3> fmt=0 
++zsh:3> cargo check --workspace --locked --offline
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.03s
++zsh:3> check=0 
++zsh:3> cargo clippy --workspace --all-targets --locked --offline -- -D warnings
+    Checking cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+error[E0433]: cannot find module or crate `env` in this scope
+  --> crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs:21:29
+   |
+21 |         if let Some(path) = env::var_os("CRA_DECODER_TRAIN_OUT") {
+   |                             ^^^ use of unresolved module or unlinked crate `env`
+   |
+   = help: if you wanted to use a crate named `env`, use `cargo add env` to add it to your `Cargo.toml`
+help: consider importing one of these modules
+   |
+ 3 + use crate::env;
+   |
+ 3 + use std::env;
+   |
+
+error[E0433]: cannot find module or crate `env` in this scope
+  --> crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs:43:13
+   |
+43 |             env::temp_dir().join(format!("cra-decoder-train-{}-{stamp}", std::process::id()));
+   |             ^^^ use of unresolved module or unlinked crate `env`
+   |
+   = help: if you wanted to use a crate named `env`, use `cargo add env` to add it to your `Cargo.toml`
+help: consider importing one of these modules
+   |
+ 3 + use crate::env;
+   |
+ 3 + use std::env;
+   |
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `cra-models` (test "cuda_decoder") due to 2 previous errors
++zsh:3> clippy=101 
++zsh:3> cargo test --workspace --locked --offline
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+error[E0433]: cannot find module or crate `env` in this scope
+  --> crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs:21:29
+   |
+21 |         if let Some(path) = env::var_os("CRA_DECODER_TRAIN_OUT") {
+   |                             ^^^ use of unresolved module or unlinked crate `env`
+   |
+   = help: if you wanted to use a crate named `env`, use `cargo add env` to add it to your `Cargo.toml`
+help: consider importing one of these modules
+   |
+ 3 + use crate::env;
+   |
+ 3 + use std::env;
+   |
+
+error[E0433]: cannot find module or crate `env` in this scope
+  --> crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs:43:13
+   |
+43 |             env::temp_dir().join(format!("cra-decoder-train-{}-{stamp}", std::process::id()));
+   |             ^^^ use of unresolved module or unlinked crate `env`
+   |
+   = help: if you wanted to use a crate named `env`, use `cargo add env` to add it to your `Cargo.toml`
+help: consider importing one of these modules
+   |
+ 3 + use crate::env;
+   |
+ 3 + use std::env;
+   |
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `cra-models` (test "cuda_decoder") due to 2 previous errors
++zsh:3> tests=101 
++zsh:3> set +x
+fmt=0 check=0 clippy=101 test=101
+2026-12-01T11:59:35Z

@@ -1,0 +1,22 @@
+# Candidate specification, not executable or accepted for training.
+experiment = "CRA-EXP-001"
+arm = "C0"
+status = "draft_not_instantiated"
+external_knowledge = false
+backbone_source = "transformer.toml"
+
+[reconstruction]
+replacement_positions_one_indexed = [4, 8, 12]
+slots = 3
+rounds = 2
+state_width = 64
+relation_width = 32
+pair_cap = 16
+cross_position_state = false
+adaptive_routing = false
+evidence_bias = false
+shared_key_value = true
+dual_read = true
+writeback = true
+vocabulary_heads = 1
+proposal_policy = "pending_freeze"

@@ -1,0 +1,35 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T09:46:19Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> clang++ --version
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
++zsh:3> shasum -a 256 reference/cuda/fixed_fixture.cu reference/cuda/fixture_precision.cuh reference/cuda/fixture_device.cuh reference/pytorch/cra_fixed.py crates/cra-reference/tests/cuda_fixed.rs crates/cra-reference/tests/cuda_fixed/precision_paths.rs Cargo.lock
+0cc8013426646a46a211af7d14b34d5e49197884e1ac1215e51df4371e241344  reference/cuda/fixed_fixture.cu
+54490dd222a7ee38ed2b5d54c88d0d79099c62a67c7e43bf73a5f26e4dcadc81  reference/cuda/fixture_precision.cuh
+275f7527940296221290185b6770c09069b709393181c05aa9e9149b523a8aad  reference/cuda/fixture_device.cuh
+917623a908568e11caf737d169f0785b32bd917963b7263a55e49b319d788d6f  reference/pytorch/cra_fixed.py
+53bb4efa6357be061108e39b8a36b1a592ddd2828fbd4322fc02a93804a5860b  crates/cra-reference/tests/cuda_fixed.rs
+d7fb8c230c9c74358eeffbe40908e7bc6b7de1435ee8e5e83cdf92bc2b3fb2a1  crates/cra-reference/tests/cuda_fixed/precision_paths.rs
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-f32-r3
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-bf16-r3
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 -DCRA_FIXTURE_FP32_SELECTION reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-bf16-fp32-selection-r3
++zsh:3> shasum -a 256 target/cra-fixture-precision/host-f32-r3 target/cra-fixture-precision/host-bf16-r3 target/cra-fixture-precision/host-bf16-fp32-selection-r3
+da87ff8db0a763c53fe6abcd848230e9b0613ae17cd354a8fa8840ddafcca11b  target/cra-fixture-precision/host-f32-r3
+3f726b9d1ad6cd00034d3c6bf1c43c8c8863cd4f8a6a2e1ef4be8d768cdcf0d0  target/cra-fixture-precision/host-bf16-r3
+92b732a82fc79a9d4cd9348efc13e54aad07d9a0beec711eae041c63345666ad  target/cra-fixture-precision/host-bf16-fp32-selection-r3
++zsh:3> CRA_PRECISION_PLATFORM=host CRA_FIXED_REPEATS=32 CRA_P1_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-f32-r3 CRA_P2_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16-r3 CRA_P3_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16-fp32-selection-r3 CRA_TORCH_PYTHON=/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-bf16-oracle.eVoqsM375W/bin/python cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact precision_paths::bf16_fixed_pair_counterfactual --nocapture
+error: failed to download `itoa v1.0.19`
+
+Caused by:
+  attempting to make an HTTP request, but --offline was specified
++zsh:3> rc=101 
++zsh:3> printf 'exit=%s\n' 101
+exit=101
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T09:46:21Z
++zsh:3> exit 101

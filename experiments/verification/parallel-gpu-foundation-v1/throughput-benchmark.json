@@ -1,0 +1,11 @@
+{
+  "scope": "actual full-step device benchmark across three arms and resource protocols",
+  "status": "BLOCKED",
+  "reasons": ["SM80 preflight stopped before authentication", "full-step parallel decoder and resident optimizer not wired"],
+  "device_uuid": null,
+  "toolkit_in_this_run": null,
+  "new_explicit_gpu_tests": 0,
+  "arms": {"T0": null, "L0": null, "C0": null},
+  "measurements": {"forward_ms": null, "backward_ms": null, "optimizer_ms": null, "complete_step_ms": null, "effective_tokens_per_second": null, "power_w": null, "peak_and_resident_vram_bytes": null, "device_utilization": null, "bandwidth": null, "executed_flops": null, "kernel_launches": null, "synchronizations": null, "transfer_bytes": null, "cra_phase_times": null, "native_bf16_tensor_core_use": null},
+  "protocol_to_freeze_before_measurement": ["same idle authorized device and toolkit; pin clocks policy and record clock/thermal state", "same input and loss-bearing token count; same precision and optimizer semantics", "phase events in the execution stream, end event synchronized once per repeat", "warmup and repetition recorded; retain individual runs plus median/range", "report matching protocol and precision separately", "only full-step throughput usable for training cost"]
+}

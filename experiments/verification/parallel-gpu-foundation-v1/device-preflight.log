@@ -1,0 +1,9 @@
+Task: cra-exp001-parallel-gpu-foundation-20261201-v1
+Scope: one strict read-only connection preflight to the already used endpoint; no authentication prompt, no accepted new host key, no remote run or write.
+Command (working directory: CRA workspace; endpoint is the existing authorized instance):
+  ssh -n -T -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=8 -o ConnectionAttempts=1 -p "$PORT" "root@$EXISTING_HOST" true
+Exit: 255
+Original stderr (host label abbreviated; no credential provided):
+  No ED25519 host key is known for [existing A100 endpoint] and you have requested strict checking.
+  Host key verification failed.
+Postcondition: no identity attestation, no credential submitted, no remote command, no device query, compile or runtime; no retry. New GPU checks are BLOCKED before the gate, not failed CUDA assertions.

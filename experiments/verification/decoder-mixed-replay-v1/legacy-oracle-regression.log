@@ -1,0 +1,29 @@
+2026-12-01T11:57:23Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> rs=experiments/verification/backward/three-arm-decoder-torch-cpu-v1 
++zsh:3> arm=T0
++zsh:3> target/cra-mixed-v1/torch/bin/python -I -B reference/pytorch/decoder.py
++zsh:3> cmp - experiments/verification/backward/three-arm-decoder-torch-cpu-v1/T0.torch.json
+/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/torch/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
++zsh:3> arm=L0
++zsh:3> target/cra-mixed-v1/torch/bin/python -I -B reference/pytorch/decoder.py
++zsh:3> cmp - experiments/verification/backward/three-arm-decoder-torch-cpu-v1/L0.torch.json
+/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/torch/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
++zsh:3> arm=C0
++zsh:3> target/cra-mixed-v1/torch/bin/python -I -B reference/pytorch/decoder.py
++zsh:3> cmp - experiments/verification/backward/three-arm-decoder-torch-cpu-v1/C0.torch.json
+/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/torch/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+stdin experiments/verification/backward/three-arm-decoder-torch-cpu-v1/C0.torch.json differ: char 124, line 1
+Traceback (most recent call last):
+  File "/Users/coreryblack/Code/AstralLight-CRA/reference/pytorch/decoder.py", line 557, in <module>
+    main()
+  File "/Users/coreryblack/Code/AstralLight-CRA/reference/pytorch/decoder.py", line 553, in main
+    json.dump(result, sys.stdout, allow_nan=False, separators=(",", ":"))
+  File "/Users/coreryblack/.local/share/uv/python/cpython-3.12.15-macos-aarch64-none/lib/python3.12/json/__init__.py", line 180, in dump
+    fp.write(chunk)
+BrokenPipeError: [Errno 32] Broken pipe
+Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe

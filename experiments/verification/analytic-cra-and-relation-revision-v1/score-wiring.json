@@ -1,0 +1,22 @@
+{
+  "blind": false,
+  "items": {
+    "joint": {
+      "correct": 170,
+      "total": 170
+    },
+    "keep": {
+      "correct": 170,
+      "total": 170
+    },
+    "revise": {
+      "correct": 170,
+      "total": 170
+    }
+  },
+  "paired_revision": {
+    "correct": 170,
+    "total": 170
+  },
+  "status": "public_smoke_only"
+}

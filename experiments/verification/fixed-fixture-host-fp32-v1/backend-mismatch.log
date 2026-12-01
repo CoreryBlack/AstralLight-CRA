@@ -1,0 +1,31 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T08:41:06Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixed-fixture-host CRA_FIXED_BACKEND=cuda-sm80-f32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.11s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+
+thread 'cuda_fixed_exec_l1_fixture_verification' (8600893) panicked at crates/cra-reference/tests/cuda_fixed.rs:341:5:
+assertion `left == right` failed: dual-read-rope: runner backend mismatch
+  left: "host-f32"
+ right: "cuda-sm80-f32"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cuda_fixed_exec_l1_fixture_verification ... FAILED
+
+failures:
+
+failures:
+    cuda_fixed_exec_l1_fixture_verification
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+error: test failed, to rerun pass `-p cra-reference --test cuda_fixed`
++zsh:3> rc=101 
++zsh:3> printf 'cargo_exit=%s\n' 101
+cargo_exit=101
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T08:41:07Z
++zsh:3> exit 101

@@ -1,0 +1,84 @@
+taskId=adamw-torch-cpu-v1
+responsible=main-agent
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T06:16:38Z
+Darwin arm64
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+Using CPython 3.12.15
+Creating virtual environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-adamw-oracle.woOZ6jwt/venv
+Activate with: source /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-adamw-oracle.woOZ6jwt/venv/bin/activate
+Using Python 3.12.15 environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-adamw-oracle.woOZ6jwt/venv
+Resolved 11 packages in 2.63s
+Downloading networkx (2.0MiB)
+Downloading sympy (6.0MiB)
+Downloading numpy (4.8MiB)
+Downloading torch (70.2MiB)
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded sympy
+ Downloaded torch
+Prepared 11 packages in 27.46s
+Installed 11 packages in 234ms
+ + filelock==4.3.2
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.2.6
+ + setuptools==84.2.1
+ + sympy==1.14.0
+ + torch==2.8.0
+ + typing-extensions==4.16.0
+dependency_seconds=31
+command=cargo test -p cra-models --locked --offline --test adamw
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling typenum v1.20.1
+   Compiling libc v0.2.191
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling generic-array v0.14.7
+   Compiling cfg-if v1.0.5
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling syn v3.0.10
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling serde_derive v1.0.229
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 16.84s
+     Running tests/adamw.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-adamw-oracle.woOZ6jwt/build/debug/deps/adamw-c1b4fd533177e3a1)
+
+running 5 tests
+test cpu_adamw_matches_pytorch_updates_and_moments ... ignored, requires the pinned PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test global_clip_precedes_moments_and_decay_is_decoupled ... ok
+test unusable_gradient_or_overflow_does_not_publish_a_partial_step ... ok
+test checkpoint_replays_weights_and_moments_byte_for_byte ... ok
+test corrupt_or_mismatched_checkpoint_does_not_mutate_the_target ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+phase=cpu exit=0 elapsed_seconds=17
+command=cargo test -p cra-models --locked --offline --test adamw cpu_adamw_matches_pytorch_updates_and_moments -- --ignored --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.10s
+     Running tests/adamw.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-adamw-oracle.woOZ6jwt/build/debug/deps/adamw-c1b4fd533177e3a1)
+
+running 1 test
+CPU FP64: steps=4 unique_tensors=2 scalar_parameters=6 torch=2.8.0 max_abs_difference=1.110223025e-16
+test cpu_adamw_matches_pytorch_updates_and_moments ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 17.92s
+
+phase=oracle exit=0 elapsed_seconds=18
+retry=0
+end=2026-12-01T06:17:44Z

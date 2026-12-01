@@ -1,0 +1,43 @@
+2026-12-01T13:01:52Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> rustfmt --edition 2024 crates/cra-gpu/src/lib.rs crates/cra-gpu/tests/gemm.rs
++zsh:3> cargo test -p cra-gpu --locked --offline
+   Compiling cra-gpu v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-gpu)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.62s
+     Running unittests src/lib.rs (target/debug/deps/cra_gpu-62ed423484480df7)
+
+running 7 tests
+test cuda::gemm::tests::rejects_shape_and_extent_before_device_access ... ok
+test cuda::tests::unsupported_platform_reports_unavailable ... ok
+test cuda::tests::budget_failed_reservation_does_not_charge ... ok
+test cuda::pair::tests::validates_bounded_proposal_extents_before_launch ... ok
+test layout::tests::invalid_and_overflowing_layouts_are_rejected ... ok
+test layout::tests::packed_and_strided_extents_are_exact ... ok
+test cuda::gemm::tests::row_major_forward_and_both_vjp_plans ... FAILED
+
+failures:
+
+---- cuda::gemm::tests::row_major_forward_and_both_vjp_plans stdout ----
+
+thread 'cuda::gemm::tests::row_major_forward_and_both_vjp_plans' (246273) panicked at crates/cra-gpu/src/gemm.rs:291:9:
+assertion `left == right` failed
+  left: (3, 8, 5, [0, 0])
+ right: (3, 2, 5, [0, 0])
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    cuda::gemm::tests::row_major_forward_and_both_vjp_plans
+
+test result: FAILED. 6 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p cra-gpu --lib`
++zsh:3> t=101 
++zsh:3> cargo clippy -p cra-gpu -p cra-models --locked --offline --all-targets -- -D warnings
+    Checking cra-gpu v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-gpu)
+    Checking cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.69s
++zsh:3> c=0 
++zsh:3> set +x
+cargo_test=101 cargo_clippy=0
+2026-12-01T13:01:54Z

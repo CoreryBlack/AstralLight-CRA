@@ -1,0 +1,19 @@
+{
+  "experiment": "CRA-EXP-001",
+  "status": "review_only",
+  "admission_authority": "../../data/al-mathcorpus/theorem-admission.json",
+  "review_evidence": [
+    "../../data/al-mathcorpus/acquisition/basic-analysis-dependencies-v0.1.json",
+    "../../data/al-mathcorpus/acquisition/basic-analysis-dependency-spans-v0.1.tsv",
+    "../../data/corpus-store/processed/theorem-cards/basic-analysis-v6.3-dependencies-v0.1/run.log",
+    "../../data/al-mathcorpus/acquisition/open-logic-verbatim-v0.1.tsv",
+    "../../data/corpus-store/processed/theorem-cards/open-logic-2e19d09-review-v0.1/review.json",
+    "../verification/formal-corpus-admission-v1/admission.json"
+  ],
+  "verbatim_only": true,
+  "training_admitted": 0,
+  "retrieval_admitted": 0,
+  "excluded": ["theorem-seed-v0.1", "derivatives_of_retired_seed"],
+  "external_knowledge_access": {"T0": "disabled", "L0": "disabled", "C0": "disabled"},
+  "runtime_fairness_verified": false
+}

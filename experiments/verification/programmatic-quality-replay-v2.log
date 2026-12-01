@@ -1,0 +1,33 @@
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> date -u
+Tue Dec  1 10:44:40 UTC 2026
++zsh:3> tmp=+zsh:3> mktemp -d /tmp/cra-math-quality-v2.XXXXXX
++zsh:3> tmp=/tmp/cra-math-quality-v2.Wamfmc 
++zsh:3> trap 'rm -rf -- "$tmp"' EXIT
++zsh:3> target/release/programmatic-corpus /tmp/cra-math-quality-v2.Wamfmc/base --scale 2
+{"counts":{"total":295500,"train":285000,"validation":10500},"generator":"programmatic-math-v2","output":"/tmp/cra-math-quality-v2.Wamfmc/base","token_estimate":{"formal_target_tokens":268435456,"method":"decoded training text UTF-8 bytes divided by 3.5; 3.0 to 4.0 bytes-per-token range; not a tokenizer measurement","pilot_fraction_mid":1.6611016648156303,"pilot_target_tokens":16777216,"tokens_high":32513438,"tokens_low":24385078,"tokens_mid":27868661}}
++zsh:3> target/release/programmatic-corpus /tmp/cra-math-quality-v2.Wamfmc/reserve --scale 8 --exclude-training /tmp/cra-math-quality-v2.Wamfmc/base
+{"counts":{"total":1096000,"train":1096000,"validation":0},"generator":"programmatic-math-v2","output":"/tmp/cra-math-quality-v2.Wamfmc/reserve","token_estimate":{"formal_target_tokens":268435456,"method":"decoded training text UTF-8 bytes divided by 3.5; 3.0 to 4.0 bytes-per-token range; not a tokenizer measurement","pilot_fraction_mid":6.519960335322788,"pilot_target_tokens":16777216,"tokens_high":127617913,"tokens_low":95713435,"tokens_mid":109386782}}
++zsh:3> name=manifest.json
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/base/manifest.json experiments/corpora/programmatic-math-v2/manifest.json
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/reserve/manifest.json experiments/corpora/programmatic-math-reserve-v2/manifest.json
++zsh:3> name=train.text.jsonl
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/base/train.text.jsonl experiments/corpora/programmatic-math-v2/train.text.jsonl
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/reserve/train.text.jsonl experiments/corpora/programmatic-math-reserve-v2/train.text.jsonl
++zsh:3> name=validation.text.jsonl
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/base/validation.text.jsonl experiments/corpora/programmatic-math-v2/validation.text.jsonl
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/reserve/validation.text.jsonl experiments/corpora/programmatic-math-reserve-v2/validation.text.jsonl
++zsh:3> name=index.jsonl
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/base/index.jsonl experiments/corpora/programmatic-math-v2/index.jsonl
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/reserve/index.jsonl experiments/corpora/programmatic-math-reserve-v2/index.jsonl
++zsh:3> target/release/programmatic-corpus --audit experiments/corpora/programmatic-math-v2 experiments/corpora/programmatic-math-reserve-v2
++zsh:3> cmp /tmp/cra-math-quality-v2.Wamfmc/audit.json experiments/verification/programmatic-quality-v2.json
++zsh:3> shasum -a 256 experiments/corpora/programmatic-math-v2/manifest.json experiments/corpora/programmatic-math-reserve-v2/manifest.json experiments/verification/programmatic-quality-v2.json experiments/verification/programmatic-quality-rust-v2.log
+a56c44b6b8c4130e37c69d06c0deb13490b0550df9d0003cb06ce17144c941d9  experiments/corpora/programmatic-math-v2/manifest.json
+7393cf8b5e0cb13eecd4afd167d407e091589ef24cd1f0327e7ebc5001b35656  experiments/corpora/programmatic-math-reserve-v2/manifest.json
+c9e8e8b623a24d336678bdb94936b87da605bfcf9ec2743cd893746728ca7686  experiments/verification/programmatic-quality-v2.json
+b5d6c61d69d9f4142012734d8ba30a385371003b08fb1db53bdbb9fccd1182e1  experiments/verification/programmatic-quality-rust-v2.log
++zsh:3> date -u
+Tue Dec  1 10:45:01 UTC 2026
++zsh:3> rm -rf -- /tmp/cra-math-quality-v2.Wamfmc

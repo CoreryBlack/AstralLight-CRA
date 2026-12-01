@@ -1,0 +1,35 @@
+{
+  "blind_test": false,
+  "composition_cohorts": {
+    "at_least_one_clue_sufficient": {
+      "correct": 11,
+      "total": 11
+    },
+    "both_clues_needed": {
+      "correct": 265,
+      "total": 265
+    }
+  },
+  "score": {
+    "counterfactual_groups_both_correct": {
+      "correct": 24,
+      "total": 24
+    },
+    "items": {
+      "correct": 324,
+      "total": 324
+    },
+    "strata": {
+      "composition": {
+        "correct": 276,
+        "total": 276
+      },
+      "reconstruction": {
+        "correct": 48,
+        "total": 48
+      }
+    }
+  },
+  "split": "test",
+  "status": "synthetic_smoke_only"
+}

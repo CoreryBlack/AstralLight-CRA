@@ -1,0 +1,92 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T08:58:38Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> shasum -a 256 reference/cuda/fixed_fixture.cu reference/cuda/fixture_precision.cuh reference/cuda/fixture_device.cuh crates/cra-reference/tests/cuda_fixed.rs
+0ec998dc72f91ce1c120eb58d59536fbdffb216f4584181193dd4497b4119bd9  reference/cuda/fixed_fixture.cu
+7c371dc67692680e76245d0fc65799f5641357b69ce740ee1edd8d68cc59cc7e  reference/cuda/fixture_precision.cuh
+275f7527940296221290185b6770c09069b709393181c05aa9e9149b523a8aad  reference/cuda/fixture_device.cuh
+f7a6cdfec4cfeadea4dd161c840bf1bdf37cb884665bb868b5e636402c280890  crates/cra-reference/tests/cuda_fixed.rs
++zsh:3> result=0 
++zsh:3> mode=f64
++zsh:3> case f64 (f64)
++zsh:3> modeflag=( -DCRA_FIXTURE_FP64 ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_FP64 reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-f64
++zsh:3> shasum -a 256 target/cra-fixture-precision/host-f64
+6cb79e70afbb6d9db6fd9273b0b45b9c1fcba15996cf471cfd8f769edafd3dcb  target/cra-fixture-precision/host-f64
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-f64 CRA_FIXED_BACKEND=host-f64 CRA_FIXED_REPEATS=32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.15s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: backend=host-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=1.665334537e-16
+single-read: backend=host-f64, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=1.665334537e-16
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=9.714451465e-17
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
++zsh:3> rc=0 
++zsh:3> printf 'case=%s exit=%s\n' f64 0
+case=f64 exit=0
++zsh:3> [ 0 -ne 0 ']'
++zsh:3> mode=f32
++zsh:3> case f32 (f64)
++zsh:3> case f32 (f32)
++zsh:3> modeflag=( ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-f32
++zsh:3> shasum -a 256 target/cra-fixture-precision/host-f32
+f01ef1f550aa3701473fcd11513d366efa6f7ec6c86b91a6b5f1dd2b6ef6380f  target/cra-fixture-precision/host-f32
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-f32 CRA_FIXED_BACKEND=host-f32 CRA_FIXED_REPEATS=32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: backend=host-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=6.009489439e-8
+single-read: backend=host-f32, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=6.002444458e-8 trace=6.009677123e-8 gradient=1.490088577e-7
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=2.968504717e-8
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
++zsh:3> rc=0 
++zsh:3> printf 'case=%s exit=%s\n' f32 0
+case=f32 exit=0
++zsh:3> [ 0 -ne 0 ']'
++zsh:3> mode=bf16
++zsh:3> case bf16 (f64)
++zsh:3> case bf16 (f32)
++zsh:3> case bf16 (bf16)
++zsh:3> modeflag=( -DCRA_FIXTURE_BF16 ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-bf16
++zsh:3> shasum -a 256 target/cra-fixture-precision/host-bf16
+82687e660ef00a72e58896ce2b17d62175132dbdcd32d76f511f124d3ac63f20  target/cra-fixture-precision/host-bf16
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16 CRA_FIXED_BACKEND=host-bf16 CRA_FIXED_REPEATS=32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.04s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+
+thread 'cuda_fixed_exec_l1_fixture_verification' (8628793) panicked at crates/cra-reference/tests/cuda_fixed.rs:621:9:
+dual-read-rope/increment[20]: actual=-2.2576332099999999e-1, expected=-2.4651560187339783e-1, error=2.075e-2, tolerance=8.930e-3
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+test cuda_fixed_exec_l1_fixture_verification ... FAILED
+
+failures:
+
+failures:
+    cuda_fixed_exec_l1_fixture_verification
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.33s
+
+error: test failed, to rerun pass `-p cra-reference --test cuda_fixed`
++zsh:3> rc=101 
++zsh:3> printf 'case=%s exit=%s\n' bf16 101
+case=bf16 exit=101
++zsh:3> [ 101 -ne 0 ']'
++zsh:3> result=101 
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T08:58:44Z
++zsh:3> exit 101

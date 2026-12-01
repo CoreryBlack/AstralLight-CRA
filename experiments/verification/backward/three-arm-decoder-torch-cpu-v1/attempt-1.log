@@ -1,0 +1,59 @@
+Using CPython 3.12.15
+Creating virtual environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-oracle-first.3VQNj5dN/venv
+Activate with: source /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-oracle-first.3VQNj5dN/venv/bin/activate
+Using Python 3.12.15 environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-oracle-first.3VQNj5dN/venv
+Resolved 11 packages in 2.01s
+Downloading networkx (2.0MiB)
+Downloading sympy (6.0MiB)
+Downloading numpy (4.8MiB)
+Downloading torch (70.2MiB)
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded sympy
+ Downloaded torch
+Prepared 11 packages in 13.30s
+Installed 11 packages in 147ms
+ + filelock==4.3.2
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.2.6
+ + setuptools==84.2.1
+ + sympy==1.14.0
+ + torch==2.8.0
+ + typing-extensions==4.16.0
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.229
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.21s
+     Running unittests src/lib.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-oracle-first.3VQNj5dN/build/debug/deps/cra_models-c90d694b0bb2cc0a)
+
+running 1 test
+test oracle_tests::decoder_pytorch_oracle ... 
+thread 'oracle_tests::decoder_pytorch_oracle' (8316148) panicked at crates/cra-models/src/oracle_tests.rs:82:5:
+assertion `left == right` failed
+  left: [[], []]
+ right: []
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    oracle_tests::decoder_pytorch_oracle
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 6 filtered out; finished in 4.67s
+
+error: test failed, to rerun pass `-p cra-models --lib`

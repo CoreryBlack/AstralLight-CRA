@@ -1,0 +1,163 @@
+{
+  "artifact": "CRA-ADMISSION-20261201",
+  "basic_analysis": {
+    "closure_status": {
+      "I-3.3.8": "open_transitive_prerequisites",
+      "I-4.2.3": "open_missing_context",
+      "I-4.2.4": "open_transitive_prerequisites"
+    },
+    "evidence": "basic-analysis-inventory.json",
+    "pdf_sha256": "9c204ae1f1ee1641fa604a6456c0d13db4390db44633ee2df9c9d97b5486b7a6",
+    "retrieval_admitted": 0,
+    "source_archive_sha256": "02fe5a7abf5ca82fefbdb04c1ea60da8ff3fc153ec0abcbf0486be9b4faf05a1",
+    "source_revision": "00f5a8635cfba0d908cd95da53068572f30687b1",
+    "status": "review_only",
+    "training_admitted": 0
+  },
+  "blockers": [
+    "Open Logic records have context_closed=false; macros and edition-specific tags are retained without equivalence review",
+    "Open Logic proof dependency closure is not verified",
+    "Basic Analysis has open transitive prerequisites, missing context, figure assets, and source exercises in the reviewed evidence",
+    "No formal train/dev/test source-family split or blind exam manifest is frozen",
+    "Nemotron lacks complete original-problem rights/source revision verification and mathematical/holdout clearance",
+    "The evaluation protocol remains draft_not_frozen"
+  ],
+  "counts": {
+    "basic_analysis_dependency_review_entries": 4,
+    "basic_analysis_selection_entries": 14,
+    "basic_analysis_total_review_entries": 18,
+    "formal_dev_admitted": 0,
+    "formal_exam_admitted": 0,
+    "formal_retrieval_admitted": 0,
+    "formal_test_admitted": 0,
+    "formal_training_admitted": 0,
+    "open_logic_assertions": 7,
+    "open_logic_exact_source_spans": 9,
+    "open_logic_proof_spans": 2,
+    "open_logic_statement_spans": 7
+  },
+  "decision": "NO_FORMAL_ADMISSION",
+  "evidence_paths": [
+    "source-excerpts.jsonl",
+    "basic-analysis-inventory.json",
+    "nemotron-quarantine.json",
+    "data/al-mathcorpus/theorem-admission.json",
+    "experiments/manifests/theorem_manifest.json",
+    "experiments/protocol/evaluation_protocol.yaml",
+    "experiments/reports/readiness-audit.md",
+    "data/al-mathcorpus/acquisition/textbook-sources.tsv"
+  ],
+  "formal_exam_release": false,
+  "formal_retrieval_release": false,
+  "formal_split_assignment": {
+    "dev": [],
+    "exam": [],
+    "status": "not_frozen",
+    "test": [],
+    "train": []
+  },
+  "formal_training_release": false,
+  "gate_matrix": {
+    "attributable_exact_bytes": "PASS for the 9 Open Logic raw slices; Basic Analysis raw evidence remains review-only",
+    "blind_exam_independence": "BLOCKED",
+    "dependency_closure": "BLOCKED",
+    "exact_open_english_originals": "PASS for the 9 Open Logic source spans only",
+    "mathematical_context_closure": "BLOCKED",
+    "nemotron_original_rights_and_source_verification": "BLOCKED",
+    "retired_chinese_seed_reentry": "PASS: excluded and not re-entered",
+    "source_family_disjoint_splits": "BLOCKED",
+    "source_revision_and_license": "PASS for Open Logic and Basic Analysis evidence cited here"
+  },
+  "generated_on": "2026-12-01",
+  "machine_readable_report": "experiments/verification/formal-corpus-admission-v1/admission.json",
+  "nemotron": {
+    "evidence": "nemotron-quarantine.json",
+    "exam_eligible": false,
+    "retrieval_admitted": false,
+    "status": "sample_candidate_audit_only_quarantined",
+    "training_admitted": false
+  },
+  "open_logic": {
+    "assertion_count": 7,
+    "author": "Open Logic Project",
+    "book": "The Open Logic Text",
+    "edition": "Complete build 2026-11-24",
+    "exact_source_span_count": 9,
+    "license": "CC-BY-4.0",
+    "license_source": "https://github.com/OpenLogicProject/OpenLogic/blob/2e19d0957dca5effe1e739efb13018573bbc41ce/LICENSE.md",
+    "limitations": [
+      "source macros and edition-specific tags retained, not rendered or equivalence-checked",
+      "proof dependency closure not verified",
+      "PDF used only to verify edition and statement locator"
+    ],
+    "pdf_sha256": "4a9a8a82347628b5509ad44970acedd3daeb459b51e41b4c70497d538f1e3464",
+    "raw_payload_evidence": "data/corpus-store/processed/theorem-cards/open-logic-2e19d09-review-v0.1/payloads.json",
+    "records": [
+      "open-logic-2e19d09-15.4",
+      "open-logic-2e19d09-15.5",
+      "open-logic-2e19d09-16.24",
+      "open-logic-2e19d09-16.25",
+      "open-logic-2e19d09-16.26",
+      "open-logic-2e19d09-16.28",
+      "open-logic-2e19d09-16.30"
+    ],
+    "retrieval_admitted": 0,
+    "review_evidence": "data/corpus-store/processed/theorem-cards/open-logic-2e19d09-review-v0.1/review.json",
+    "source_archive_sha256": "929f594f4d99d8604e852e4c9ef5b7b6d421e8f33e9b2158431ef38164aecc3f",
+    "source_revision": "2e19d0957dca5effe1e739efb13018573bbc41ce",
+    "status": "source_validated_review_candidates_only",
+    "training_admitted": 0
+  },
+  "policy": {
+    "admission_authority": "data/al-mathcorpus/theorem-admission.json",
+    "language": "en",
+    "payload_policy": "verbatim_author_text_with_only_semantics_preserving_formatting",
+    "policy_id": "cra-exp-001-verbatim-english-v1",
+    "required_source_fields": [
+      "book",
+      "author",
+      "edition",
+      "volume",
+      "section",
+      "page",
+      "original_url",
+      "license",
+      "source_span"
+    ]
+  },
+  "retired_source_exclusion": {
+    "derived_reentry": false,
+    "permanently_retired": [
+      {
+        "archive_path": "data/quarantine/retired-theorem-seed-v0.1",
+        "batch": "theorem-seed-v0.1",
+        "derived_reentry": false,
+        "knowledge_retrieval": false,
+        "linked_problems_quarantined": 40,
+        "theorem_cards": 25,
+        "tokenizer_fit": false,
+        "training": false
+      }
+    ],
+    "policy_evidence": "data/al-mathcorpus/theorem-admission.json",
+    "retired_chinese_cards_in_this_export": 0,
+    "status": "verified_in_existing_policy"
+  },
+  "scope": "bounded pinned-source evidence only; no wide-source expansion",
+  "source_extraction": {
+    "archive_open_member_extraction_and_line_slicing": "PASS",
+    "command": "cargo run -p cra-data --bin open-logic-review -- ./data/corpus-store /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/tmp.ScZuARItsc/open-logic",
+    "cwd": ".",
+    "extractor": "crates/cra-data/src/bin/open-logic-review.rs",
+    "formal_corpus_audit_independent_archive_slicing": false,
+    "payload_reproduction_match": "PASS",
+    "rerun_output_directory": "/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/tmp.ScZuARItsc/open-logic",
+    "source_boundary_and_pdf_locator_checks": "PASS",
+    "status": "verified_by_existing_open_logic_review_extractor"
+  },
+  "source_inventory_reference": {
+    "path": "data/al-mathcorpus/acquisition/textbook-sources.tsv",
+    "status": "linked_existing_inventory_not_reinventoried"
+  },
+  "status": "formal_admission_closed_fail_closed"
+}

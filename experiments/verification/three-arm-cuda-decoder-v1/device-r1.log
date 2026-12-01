@@ -1,0 +1,113 @@
+root@fj02-ssh.gpuhome.cc's password: 
+2 errors detected in the compilation of "reference/cuda/decoder_fixture.cu".
+fd5dc86a75244ee2f280b4d9694bf8110ce7557d8355623a2f4d061ab2310249  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-v1/run.log
+Cargo.toml: OK
+Cargo.lock: OK
+reference/cuda/README.md: OK
+reference/cuda/decoder_fixture.cu: OK
+reference/cuda/decoder_device.cuh: OK
+reference/cuda/decoder_adamw.cuh: OK
+reference/cuda/fixed_fixture.cu: OK
+reference/cuda/fixture_device.cuh: OK
+reference/cuda/fixture_precision.cuh: OK
+reference/cuda/fixture_tape.cuh: OK
+reference/cuda/fixed_attention.cuh: OK
+crates/cra-models/tests/cuda_decoder.rs: OK
+crates/cra-models/tests/cuda_decoder/one_step.rs: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/T0.input.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/T0.torch.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/L0.input.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/L0.torch.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/C0.input.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/C0.torch.json: OK
+operation=cra-exp001-a100-decoder-20261201-r1 previous_run_reconciled=no_decoder_kernel
+start=2026-12-01T11:27:54Z
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/patch.tgz: OK
+cwd=/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/tree
+reference/cuda/fixture_precision.cuh: OK
+reference/cuda/fixed_attention.cuh: OK
+reference/cuda/decoder_adamw.cuh: OK
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 40960
+phase_start=2026-12-01T11:27:54Z
+phase=compile mode=f32
+ELF file    1: cuda-f32.1.sm_80.cubin
+ELF file    2: cuda-f32.2.sm_80.cubin
+332a2c9764d2555ed40f2ffa295a1ab49dd732786497b91d67a5b5fef8c8c171  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/bin/cuda-f32
+phase_start=2026-12-01T11:28:29Z
+phase=compile mode=f64
+ELF file    1: cuda-f64.1.sm_80.cubin
+ELF file    2: cuda-f64.2.sm_80.cubin
+76a74d2dbc1f26e7de0140183738ec0b66eb7f90b3e67c730d2e671efaf19485  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/bin/cuda-f64
+gpu_before=0, 40442, 0 compute_clients=0
+phase_start=2026-12-01T11:29:02Z
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling generic-array v0.14.7
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling syn v3.0.10
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling serde_derive v1.0.229
+   Compiling digest v0.10.7
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling cpufeatures v0.2.17
+   Compiling cfg-if v1.0.5
+   Compiling sha2 v0.10.9
+   Compiling cra-reference v0.1.0 (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/tree/crates/cra-reference)
+   Compiling cra-models v0.1.0 (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/tree/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 8.25s
+     Running tests/cuda_decoder.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/target/debug/deps/cuda_decoder-f23bfcd211145eac)
+
+running 2 tests
+test cuda_decoder_matches_archived_torch ... T0/cuda-sm80-f32: tape_nodes=69995, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=2.115622452e-6 loss=9.582006832e-7 gradients=4.889308777e-6
+T0/cuda-sm80-f32 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+L0/cuda-sm80-f32: tape_nodes=116615, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.818358276e-6 loss=2.984618774e-9 gradients=9.536451904e-6
+L0/cuda-sm80-f32 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+C0/cuda-sm80-f32: tape_nodes=309929, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=1.609034546e-6 loss=4.748413085e-7 gradients=1.251748932e-6
+C0/cuda-sm80-f32 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+ok
+test one_step::cuda_decoder_adamw_one_step ... T0/cuda-sm80-f32/adamw-step1: 2864 parameters, norm=8.06538486e0 clip=1.23986647e-1, max_abs_errors weight=6.08950215e-8 m=5.72434353e-9 v=7.68810187e-10, loss 4.491456990 -> 4.472089290, exact reload parity
+L0/cuda-sm80-f32/adamw-step1: 2864 parameters, norm=6.66221380e0 clip=1.50100261e-1, max_abs_errors weight=5.99484010e-8 m=1.22073592e-8 v=2.03110760e-9, loss 4.122903350 -> 4.107718940, exact reload parity
+C0/cuda-sm80-f32/adamw-step1: 4718 parameters, norm=6.57990360e0 clip=1.51977912e-1, max_abs_errors weight=6.36722779e-8 m=1.67936816e-8 v=3.41463598e-9, loss 4.723051550 -> 4.702098850, exact reload parity
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.37s
+
+phase=decoder_and_adamw mode=f32 exit=0
+phase_start=2026-12-01T11:29:17Z
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/cuda_decoder.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/target/debug/deps/cuda_decoder-f23bfcd211145eac)
+
+running 2 tests
+test cuda_decoder_matches_archived_torch ... T0/cuda-sm80-f64: tape_nodes=69995, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=2.331468352e-15 loss=8.881784197e-16 gradients=1.654232307e-14
+T0/cuda-sm80-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+L0/cuda-sm80-f64: tape_nodes=116615, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=2.331468352e-15 loss=0.000000000e0 gradients=4.551914401e-15
+L0/cuda-sm80-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+C0/cuda-sm80-f64: tape_nodes=309929, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=2.720046410e-15 loss=0.000000000e0 gradients=2.109423747e-15
+C0/cuda-sm80-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+ok
+test one_step::cuda_decoder_adamw_one_step ... T0/cuda-sm80-f64/adamw-step1: 2864 parameters, norm=8.06537853e0 clip=1.23986741e-1, max_abs_errors weight=2.77555756e-17 m=2.77555756e-17 v=6.93889390e-18, loss 4.491456431 -> 4.472088176, exact reload parity
+L0/cuda-sm80-f64/adamw-step1: 2864 parameters, norm=6.66221667e0 clip=1.50100192e-1, max_abs_errors weight=5.55111512e-17 m=4.16333634e-17 v=9.10729825e-18, loss 4.122903288 -> 4.107718188, exact reload parity
+C0/cuda-sm80-f64/adamw-step1: 4718 parameters, norm=6.57990579e0 clip=1.51977860e-1, max_abs_errors weight=5.55111512e-17 m=6.93889390e-18 v=2.16840434e-18, loss 4.723051589 -> 4.702098649, exact reload parity
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.54s
+
+phase=decoder_and_adamw mode=f64 exit=0
+gpu_after=0, 40442, 0 compute_clients=0
+postcondition=both_precisions_passed_and_gpu_idle
+end=2026-12-01T11:29:26Z

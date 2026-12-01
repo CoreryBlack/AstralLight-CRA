@@ -1,0 +1,510 @@
+{"answer":"1, 1","id":"e6c713282e05852bd0a0ba7ec87e8bf5ba765a2661ae28cbed03adcdf63b763a"}
+{"answer":"yes, 1, 1","id":"b9bab60b625b178f1160c8f1b1055a4e300750ceb232efba6c2baeeda7872fb3"}
+{"answer":"no, 2, 7","id":"0adf3097cb9feeb2172070acf8e1915bcec1ec8fee734296e35b7f89e05ccdd5"}
+{"answer":"1, 2","id":"b7f4d9648bd72f29e40b60b11202b461e6b1ac865909dee23fa479d1fc867ed8"}
+{"answer":"yes, 1, 2","id":"2240929d48ac786ed1293be10ab62c4d8dac28ae99a597ef6547b058d7a3e111"}
+{"answer":"no, 4, 6","id":"71ca40f50770355ba892d9468eecef0dd9d3b13c2a0a7d550f45765b599516b6"}
+{"answer":"1, 3","id":"e90fffcf9f4b938ed251ab4b2d6f70a0c8de70c967c3bb75a1fe43be84a80ca9"}
+{"answer":"yes, 1, 3","id":"4f44b814a5fbd766222abf19e7d9480e096059090db03087b507d068bb6cce27"}
+{"answer":"no, 6, 5","id":"797a3ea1f60c1ab4d4f796fe2e8f6659fc907b87e864c511ea2e2d993f8d7d06"}
+{"answer":"1, 4","id":"e064ab5002768de8140d3d60d134e0f387ac18e70b195bb27d177b5c95a63c6d"}
+{"answer":"yes, 1, 4","id":"330044c015722542fd5adbcdfad07cdebb0d9cd4a2f3db51eb23e6254140e1fc"}
+{"answer":"no, 2, 3","id":"be9e747c20b47f26ed5f79fbd93f102781960549e39d5105a8aa6812d4c61292"}
+{"answer":"1, 5","id":"595068fc96052aa239cff21b8fb274ccf3ae540aa75b519caaf7971dad34ffb9"}
+{"answer":"yes, 1, 5","id":"bfc16cb766d064c74cb86243718c7615acd6ee70f428e1c7fd1b37e305c05c28"}
+{"answer":"no, 4, 2","id":"544a8c4cc648a5f1a4b42b4a568c83fc9b15b5740756eb168cbb31e4a69c5361"}
+{"answer":"1, 6","id":"7bd97d60ca82929b90a3cd36c29a77157c8f7bb466b53e0e03f7d95e4e6e8173"}
+{"answer":"yes, 1, 6","id":"c1cf50c3e1cecd1d2592b5d49d2a718fd9f2efd8d30b0b909b18a3fc4d5f74a6"}
+{"answer":"no, 6, 1","id":"8469ff48e0a487ece78a5c1d27b9549bc7980837205f31cbe92405f086e494ac"}
+{"answer":"1, 7","id":"4810a16c49247ecb79a86e29ff0f5b71374c5741a5912912dbc224d28cf7ac12"}
+{"answer":"yes, 1, 7","id":"cb570c9272135f1e0d2203cff32e9cd5e470b074c82c15ce9f8264b45b81aa4d"}
+{"answer":"no, 2, 6","id":"c5282bd2f566ef7e0e97def74dcefb532c7acc213edbfbcfdae3e5704feb77e1"}
+{"answer":"2, 1","id":"e9da58b28d3690a04d91a6ca6ec7e55963254695cca7460645bf2ace4d14c486"}
+{"answer":"yes, 2, 1","id":"0024e1092f8dd37a3c82b342453482dc250196ce1eba9ed2dda5bd1512904bee"}
+{"answer":"no, 7, 3","id":"b7a0f92d133c9b45b4e239daf677eeaad45bfc4db78a9ddeb430837b897820c9"}
+{"answer":"2, 2","id":"56c17ee34bd354017dac855fd63404bad7620a2e2ceca90dfe55a90e71cc1b5f"}
+{"answer":"yes, 2, 2","id":"609b5c0a86c2e3a593ec5cd92e9df30de14be2ca8fdf5c741fb692efcccf89e8"}
+{"answer":"no, 1, 3","id":"b21e6ec16da6e50a51a4e2dac4c3869948d3f6aaeead716c35434035423d8c58"}
+{"answer":"2, 3","id":"52f0f78842345a53728f58ef7fa55fff15d479123d66fd9ff93bcacc955c20e8"}
+{"answer":"yes, 2, 3","id":"6b952649c729fa8a8d97da16d4e28d0791d40f014850bd8f135f1abe5f36a1cf"}
+{"answer":"no, 3, 2","id":"833e17ae2b725e6465e43cb3e161f6feb895a3fda623eae6b82b405d4eff4813"}
+{"answer":"2, 4","id":"3440eee26fb63485864bf631405885d0e3962d5294279c0f8b8bd3981bcf7c5b"}
+{"answer":"yes, 2, 4","id":"3676d5efac26c45afa997577d4ed7e7a264af411c3aa2438b908d4b5a5a71f28"}
+{"answer":"no, 4, 2","id":"8a63b6fcde91cfad7dc6cd231067f9b6d906ee69b41ae9f90394f90502410263"}
+{"answer":"2, 5","id":"93c0daa8e4731b319c3b060b535e2489187aeb6edba6ab3be489364a17a211ce"}
+{"answer":"yes, 2, 5","id":"7bb39e6b6ff25c4800d20ddf75e9da9f0db34ad32dc73e3f37a7ccaac2d91010"}
+{"answer":"no, 5, 2","id":"ae63a7724dd33e1098aed228d358e640342d8ffad08d21159853d7ee0cc36ba2"}
+{"answer":"2, 6","id":"77c0544677c047413cd59d0a12439b2f822b0dc02938bb748da8f7f284510b5a"}
+{"answer":"yes, 2, 6","id":"c4fd5637ce6be62ca1b4d9ad67c6b4fe139a76c65e12c6d1119a933b7b8c8392"}
+{"answer":"no, 6, 2","id":"40f0b85edc980cf8068fa76ebfe444f4cf6fd9f152637f88cfde2d234aba3ce1"}
+{"answer":"2, 7","id":"cbccb25c2cbacad18dd8a970de6d657334d60d66d8d7bf42f097bc31cd244ae8"}
+{"answer":"yes, 2, 7","id":"d03abf456b348f4d58ec61a0b4de422b781207b1b5ce4bcce16a5eed1a6ee7d1"}
+{"answer":"no, 7, 2","id":"4e57569c47de392b14046dc8e99390774c2296c24580e8c2709d1a4c0869a53f"}
+{"answer":"3, 1","id":"4a9f27a3610994b4bbc453f9fdc7633436f3acc79eb58944026d1647bd0cd785"}
+{"answer":"yes, 3, 1","id":"52a3a1af2197e3b495a39453d415f7fdf88f631e6c18ccf6dce7353cafcced29"}
+{"answer":"no, 6, 5","id":"f35c321bdfc83229e3ea1804912819f88f40aeaaf4b427de3a82488cd1cdb0c4"}
+{"answer":"3, 2","id":"8a98f04715e41b4c4600829b6b69e0426b4e9c092f1222cc4a64c165bd565d18"}
+{"answer":"yes, 3, 2","id":"9568d698729c13410d49268dec1e232b3b2054dcebcf2985c4bc009f6abbb9a0"}
+{"answer":"no, 6, 6","id":"1be51d95c712d9b6e42dca39f04d667f2ed6a1d01625994413bf3abdce8929a6"}
+{"answer":"3, 3","id":"96532e8ff85c8b2ed97ec362834a50ea9303c22617949d85e2d50c2ae33a840e"}
+{"answer":"yes, 3, 3","id":"b324d9f36356df315105bb0ab61b4490c6f87cd4268737a7dacbfcd0017df036"}
+{"answer":"no, 6, 7","id":"c6d48ac4da484dc68629f6499b3bfb8bf92a6d1b6dc2455b00027b6a98558d93"}
+{"answer":"3, 4","id":"f1f1414e945fc3c03bd00f97b2ebadab58d0da0b1bb99f34c900d101a584cddb"}
+{"answer":"yes, 3, 4","id":"c3ecf81b00cb1c3e82ee07d29e958ce9cd8fe2ccbafd279939df37824657e9b8"}
+{"answer":"no, 6, 1","id":"271b58837ecbe072e0fb7c85c23a7b533b7b8a684b3634b27d046ac2ec64f361"}
+{"answer":"3, 5","id":"a260e172d3707e8503966e83f8adb89363af8cbbb7923d0cb43986c1e81c802e"}
+{"answer":"yes, 3, 5","id":"80c3b6cc50bcbc4f94b53b0b4eff12995ade4c84d00d3972ddae0333a94734e8"}
+{"answer":"no, 6, 2","id":"256e4c1795b9cf46fb2d0400e016fe1817f325c98837b2c6ace361f34f863f15"}
+{"answer":"3, 6","id":"4e09e8061ad40b9e29945c91a8b25f03f67eb75db7580926aaa72132eef7755b"}
+{"answer":"yes, 3, 6","id":"1bf24d8db309f6e729e079b345864b8a69355b964d5898072a369e6d26546845"}
+{"answer":"no, 6, 3","id":"117f99bec06bb76abaa2ee7b9553fa25fd715c9e6c29e53164e08f3d199c5d49"}
+{"answer":"3, 7","id":"6dea424045ab13905bd9d0037d7d6bfa21f1cfedea3c440ef8a463a7350ce3c1"}
+{"answer":"yes, 3, 7","id":"155e1aa2ecb9b6309b506c109a9de27a5e5e6fcf57772cb99effa29a94cd8206"}
+{"answer":"no, 6, 4","id":"47ec4bb9ec1cd54503eb54dbba218c5601f9e9c4205e57473dd592091104f332"}
+{"answer":"4, 1","id":"8a6cea529c4fd330eac65bc6b476f27e7508ea4591ff73de62dd252eb23e91b7"}
+{"answer":"yes, 4, 1","id":"5b56cd7f2f97847349607fc0277c3dcb4fbd47f1160bd4b956c32d4ec953a9a2"}
+{"answer":"no, 5, 7","id":"bda84bb57694c667463ffc38de9109d9ef4688e436f0ffd62d4f9f0b57a31f8d"}
+{"answer":"4, 2","id":"cfeafecae8d1cf5a096ee5f741cd42995c85adb3e30e15dde4714778fc3494de"}
+{"answer":"yes, 4, 2","id":"a481506a1f88135ce18ccfb94a32877b3503d957f49eea8e8b0a5d6a76f5e81d"}
+{"answer":"no, 3, 3","id":"0c1b272b42b29dbe01359f08ae864983235d067c93626339742d2e20ab2f4056"}
+{"answer":"4, 3","id":"5f7c2c67fe4cffcdb577603739a8d459e3a2125537d9d2d05de014f336dd4b7b"}
+{"answer":"yes, 4, 3","id":"e41f32e0a8c9443d56d0aabf33049224aa194cb8c22d18953ff1842732950d9c"}
+{"answer":"no, 2, 5","id":"e923a7a0021f97b86dd863381b2514b226445672484260411642cb6cbf666f5b"}
+{"answer":"4, 4","id":"636ceb3c759970badafdf51f20a8172c3d919d44edca7aa25aa652c3672ec949"}
+{"answer":"yes, 4, 4","id":"0186e66881515a8c593c7c6f05e0ce9611cd0233ac93565424ebb860c6508563"}
+{"answer":"no, 1, 7","id":"298e66fcfb49ba3beedaacaf28432543bfb70b4dfb7fc8c7f93acf735dcd584b"}
+{"answer":"4, 5","id":"7191f402ed79948e2e19f16da5afe858510ada8e010dc40b298a3cecc97b3c39"}
+{"answer":"yes, 4, 5","id":"b2c03117d32ddfcc02c8f5bb4a89ceecffc8b8bd43c978e1da740112e9e7dd74"}
+{"answer":"no, 7, 2","id":"e47ae04b4a4b3be35bdd88a8d90388508ea88b786dd8083ba32f49b9a3ed9031"}
+{"answer":"4, 6","id":"64bcd915b4f68936f121681a04dc9506d704693fc6a263c53322af670aa7f8d3"}
+{"answer":"yes, 4, 6","id":"82dde62ccf4e297536d4ea2851935edc147b063cc0c6ecfd0e90adfb4f7d1f93"}
+{"answer":"no, 6, 4","id":"149e8bdabfdc003d172dcdf1cc9e80051f7eed0ccc6fed66f6fe9ade527cd903"}
+{"answer":"4, 7","id":"e2513d61621463d1de48f21a071f620205b22b4adf38f28e53a1edde9add97d2"}
+{"answer":"yes, 4, 7","id":"0aa4f1818ee115995739f158d4801b848f8989b965e431d2e8ecd0a7745e112a"}
+{"answer":"no, 5, 6","id":"5edbffc88ba6f1bbd3d8aef170799a95803699242d55ad73a77f749b58534355"}
+{"answer":"5, 1","id":"c7645ec46c5afbc0722ce6cd52db4ec4322b4eb1eda0e544a51ac27ab68e5765"}
+{"answer":"yes, 5, 1","id":"8236552752dce4206125091ec40348cde13c7b0696c4665a94e528e7a4419051"}
+{"answer":"no, 3, 3","id":"da7b4d84617813281bf0069b91372f8db35619d8acb201bf09c5057d7dddea9e"}
+{"answer":"5, 2","id":"3abf6b2fadde6cfa48ee5d81b8b51739d1307a21e579fedc72c12546e7eb99f7"}
+{"answer":"yes, 5, 2","id":"140b3763e543fa9f5f332e1adb5ebebe7621738df1a685342acc607352eec8b3"}
+{"answer":"no, 1, 6","id":"20e7341facd23beaec49f502ede2abcca4f689e2d2cd4eb933b7072829e9bc30"}
+{"answer":"5, 3","id":"4ab1abd3ec19a37caea7fee34ff1c5f41609fb79511f5a49c074352ff1cbf26f"}
+{"answer":"yes, 5, 3","id":"7849c411a776d8324d88f3404e0bec74a40aa9e59bd6c127051403554c9ffdb9"}
+{"answer":"no, 6, 2","id":"909464f90ea06db3d1849b3168758e871ca7e9e73c1b28341057c915f61bc116"}
+{"answer":"5, 4","id":"4bebd69597de723e482e376ba299c20aafde5ce622572b6a543a0a2c00f794bd"}
+{"answer":"yes, 5, 4","id":"355d1f402a9dd5f6bbc777f8a3a447829d20889c1210a29f1089e64885bafd6a"}
+{"answer":"no, 3, 6","id":"eae7fed978f681c9f6103a0966e406c1bd2c57898f1e819bbed5b582d3b44c02"}
+{"answer":"5, 5","id":"ae5d4d15e5a4ffe7348ab29a9f3acab4be6adff48e1c21c7bfb85a216e1d950c"}
+{"answer":"yes, 5, 5","id":"ed2ce5bae797b6e9b3b2684691323d3dde1a8630b0b2a38b3771b804321ea5bf"}
+{"answer":"no, 1, 2","id":"d5faabf3f231f6701a67100e5bab8b18c20c8c3bbbd8f7a3605ea3eeddf14c75"}
+{"answer":"5, 6","id":"2a05545a4fc8c6f34ab0a1a85e06a45af1e46b8f597e6d5b6646c229942ee333"}
+{"answer":"yes, 5, 6","id":"b0d48d28723fa847d4a992c835b323075379177c1d026e89652f5c787fb8507a"}
+{"answer":"no, 6, 5","id":"1c9df880731925e0ea78cecc831fccc2003240bf1c128425fa3083a8f74c942f"}
+{"answer":"5, 7","id":"e7d995b98ef166e751345bb98ed702630e34f0accadb7b5fbd01ecc7d316dbad"}
+{"answer":"yes, 5, 7","id":"96e5d0660222eee0b8e81bbcab76ad1027ffc48d27e89cb427e4bf901655d88f"}
+{"answer":"no, 3, 2","id":"f568874f3a8ea359cd328159390b027279ce271c0f6f2986f7702ca9bcd2afde"}
+{"answer":"6, 1","id":"50f21bced96cc87cce3016b29d3bb461247aecf6c38afa1005e3f8dde5d06a2c"}
+{"answer":"yes, 6, 1","id":"1ebe01d0a8185e95031d5436bec0d74bd24fc76298f1b3adef964b51f7352990"}
+{"answer":"no, 2, 5","id":"4d352eaafd5264ffbc5f182abadcc82b05e6eee1c9d492a09aabafc325512aa7"}
+{"answer":"6, 2","id":"0a12eb539601c07271af4c9b402523704dc79f06d8d8f2c0382baaf9ef7d2e7c"}
+{"answer":"yes, 6, 2","id":"46b28fb3edb3b136ae954130f48321b8900924b3ca8977949778d1cf95a055d4"}
+{"answer":"no, 5, 3","id":"46074711c305cf011eb5d46b02344706f92eb8df2d54ec1ea4887caf2a5caa6d"}
+{"answer":"6, 3","id":"5625ccc666356c0612977bb272353a45b1ffcbcbc5a1cdb438f82afebeb30f68"}
+{"answer":"yes, 6, 3","id":"1b73bc59de4a5d16bc5dbe112672663257137fdac019a4a4f176a0596e6461dc"}
+{"answer":"no, 2, 7","id":"d3a79a37bc48d67c9e03561e3dead8957d2bb6f97c6516073ede36421762bc0b"}
+{"answer":"6, 4","id":"ac4daab737c390c7c342829c6138d27deaa9e14fb36e551c9540310d5be1c113"}
+{"answer":"yes, 6, 4","id":"d7811c2b5834159c8a6f2e32a4e40c9420862114c21aad83d6675ed1d5588c67"}
+{"answer":"no, 5, 5","id":"fc6231ccf6df53e93d7eda7c0d51a0fbeca4fb7ad5d1e5d0a071c070c3f12b5d"}
+{"answer":"6, 5","id":"ae01dfc7977434e8721263d9502d0fd6885111ea25183e20fa63887fde2861e5"}
+{"answer":"yes, 6, 5","id":"1c71b0548ece59c1b7ecee41b7a5d6faa985548b1c6dce573f8f9f9ffc0f4f24"}
+{"answer":"no, 2, 2","id":"23edac3ddfb3b2448a2a771aee8b34f2f1e872e2c82128512fc8790bf75ce92a"}
+{"answer":"6, 6","id":"ebeb98b2f8af9e6b3336ca07a4ea3aa1e5a874a95f8d8a5a983d5e6ffd06efc7"}
+{"answer":"yes, 6, 6","id":"5d264d3b814631b87413713a01b449487eecab5f314fdaa8513d4d592ff7cc16"}
+{"answer":"no, 5, 7","id":"25c21367ba46ddc700d6d29c4d3172de72e40a706367baaec4213b1d984321ca"}
+{"answer":"6, 7","id":"db5a2426dedae876a066c1692cccdda5fd66c84c9a5f0163d5a670f2a2ffeecc"}
+{"answer":"yes, 6, 7","id":"5fcac0f56268289695da055f34b632713599627159137a1ce7844d6d83640e33"}
+{"answer":"no, 2, 4","id":"c060c8d392f1d212007274e65fc849c2fc2b9463238c1b2099de28fbcb9033d2"}
+{"answer":"7, 1","id":"da81fcdfdf91ee7a4803e580d5b15f0a247b6e1eade5adcfea2816cc606113cc"}
+{"answer":"yes, 7, 1","id":"e83ffa221f0750ceb0bfcc49a9d73b0c9c2e76c620240eded577a3c94e4b25f2"}
+{"answer":"no, 1, 7","id":"c95b438d3c252261efcbb77848769aab297fa17d7a33a0693115902e3b2b0d35"}
+{"answer":"7, 2","id":"33e7298430c514d6e5014d3394580442da1b1d0e270454b239737d50fe811e9a"}
+{"answer":"yes, 7, 2","id":"8e024c6e90b104c754dd98fb49f020ec3bd4a49a9145b297ef7e88fb081c9824"}
+{"answer":"no, 3, 6","id":"514a349ad19b5bca29f2d637f91bce66425513d7d8f5603ed516f97372df4d40"}
+{"answer":"7, 3","id":"f0514d2aac111e30be5085e13d76e8d7c2b0c97d5465e837c4ec7d6b07bb7455"}
+{"answer":"yes, 7, 3","id":"6e89c7e6631b99c91db22fb3361826325e51d2cd3960a23169dc422f46f73068"}
+{"answer":"no, 5, 5","id":"7ceca8b159a2405aadfad8e8413985f7fddb00fa7f2991dece9e3b677a52877b"}
+{"answer":"7, 4","id":"f2897ea4fb67ac457ca05d9ca0baf4669cbac998f2604f1845f66196814e472f"}
+{"answer":"yes, 7, 4","id":"7cd8eef737ec913f92c0476b333334390f0a8b718837ab2a3651ddbcc1dd2e5d"}
+{"answer":"no, 1, 3","id":"64a081717c08c30f850c4e17bef0790136dd05f7276ecee3db1632c73eafbfc1"}
+{"answer":"7, 5","id":"00ac8e1c47c0793fd7af4820b4febc8e4e4434d91375a451cbbbb1d87270921d"}
+{"answer":"yes, 7, 5","id":"d005c88e21581e6ca65786769cee00e6f29c2eeb49382f82808b47018964bc71"}
+{"answer":"no, 3, 2","id":"a6ad29ac633b215a0a33e148cd0e217ab9772e3ebdb7050c1c81747671c21794"}
+{"answer":"7, 6","id":"b1a6358709a227bc0a183ab28b9b09102cef37907dacef816c296cc73a03aba1"}
+{"answer":"yes, 7, 6","id":"8cb5a31da1f966009ce65ecb42b546f3cf051e9bbe6faf9779cf3360ab6c94c3"}
+{"answer":"no, 5, 1","id":"0143da4bff9ee49f5ebbcf87bac55e12f85741febcdefe59476d74de96a8f8bd"}
+{"answer":"7, 7","id":"fe7246503e00c11fbabd1c47bf810bc0676a346580ea31d8faf0d0328b590c5a"}
+{"answer":"yes, 7, 7","id":"4b96144c4e38c0789f369996e03335cf56388c919f24f605c12ba62c1d6d85f6"}
+{"answer":"no, 1, 6","id":"7dbede3613e753de32653645ac99f59b825e4adecf94f6e2bd9c5eef734642ce"}
+{"answer":"1, 1","id":"1c257bc181f7f67a38272411330d6f5ff7e31cccc98cc15e3d99f684c2022bd7"}
+{"answer":"yes, 1, 1","id":"c4866eb97e7a04340a94c955f3e48e8c3858bdbf78a1a67f03951b7bfad4493f"}
+{"answer":"no, 6, 7","id":"f719bb6ea0e5937b1d17de18768edfa5d76b9917fe6768effb024eb28e07af77"}
+{"answer":"1, 2","id":"beaf224fcc9c7a773101e8fcd1ca87d302ffea3b696f72ff5798cb6eef8b0624"}
+{"answer":"yes, 1, 2","id":"8e699573a30d580ca35b15111071769ce0eb1f1b47112e0677e0fa58cc6acd09"}
+{"answer":"no, 2, 1","id":"b998e100d7b844cd5acafbbf389d07ae3accb5976da1509d2cfb2830a24518db"}
+{"answer":"1, 3","id":"0d983a9e216a95f0889b5c655592b01ac7c9ea16e7d29dfae66a33aafedf6309"}
+{"answer":"yes, 1, 3","id":"57c5d12af0305b631ff13262879b1c3b93cf779ffe5ab7233a787bbd0fa6bf09"}
+{"answer":"no, 8, 7","id":"51c18923031a3fdcce45732dfacfdbbdf4f0cec4ee9f3760daca50a39db8f8b8"}
+{"answer":"1, 4","id":"4eac583981f9825ab93acc6b5828f53ae90b18e3947a8bf70d5f0df288a86c09"}
+{"answer":"yes, 1, 4","id":"4ce33f8160331c1412cefac980f28d840a94038686edb636a7ca4020801e006b"}
+{"answer":"no, 4, 1","id":"3cea752520af3996579183257d448a1312334aa7e0abe99479eb385105cb4990"}
+{"answer":"1, 5","id":"0edc481f7c4ccded3012704385d9547a5451c643095f510c33fce6763ebb3a7b"}
+{"answer":"yes, 1, 5","id":"d197c201c9ffaf3ceb20a5b82deb32c50ae5f2c1a273080010884ca86d092668"}
+{"answer":"no, 10, 7","id":"d4cab7a899ae6c7c4b780ff0951a15e9f3dd435a742eabb317155d6724a39b30"}
+{"answer":"1, 6","id":"b1f23a94c7efd48fb9ba814588f13bbcf17eb401c6169d3f1e7a3387e76831f5"}
+{"answer":"yes, 1, 6","id":"8601f31379885510b1d19d700a912279d86fdb24ada338b7e0cb7eaf48c67471"}
+{"answer":"no, 6, 1","id":"9836948a0e4b97782e4a1a50a5d5b70de27d30aa5b5c585261b68f6f6f06291e"}
+{"answer":"1, 7","id":"7dae6439753ee75e12fa78fee0a1dd42d202f4037eaf5e2019cea4ba0b8a1be3"}
+{"answer":"yes, 1, 7","id":"cfabbe16dea60f122b76fd757f8b3cd102d887766587127206181439803d4f9e"}
+{"answer":"no, 2, 6","id":"c1b40a57f0d5c9f98ff746f4cb657668713a6cc56ffc7751b6d284d5a64bac29"}
+{"answer":"1, 8","id":"44909bc9c34d2635546ae5cf63fb5fa4b3261bede1efc5a3cebb52699ba1c144"}
+{"answer":"yes, 1, 8","id":"5fc44bfae7ea4d6ec62a3a5ac8cacc718366ef92ef755c4df6821dd551b8696f"}
+{"answer":"no, 8, 1","id":"2a08878e13adb7c49ac3469b4bc8dd2b63b7c8d72f6de8fddf762de373d85fc7"}
+{"answer":"1, 9","id":"dbb4ea462fd4cf0c2206ed7aaac242498618d63f9251dffd55fad2cd4c9373cd"}
+{"answer":"yes, 1, 9","id":"edc878fe527cfc3aff799444125d70e9c085351b441043deaf2860d8e1860613"}
+{"answer":"no, 4, 6","id":"31724881b6845da3fbd99c406daf8a075c3878af988399a0afeb79fe59738106"}
+{"answer":"1, 10","id":"294002265d35e69bac6087d650b3be91eb5507bb4f709b802afbc1e83e0a9669"}
+{"answer":"yes, 1, 10","id":"2cce8f7b0c556cbc8621130fa747daab29f8356cc84287bf4779bd6d06226aef"}
+{"answer":"no, 10, 1","id":"743343df76426821417d97f1897208993b0ba34445267195c0a673a29140ac9e"}
+{"answer":"1, 11","id":"51e7318b3071963e5b9f1a7259469befef3a27f76854e2d2d55970e048100f86"}
+{"answer":"yes, 1, 11","id":"dfa150aa0bd3c1e81a2fb776df69f3fe3da5b8c15a1c03e90276151be51a7ff6"}
+{"answer":"no, 6, 6","id":"ded9164e0caf0cd3349a2283c51fbd9187591f5c12dc930becb73776933cc868"}
+{"answer":"2, 1","id":"f555ea1552abdc6b83c5dadb07cb0a2a711bb3e1173688b1093d5da3d23cbc0a"}
+{"answer":"yes, 2, 1","id":"d5f9346fdb4c5885d2207a658b18c2a20adee3c5d11c0f7b00779f5d6f5361fa"}
+{"answer":"no, 5, 9","id":"4a47dc21fe1e7e7de06278c3bac4c9cae7d31583c4c64a78cd372be09898b0ce"}
+{"answer":"2, 2","id":"14241823fe3e54eb93b0556d97bd2324b5539981facf459f1808c04babec8aa9"}
+{"answer":"yes, 2, 2","id":"e1213e25c8a2eefadf5aee7891ad7b18f43e4e73cfe13b23348482d9d7885122"}
+{"answer":"no, 10, 5","id":"e79775d9e29184824b0b386f1c9787ee4696024c1dd376981b5ac4db128ea9c1"}
+{"answer":"2, 3","id":"433195c6fa3ba4330ab1586aba817364a426a8d13b0b284f2fc182cc56a1273f"}
+{"answer":"yes, 2, 3","id":"5ad3237bcab57372ce9a5b7f528e54397d2fd747236bda5362b52a7dce589169"}
+{"answer":"no, 5, 11","id":"b7d51905a2e96164b158c455c3596dff8b003a94d5a9d1b47613d48717786c93"}
+{"answer":"2, 4","id":"ab057f378234521e6d91346a1978e875ff833ed54e8272391e567f4706b60b5c"}
+{"answer":"yes, 2, 4","id":"d5688cd4608385422242533488c959463d8c007ba838d4b786ae51c0511335f8"}
+{"answer":"no, 10, 7","id":"3dd08055c4bd360aca2b27901309c6b11533e0799cc9d8a5d6782b821292301c"}
+{"answer":"2, 5","id":"b7aed4cc6464a8bcaf76da71c6e8688919f2ff34ee9e62027c5a701dfac172a1"}
+{"answer":"yes, 2, 5","id":"7bde6892b3da436f7720732d2faef6143c4765ff67a64067e7ee312af68ea0a5"}
+{"answer":"no, 5, 2","id":"e2b475ad5efa7b30f46e58ba57a111df01bdcffd4042a816a0f43154882f18c3"}
+{"answer":"2, 6","id":"97c3deeba60f4dc70c322f454c8eeaebfc9b9d9c00727ab4be0a883f1d3ec7ea"}
+{"answer":"yes, 2, 6","id":"a6647ca78d3748ed6ad153a29c33f590165fc4a45e23b2c0f963bd38f5a9e999"}
+{"answer":"no, 10, 9","id":"8da5cce94989ce2ee942ab908f06333b85c8ac57e3641f9225354cb997a577a3"}
+{"answer":"2, 7","id":"08726864e5720532d9e65664d34de657fceb3adea601b5664eac33c0bf117152"}
+{"answer":"yes, 2, 7","id":"dfc80da2df15587b4030aa98e9f5a241b2e72067b0fd68cccd8eec75a4b15ace"}
+{"answer":"no, 5, 4","id":"edb5cdcbdc68892fa07b18ae433410768fc2181a3f5b09a3896b9a106c602dc3"}
+{"answer":"2, 8","id":"26e73747b3b96641bc432c7ab72ce15e707273912ce9a7370fdc51e547c384ee"}
+{"answer":"yes, 2, 8","id":"2bf155b36124eadab30fa03c52e8160e2f30944ad73930ab6d9137a5bf8b4987"}
+{"answer":"no, 10, 11","id":"538988549f01601b1346e3224b6840512cdb87a302e1aab72f00ce6eaabd800e"}
+{"answer":"2, 9","id":"053a812bede96953c2b0876beeaf52d553927ca88519bce17fa43282bb0d0a6e"}
+{"answer":"yes, 2, 9","id":"d7a82a24f79b7cc0308f721ec60ddc8175b13b5146b14554e802bfe143b23267"}
+{"answer":"no, 5, 6","id":"30c6646ef3eac157afec2a1192682c03b8b0a0ef76ac8821f2d3e64f17953d6f"}
+{"answer":"2, 10","id":"8f2fbdba2206c3f74b746377c3ce13573642175a4ad8f75c5b95e5a6a1c0b753"}
+{"answer":"yes, 2, 10","id":"eb1a5b41a94f0a90df0c4a5cc8be9c9ffe2b61ff795e68a83f2f3925d1be0049"}
+{"answer":"no, 10, 2","id":"64bccac5cccd29993ec86efa68086cf8b6a8d7fcbac2fe2a02a2300af4434070"}
+{"answer":"2, 11","id":"692e2fc27d7518bd34b892f2f9ff7806997717805c75905e724d63859918bc5a"}
+{"answer":"yes, 2, 11","id":"972d332fee732bae60a8a72e97a247626b7c2feab7685f8a92cee413cfa7edfb"}
+{"answer":"no, 5, 8","id":"0436d00c5106bceb2e67f16c2411ccf96f95a6c56e16db3e6ff88b5a23028046"}
+{"answer":"3, 1","id":"aea4beab2be17438fa28d79a5faf1d32760c6802dd318609fd2d029d6dec21a9"}
+{"answer":"yes, 3, 1","id":"9cf9453d0eb8aafefab495fe0e9358ee398ad7eacc5b2ebcde127c04fdaae0a8"}
+{"answer":"no, 4, 11","id":"4fed2b7c5a9b06e9e6b717e466dc10eb4737b39a4ed6a81ffa1e77d8ac3f05e6"}
+{"answer":"3, 2","id":"7d4698eaf7d6519c0881945182c9ea9d63b3569bbf0f3313f7e533bafccd0e5e"}
+{"answer":"yes, 3, 2","id":"712adff23eb4eb6bbe375fbacd17a1e7716ed16c550f902d1b5c43754caca008"}
+{"answer":"no, 8, 8","id":"65da8ee8cca037ce70b7bca56d58e5e98203dabc9c36b9bca5161fee69555b40"}
+{"answer":"3, 3","id":"fd081d82e546842630ce6123b0880ba849c9f0c9cf93a9cbd9fe0bd53e215f1c"}
+{"answer":"yes, 3, 3","id":"4ae46d282cb51f4bc04bc5ff134d32b0f59c1b91e634fe71651319051a34f5ac"}
+{"answer":"no, 1, 5","id":"ed78a37a0226877d1447e5c00a1167003b19730e2843757b5f99982ce751a7f3"}
+{"answer":"3, 4","id":"82e56805432f6b2b91b53f6cad8dbfe2e26c001957a05228f5e943941f12f33d"}
+{"answer":"yes, 3, 4","id":"522671017fa5af7ac6820cca82b24b146831402867acb86632d7e49aecc14924"}
+{"answer":"no, 6, 1","id":"ff0c8b1d9e8145100b1806eb216c41c5855ec8e96e912c8eac6c69c0f0be03bf"}
+{"answer":"3, 5","id":"ec8125e4e928d335ae4758621c76c32610c6c5d7361e3cf411813202daeefced"}
+{"answer":"yes, 3, 5","id":"2b7227617b6b68f24d4f9e962801e28878367c1efd197748fa54d236f5892096"}
+{"answer":"no, 10, 9","id":"443fda4ab0a542292903816ed3c2d233f6ec0ce6631268f742b84b2195b04516"}
+{"answer":"3, 6","id":"d6e809338e637017c023ccac83f41b26a95065a43dfc1a72ed8be7d2d7abbad2"}
+{"answer":"yes, 3, 6","id":"88ddc4fc2229dd44e51d1107b5dc9ca2f1b9c26b2a64a24efd457b6c381e9e65"}
+{"answer":"no, 4, 5","id":"381a71edc01931ecad3fdd6e20859e7fa4a58d6b4927b58c2743f2266955789c"}
+{"answer":"3, 7","id":"2bc2a2b5323fe0a22779861f9f808428faecc29ed5066f24fbb2437dcb6f191f"}
+{"answer":"yes, 3, 7","id":"325308a53f1f34d1b8be87bcdbf83d39737ce8d2aee660170b3bf78e3a9acbb0"}
+{"answer":"no, 8, 2","id":"1cc88a93d35e453bcb84e242d555291faaca503ea779dbc465b6ae39eaaed100"}
+{"answer":"3, 8","id":"cac6a33f927afda12db703cc73106f4dd1f1bdae50be7e6b21c235ac24bb22a0"}
+{"answer":"yes, 3, 8","id":"e288de5861158b729e05c2854b866814b7f9a1a676d256a5f832d41b62fb9a34"}
+{"answer":"no, 1, 10","id":"9850c551d162de53222eccca8267847328de188a4f94b8ebc767ba700c67d2e9"}
+{"answer":"3, 9","id":"b94d7bbf1963158f0dcc3c62b2ac1e36b02e0b80c4b6417fc2b61756c995e647"}
+{"answer":"yes, 3, 9","id":"2804296f73e8c4cdc96adf54f28592ba6e9d7a0a7b5559cce43d66cdfa09ca38"}
+{"answer":"no, 6, 6","id":"ad12cea3adc4d064958967f227039686845762c509d5de208d75fc872e9045ec"}
+{"answer":"3, 10","id":"b3ccb60137cdc483d857962a6008aaf5276addcafd9b742cef3907a72b4410f1"}
+{"answer":"yes, 3, 10","id":"dc843168704e4c8db4954d07efd0b47c6ebcdf74112753f6c790c291e8ebaa36"}
+{"answer":"no, 10, 3","id":"7696ff137e4d6e3a3067a9bffbeaa2b6814c079d6ff4fb3671502f23b9ba2c04"}
+{"answer":"3, 11","id":"ab9c635a9fc153d29966684a97f536555c3f9675c098b55f0bfcb0a4f550f5d8"}
+{"answer":"yes, 3, 11","id":"870fded74836b3bf69a96f78fa5887e0381c159e51e1ad7b0882811be83cf1f8"}
+{"answer":"no, 4, 10","id":"a9d86bccd79a7347633c7ff44bf9ba2104f96bf902f70a34f19060a87218a2b5"}
+{"answer":"4, 1","id":"d7c8500dcad7e40f24f19ed87c0fde17358bbf2001c07cc84547797ae41a2e5e"}
+{"answer":"yes, 4, 1","id":"761f8c9aad748732f79f27a58e06905c70e111124b3ffb433d79a96266ac4cd4"}
+{"answer":"no, 2, 3","id":"48de8ea7609f278f48ac0a98fba89c36c83495cc0e8ecd4853ef0af90d9c8dff"}
+{"answer":"4, 2","id":"70b9d060e88e3e7893fc6bfb94164c78e890bb932e4c2a05c6e3e5809ef0d09a"}
+{"answer":"yes, 4, 2","id":"bae65509fe87c0377c75e0c7b835bdd472efe4895eaca2191f264140de7a1f29"}
+{"answer":"no, 6, 11","id":"c2f5a95a9abf0d14039eeb4ce489b3a3d8dad265f9f54cbb1405ec1fbebd6500"}
+{"answer":"4, 3","id":"ff9c3a0985a6072af79fd30952a41cc50a34f2eec441180a3d7e7686b9bb0973"}
+{"answer":"yes, 4, 3","id":"44df828c4a11820604b1d396b27f98a4b2a089ae42f7a47c94044697d7a4e369"}
+{"answer":"no, 9, 9","id":"39c04fdbe99e1ad4d25a42f89a05eb552417f2f84d6dac5740e6089f81d750c0"}
+{"answer":"4, 4","id":"7c8069797e31e4b708febbffac8e5b32e3f660f3b41a873ea02919c18f74031f"}
+{"answer":"yes, 4, 4","id":"a8e277d3d6f5669b8ed9c1c2e5843f8a61004e1852fbe787cda7346d23655065"}
+{"answer":"no, 1, 7","id":"4eb1d33b58b503e21dbf2cd4cc174aee5f8bd8427b554297884874d50e0b49f9"}
+{"answer":"4, 5","id":"4ccc452196e93bef27746e5307f36b31907e3679e33ff37637e77f6a78c0c790"}
+{"answer":"yes, 4, 5","id":"f572fe2733e83264b150f7170c875065adaffc05e9ecb120c1a4b98612e58786"}
+{"answer":"no, 5, 4","id":"6e4e9991156fc59aec52de875134fbbb944df7fcd059c9753e6321d6503baf5a"}
+{"answer":"4, 6","id":"1f2379942d5ae6d8bcac392f4382aeb77a6a39b9b748136f239886846a31ace7"}
+{"answer":"yes, 4, 6","id":"f9ea5d261f5f276053066ccb00bcd7a33d3a1303159f10a6c8289bf65ba4a7b1"}
+{"answer":"no, 8, 2","id":"7f4375930ae2d516151ee572e60322f01a04e06540af1f69dd91ad1999ad5250"}
+{"answer":"4, 7","id":"ae21969ce833cdfca6386d61a77aacfd81c534f27f786067b420c7010f991673"}
+{"answer":"yes, 4, 7","id":"0045f62bd376c3c8f4445c749dd1aba4a70895096de57fb2444b03bf4b82767f"}
+{"answer":"no, 11, 11","id":"976f7a7efa702bbb42a502f9f6b085416915d40dd59ff2b3ae0944601e144400"}
+{"answer":"4, 8","id":"3a300793ef5ef45ea60d4f475b044af91a8d14986f47f48cfd735c1afa97fb15"}
+{"answer":"yes, 4, 8","id":"56ac1b23ee9b274e464040e24ea34fe1729b175784b759c2b4d7b4b582cd53c1"}
+{"answer":"no, 3, 9","id":"a520e558405e15b882efed9acdce39a4b31b45079edd62f72fa9314d7a45ad74"}
+{"answer":"4, 9","id":"e9a785f48fca0a2185a7e32a92bc837cb96a769ab0c92aa36061c7a8b2898aa8"}
+{"answer":"yes, 4, 9","id":"07d1bb22e1b33c0b5ec91eac0318dc5f797568aedbd7ea94d2dc29fc865056ec"}
+{"answer":"no, 7, 6","id":"f4eac2db03aa53c0e0ea26584e9642a4c8844193823837865f35980c09c04ae6"}
+{"answer":"4, 10","id":"a729ace540c807d8db2abccd26d9f7affafa18430e234ac6d09828df1a1aae47"}
+{"answer":"yes, 4, 10","id":"e73d472b10902afbba7c5235e2188153c7cd8ed831aa4e9b92ee53a338e9960a"}
+{"answer":"no, 10, 4","id":"cf6956138a07716503df1a591280c74338782de090e876b89f4b058574ed683c"}
+{"answer":"4, 11","id":"4e1ed5640e5cc674637fc4d1eef3ff67bc11818f511929bf5f62cc8cfdf097a7"}
+{"answer":"yes, 4, 11","id":"fcd9171dbac7e66b1e352a54f1de3dca607fcbb3b5e39d6e31f7c3b22f946288"}
+{"answer":"no, 2, 2","id":"c5186b2eef6b8062a9377cbf20a67fe000fb3b4ef6b0a351657234d600aca40b"}
+{"answer":"5, 1","id":"83a39a46137e7d9559d205cba55b02810bae6147a43991a5309969814e58695e"}
+{"answer":"yes, 5, 1","id":"473785aa697c31f8e4f3a63c7d69383dde26c454aa71e4fd031a426182a873b6"}
+{"answer":"no, 1, 5","id":"38570c158386245b49c531de439b745bacbce5b72e1b97ff3821ee801430ad40"}
+{"answer":"5, 2","id":"020b981dfb1c8583665f24dbcb0509e33d353698a3755f353af9a1c304381fc4"}
+{"answer":"yes, 5, 2","id":"af3524199b468f10eb89df71f09a75610bae26480e890f54d568fe6ba454defc"}
+{"answer":"no, 3, 4","id":"b6d2311b4214f0d9ec17eac1a32c60c78f60e42636ff14c4770091efc49a16ab"}
+{"answer":"5, 3","id":"9b920cc757d1c8696c5da69eeac8d7f8e942dd66134826ee539b9fa1f28b33c5"}
+{"answer":"yes, 5, 3","id":"d72dbed21399e15e0be77d6447e497baea8c55614d59916ba70313455476f169"}
+{"answer":"no, 6, 2","id":"21961799c930369abea6f844bbb4ea0e8ca8516cb880c6961fdcdcdd1ad69a9c"}
+{"answer":"5, 4","id":"5e33934598020f5507f8930d50d25d0e1232f214424d9c3638a9f477b0d1ff14"}
+{"answer":"yes, 5, 4","id":"0aaea79e00d308408ac483ed39355c97e2d58c045970a1821805a098fd52d9f4"}
+{"answer":"no, 8, 1","id":"e728ee6479cd21b97c19f5ed7acda9ed765e14f182e54c0cbbca57fcf8dc7835"}
+{"answer":"5, 5","id":"f3e943227d3766fcd722cbfe597fe6ba922795c20cf826a0ddfa57167c4a7747"}
+{"answer":"yes, 5, 5","id":"f8355fa3a989040981a135354af5cf0635313835848afc6604377068a1b60375"}
+{"answer":"no, 10, 11","id":"f97e325c0adf06a3a2227d21988b9bff879d4bfc472f9048dccec64265ea2dec"}
+{"answer":"5, 6","id":"706de9ce2f259555998594108f58c711bba784405f64901ac406c499c26b4449"}
+{"answer":"yes, 5, 6","id":"e5903935bb7de5d92e4cfa096547bc97eaa15a9d508ffb1c0067b75fc40f2e46"}
+{"answer":"no, 1, 10","id":"8659a0f1d5d75714d5a9175863b943eb15b6a9daa0685766278a3c7684d53986"}
+{"answer":"5, 7","id":"f7473802903cfa61a9e725b78dff8fbefe14b5c7afcb0d68ad4006a6175aab93"}
+{"answer":"yes, 5, 7","id":"1dc86ead1a9a0dd16cf990e202aa7fb150bcda963d3b3e903541bdb8717cdffa"}
+{"answer":"no, 3, 9","id":"858b4e88170b23bbdda5e9070712de92b4eb2c94eb015ab74004ae6a8c88229e"}
+{"answer":"5, 8","id":"8af99c07e562c20a752a7268c0489f3ec5c7ce06e370089251e92a115152dbad"}
+{"answer":"yes, 5, 8","id":"312287ec19eaac2c2260cd8f5e62f9c904c4fadf70d2599a2d97e727be0af1da"}
+{"answer":"no, 6, 7","id":"7ee6e7cf46c66576e2ed7d85f31c22809d882740340b1f735eb6858bec16dd0a"}
+{"answer":"5, 9","id":"0a22cc06c9a8df5176dd12e26ffdda06fc938186f5f8eb4455c6b7d6bff8c325"}
+{"answer":"yes, 5, 9","id":"09ce74d41ffa3925a62a04c81f2b875713356df75a94d95212e9e78001566c26"}
+{"answer":"no, 8, 6","id":"e428410413df3eeef0e92127e8bd182012d7406976e8f7ccd29a4ecc9d610900"}
+{"answer":"5, 10","id":"f42864c1094ee96b7c92cfb0cac1819f400a6b5da3bd415704a27b84c81c12f2"}
+{"answer":"yes, 5, 10","id":"d1db3e7fc1a5664f53ea62e44f3ead2d588d6c22fc2e9140f76dfb836dbccacb"}
+{"answer":"no, 10, 5","id":"0850a4afc93fc96eac99b11f31b00fb56fd353473f9d0face1a608043fc35315"}
+{"answer":"5, 11","id":"22f24973151a48dfa88851ba4b3eb0c4cfbce73b37cb9a7743c9cfed492897a1"}
+{"answer":"yes, 5, 11","id":"3ce258dcc27862689fb5912bdc63929dd185e14bda28964c940b24d40dc7fa3c"}
+{"answer":"no, 1, 4","id":"5639fca336ad639bd1a9658d0ed50c55cd884d597af65a0cae6ae69c9fe05782"}
+{"answer":"6, 1","id":"39237274f7cd07e5cb2e71449d627f7c7ada04916deb7a287d8472516d6fba3f"}
+{"answer":"yes, 6, 1","id":"3998e5382c808c0ffaa1a77c0a3cd415a48f870b94c75bb6ac645799fc4cd2cf"}
+{"answer":"no, 11, 7","id":"26a8cf58ea003036bd2213a6b63d34e4ca7f04c9edeceeb3c7b556c835320ad7"}
+{"answer":"6, 2","id":"059c4daa11b0cf6ac38daa1a4620802814e97618eb2e37d2bdb99945b32e09fa"}
+{"answer":"yes, 6, 2","id":"ede3122749247e443da32544d2b39bb76316695bca9d31a3881854245c77567d"}
+{"answer":"no, 1, 7","id":"60b8791c5915f599ab5b522629f7a06cfb69984b61a659050ce2b2f052eecdf9"}
+{"answer":"6, 3","id":"106e18a6f077d9cef80062ffd9c4793404e95e6ad8451c671756d94ad20c9dbe"}
+{"answer":"yes, 6, 3","id":"b4acdb6aea1b3d44e75e68f0ab833d2877d32095c244dcc7a734bfecf946f4cc"}
+{"answer":"no, 2, 7","id":"716018549f499c7bf46c527e4043dd80f368885454d30d14bdb78bb9e62726b5"}
+{"answer":"6, 4","id":"03d7204ed4e87a2790d600e8e5fc440285d070c7ff9a9f6cac546a8bdc168f0d"}
+{"answer":"yes, 6, 4","id":"eb9badff68a13d539256ecc3626981af2ffd99ad51de1606674cccbab7e4b573"}
+{"answer":"no, 3, 7","id":"22aa35aca5cdbb5124e301bca682769e028a5d8795924ce0196316c0f0c6129b"}
+{"answer":"6, 5","id":"a2bb59f1fde6b565de98274bba368de74c3d7a52dbb40fc89554485658b6bfb4"}
+{"answer":"yes, 6, 5","id":"3ba9a8cb2872673d8052f4b7e9a77c5703364bf217d4dc8723fdb66c865e991b"}
+{"answer":"no, 4, 7","id":"fef000f2d2c0e8f4e2d65135fc1b82b84c5cfe1eb163303dc7ab70ff322545f2"}
+{"answer":"6, 6","id":"7cc6b60b170659d4e7ed8fc58cadf888be65e2f6185f2cd7253bc3ef9cbd3ed5"}
+{"answer":"yes, 6, 6","id":"f5afa367dd74032d79a3e0f46c51bd4b6a3a3d888b8abf8450ea023dd5a9df32"}
+{"answer":"no, 5, 7","id":"44965f79be966bee63b72ab67444b2f20c7cf8dd53e421b82ed275c2c42bbed8"}
+{"answer":"6, 7","id":"1ca86fa36b95a33067daef9ff92715765f9bbd6a786997be105def9074e9f466"}
+{"answer":"yes, 6, 7","id":"41b182b3f37ef9e6a91284ab1ccb31c145ef44f70d494bc7338df2f391f6cc79"}
+{"answer":"no, 7, 6","id":"6b6598c3551058f1b13f8cca381f5d9da80d7d932bba2ddf46e42f298a3dabac"}
+{"answer":"6, 8","id":"6ff6344834f0c88c282a97a2ab8ac4d3df9283016dd5ff4b20b1a40542c4bb6a"}
+{"answer":"yes, 6, 8","id":"dbd7ed7433d87a88b534f19c63396fb065968481057b697bef887a6d8676fbc3"}
+{"answer":"no, 8, 6","id":"e886d4fd4338e35d1df15ec2bcf317b0b28d56ec7a16541eb1135fabaf91743e"}
+{"answer":"6, 9","id":"d59e9f095e48d7a7aabcfe578baa943e80d6dfa679cf20f260c3b6ae8525ebea"}
+{"answer":"yes, 6, 9","id":"93bfafa9e5ff088c6fdf88912383d214905f5f47235122daee1f29464a1dbc8d"}
+{"answer":"no, 9, 6","id":"1cf4ab7b045d9058786226fdbcb158754105ee933274a3257100262993571097"}
+{"answer":"6, 10","id":"573629420b91506b7850a5d46df00b4cdf953b0da10a15dd64c95cbd91e3323e"}
+{"answer":"yes, 6, 10","id":"992e3a58ae62782119cd782c9d3d68eb30cf84417462b441934f883b5fc174f9"}
+{"answer":"no, 10, 6","id":"2ea6c020485ea72e955bfe983509e4035e7e6e529070dcf26ceddd04bf9da936"}
+{"answer":"6, 11","id":"395d94d4cec16bcb4f8c168a20ed64492744f360bfc2d52f6bb8ba5dbdcba8e9"}
+{"answer":"yes, 6, 11","id":"0f2cfaaf16dd348ee9b0678253f7cbb658a6b01b8d0492d78df4ab26a9fbb800"}
+{"answer":"no, 11, 6","id":"c3cdad5d69f3e37a23c2cfdc5b1017d95c3513163dc501dd3c8956bde7b566e5"}
+{"answer":"7, 1","id":"8882bbb2455ecc6981d59aa0562adbdb045e89477228d701f1e0a69bcc27ce9b"}
+{"answer":"yes, 7, 1","id":"80fc22cd931fc76e244c2051353655b11eb26379dad230fbaa0fc2b8d028168b"}
+{"answer":"no, 10, 9","id":"22b34f5ba95e08369736ce48182a1acc380caf8467d1001a7c42fc423f3d08b2"}
+{"answer":"7, 2","id":"77a6024bc3f07cd396f7452e89257be56f81f5f32b092745cce620bcf148098a"}
+{"answer":"yes, 7, 2","id":"e8b8dd1cf505a25db0381ee6ff4458c27fc80c06c83057a17b66c0d491aea50a"}
+{"answer":"no, 10, 10","id":"3ff0d1e7d8191d9684ab9d8940cc31a336d778c70eb231c8c916f729909d96e3"}
+{"answer":"7, 3","id":"4d10d99d510fd948fd941c2caae65f00e515cbd8d6c95bb1be3885e47ed80906"}
+{"answer":"yes, 7, 3","id":"31ccf28a1bf8cb760d1b3f5f6871225a300e80c33ef9250b708bdc1f770d399b"}
+{"answer":"no, 10, 11","id":"e2c903e0058cdbda83568957fc42a77c35e36a83ba5fe52ec462f0fc9fd0bb5b"}
+{"answer":"7, 4","id":"0012a9aeb0c6f8db463ab67196f167af6351df5bb6fe837d748be281c2fa0b43"}
+{"answer":"yes, 7, 4","id":"6197f032990d3ea2a8c245b01fb04dfc470fb7534e006ebfde93f7c417293d77"}
+{"answer":"no, 10, 1","id":"876ca62a0c8fbce3ef0236816563df949b04d8a05b3a17aa459b56d986527f50"}
+{"answer":"7, 5","id":"5d7ee5b15badf429d14d38103fd4feb1c59061bd5857ef45f28a46d81de2386d"}
+{"answer":"yes, 7, 5","id":"89873a6d58d4b3d05f657ad6bcfd5b912c749be8e45f5087f378ba62c77f628c"}
+{"answer":"no, 10, 2","id":"10167901bad0a5d50a113cd10cef74f3b7a87bd9781dbd0320bfe6b05d53f6f1"}
+{"answer":"7, 6","id":"6da8e6ca6caaf0373772876094dbb6816836947bb1a5f3305c09b6d8d9903ace"}
+{"answer":"yes, 7, 6","id":"37acc39b677476d6a6b1ca67ee43736f4ad6c6824e46c47d32b178be34da2002"}
+{"answer":"no, 10, 3","id":"f4a605887149d5467535e9da266908a5eeedd42a12f9e95e3c2225c9bdb4feb3"}
+{"answer":"7, 7","id":"f4bdaddeea37ff9a3282ab1075f2d1bfe94eb6e88ef172ff9e90b6de6f9ac238"}
+{"answer":"yes, 7, 7","id":"746e105e972ea02a8b310497dc925a680a99e91a32841e23f2e2afc4b1276df5"}
+{"answer":"no, 10, 4","id":"9f25e3da630906b0b19f25b04ddb246869fed48d74ae2bcf3ad3d12922faddbe"}
+{"answer":"7, 8","id":"00003b15e3e4c9d3d3f77ffb430f32cc894c852c37ced2c54ec6ebb23456fac7"}
+{"answer":"yes, 7, 8","id":"2bef82dadac9d0afa59dddf6a38e865693a892a9188b4d5c9167e6ac02aa1c82"}
+{"answer":"no, 10, 5","id":"c843d6f517be5c072ad57c87fe3f013d29c4cdcb95238007c5f3bf6039240d0c"}
+{"answer":"7, 9","id":"e48c61e021728c12ba38b85733e9b664611b0c6cffd6021fcbee573d6d1f008d"}
+{"answer":"yes, 7, 9","id":"038fee4af9590bd78c54aa53a1e7f2a8ca7bdefc1c8ac8ab87676f01145aff11"}
+{"answer":"no, 10, 6","id":"02a6da4a647d22ee4e308760094fd6c00a6282c82287cfdb590a715cf6df479e"}
+{"answer":"7, 10","id":"93c210941be25e55db1e66661590e01de654de0925f9e2a78b7c12f9c53ea9b4"}
+{"answer":"yes, 7, 10","id":"a48df37e2516be4517ad76e96054c3957cb60ee39d4737b4c098a41646d2ca7a"}
+{"answer":"no, 10, 7","id":"95f407645f992d5679f205ed315039fd7f4b449e19c81f83f693c2e51888aa81"}
+{"answer":"7, 11","id":"c74d4f4265be292951ea7391d6f3fef65e0f05070c72360138517e3dbcb53305"}
+{"answer":"yes, 7, 11","id":"fa0ff2a45a62c0595f181aeac0d77c922f4d9ae13d194048837606f5956e7f8b"}
+{"answer":"no, 10, 8","id":"db41b9ad0c88f7ea7c668b58932a437aaf7e22787394c46418deba463e7277a8"}
+{"answer":"8, 1","id":"bb7a13598ca9a662624264e3b9c7bf60c6aa381b26c51a7a635d2439e64e924e"}
+{"answer":"yes, 8, 1","id":"7eb33e3f3d4c6b91a3f785b11dc0b3f272b7443d8827bc620cd95831c369aeed"}
+{"answer":"no, 9, 11","id":"d31d65ee4d415c820660d43b13e9d8af02bf34df910f948679085e0fc22a60c4"}
+{"answer":"8, 2","id":"301adb977de9988f60131a0ae850959015ac19b832566ab40647e7f651dbf5a4"}
+{"answer":"yes, 8, 2","id":"3f496a3816c4b22f7f52a1ca118f5b44f2432d3e9ff4c3a0fec3723f2d85648d"}
+{"answer":"no, 7, 3","id":"9ad38728e909c0087f64dc9a232341c088c52f55e20fc0e4f4d3bdeb760a0683"}
+{"answer":"8, 3","id":"6f5f7a13a61e79aa383653caa26f93c748251ad5aa6a8afa1536a6da62a25e0e"}
+{"answer":"yes, 8, 3","id":"a08f90ada28073a3c8b8e2301f034bddb18ea9b87b73da22a9adb53f111088d4"}
+{"answer":"no, 6, 5","id":"32c710409de18b0d0e6d05c9562c2a75f4a219ad54b2c717bdf99eb37cbfb4ad"}
+{"answer":"8, 4","id":"7f1c3fbb27626b347b89356179fb01d6c1b210cc826a0e596e36dc457687caa4"}
+{"answer":"yes, 8, 4","id":"b0d58cad5b6cfbcf0d1da401e0af55bebec8ec8a4da3a534105749a12ca57fef"}
+{"answer":"no, 5, 7","id":"edd022ea5ab30dd79f66298a8c30b46b38a2762d533b83fb729b1d6056a99767"}
+{"answer":"8, 5","id":"41e98f9efe96abc15c172063c5e3d44a8a86f6c899491e456a4386af18b6b62e"}
+{"answer":"yes, 8, 5","id":"6d4b7c5ac57765ef06dbb0e9c8999eb324fcda08f2ab6f44c064eaabbd59a25b"}
+{"answer":"no, 4, 9","id":"1838004faca2c41da8f05e01986a3d678a7b01efa28688ff3db0f22662cde3fb"}
+{"answer":"8, 6","id":"e12682d9d754c63cb4a85e16a6f5bc17149f6d1b1624724075ba80b57a3193a1"}
+{"answer":"yes, 8, 6","id":"47242b2fa5a4bcd77af2c78a529844d830417c7fef807bf79e7c89c9796fe8c3"}
+{"answer":"no, 3, 11","id":"b1afa2c6e39e76e7e9bc4a23e8a045f149bae6919651a13309c063ce048b34d2"}
+{"answer":"8, 7","id":"4a0da55235f4a8b8011c43078ba525c42caae1d9bca6077023cb1c134a670e27"}
+{"answer":"yes, 8, 7","id":"9fdd92696d7ddd5540b24e8d55abefec8d8fe393d44dd4c52866c58269e88430"}
+{"answer":"no, 2, 2","id":"6d69eb2a94e5aee9e29c28e8da3165ac8b546df233dfcec7561563d64d83c25b"}
+{"answer":"8, 8","id":"fe91130cfb5d25bc401b957f97529a5f2ea7a0e734818fc1e6759a3efebcbcbf"}
+{"answer":"yes, 8, 8","id":"430c45d46476ed3c6e3652cf7b00d988b7b3269dabcc6f671278f17adeff28d8"}
+{"answer":"no, 1, 4","id":"28915d316b8a8436732e47f4f6979f8caddfe9e3a53a8e3432384265a86feb60"}
+{"answer":"8, 9","id":"549f3d4d6b0d54d66c409cc96e5d8064e6c61fcb46a8f16426134a2965072739"}
+{"answer":"yes, 8, 9","id":"5a9ed68e3b02942d47ca99d5634349ffdbf2ddc1495b6a50d0db24bd683ee6bc"}
+{"answer":"no, 11, 6","id":"d84f7b088df734c51eac9bc733c907e9a0cbfcc8f2b414db119fbd86f0e48ced"}
+{"answer":"8, 10","id":"bf924105321f5bdbf561169e67e3805bc35e69cd7a4686e0b4aad6f8d353c916"}
+{"answer":"yes, 8, 10","id":"46411d2a6eb3f99938298f89600d856d12949661776629d7b5a9c05a581d63f3"}
+{"answer":"no, 10, 8","id":"72893a198df1968733a8cd7d354bbdbcb1b4dc4cba7c22624d6c822508ff8f0b"}
+{"answer":"8, 11","id":"67fd7d5d029f31d341f6888cb773caec56d29831ab84245c6bf4cab63552842d"}
+{"answer":"yes, 8, 11","id":"c8ad570fe67b26079a7d2eee8a9c65fa9b1f428c96743e5c433050ee4baee238"}
+{"answer":"no, 9, 10","id":"4a317764cc2e086c0b8e2a5126179b844ce182c1b79e20c5a004fa0e4636e3e2"}
+{"answer":"9, 1","id":"27a8c66332f5efe1ea437850f20639400ff0a6be13ad6863efc221c94e13d7ba"}
+{"answer":"yes, 9, 1","id":"4802af58dcdfaa57cd2a181e3091992d10786691988e25619d492a837a8b5268"}
+{"answer":"no, 7, 3","id":"3c484efbf95fad42e4d1afb036ed5e2ff9d076b68deb084cb3298f293b8bd313"}
+{"answer":"9, 2","id":"96ddfc37f91a67b34f28f5dd60495a6adb31d01ed467a91b7f0d86dc7f607f0b"}
+{"answer":"yes, 9, 2","id":"8fd14f1a05ec1ac31d39f4e7c4d8195002e3b449874e12c0538451871b0e2eb8"}
+{"answer":"no, 5, 6","id":"46b41f39a00ff544f740bcc20f0515dd3cb560c93ab3f81a92f4f590aa49c80c"}
+{"answer":"9, 3","id":"c216af09f2f16499af2bb2b8d5af5912df67a99364db3b4914cc64d64c0f8341"}
+{"answer":"yes, 9, 3","id":"2f724f435694becc1c7031626cda8ffba16eb8ca0788d638311bb133174df68e"}
+{"answer":"no, 3, 9","id":"0a22ea60f6b54d3ca4ddc7dc99cb8c8c3ff1c87fbc96781435b015e87bfc3d4a"}
+{"answer":"9, 4","id":"d3903db429184f5da423afc31e6faf313e35fcd62b8e6fe595a23b84f233dd7a"}
+{"answer":"yes, 9, 4","id":"779a7c4289868f9faa785dd138222feb2cd829499406d6ee13f68c34f75f8aea"}
+{"answer":"no, 1, 1","id":"6362996468aa7a76c2844db66a42c67c8efb0f13bfceb463954bd40e1fa21a8d"}
+{"answer":"9, 5","id":"4966421fb97f58aa4a3efa1f8db2d474b261a275ad37a21ec20aad781f10d6da"}
+{"answer":"yes, 9, 5","id":"ca4dbb964ccdb9e6fa54f77a3254b08936911bde6cf2d004277de91f05bf1c7c"}
+{"answer":"no, 10, 4","id":"f915a2e3901d69fdeb825bdcbc64f459faf737d26efb77919fedcdb6fcb956c8"}
+{"answer":"9, 6","id":"43a0b000c354b148089b01e0a6c5153049d6b72ada4f1bab8ed9588034cfe36e"}
+{"answer":"yes, 9, 6","id":"45e485677a0e72f57dfd8d8a9137927291f5891fdbc52927d506d3625763435f"}
+{"answer":"no, 7, 8","id":"c21a105ee1d99b6ea2c52ebfd718059a7a5ff995639d9892c19f91ddab359309"}
+{"answer":"9, 7","id":"8c1968bc678dfe2c5520122d1f5938c45a1bd1b4af102be99b9a7ab2c1b9bad1"}
+{"answer":"yes, 9, 7","id":"9859d90b3cf915e1bd38a159e57cc1873fca83a35bc633c5d7928724794ee0ca"}
+{"answer":"no, 5, 11","id":"a85b6ed5c194ef396d0a83b3b6087f51c14ee553bb0138a7e62c19dcb3c60221"}
+{"answer":"9, 8","id":"407dfce499ce2995aebaa8d995c1a9be9a5bcc2b8a1d6d6ddcb3c196b2a6d349"}
+{"answer":"yes, 9, 8","id":"30e66701b1cecb64b89148d638acb16d8a80fceb65262a7b4a1fcb9dc9ebbc4d"}
+{"answer":"no, 3, 3","id":"26bfb384cb7b76104a1ca755448e8867637dd5b459ba8643e9beccfddaa47b6a"}
+{"answer":"9, 9","id":"68e48fc25e65df3e1117beaf1497dbdb93b28890b7ea7db01c0ca6d9d6c9f833"}
+{"answer":"yes, 9, 9","id":"b78f31ff0563555407c40487e7a50961fc5d2ac359e0bd522580947a4c743598"}
+{"answer":"no, 1, 6","id":"fabb3bc89be749b66acc44de8b4531c59afc6afaebc95dbda0ecc38b652b14b3"}
+{"answer":"9, 10","id":"e1b3cc447c0a3fa37eccf961f8a11ec3aacfb91692cd8f0a71576ec8353b71d4"}
+{"answer":"yes, 9, 10","id":"9f305d3846dacb22128f1962cda9ba9d70a240f12af3fe9a30c109091d5f5e69"}
+{"answer":"no, 10, 9","id":"a42a622c5737ddc37ab3e5804eed8e884d56c09d06561912186c3854ea4ab502"}
+{"answer":"9, 11","id":"42be3c40d44973082a48de096a9cd33ed2fca88546ff0a79cef35dcdae159fb9"}
+{"answer":"yes, 9, 11","id":"351b79f0f2830d82faf98c2c38b6d4d04b5d7ef6c5aadb228d2e249c1341475e"}
+{"answer":"no, 7, 2","id":"f8207a99218b3dc98bad1b22188f68f150780f5f4ded6efc8c72a322967b3fc3"}
+{"answer":"10, 1","id":"4f67f1552d773e8e8dfaf6e06a48c416c74a8214f44ced23a2de9682493b20ce"}
+{"answer":"yes, 10, 1","id":"ba4b0bc243ffbafa496b8b3d6249c57adf963604de332fcfb67f85c969ca3b6f"}
+{"answer":"no, 6, 5","id":"2e041347b42e81b2207f1562aebaf7eb1b0baa362ec0b58bfac69ca753f10b22"}
+{"answer":"10, 2","id":"e8dfaa4f608c5c1eb79b3f9f0a69dc75a2939f2a07fa18d1e7192a02a2079cf4"}
+{"answer":"yes, 10, 2","id":"f82c11a77800e9ff6ae83975a6e89663711b4071ac946ee7d714daac245725fd"}
+{"answer":"no, 3, 9","id":"18ac3d7a4a2f780cc2c2ca9795a4711d928fce4208b7f4d825296778ddfa0776"}
+{"answer":"10, 3","id":"d30b20eec945bc74339ed08145bb60de312389e59a79be3f6d285f94a4905c4f"}
+{"answer":"yes, 10, 3","id":"43f3223930c0110864aae147c796e020854de1c3866444827731e00374123cda"}
+{"answer":"no, 11, 2","id":"9e6f060b7c921a069033201e67bf076c21a1d1dd39084b5f71a5766150884d0e"}
+{"answer":"10, 4","id":"82ed14bf97eb7feff5a8a73233698f56a870d97bc52e90f3e825d727d1af8f08"}
+{"answer":"yes, 10, 4","id":"a8d1611ac726c5e6fcbeee8b880f84cf52759b689f8bc05d093cc6dc22d89e71"}
+{"answer":"no, 7, 7","id":"931f2db930f1044626714fc69f87d968627cc08ec05ab5821cc8ed53fa07f13e"}
+{"answer":"10, 5","id":"ad961fcee50e43708c848911a2f6748bc8b6d3aaa392045d17939b28f835adf5"}
+{"answer":"yes, 10, 5","id":"280fb695160f6733059160aa270dab43815170768601c26b58f9c0a93ad6bad7"}
+{"answer":"no, 4, 11","id":"9f40d54981161b0372c2c73087dd4376d25c390257bd7bc440bb87d7ed790404"}
+{"answer":"10, 6","id":"64e622ad796e59aec751d2bd6b9b952626283b5a1e829b1acdb94b9a868e94c3"}
+{"answer":"yes, 10, 6","id":"3392e7af824e3d6812412bc42d82ccf3420a8393c4b8f14ab25c1944d7c70bed"}
+{"answer":"no, 1, 4","id":"1ee8904df18ac38de67c0bd41f033287a614945333ae0b33f7e6eb29bac7f981"}
+{"answer":"10, 7","id":"703574e624ba6dd79bf725e2c236b0b3e9f51cbc634f66fbfb62093d4c1d99c4"}
+{"answer":"yes, 10, 7","id":"831285bde67b24a448bcde43ebda0bfc8d828d9fd2cccc84eb6f34e99cefe2bf"}
+{"answer":"no, 8, 9","id":"8b1e709f481609c071727097afb8f31a525ed514beb3f852b9912b5cca246c05"}
+{"answer":"10, 8","id":"bbcf35617e23a3d5b20ba554804a181e7c29e55bf92373cf43e2ef58361c49ae"}
+{"answer":"yes, 10, 8","id":"2aa137856b51cf3a68d41da5ecc1ad5749961e1942549a1fb458e150746d1bbe"}
+{"answer":"no, 5, 2","id":"c162690364d1842602f5272226757f4c97298568a33e0602d3e8fb98f5216378"}
+{"answer":"10, 9","id":"b5fdf1029911344ba1efbf14d7cf416e8a257952ae76f21f0a840a8efe9490e2"}
+{"answer":"yes, 10, 9","id":"d9a1889055872ce9b4153e6408960c4383af13f99a860be3e7ae69027d7d5a29"}
+{"answer":"no, 2, 6","id":"bc363818838ec8ef2fd3020b7475228da16b367fc97dd7f5a43c6e51fc0b54e6"}
+{"answer":"10, 10","id":"1bb9d3c7b5184518eb8552229052d257b1ad06bc13b4c5ba613a603b7d79bb2b"}
+{"answer":"yes, 10, 10","id":"7c277dc51bff81b05714afb1beb8a9e52676b0ae66ae81a82a136b4abecd65a6"}
+{"answer":"no, 9, 11","id":"925080f4cc392c7a8cd8164c865d3926c4855881a84f59e83f1942c2bb2280be"}
+{"answer":"10, 11","id":"553812cdac300ef17ad12af20a26812f54d23dbf85601dcd1b60374b430c9068"}
+{"answer":"yes, 10, 11","id":"ee220320153cdce057e2ef5316342959eb82bd6d12b8b4b520b95708fd0cebb2"}
+{"answer":"no, 6, 4","id":"d82357bc6cfdde56cee94ce790cfa075e563aea6aa36c4379ea20855f3c41dbd"}
+{"answer":"11, 1","id":"671f94d8ae30ee7359b9fd9cd9fc9ea72577c458724cb42e138f7808fbf0766b"}
+{"answer":"yes, 11, 1","id":"fb27cd4cfe75a76bd8d8aeb48560c34b205bdf4a8851b7a44e3f48d2955c661f"}
+{"answer":"no, 5, 7","id":"3f760c1eb5ea619275191bbbf7dabf0e78104b7f064d48c13107ca6db0d9140a"}
+{"answer":"11, 2","id":"b56b7ab81891743d03b350fbf2ce6c2e2f7725655d234e7f26730f400d2c67fc"}
+{"answer":"yes, 11, 2","id":"daefd4a78e3a9a46636c8a0f0bfc4467edaaaeff6b6092b407f09ae4ab53a4a5"}
+{"answer":"no, 1, 1","id":"af258b1bdab06f4505937ee11f7116f5ec06bdb2a4cc41497f361c095bcc41d8"}
+{"answer":"11, 3","id":"af5e83f9c0058dd9e87c4e90a9ce49f42ae4b2107f77cad112bc5c76e91254a3"}
+{"answer":"yes, 11, 3","id":"595ef5341551c88945c6b96651ab15f48ad9114fae9526d0ef619dee91ac3aa8"}
+{"answer":"no, 7, 7","id":"4fe03da2e3ea1026e86369944bf9f0b2d8382f1fa99db7bfa24fdda1f94efad3"}
+{"answer":"11, 4","id":"73734642349d171354fe57dac4384aec50d03edbe126eca7f45476cf0a960133"}
+{"answer":"yes, 11, 4","id":"d5454b94c28d784d0df1d1e80d4fd65c951cc197e16a19809b4df1876149fad0"}
+{"answer":"no, 3, 1","id":"9575aac7b08f552be813b048ce445ec5165a56a9c0e834d19c0d01ceb8baf572"}
+{"answer":"11, 5","id":"1e2cd858766cb62f3a115c3e4c26d29e3dc4385c4036fc624ca6dcc81f190dc3"}
+{"answer":"yes, 11, 5","id":"4559f0b1533d666d31c78786d5f2d6297a8f56386c259c8bd965c9e52b095be0"}
+{"answer":"no, 9, 7","id":"ab1b421f6b7ba0e57d6ea4c366b1d8c0c2f5c2573c9a4cc98d44638bffe8f602"}
+{"answer":"11, 6","id":"a3cb801006b5bc41701db9f0bc51b74faabbf80021f5b299776fb6fea4c70197"}
+{"answer":"yes, 11, 6","id":"8909d03b580d93acdc6dfce6f665fcfcbe4779b9e3c359006e8f6f5981ad07b2"}
+{"answer":"no, 5, 1","id":"c02d832d0798a1f7a5291e7f99dd24d6ed7f9a48029d3ef2f26bfd7e35c34c73"}
+{"answer":"11, 7","id":"e8ba5d934c0c64a59a748e5efc375e0e3abda94695e6eabc5b7138d66636c14b"}
+{"answer":"yes, 11, 7","id":"206360edcdc97b1f1b5e5fdaca72d9829404c9924c2ad395500c9c24e0269f15"}
+{"answer":"no, 1, 6","id":"f4ab8118c99422d638414bcd45884a976f89169942b85c67a35fc73129c30915"}
+{"answer":"11, 8","id":"866d6eeea3cfc450ada0170d2bda49587e3cd2a7da36dbe7f246b0a15d20c51d"}
+{"answer":"yes, 11, 8","id":"78143e85066d63b42c161e47305e557c8821c7de50bb21b2fc5519166ec8e658"}
+{"answer":"no, 7, 1","id":"04e2a2256c36d8ae7e38e6b1c7190d0db1a75789e58ee1845a296fa1c53c8cda"}
+{"answer":"11, 9","id":"3f3f69128edf59d22e0dc3b239bf204d74f839de4d71bb48e62037839fd27c45"}
+{"answer":"yes, 11, 9","id":"a5d819ef3b02936825341ff5e627a4d7976ee046645b19758c9efb02f2496dee"}
+{"answer":"no, 3, 6","id":"545d54ce02daaddcbf74cd46b671208563d69fe60a0645f18a484b6a3cc949e3"}
+{"answer":"11, 10","id":"33178cf1a9d42db4b65ae61cef77a8270eb4e7ff20e1a5508fb81a40bb4d9017"}
+{"answer":"yes, 11, 10","id":"4bb7510a579f6a1262373f7397a2b5c89741e6098a8b1c8eeb1d76ee9e518435"}
+{"answer":"no, 9, 1","id":"d72ab3bdd47a29b737a0537c398a94b3f859d5f067bb474ec5a100e71660aa5f"}
+{"answer":"11, 11","id":"0a9438f671ab8e677f582646a224cdade102e57508db8bbcf6ce04f6c69a2485"}
+{"answer":"yes, 11, 11","id":"4779d1b7e2f05027033b1bdf018c3a56970d726854048f5b172614acefd61a85"}
+{"answer":"no, 5, 6","id":"b70996caa7e4d0cbc40cf5beeba15a27d80d14a792c9b57a748e726484a57598"}

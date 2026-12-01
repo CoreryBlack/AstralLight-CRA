@@ -1,0 +1,39 @@
+schema_version: 1
+experiment: CRA-EXP-001
+status: research_candidates_not_frozen
+supersedes: null
+public_diagnostics:
+  manifest: ../evaluations/corpus-eval-candidates-v1/manifest.json
+  manifest_sha256: acabfeaba46bea4a839ebc6f78abd3c167597bfa20ca502a94d1d905d2839830
+  exclusion_index: ../evaluations/corpus-eval-candidates-v1/exclusion-index.jsonl
+  exclusion_index_sha256: d6565975633beaa44f4816f2daa5549ee9169a3c0aab4a2768e778d6a1b9443c
+  use: development_and_scoring_verification_only
+  forbidden: [formal_training, tokenizer_fit, retrieval, final_blind_claim]
+  strata:
+    iid: same generator/template, same parameter support and sampling law, new examples; check marginal shift and train identity exclusion
+    unseen_parameters: same procedure, predeclared mutually exclusive parameter support; report bounds, not just unseen seed
+    unseen_template: unseen wording or surface representation with a matched known mathematical structure
+    unseen_structure: new input-output constraint relation or proof dependency graph; compare to all admitted train structures, not just family labels
+    length_depth: independently bin visible context length and proof-DAG longest path; use measured common-tokenizer bins once frozen
+    relation_composition: unique full-clue solution and distinct alternate witnesses after removal of each clue; test clue-only accuracy separately
+    keep_revise: same proposal and invariant context, change one clue; require both paired outcomes and corrected value when revising
+  score_contract:
+    verify: deterministic exact integer, tuple, rational or algebraic rule; compare normalized typed answer rather than surface phrasing
+    hide: [answer_key, generator_metadata, split_labels, proof_witness]
+    paired_keep_revise: compare keep accuracy, revise accuracy, pair-both-correct accuracy and repaired-value accuracy
+    leakage_baselines: [constant_label, prompt_features, each_single_clue, template_instance, answer_frequency]
+    summary: per-stratum scores and predeclared clusters, not a pooled leaderboard to tune on
+final_blind:
+  status: blocked_no_independently_custodied_bank
+  same_as_any_repo_diagnostic: false
+  custodian_requirements:
+    - independent source selection and withheld prompt and answer storage, never in train/tokenizer/retrieval working paths
+    - freeze coverage quotas and exact scorer before model outputs, capture provenance and digest manifest
+    - publish only payload-free signed/pinned exclusion inventory to isolated scanner before release; keep low-entropy identities private
+    - verify source groups, templates, canonical math identities, normalized text and structural overlap according to split policy
+    - return pass/fail and aggregate counts, not prompts, answer keys, witnesses or predictive per-item metadata
+    - run on frozen arm-masked outputs once; quarantine any exposed or contaminated version and record its failure
+exams:
+  status: blocked_no_pinned_exam_exclusion_index
+  separate_score: true
+  required: [precise_edition_and_license, prompt_only_contamination_keys, translated_and_paraphrase_review, no_answer_payload_in_release_index]

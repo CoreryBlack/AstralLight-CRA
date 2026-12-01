@@ -1,0 +1,3780 @@
+{
+  "arms": [
+    {
+      "anchors": [
+        {
+          "p1_loss": 4.49145651,
+          "p2_loss": 4.48365259,
+          "step": 0
+        },
+        {
+          "p1_loss": 4.3568182,
+          "p2_loss": 4.31934929,
+          "step": 1
+        },
+        {
+          "p1_loss": 3.63310003,
+          "p2_loss": 3.60001016,
+          "step": 10
+        }
+      ],
+      "checkpoint_files": [
+        "T0.host-f32.step7.ckpt",
+        "T0.host-bf16.step7.ckpt"
+      ],
+      "checkpoint_sha256": [
+        "ea1f49d109595dd8d8c7a31935b6ef19aadf7f1e74549177c8aa3ba3a1db51d8",
+        "b7457243ccc9be5bb61a6539ce8cd9edeae49890279dd0bd0a19cc3f1e6acf3d"
+      ],
+      "clipped_steps": [
+        10,
+        10
+      ],
+      "contracts": [
+        {
+          "backend": {
+            "device": "host",
+            "executable_sha256": "cbac697f61399e40144caf42965f92a4009d42750bc0de6a28678825b9c86f9e",
+            "precision": "f32",
+            "tag": "host-f32"
+          },
+          "data_version": "packed-decoder-vocab-shifts-v1",
+          "model": {
+            "arm": "T0",
+            "case_id": 0,
+            "config": {
+              "blocks": 4,
+              "context": 9,
+              "ffn": 16,
+              "heads": 2,
+              "pair_cap": 4,
+              "relation": 3,
+              "rounds": 2,
+              "selected": [
+                1,
+                2,
+                4
+              ],
+              "shortlist": 3,
+              "slot_width": 4,
+              "slots": 3,
+              "vocab": 29,
+              "width": 8
+            },
+            "fixture_sha256": "6a9261e8a3a75ea41c3f461ab93c3fe3bda99b44e3e0258d535191e1d20918c3",
+            "tensors": [
+              {
+                "name": "block.1.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.3.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "embedding.weight",
+                "shape": [
+                  29,
+                  8
+                ]
+              },
+              {
+                "name": "final_norm",
+                "shape": [
+                  8
+                ]
+              }
+            ]
+          },
+          "optimizer": {
+            "beta1": 0.8999999761581421,
+            "beta2": 0.949999988079071,
+            "clip": 1.0,
+            "decay_end": 100,
+            "end_fraction": 0.25,
+            "eps": 9.99999993922529e-9,
+            "matrix_decay": 0.10000000149011612,
+            "peak_lr": 0.004000000189989805,
+            "warmup_steps": 4
+          },
+          "runner_abi": "decoder-fixture-ordinary-text-v1",
+          "source_sha256": "bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20",
+          "total_steps": 10
+        },
+        {
+          "backend": {
+            "device": "host",
+            "executable_sha256": "9bf592ad9122345f179ab942a4850f075c9c66cd0349ab43b05cc5a6478a4ade",
+            "precision": "bf16",
+            "tag": "host-bf16"
+          },
+          "data_version": "packed-decoder-vocab-shifts-v1",
+          "model": {
+            "arm": "T0",
+            "case_id": 0,
+            "config": {
+              "blocks": 4,
+              "context": 9,
+              "ffn": 16,
+              "heads": 2,
+              "pair_cap": 4,
+              "relation": 3,
+              "rounds": 2,
+              "selected": [
+                1,
+                2,
+                4
+              ],
+              "shortlist": 3,
+              "slot_width": 4,
+              "slots": 3,
+              "vocab": 29,
+              "width": 8
+            },
+            "fixture_sha256": "6a9261e8a3a75ea41c3f461ab93c3fe3bda99b44e3e0258d535191e1d20918c3",
+            "tensors": [
+              {
+                "name": "block.1.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.3.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "embedding.weight",
+                "shape": [
+                  29,
+                  8
+                ]
+              },
+              {
+                "name": "final_norm",
+                "shape": [
+                  8
+                ]
+              }
+            ]
+          },
+          "optimizer": {
+            "beta1": 0.8999999761581421,
+            "beta2": 0.949999988079071,
+            "clip": 1.0,
+            "decay_end": 100,
+            "end_fraction": 0.25,
+            "eps": 9.99999993922529e-9,
+            "matrix_decay": 0.10000000149011612,
+            "peak_lr": 0.004000000189989805,
+            "warmup_steps": 4
+          },
+          "runner_abi": "decoder-fixture-ordinary-text-v1",
+          "source_sha256": "bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20",
+          "total_steps": 10
+        }
+      ],
+      "final_sha256": [
+        "fb923c259d8c85b97e46516270c8a37bfd5f3b321146b6c4cdf297945bf0d40f",
+        "0fb59dca9562caf4ab6c32c08485c7c61d5536aebf91c830c8041c6939048a71"
+      ],
+      "remap_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1,
+        "7": 4
+      }
+    },
+    {
+      "anchors": [
+        {
+          "p1_loss": 4.12290335,
+          "p2_loss": 4.12133169,
+          "step": 0
+        },
+        {
+          "p1_loss": 3.94780159,
+          "p2_loss": 3.95137978,
+          "step": 1
+        },
+        {
+          "p1_loss": 3.64366817,
+          "p2_loss": 3.63337088,
+          "step": 10
+        }
+      ],
+      "checkpoint_files": [
+        "L0.host-f32.step7.ckpt",
+        "L0.host-bf16.step7.ckpt"
+      ],
+      "checkpoint_sha256": [
+        "1c206aa17b3b78a2c6553fb6f8998aa885bc020e1b6a43f0fd40dcb0ff716e48",
+        "8b24c3771b3bb47cd459d70635bcfffc8caa363a35419b754d203d99632b98da"
+      ],
+      "clipped_steps": [
+        10,
+        10
+      ],
+      "contracts": [
+        {
+          "backend": {
+            "device": "host",
+            "executable_sha256": "cbac697f61399e40144caf42965f92a4009d42750bc0de6a28678825b9c86f9e",
+            "precision": "f32",
+            "tag": "host-f32"
+          },
+          "data_version": "packed-decoder-vocab-shifts-v1",
+          "model": {
+            "arm": "L0",
+            "case_id": 1,
+            "config": {
+              "blocks": 4,
+              "context": 9,
+              "ffn": 16,
+              "heads": 2,
+              "pair_cap": 4,
+              "relation": 3,
+              "rounds": 2,
+              "selected": [
+                1,
+                2,
+                4
+              ],
+              "shortlist": 3,
+              "slot_width": 4,
+              "slots": 3,
+              "vocab": 29,
+              "width": 8
+            },
+            "fixture_sha256": "a77569f6915c27badf1274bf5c9e88b538e2856cb1f5639c97244a00fba07605",
+            "tensors": [
+              {
+                "name": "block.1.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.3.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "embedding.weight",
+                "shape": [
+                  29,
+                  8
+                ]
+              },
+              {
+                "name": "final_norm",
+                "shape": [
+                  8
+                ]
+              }
+            ]
+          },
+          "optimizer": {
+            "beta1": 0.8999999761581421,
+            "beta2": 0.949999988079071,
+            "clip": 1.0,
+            "decay_end": 100,
+            "end_fraction": 0.25,
+            "eps": 9.99999993922529e-9,
+            "matrix_decay": 0.10000000149011612,
+            "peak_lr": 0.004000000189989805,
+            "warmup_steps": 4
+          },
+          "runner_abi": "decoder-fixture-ordinary-text-v1",
+          "source_sha256": "bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20",
+          "total_steps": 10
+        },
+        {
+          "backend": {
+            "device": "host",
+            "executable_sha256": "9bf592ad9122345f179ab942a4850f075c9c66cd0349ab43b05cc5a6478a4ade",
+            "precision": "bf16",
+            "tag": "host-bf16"
+          },
+          "data_version": "packed-decoder-vocab-shifts-v1",
+          "model": {
+            "arm": "L0",
+            "case_id": 1,
+            "config": {
+              "blocks": 4,
+              "context": 9,
+              "ffn": 16,
+              "heads": 2,
+              "pair_cap": 4,
+              "relation": 3,
+              "rounds": 2,
+              "selected": [
+                1,
+                2,
+                4
+              ],
+              "shortlist": 3,
+              "slot_width": 4,
+              "slots": 3,
+              "vocab": 29,
+              "width": 8
+            },
+            "fixture_sha256": "a77569f6915c27badf1274bf5c9e88b538e2856cb1f5639c97244a00fba07605",
+            "tensors": [
+              {
+                "name": "block.1.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.3.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "embedding.weight",
+                "shape": [
+                  29,
+                  8
+                ]
+              },
+              {
+                "name": "final_norm",
+                "shape": [
+                  8
+                ]
+              }
+            ]
+          },
+          "optimizer": {
+            "beta1": 0.8999999761581421,
+            "beta2": 0.949999988079071,
+            "clip": 1.0,
+            "decay_end": 100,
+            "end_fraction": 0.25,
+            "eps": 9.99999993922529e-9,
+            "matrix_decay": 0.10000000149011612,
+            "peak_lr": 0.004000000189989805,
+            "warmup_steps": 4
+          },
+          "runner_abi": "decoder-fixture-ordinary-text-v1",
+          "source_sha256": "bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20",
+          "total_steps": 10
+        }
+      ],
+      "final_sha256": [
+        "32a708f1dbcbf27dab8661585e11071fca690e0acd62873ae70a2bb7054fe09d",
+        "aad6247add9a9aa3bb3aa25111739a83d7e089f4089fb3341e55e2e7364d4354"
+      ],
+      "remap_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1,
+        "7": 4
+      }
+    },
+    {
+      "anchors": [
+        {
+          "p1_loss": 4.72305202,
+          "p2_loss": 4.71549988,
+          "step": 0
+        },
+        {
+          "p1_loss": 4.4852047,
+          "p2_loss": 4.48458385,
+          "step": 1
+        },
+        {
+          "p1_loss": 3.15284371,
+          "p2_loss": 3.17800879,
+          "step": 10
+        }
+      ],
+      "checkpoint_files": [
+        "C0.host-f32.step7.ckpt",
+        "C0.host-bf16.step7.ckpt"
+      ],
+      "checkpoint_sha256": [
+        "e82f59d4141fa56d1a0ae9ca7a2fa2dc1b79282e684346bce741ba1f7d87d51a",
+        "43624f73982239e0b3fc95cc3331bcb513ced2775a53478f150f3803754130a4"
+      ],
+      "clipped_steps": [
+        10,
+        10
+      ],
+      "contracts": [
+        {
+          "backend": {
+            "device": "host",
+            "executable_sha256": "cbac697f61399e40144caf42965f92a4009d42750bc0de6a28678825b9c86f9e",
+            "precision": "f32",
+            "tag": "host-f32"
+          },
+          "data_version": "packed-decoder-vocab-shifts-v1",
+          "model": {
+            "arm": "C0",
+            "case_id": 2,
+            "config": {
+              "blocks": 4,
+              "context": 9,
+              "ffn": 16,
+              "heads": 2,
+              "pair_cap": 4,
+              "relation": 3,
+              "rounds": 2,
+              "selected": [
+                1,
+                2,
+                4
+              ],
+              "shortlist": 3,
+              "slot_width": 4,
+              "slots": 3,
+              "vocab": 29,
+              "width": 8
+            },
+            "fixture_sha256": "94eb8411b6755243f28d00eae2f28211314ce83c87b498ce6ec5f4f64c729b27",
+            "tensors": [
+              {
+                "name": "block.1.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.3.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "embedding.weight",
+                "shape": [
+                  29,
+                  8
+                ]
+              },
+              {
+                "name": "final_norm",
+                "shape": [
+                  8
+                ]
+              }
+            ]
+          },
+          "optimizer": {
+            "beta1": 0.8999999761581421,
+            "beta2": 0.949999988079071,
+            "clip": 1.0,
+            "decay_end": 100,
+            "end_fraction": 0.25,
+            "eps": 9.99999993922529e-9,
+            "matrix_decay": 0.10000000149011612,
+            "peak_lr": 0.004000000189989805,
+            "warmup_steps": 4
+          },
+          "runner_abi": "decoder-fixture-trace-v1",
+          "source_sha256": "bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20",
+          "total_steps": 10
+        },
+        {
+          "backend": {
+            "device": "host",
+            "executable_sha256": "9bf592ad9122345f179ab942a4850f075c9c66cd0349ab43b05cc5a6478a4ade",
+            "precision": "bf16",
+            "tag": "host-bf16"
+          },
+          "data_version": "packed-decoder-vocab-shifts-v1",
+          "model": {
+            "arm": "C0",
+            "case_id": 2,
+            "config": {
+              "blocks": 4,
+              "context": 9,
+              "ffn": 16,
+              "heads": 2,
+              "pair_cap": 4,
+              "relation": 3,
+              "rounds": 2,
+              "selected": [
+                1,
+                2,
+                4
+              ],
+              "shortlist": 3,
+              "slot_width": 4,
+              "slots": 3,
+              "vocab": 29,
+              "width": 8
+            },
+            "fixture_sha256": "94eb8411b6755243f28d00eae2f28211314ce83c87b498ce6ec5f4f64c729b27",
+            "tensors": [
+              {
+                "name": "block.1.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.0.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.1.attention.head.1.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.1.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.1.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.0.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.2.attention.head.1.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.2.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.2.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.3.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.3.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.0.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.key",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_bias",
+                "shape": [
+                  1
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_gate",
+                "shape": [
+                  1,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_left",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_query",
+                "shape": [
+                  3,
+                  12
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_right",
+                "shape": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pair_value",
+                "shape": [
+                  4,
+                  11
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pool_input",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.pool_state",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.query",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot.0.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot.1.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot.2.embedding",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.slot_initial",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.state_query",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.value",
+                "shape": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.write_bias",
+                "shape": [
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.write_delta",
+                "shape": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "name": "block.4.attention.head.1.write_gate",
+                "shape": [
+                  4,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.attention.output",
+                "shape": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.attention_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.down",
+                "shape": [
+                  8,
+                  16
+                ]
+              },
+              {
+                "name": "block.4.ffn.gate",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn.up",
+                "shape": [
+                  16,
+                  8
+                ]
+              },
+              {
+                "name": "block.4.ffn_norm",
+                "shape": [
+                  8
+                ]
+              },
+              {
+                "name": "embedding.weight",
+                "shape": [
+                  29,
+                  8
+                ]
+              },
+              {
+                "name": "final_norm",
+                "shape": [
+                  8
+                ]
+              }
+            ]
+          },
+          "optimizer": {
+            "beta1": 0.8999999761581421,
+            "beta2": 0.949999988079071,
+            "clip": 1.0,
+            "decay_end": 100,
+            "end_fraction": 0.25,
+            "eps": 9.99999993922529e-9,
+            "matrix_decay": 0.10000000149011612,
+            "peak_lr": 0.004000000189989805,
+            "warmup_steps": 4
+          },
+          "runner_abi": "decoder-fixture-trace-v1",
+          "source_sha256": "bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20",
+          "total_steps": 10
+        }
+      ],
+      "final_sha256": [
+        "5d24f759142f694a35ec692ab1e53ed2d1c3e9ea9ac599517a3a6dab2269b013",
+        "45d08050f716e4cb8a2bc581b97d2475b20442fdea9ca7abc0f89af378d1c4cc"
+      ],
+      "remap_counts": {
+        "0": 3,
+        "1": 2,
+        "3": 1,
+        "7": 4
+      }
+    }
+  ],
+  "checkpoint_after_step": 7,
+  "checks": {
+    "anchor": "fixed in-sample batch; final loss strictly lower than step 0 for each path",
+    "clipping": "FP32 sum of squares and sqrt; at least one clipped step per path",
+    "global_FP32_gradient_L2_exclusive": [
+      0.0,
+      1000.0
+    ],
+    "replay": "exact batch, outputs, full pair traces, C0 traced output and slot norms, optimizer and final snapshot",
+    "update_L2": "finite and > 0"
+  },
+  "device": "host",
+  "metric_notes": [
+    "Paired precision statistics are descriptive, not assertions of precision equivalence.",
+    "Gradient diagnostics measure pre-clip FP32 values with f64 accumulation, separately from the FP32 clipping arithmetic; invalid gradients fail without a successful CSV row.",
+    "Pair overlap is micro set Jaccard over lists and blank for dense paths; exact count compares ordered lists.",
+    "State norms are C0 only (state-after-write L2, keyed by backend, phase, step and trace location); T0 and L0 use the ordinary fixture ABI.",
+    "Source SHA-256 is caller-supplied provenance; binary and archive digests are computed here. Checksum detects corruption, not malicious replacement."
+  ],
+  "replayed_steps_per_path": 3,
+  "scope": "synthetic width-8 fixture; Rust FP32 optimizer; no production or independent trajectory claim",
+  "state_norms_file": "state_norms.jsonl",
+  "steps": 10
+}

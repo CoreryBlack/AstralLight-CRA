@@ -1,0 +1,133 @@
+root@fj02-ssh.gpuhome.cc's password: 
+start=2026-12-01T10:27:42Z
+operation=cra-exp001-a100-oracle-20261201-v1 bundle_sha256=d2eff7a42c689cb41da1c6e3e9614169d94477ca8f4e8295cf03415c412a54d4
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-oracle-20261201-v1/bundle.tgz: OK
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+bf16-oracle/causal-gradient-isolation-autonomous.json: OK
+bf16-oracle/causal-gradient-isolation-fixed.json: OK
+bf16-oracle/dual-read-rope-autonomous.json: OK
+bf16-oracle/dual-read-rope-fixed.json: OK
+bf16-oracle/single-read-autonomous.json: OK
+bf16-oracle/single-read-fixed.json: OK
+cwd=/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-oracle-20261201-v1/tree
+causal-gradient-isolation.json: OK
+dual-read-rope.json: OK
+single-read.json: OK
+run.log: OK
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-f32: OK
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-bf16: OK
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1/bin/cuda-p3: OK
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+d3d672f67dcd051e99d93816449969c9d42b4bd7f91bbd093385d19e47820dbe  crates/cra-reference/tests/cuda_fixed/precision_paths.rs
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+gpu_before=0, 40442, 0 clients=0
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling syn v3.0.10
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling itoa v1.0.19
+   Compiling serde_derive v1.0.229
+   Compiling memchr v2.8.3
+   Compiling cra-reference v0.1.0 (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-oracle-20261201-v1/tree/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.33s
+     Running tests/cuda_fixed.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-oracle-20261201-v1/target/debug/deps/cuda_fixed-21752abb27ed6280)
+
+running 1 test
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=468.231 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=630.802 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=625.63 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+dual-read-rope: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=779.609 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+dual-read-rope: oracle=pytorch-2.8.0 device=cpu
+dual-read-rope/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=8.969960022e-8 gradients=5.958615112e-8 scalars=440
+dual-read-rope/fixed: same_policy_abs_errors output=4.375000084e-10 trace=8.969960022e-8 gradients=5.958615112e-8 scalars=440
+dual-read-rope: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+dual-read-rope: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+dual-read-rope: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+dual-read-rope: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+dual-read-rope: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+dual-read-rope: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+dual-read-rope: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+dual-read-rope: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+dual-read-rope: max_abs_output fixed_vs_fp32=1.193613000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=1.169086000e-3
+dual-read-rope: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+dual-read-rope: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275437000e-4
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=230.749 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=319.492 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=318.826 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+single-read: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=437.762 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+selection_shadow_projections=18 selection_shadow_tape_nodes=19225
+
+single-read: oracle=pytorch-2.8.0 device=cpu
+single-read/autonomous: same_policy_abs_errors output=4.863281167e-10 trace=1.196620484e-7 gradients=5.986802673e-8 scalars=306
+single-read/fixed: same_policy_abs_errors output=4.863281167e-10 trace=1.196620484e-7 gradients=5.986802673e-8 scalars=306
+single-read: pair_lists=108 ordered_changed=0 membership_changed=0 reference_pair_overlap=0/0
+single-read: largest_autonomous_output_error index=26 row_component=2 fp32=2.831508520e-1 fixed=2.812652590e-1 autonomous=2.812652590e-1 fixed_minus_fp32=-1.885593000e-3 autonomous_minus_fixed=0.000000000e0 fixed_envelope=9.663017040e-3 all_fixed_output_in_envelope=true
+single-read: max_abs_output fixed_vs_fp32=1.885593000e-3 auto_vs_fixed=0.000000000e0 auto_vs_fp32=1.885593000e-3 fixed_vs_fp32_gradient=1.967922000e-3
+single-read: round=1 max_state_drift fixed_vs_fp32=1.693122100e-3 autonomous_vs_fixed=0.000000000e0
+single-read: round=2 max_state_drift fixed_vs_fp32=1.939358200e-3 autonomous_vs_fixed=0.000000000e0
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=327.266 owned_scratch_bytes=6339920 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=477.767 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=473.188 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+
+causal-gradient-isolation: runner stderr:
+fixture_device=NVIDIA A100-PCIE-40GB warmups=1 repeats=32 repeat_wall_ms=627.412 owned_scratch_bytes=6339928 total_bytes=42405855232 baseline_free_bytes=40372862976 min_live_free_bytes=40362377216 min_released_free_bytes=40372862976 drift_limit_bytes=4194304
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+causal-gradient-isolation: oracle=pytorch-2.8.0 device=cpu
+causal-gradient-isolation/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=8.969960022e-8 gradients=2.951933670e-8 scalars=440
+causal-gradient-isolation/fixed: same_policy_abs_errors output=4.375000084e-10 trace=8.969960022e-8 gradients=2.951933670e-8 scalars=440
+causal-gradient-isolation: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+causal-gradient-isolation: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+causal-gradient-isolation: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+causal-gradient-isolation: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+causal-gradient-isolation: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+causal-gradient-isolation: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+causal-gradient-isolation: exact BF16 gradient zeros on 9 inaccessible rows
+causal-gradient-isolation: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+causal-gradient-isolation: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+causal-gradient-isolation: max_abs_output fixed_vs_fp32=1.193613000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=2.720654000e-4
+causal-gradient-isolation: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+causal-gradient-isolation: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275437000e-4
+cuda-sm80: autonomous BF16 changed pair lists in 2 archived cases
+test precision_paths::bf16_fixed_pair_counterfactual_archived ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 10.20s
+
+phase=bf16_archived_oracle exit=0
+gpu_after=0, 40442, 97
+compute_clients_after=0
+end=2026-12-01T10:27:59Z

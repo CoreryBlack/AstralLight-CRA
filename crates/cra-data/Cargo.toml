@@ -1,0 +1,21 @@
+[package]
+name = "cra-data"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+default-run = "cra-data"
+
+[features]
+tokenizer-smoke = ["dep:tokenizers"]
+
+[dependencies]
+flate2 = "1.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+tar = { version = "0.4", default-features = false }
+tokenizers = { version = "=0.22.2", default-features = false, features = ["fancy-regex"], optional = true }
+
+[dev-dependencies]
+cra-models = { path = "../cra-models" }

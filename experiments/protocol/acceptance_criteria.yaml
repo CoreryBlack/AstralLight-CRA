@@ -1,0 +1,49 @@
+experiment_id: CRA-EXP-001
+status: draft_not_frozen
+advance_only_if_all_required_evidence_present: true
+gates:
+  '0':
+    real_training: false
+    requires: [fp64_reference, independent_autograd_reference, cuda_forward, cuda_backward, causal_prefix_and_batch_isolation, kv_cache_equivalence, fixed_slot_and_pair_trace, bf16_numerics]
+  '1':
+    requires: [gate_0, same_tiny_fixture_and_objective, loss_reduction_for_each_arm, finite_gradients, checkpoint_replay]
+  '2':
+    tokens_per_arm: [1000000, 4000000]
+    requires: [gate_1, same_ordered_input, sm80_measured_throughput, peak_device_memory, measured_average_power, no_memory_growth, time_and_cost_projection]
+  '3':
+    tokens_per_arm: [16000000, 64000000]
+    requires: [gate_2, frozen_evaluation, frozen_tokenizer_and_splits, matched_parameter_and_compute_protocols, decision_on_effect_viability]
+  '4':
+    tokens_per_arm_seed: 268435456
+    requires: [gate_3, exact_frozen_config, complete_seed_plan, approved_hardware_and_budget, immutable_run_manifest, full_log_and_artifact_checksums]
+readiness:
+  data:
+    - open_english_sources_captured_and_selection_frozen
+    - retired_chinese_cards_absent_from_fit_training_retrieval
+    - verbatim_card_license_and_context_audit
+    - corpus_clean_and_deduplicated
+    - source_and_family_disjoint_frozen_splits
+    - shared_tokenizer_and_encoding_quality
+  architecture:
+    - three_arm_specs_with_named_tensors_graph_and_flops
+    - independent_pytorch_reference
+    - cuda_forward_numeric
+    - cuda_backward_gradients
+    - causal_mask_and_no_information_leakage
+    - checkpoint_continuation
+    - tiny_data_overfit
+    - short_training_and_hardware
+  research:
+    - parameter_and_compute_matching
+    - external_knowledge_fairness_verified_in_runtime
+    - evaluation_and_scoring_frozen
+    - core_ablations
+    - instrumentation_and_interventions
+    - seeds_and_statistics
+    - budget_and_early_stop_rules
+    - run_manifests_and_digest_archive
+failure_rules:
+  recoverable_only_if: [verified_checkpoint, identical_code_and_inputs, identical_optimizer_and_sampler_state, numeric_replay_within_frozen_tolerance]
+  invalidates_run: [split_contamination, differing_architecture_inputs, false_budget_accounting, silent_kernel_fallback_or_dtype_change, unverifiable_checkpoint]
+  stops_run: [nonfinite_loss_or_gradient, violated_causality, hardware_oom, budget_exhaustion]
+  no_automatic_replay_after_unknown_result: true

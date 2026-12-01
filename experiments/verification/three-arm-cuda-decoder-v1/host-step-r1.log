@@ -1,0 +1,38 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T11:06:52Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> mode=f64
++zsh:3> flags=( ) 
++zsh:3> [ f64 '=' f64 ']'
++zsh:3> flags=( -DCRA_FIXTURE_FP64 ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_FP64 reference/cuda/decoder_fixture.cu -o target/cra-decoder-fixture-v1/host-f64
++zsh:3> CRA_DECODER_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/host-f64 CRA_DECODER_BACKEND=host-f64 cargo test -p cra-models --test cuda_decoder --locked --offline -- --ignored --nocapture '--test-threads=1'
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.85s
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+
+running 2 tests
+test cuda_decoder_matches_archived_torch ... T0/host-f64: tape_nodes=69995, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=3.663735981e-15 loss=0.000000000e0 gradients=1.873501354e-14
+T0/host-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+L0/host-f64: tape_nodes=116615, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=2.664535259e-15 loss=0.000000000e0 gradients=5.329070518e-15
+L0/host-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+C0/host-f64: tape_nodes=309929, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=3.108624469e-15 loss=0.000000000e0 gradients=1.776356839e-15
+C0/host-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+ok
+test one_step::cuda_decoder_adamw_one_step ... T0/host-f64/adamw-step1: 2864 parameters, norm=8.06537853e0 clip=1.23986741e-1, max_abs_errors weight=2.71050543e-20 m=4.51028104e-17 v=1.08420217e-17, loss 4.491456431 -> 4.472088176, exact reload parity
+L0/host-f64/adamw-step1: 2864 parameters, norm=6.66221667e0 clip=1.50100192e-1, max_abs_errors weight=3.46944695e-18 m=1.04083409e-17 v=1.73472348e-18, loss 4.122903288 -> 4.107718188, exact reload parity
+
+thread 'one_step::cuda_decoder_adamw_one_step' (98206) panicked at crates/cra-models/tests/cuda_decoder.rs:221:9:
+C0/host-f64/adamw-step1: stdout exceeds 524288 bytes
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    one_step::cuda_decoder_adamw_one_step
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.46s
+
+error: test failed, to rerun pass `-p cra-models --test cuda_decoder`

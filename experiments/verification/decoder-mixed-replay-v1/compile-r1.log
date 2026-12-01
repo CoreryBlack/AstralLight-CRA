@@ -1,0 +1,6 @@
+2026-12-01T11:51:32Z
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.25s
+  Executable tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+exit=0
+2026-12-01T11:51:33Z

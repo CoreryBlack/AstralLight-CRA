@@ -1,0 +1,15 @@
+# Candidate specification, not executable or accepted for training.
+experiment = "CRA-EXP-001"
+arm = "L0"
+status = "draft_not_instantiated"
+external_knowledge = false
+backbone_source = "transformer.toml"
+
+[loop]
+# Initial capacity control: retain the same named block set; reuse selected
+# block weights on repeated execution. Executed depth is not a FLOPs match.
+repeat_positions_one_indexed = [4, 8, 12]
+executions_per_selected_block = 2
+reuse_entire_block_weights = true
+adaptive = false
+execution_depth_candidate = 15

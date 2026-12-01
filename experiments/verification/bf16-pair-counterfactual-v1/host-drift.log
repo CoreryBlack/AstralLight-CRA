@@ -1,0 +1,43 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T09:40:53Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> CRA_PRECISION_PLATFORM=host CRA_FIXED_REPEATS=32 CRA_P1_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-f32-r3 CRA_P2_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16-r3 CRA_P3_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16-fp32-selection-r3 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact precision_paths::bf16_counterfactual_drift_only --nocapture
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.76s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+dual-read-rope: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+dual-read-rope: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+dual-read-rope: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=1.169146000e-3
+dual-read-rope: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+dual-read-rope: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+single-read: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=19225
+
+single-read: pair_lists=108 ordered_changed=0 membership_changed=0 reference_pair_overlap=0/0
+single-read: largest_autonomous_output_error index=26 row_component=2 fp32=2.831508220e-1 fixed=2.812652590e-1 autonomous=2.812652590e-1 fixed_minus_fp32=-1.885563000e-3 autonomous_minus_fixed=0.000000000e0 fixed_envelope=9.663016440e-3 all_fixed_output_in_envelope=true
+single-read: max_abs_output fixed_vs_fp32=1.885563000e-3 auto_vs_fixed=0.000000000e0 auto_vs_fp32=1.885563000e-3 fixed_vs_fp32_gradient=1.967892000e-3
+single-read: round=1 max_state_drift fixed_vs_fp32=1.693122100e-3 autonomous_vs_fixed=0.000000000e0
+single-read: round=2 max_state_drift fixed_vs_fp32=1.939358200e-3 autonomous_vs_fixed=0.000000000e0
+causal-gradient-isolation: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+causal-gradient-isolation: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+causal-gradient-isolation: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+causal-gradient-isolation: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=2.720728000e-4
+causal-gradient-isolation: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+causal-gradient-isolation: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+host: autonomous BF16 changed pair lists in 2 archived cases
+test precision_paths::bf16_counterfactual_drift_only ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 1.34s
+
++zsh:3> rc=0 
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T09:40:56Z
++zsh:3> exit 0

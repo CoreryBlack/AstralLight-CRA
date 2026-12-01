@@ -1,0 +1,79 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T09:57:45Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> shasum -a 256 reference/cuda/fixed_fixture.cu reference/cuda/fixture_precision.cuh reference/cuda/fixture_device.cuh reference/pytorch/cra_fixed.py reference/pytorch/requirements-darwin-arm64.txt crates/cra-reference/tests/cuda_fixed.rs crates/cra-reference/tests/cuda_fixed/precision_paths.rs Cargo.lock target/cra-fixture-precision/host-f32-r3 target/cra-fixture-precision/host-bf16-r3 target/cra-fixture-precision/host-bf16-fp32-selection-r3
+0cc8013426646a46a211af7d14b34d5e49197884e1ac1215e51df4371e241344  reference/cuda/fixed_fixture.cu
+54490dd222a7ee38ed2b5d54c88d0d79099c62a67c7e43bf73a5f26e4dcadc81  reference/cuda/fixture_precision.cuh
+275f7527940296221290185b6770c09069b709393181c05aa9e9149b523a8aad  reference/cuda/fixture_device.cuh
+3c4c094e775bebc1c1c23e4efaa5711edfffc8d8f81b10e6243fb94b94fd51f5  reference/pytorch/cra_fixed.py
+10a59e5818be7ba29236993d7464da2d6b2a84dcbef7e127bbc664bfa238a1a8  reference/pytorch/requirements-darwin-arm64.txt
+53bb4efa6357be061108e39b8a36b1a592ddd2828fbd4322fc02a93804a5860b  crates/cra-reference/tests/cuda_fixed.rs
+2c51b8b2f730d769f1b0a0343d722047194d7ce8b162497af89d4141435fdac1  crates/cra-reference/tests/cuda_fixed/precision_paths.rs
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+da87ff8db0a763c53fe6abcd848230e9b0613ae17cd354a8fa8840ddafcca11b  target/cra-fixture-precision/host-f32-r3
+3f726b9d1ad6cd00034d3c6bf1c43c8c8863cd4f8a6a2e1ef4be8d768cdcf0d0  target/cra-fixture-precision/host-bf16-r3
+92b732a82fc79a9d4cd9348efc13e54aad07d9a0beec711eae041c63345666ad  target/cra-fixture-precision/host-bf16-fp32-selection-r3
++zsh:3> CRA_PRECISION_PLATFORM=host CRA_FIXED_REPEATS=32 CRA_P1_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-f32-r3 CRA_P2_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16-r3 CRA_P3_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixture-precision/host-bf16-fp32-selection-r3 CRA_TORCH_PYTHON=/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-bf16-oracle.eVoqsM375W/bin/python cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact precision_paths::bf16_fixed_pair_counterfactual --nocapture
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.99s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+dual-read-rope: oracle=pytorch-2.8.0 device=cpu
+dual-read-rope/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=3.774850844e-8 scalars=440
+dual-read-rope/fixed: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=3.768056107e-8 scalars=440
+dual-read-rope: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+dual-read-rope: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+dual-read-rope: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+dual-read-rope: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+dual-read-rope: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+dual-read-rope: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+dual-read-rope: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+dual-read-rope: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+dual-read-rope: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=1.169146000e-3
+dual-read-rope: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+dual-read-rope: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+single-read: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=19225
+
+single-read: oracle=pytorch-2.8.0 device=cpu
+single-read/autonomous: same_policy_abs_errors output=4.863281167e-10 trace=8.980526733e-8 gradients=4.506587220e-8 scalars=306
+single-read/fixed: same_policy_abs_errors output=4.863281167e-10 trace=8.980526733e-8 gradients=4.506587220e-8 scalars=306
+single-read: pair_lists=108 ordered_changed=0 membership_changed=0 reference_pair_overlap=0/0
+single-read: largest_autonomous_output_error index=26 row_component=2 fp32=2.831508220e-1 fixed=2.812652590e-1 autonomous=2.812652590e-1 fixed_minus_fp32=-1.885563000e-3 autonomous_minus_fixed=0.000000000e0 fixed_envelope=9.663016440e-3 all_fixed_output_in_envelope=true
+single-read: max_abs_output fixed_vs_fp32=1.885563000e-3 auto_vs_fixed=0.000000000e0 auto_vs_fp32=1.885563000e-3 fixed_vs_fp32_gradient=1.967892000e-3
+single-read: round=1 max_state_drift fixed_vs_fp32=1.693122100e-3 autonomous_vs_fixed=0.000000000e0
+single-read: round=2 max_state_drift fixed_vs_fp32=1.939358200e-3 autonomous_vs_fixed=0.000000000e0
+causal-gradient-isolation: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+causal-gradient-isolation: oracle=pytorch-2.8.0 device=cpu
+causal-gradient-isolation/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=1.861793671e-8 scalars=440
+causal-gradient-isolation/fixed: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=1.861793671e-8 scalars=440
+causal-gradient-isolation: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+causal-gradient-isolation: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+causal-gradient-isolation: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+causal-gradient-isolation: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+causal-gradient-isolation: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+causal-gradient-isolation: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+causal-gradient-isolation: exact BF16 gradient zeros on 9 inaccessible rows
+causal-gradient-isolation: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+causal-gradient-isolation: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+causal-gradient-isolation: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=2.720728000e-4
+causal-gradient-isolation: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+causal-gradient-isolation: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+host: autonomous BF16 changed pair lists in 2 archived cases
+test precision_paths::bf16_fixed_pair_counterfactual ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 2 filtered out; finished in 7.17s
+
++zsh:3> rc=0 
++zsh:3> printf 'exit=%s\n' 0
+exit=0
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T09:57:54Z
++zsh:3> exit 0

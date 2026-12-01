@@ -1,0 +1,57 @@
+taskId=nemotron-candidate-audit-v1
+responsible=main-agent
+delegated=no
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T06:01:55Z
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+command=cargo test -p cra-data --bin nemotron-audit --locked --offline
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling libc v0.2.191
+   Compiling typenum v1.20.1
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling cfg-if v1.0.5
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.154
+   Compiling filetime v0.2.30
+   Compiling crc32fast v1.5.6
+   Compiling generic-array v0.14.7
+   Compiling serde v1.0.229
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling simd-adler32 v0.3.10
+   Compiling adler2 v2.0.1
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling miniz_oxide v0.9.1
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling syn v3.0.10
+   Compiling cpufeatures v0.2.17
+   Compiling tar v0.4.46
+   Compiling sha2 v0.10.9
+   Compiling flate2 v1.1.11
+   Compiling serde_derive v1.0.229
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.79s
+     Running unittests src/bin/nemotron-audit.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-nemotron-audit.V7yt2e6Z/build/debug/deps/nemotron_audit-7109d7cade4e45d6)
+
+running 2 tests
+test tests::post_identity_ignores_slug_but_keeps_the_publisher ... ok
+test tests::a_shared_post_and_a_cross_shard_prompt_form_one_component ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+command=cargo run -p cra-data --bin nemotron-audit --locked --offline -- data/corpus-store/nemotron/candidates
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.37s
+     Running `/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-nemotron-audit.V7yt2e6Z/build/debug/nemotron-audit data/corpus-store/nemotron/candidates`
+{"candidate_rows":958,"collision_components":8,"collision_components_spanning_linked_and_quarantined":0,"collision_components_with_expected_answer_string_variants":8,"components_including_singletons":949,"distinct_publisher_posts":712,"exact_prompt_collision_keys":0,"missing_source_rows":237,"pinned_dataset_revision":"ff4439c1073c87e006ab7ee5f1e5e28c4790dab3","post_collision_keys":8,"retrieval_admitted":0,"shards_sha256":{"missing-source-url.jsonl":"77e881c868451782e07022225705f87b5a9d695d48b8e7b31453a7f67f6c87fa","stackexchange-cc-by-sa.jsonl":"9dc5d12665decacb1b3aa4e1d126ee5f1721bfa9adae3acad6f8a5941e242304"},"status":"sample_candidate_audit_only","training_admitted":0,"whitespace_folded_collision_keys":0}
+exit=0
+elapsed_seconds=8
+retry=0
+end=2026-12-01T06:02:03Z

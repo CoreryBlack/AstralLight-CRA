@@ -1,0 +1,14 @@
+{
+  "scope": "whole three-arm parallel CUDA decoder, gate C",
+  "status": "BLOCKED",
+  "required_parallel_decoder": "not wired",
+  "required_device_access": "blocked before authentication",
+  "historical_not_new_backend": {
+    "scalar_A100_FP32_FP64_width_8": "../three-arm-cuda-decoder-v1/device-r1.log",
+    "gradients_per_precision": 10446,
+    "C0_ordered_pair_lists_per_precision": 360,
+    "AdamW_updates_per_arm": 1
+  },
+  "missing_parallel_evidence": ["all logits and loss", "full named gradients", "clip and both moments", "causality and packed isolation", "independent same-policy oracle at ladder shapes"],
+  "current_widths_run_on_new_backend": []
+}

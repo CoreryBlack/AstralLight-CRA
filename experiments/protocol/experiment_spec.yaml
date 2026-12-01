@@ -1,0 +1,59 @@
+experiment_id: CRA-EXP-001
+status: draft_not_frozen
+manuscript:
+  version: '0.5.1'
+  sha256: ae3dc13a1cacc061b37dedcce3f619b0b412484e4a18c75d58fbc63827396e18
+primary_arms: [T0, L0, C0]
+formal_depth_control: T1
+common:
+  initialization: random
+  objective: causal_language_modeling_only
+  auxiliary_losses: {pair: 0, resume: 0, route: 0}
+  external_knowledge: disabled_for_all_arms
+  context_tokens: 1024
+  candidate_vocabulary_sizes: [4096, 8192, 16384]
+  primary_math_language: en
+  precision: bf16_with_fp32_reductions
+  use_one_frozen_tokenizer_and_ordered_data_stream_per_seed: true
+  seed_candidates: [42, 43, 44]
+resources:
+  parameter_target: 45000000
+  parameter_relative_tolerance: 0.02
+  compute_relative_tolerance: 0.03
+  protocols:
+    A: same_parameter_budget_and_consumed_training_tokens
+    B: same_parameter_budget_and_actual_training_flops
+    C: same_tasks_and_inference_flops
+    D: same_tasks_and_target_quality_compare_actual_time
+  mismatch_rule: report_measured_mismatch_and_resource_curves_no_dummy_parameters
+  flops_rule: measure_account_per_operator_forward_backward_and_optimizer_include_pair_retrieval_cost_separately
+cra_fixed:
+  attention_replacement_layers_one_indexed: [4, 8, 12]
+  slots: 3
+  rounds: 2
+  state_width: 64
+  relation_width: 32
+  pair_cap: 16
+  cross_position_state: false
+  adaptive_routing: false
+  evidence_bias: false
+  shared_key_value: true
+  dual_read: true
+  writeback: true
+  vocab_heads: 1
+training_candidate:
+  optimizer: AdamW
+  peak_lr: 0.0003
+  betas: [0.9, 0.95]
+  weight_decay: 0.1
+  warmup_fraction: 0.02
+  schedule: cosine
+  gradient_clip_norm: 1.0
+  global_batch_tokens: 16384
+  checkpoint_interval_steps: 1024
+  formal_tokens_per_arm_seed: 268435456
+  formal_steps_if_full_batches: 16384
+execution:
+  local_non_gpu_preparation_only_currently: true
+  paid_gpu_requires_explicit_run_and_cost_approval: true
+  no_formal_launch_authorized: true

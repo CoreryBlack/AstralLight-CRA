@@ -1,0 +1,10 @@
+{
+  "scope": "GPU incremental prefill/decode, gate E",
+  "status": "BLOCKED",
+  "reasons": ["SM80 preflight stopped before authentication", "GPU KV cache and incremental decoder not implemented"],
+  "historical_CPU_only_evidence": "../causality/decoder-cache-cpu-v1.log",
+  "gpu_runs": 0,
+  "max_logit_error": null,
+  "measured_bytes_growth": null,
+  "required": ["batch/segment/padding and exact prefix isolation", "L0 distinct execution histories", "C0 shared KV+role endpoints, exact ordered pairs", "append/reset/close, long-context growth and full-vs-step parity"]
+}

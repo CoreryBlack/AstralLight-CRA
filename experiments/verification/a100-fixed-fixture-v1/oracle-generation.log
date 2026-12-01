@@ -1,0 +1,25 @@
+start=2026-12-01T10:25:06Z
+/Users/coreryblack/Code/AstralLight-CRA
+3c4c094e775bebc1c1c23e4efaa5711edfffc8d8f81b10e6243fb94b94fd51f5  reference/pytorch/cra_fixed.py
+10a59e5818be7ba29236993d7464da2d6b2a84dcbef7e127bbc664bfa238a1a8  reference/pytorch/requirements-darwin-arm64.txt
+d3d672f67dcd051e99d93816449969c9d42b4bd7f91bbd093385d19e47820dbe  crates/cra-reference/tests/cuda_fixed/precision_paths.rs
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+    Checking serde_json v1.0.154
+    Checking cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.75s
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.68s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle/dual-read-rope-autonomous.json: oracle=pytorch-2.8.0 device=cpu
+/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle/dual-read-rope-fixed.json: oracle=pytorch-2.8.0 device=cpu
+/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle/single-read-autonomous.json: oracle=pytorch-2.8.0 device=cpu
+/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle/single-read-fixed.json: oracle=pytorch-2.8.0 device=cpu
+/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle/causal-gradient-isolation-autonomous.json: oracle=pytorch-2.8.0 device=cpu
+/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle/causal-gradient-isolation-fixed.json: oracle=pytorch-2.8.0 device=cpu
+test precision_paths::archive_bf16_oracle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 6.81s
+
+end=2026-12-01T10:25:15Z

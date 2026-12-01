@@ -1,0 +1,55 @@
+taskId=composition-ambiguity-smoke-v1
+responsible=main-agent
+delegated=no
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T05:49:11Z
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+command=cargo test -p cra-data --bin composition-audit --locked --offline
+   Compiling version_check v0.9.5
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling cfg-if v1.0.5
+   Compiling unicode-ident v1.0.27
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling crc32fast v1.5.6
+   Compiling filetime v0.2.30
+   Compiling serde v1.0.229
+   Compiling generic-array v0.14.7
+   Compiling simd-adler32 v0.3.10
+   Compiling adler2 v2.0.1
+   Compiling serde_json v1.0.154
+   Compiling miniz_oxide v0.9.1
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling tar v0.4.46
+   Compiling syn v3.0.10
+   Compiling flate2 v1.1.11
+   Compiling serde_derive v1.0.229
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.79s
+     Running unittests src/bin/composition-audit.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-composition.Z7xH0Ojg/build/debug/deps/composition_audit-3b856b7d8676e7f2)
+
+running 2 tests
+test tests::ambiguity_requires_an_alternative_after_removing_either_clue ... ok
+test tests::excludes_equal_factors_and_bounds_the_search ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+command=cargo run -p cra-data --bin composition-audit --locked --offline -- experiments/evaluations/synthetic-smoke-v1
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.67s
+     Running `/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-composition.Z7xH0Ojg/build/debug/composition-audit experiments/evaluations/synthetic-smoke-v1`
+exit=0
+elapsed_seconds=6
+retry=0
+end=2026-12-01T05:49:17Z
+{"both_clues_needed":265,"family":"positive-ordered-pair-from-sum-and-product","formal_benchmark_ready":false,"full_clues_unique":276,"input_manifest_sha256":"3d59cecfa2357ebfabd38b73adc44f018e4e732a6030e6a488f88f551c725c78","not_joint_composition":11,"product_only_unique":11,"status":"non_blind_smoke_audit_only","sum_only_unique":2,"training_admitted":false}

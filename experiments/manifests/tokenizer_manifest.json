@@ -1,0 +1,15 @@
+{
+  "experiment": "CRA-EXP-001",
+  "status": "formal_fit_blocked_no_released_split",
+  "candidate_targets": [4096, 8192, 16384],
+  "report": "../verification/tokenizer-smoke-v1/report.json",
+  "report_scope": "synthetic_smoke_only",
+  "formal_report": null,
+  "release_authority": "corpus_manifest.json#formal_tokenizer_release",
+  "selected_tokenizer": null,
+  "formal_training_ready": false,
+  "formal_fit_inputs": [],
+  "comparison_command": "cargo run --locked --offline -p cra-data --features tokenizer-smoke --bin tokenizer-compare -- --project-root . --output experiments/verification/tokenizer-comparison-v1",
+  "fit_policy": "frozen training split only; no validation, test or unadmitted text",
+  "comparison_policy": "released validation split only; report compression and tied embedding cost, no automatic freeze"
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "new parallel backend",
+  "status": "BLOCKED",
+  "P1": "FP32-only candidates; no actual GPU rerun yet",
+  "P2_native_bf16": "not implemented",
+  "P3": "historical scalar diagnostic only; independent full FP32 schedule",
+  "P4": "deferred",
+  "historical": {
+    "bounded_fixed_operator_same_precision_A100": "../a100-fixed-fixture-v1/device-bf16-oracle.log",
+    "bounded_decoder_host_implementation_and_learning": "../decoder-mixed-replay-v1/results.md",
+    "host_decoder_behavior": "FAIL: NUMERICAL_DRIFT for T0/L0/C0; C0 DISCRETE_SELECTION_DRIFT, 4/360 pair membership changes"
+  },
+  "new_bf16_device_evidence": null,
+  "new_tensor_core_evidence": null
+}

@@ -1,0 +1,71 @@
+taskId=three-arm-decoder-torch-cpu-v1
+responsible=main-agent
+delegated=PyTorch-implementation-only
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T05:49:43Z
+Darwin arm64
+rustc 1.99.0 (b940084d7 2026-09-28)
+binary: rustc
+commit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4
+commit-date: 2026-09-28
+host: aarch64-apple-darwin
+release: 1.99.0
+LLVM version: 23.1.1
+cargo 1.99.0 (5f94df478 2026-08-27)
+Using CPython 3.12.15
+Creating virtual environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-oracle-recheck.iSgaLeVg/venv
+Activate with: source /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-oracle-recheck.iSgaLeVg/venv/bin/activate
+Using Python 3.12.15 environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-oracle-recheck.iSgaLeVg/venv
+Resolved 11 packages in 2.58s
+Downloading sympy (6.0MiB)
+Downloading networkx (2.0MiB)
+Downloading torch (70.2MiB)
+Downloading numpy (4.8MiB)
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded sympy
+ Downloaded torch
+Prepared 11 packages in 10.59s
+Installed 11 packages in 133ms
+ + filelock==4.3.2
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.2.6
+ + setuptools==84.2.1
+ + sympy==1.14.0
+ + torch==2.8.0
+ + typing-extensions==4.16.0
+dependency_exit=0
+dependency_seconds=13
+command=cargo test -p cra-models --locked --offline --lib decoder_pytorch_oracle -- --ignored --nocapture --test-threads=1
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.229
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.92s
+     Running unittests src/lib.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-oracle-recheck.iSgaLeVg/build/debug/deps/cra_models-c90d694b0bb2cc0a)
+
+running 1 test
+test oracle_tests::decoder_pytorch_oracle ... {"active_directions":50,"arm":"T0","directions":50,"epsilon":0.00001,"matched_pair_indices":true,"max_fp32_abs":{"directions":2.717847756295022e-7,"logits":8.776746767136245e-7,"loss":3.9910689331179583e-7},"max_fp64_abs":{"directions":4.298307640371313e-9,"logits":5.6066262743570405e-15,"loss":0.0},"pair_read_count":0,"python":"3.12.15","seed":42,"torch":"2.8.0"}
+{"active_directions":50,"arm":"L0","directions":50,"epsilon":0.00001,"matched_pair_indices":true,"max_fp32_abs":{"directions":1.1859998662669402e-6,"logits":1.9406641700858707e-6,"loss":5.924577095584027e-8},"max_fp64_abs":{"directions":7.499365017871185e-11,"logits":2.192690473634684e-15,"loss":0.0},"pair_read_count":0,"python":"3.12.15","seed":42,"torch":"2.8.0"}
+{"active_directions":146,"arm":"C0","directions":146,"epsilon":0.00001,"matched_pair_indices":true,"max_fp32_abs":{"directions":1.9819669891396607e-7,"logits":1.251380224109866e-6,"loss":4.363275474261741e-7},"max_fp64_abs":{"directions":9.704036792873572e-11,"logits":2.7755575615628914e-15,"loss":0.0},"pair_read_count":360,"python":"3.12.15","seed":42,"torch":"2.8.0"}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 6 filtered out; finished in 8.78s
+
+exit=0
+verifier_seconds=13
+retry=2
+end=2026-12-01T05:50:09Z

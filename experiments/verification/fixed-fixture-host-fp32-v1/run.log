@@ -1,0 +1,59 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T08:39:28Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> uname -sm
+Darwin arm64
++zsh:3> rustc -V
+rustc 1.99.0 (b940084d7 2026-09-28)
++zsh:3> clang++ --version
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
++zsh:3> shasum -a 256 reference/cuda/fixed_fixture.cu crates/cra-reference/tests/cuda_fixed.rs Cargo.lock
+85c2e30f1ebe5f3476760378c6e0cfb7003c41231d7b94e91cdcebcf5efccc65  reference/cuda/fixed_fixture.cu
+ccc28058f823266afe63103eadcb040503d680e9b1e712285cafc2b09a84c126  crates/cra-reference/tests/cuda_fixed.rs
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
++zsh:3> cd experiments/verification/backward/cra-fixed-torch-v1
++zsh:3> shasum -a 256 -c SHA256SUMS
+causal-gradient-isolation.json: OK
+dual-read-rope.json: OK
+single-read.json: OK
+run.log: OK
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror reference/cuda/fixed_fixture.cu -o target/cra-fixed-fixture-host
++zsh:3> clang++ -x c++ '-std=c++17' -O1 -g '-ffp-contract=off' -Wall -Wextra -Werror '-fsanitize=address,undefined' reference/cuda/fixed_fixture.cu -o target/cra-fixed-fixture-sanitized
++zsh:3> shasum -a 256 target/cra-fixed-fixture-host target/cra-fixed-fixture-sanitized
+bd3dfe57517cee27062f01b9231b0fea40e764c8cfb16a49c8f52ede7172ac16  target/cra-fixed-fixture-host
+12b9f328fc49c655018841048ed82a860c063157ffff9b145835bf673e2c2116  target/cra-fixed-fixture-sanitized
++zsh:3> binary=host
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixed-fixture-host CRA_FIXED_BACKEND=host-f32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.25s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: backend=host-f32, tape_nodes=36411, projections=18, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=6.009489439e-8
+single-read: backend=host-f32, tape_nodes=19225, projections=18, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=6.002444458e-8 trace=6.009677123e-8 gradient=1.490088577e-7
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f32, tape_nodes=36411, projections=18, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=2.968504717e-8
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+
++zsh:3> binary=sanitized
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-fixed-fixture-sanitized CRA_FIXED_BACKEND=host-f32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.03s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: backend=host-f32, tape_nodes=36411, projections=18, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=6.009489439e-8
+single-read: backend=host-f32, tape_nodes=19225, projections=18, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=6.002444458e-8 trace=6.009677123e-8 gradient=1.490088577e-7
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f32, tape_nodes=36411, projections=18, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=2.968504717e-8
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.86s
+
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T08:39:35Z

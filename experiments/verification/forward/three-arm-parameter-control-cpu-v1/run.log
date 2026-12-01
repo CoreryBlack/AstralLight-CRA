@@ -1,0 +1,35 @@
+taskId=three-arm-parameter-control-cpu-v1
+responsible=main-agent
+delegated=no
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T05:25:18Z
+Darwin arm64
+rustc 1.99.0 (b940084d7 2026-09-28)
+binary: rustc
+commit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4
+commit-date: 2026-09-28
+host: aarch64-apple-darwin
+release: 1.99.0
+LLVM version: 23.1.1
+cargo 1.99.0 (5f94df478 2026-08-27)
+command=cargo run -p cra-models --bin parameter-control --release --locked --offline
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.229
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `release` profile [optimized] target(s) in 4.43s
+     Running `/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-parameter-control.AAqXG7Uy/release/parameter-control`
+exit=0
+elapsed_seconds=5
+retry=0
+end=2026-12-01T05:25:23Z
+{"span":0.002622879985015155,"models":[["T0",1536,45101568,12,{"finite":true,"logits_shape":[1,4,8192]}],["L0",1536,45101568,15,{"finite":true,"logits_shape":[1,4,8192]}],["C0",1344,45219864,12,{"finite":true,"logits_shape":[1,4,8192]}]]}

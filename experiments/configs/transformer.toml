@@ -1,0 +1,24 @@
+# Candidate specification, not executable or accepted for training.
+experiment = "CRA-EXP-001"
+arm = "T0"
+status = "draft_not_instantiated"
+external_knowledge = false
+
+[backbone]
+architecture = "decoder_only"
+width = 512
+heads = 8
+head_width = 64
+ffn_width = 1536
+block_positions = 12
+context = 1024
+vocab_candidate = 8192
+vocab_frozen = false
+norm = "rmsnorm"
+position_encoding = "rope"
+activation = "swiglu"
+dropout = 0.0
+tie_vocabulary_weights = true
+
+[attention]
+kind = "causal_dense"

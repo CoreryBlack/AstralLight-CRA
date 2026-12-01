@@ -1,0 +1,16 @@
+{
+  "run": "cra-exp001-parallel-gpu-foundation-20261201-v1",
+  "gate_A": "PARTIAL",
+  "gate_B": "PARTIAL",
+  "candidate_precision": "P1 strict FP32: cuBLAS pedantic and CUDA scalar FP32, no TF32/fast math/BF16 fallback",
+  "host_evidence": "workspace.log",
+  "device_preflight": "device-preflight.log",
+  "primitives": {
+    "layout_context_budget": {"host_contract": "PASS", "device_allocation_cleanup": "BLOCKED"},
+    "gemm": {"host_shape_and_vjp_plan": "PASS", "device_forward_vjp_batched_and_allocator": "BLOCKED", "device_test": "fp32_gemm_forward_vjp_and_batched_reuse_on_sm80"},
+    "rms_norm": {"host_bounds_and_scalar_vjp_finite_difference": "PASS", "cuda_compilation": "NOT_RUN", "device_forward_dX_dWeight_nonfinite_repeatability": "BLOCKED", "device_test": "device::cuda_rms_norm_forward_backward"},
+    "cra_pair_proposal": {"host_mask_and_tie_contract": "PASS", "cuda_compilation": "NOT_RUN", "device_exact_ledger_and_status": "BLOCKED", "device_test": "cuda_pair_proposal_matches_fp32_oracle"}
+  },
+  "not_implemented_in_parallel_backend": ["full decoder", "CRA position/relationship read and analytic VJP", "embedding/RoPE/softmax/causal LM suite", "device gradient clipping and AdamW", "GPU checkpoint runtime", "GPU KV cache", "native BF16"],
+  "new_explicit_gpu_tests_executed": 0
+}

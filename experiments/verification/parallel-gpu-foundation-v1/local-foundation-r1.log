@@ -1,0 +1,59 @@
+2026-12-01T13:06:05Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> cargo test -p cra-gpu --locked --offline
+   Compiling cra-gpu v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-gpu)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.71s
+     Running unittests src/lib.rs (target/debug/deps/cra_gpu-62ed423484480df7)
+
+running 8 tests
+test cuda::gemm::tests::rejects_shape_and_extent_before_device_access ... ok
+test cuda::norm::tests::bounded_dimensions_and_signed_device_indices ... ok
+test cuda::gemm::tests::row_major_forward_and_both_vjp_plans ... ok
+test cuda::tests::budget_failed_reservation_does_not_charge ... ok
+test cuda::pair::tests::validates_bounded_proposal_extents_before_launch ... ok
+test cuda::tests::unsupported_platform_reports_unavailable ... ok
+test layout::tests::invalid_and_overflowing_layouts_are_rejected ... ok
+test layout::tests::packed_and_strided_extents_are_exact ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/gemm.rs (target/debug/deps/gemm-4f23b63b7e331338)
+
+running 1 test
+test fp32_gemm_forward_vjp_and_batched_reuse_on_sm80 ... ignored, requires an authorized idle SM80 Linux device with CUDA driver and cuBLAS
+
+test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pair_proposal.rs (target/debug/deps/pair_proposal-82d87852f9363ae2)
+
+running 5 tests
+test device::cuda_pair_proposal_matches_fp32_oracle ... ignored, requires CUDA and audited CRA_GPU_PAIR_PTX compiled with --fmad=false --ftz=false
+test fp32_contract_distinguishes_contraction_reordering_and_ftz ... ok
+test invalid_queries_never_publish_partial_lists ... ok
+test packed_contract_includes_current_and_ignores_unreachable_scores ... ok
+test equal_scores_across_lanes_and_tiles_keep_prefix_order ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/rms_norm.rs (target/debug/deps/rms_norm-e2d44d53213e8e82)
+
+running 2 tests
+test device::cuda_rms_norm_forward_backward ... ignored, requires Linux CUDA and audited CRA_GPU_RMS_NORM_PTX (no fast math, FMA or FTZ)
+test analytic_oracle_matches_every_central_difference ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_gpu
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++zsh:3> t=0 
++zsh:3> cargo clippy -p cra-gpu -p cra-models --locked --offline --all-targets -- -D warnings
+    Checking cra-gpu v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-gpu)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.30s
++zsh:3> c=0 
++zsh:3> set +x
+cargo_test=0 cargo_clippy=0
+2026-12-01T13:06:07Z

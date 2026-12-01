@@ -1,0 +1,69 @@
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+2026-12-01T11:51:44Z
+test=decoder_bf16_matches_independent_oracle
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.32s
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+
+running 1 test
+test mixed::decoder_bf16_matches_independent_oracle ... T0: Torch 2.8.0 Python 3.12.15 CPU oracle at /Users/coreryblack/Code/AstralLight-CRA/experiments/verification/decoder-mixed-replay-v1/oracle/T0.json
+T0/host-bf16: tape_nodes=101515, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.194677735e-7 loss=1.705322106e-9 gradients=3.456680695e-6
+T0/host-bf16 AdamW vs PyTorch: max_abs_error norm=4.77263184e-6 clip=7.44466400e-8 weights=7.45406722e-9 first=3.81890726e-8 second=3.90015708e-9
+T0/host-bf16 AdamW vs Rust on emitted gradients: max_abs_error norm=4.08940792e-6 clip=6.99484405e-8 weights=6.08959297e-8 first=1.93209568e-8 second=4.01366567e-9
+T0/host-bf16: exact before/reload parity, norm=7.72239780e0 clip=1.29493460e-1, loss 4.483652590 -> 4.465866090 (delta -1.778650000e-2)
+T0/host-bf16 causal isolation: identical earlier target and logits
+T0/host-bf16-fp32-selection: tape_nodes=101515, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.194677735e-7 loss=1.705322106e-9 gradients=3.456680695e-6
+T0/host-bf16-fp32-selection AdamW vs PyTorch: max_abs_error norm=4.77263184e-6 clip=7.44466400e-8 weights=7.45406722e-9 first=3.81890726e-8 second=3.90015708e-9
+T0/host-bf16-fp32-selection AdamW vs Rust on emitted gradients: max_abs_error norm=4.08940792e-6 clip=6.99484405e-8 weights=6.08959297e-8 first=1.93209568e-8 second=4.01366567e-9
+T0/host-bf16-fp32-selection: exact before/reload parity, norm=7.72239780e0 clip=1.29493460e-1, loss 4.483652590 -> 4.465866090 (delta -1.778650000e-2)
+T0/host-bf16-fp32-selection causal isolation: identical earlier target and logits
+L0: Torch 2.8.0 Python 3.12.15 CPU oracle at /Users/coreryblack/Code/AstralLight-CRA/experiments/verification/decoder-mixed-replay-v1/oracle/L0.json
+L0/host-bf16: tape_nodes=169975, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.168014527e-7 loss=1.741943478e-9 gradients=8.344893494e-7
+L0/host-bf16 AdamW vs PyTorch: max_abs_error norm=9.53327393e-6 clip=2.23220314e-7 weights=3.76651688e-9 first=3.16443262e-8 second=6.51923413e-9
+L0/host-bf16 AdamW vs Rust on emitted gradients: max_abs_error norm=9.63293911e-6 clip=2.25363764e-7 weights=5.82686901e-8 first=3.90065079e-8 second=8.06425229e-9
+L0/host-bf16: exact before/reload parity, norm=6.52022076e0 clip=1.53369039e-1, loss 4.121331690 -> 4.111092090 (delta -1.023960000e-2)
+L0/host-bf16 causal isolation: identical earlier target and logits
+L0/host-bf16-fp32-selection: tape_nodes=169975, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.168014527e-7 loss=1.741943478e-9 gradients=8.344893494e-7
+L0/host-bf16-fp32-selection AdamW vs PyTorch: max_abs_error norm=9.53327393e-6 clip=2.23220314e-7 weights=3.76651688e-9 first=3.16443262e-8 second=6.51923413e-9
+L0/host-bf16-fp32-selection AdamW vs Rust on emitted gradients: max_abs_error norm=9.63293911e-6 clip=2.25363764e-7 weights=5.82686901e-8 first=3.90065079e-8 second=8.06425229e-9
+L0/host-bf16-fp32-selection: exact before/reload parity, norm=6.52022076e0 clip=1.53369039e-1, loss 4.121331690 -> 4.111092090 (delta -1.023960000e-2)
+L0/host-bf16-fp32-selection causal isolation: identical earlier target and logits
+C0: Torch 2.8.0 Python 3.12.15 CPU oracle at /Users/coreryblack/Code/AstralLight-CRA/experiments/verification/decoder-mixed-replay-v1/oracle/C0.json
+C0/host-bf16: tape_nodes=461857, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=3.006124877e-8 loss=2.070312810e-9 gradients=7.148916626e-7
+C0/host-bf16 AdamW vs PyTorch: max_abs_error norm=4.77797852e-7 clip=1.50871430e-8 weights=3.76559563e-9 first=1.67342302e-8 second=2.79215370e-9
+C0/host-bf16 AdamW vs Rust on emitted gradients: max_abs_error norm=1.76277080e-6 clip=4.14193043e-8 weights=6.21118444e-8 first=1.11737565e-8 second=2.03462242e-9
+C0/host-bf16: exact before/reload parity, norm=6.70501089e0 clip=1.49142191e-1, loss 4.715499880 -> 4.688498970 (delta -2.700091000e-2)
+C0/host-bf16 causal isolation: identical earlier target and logits
+C0/host-bf16-fp32-selection: tape_nodes=461857, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=6.000820918e-8 loss=4.773620601e-7 gradients=7.150841980e-7
+C0/host-bf16-fp32-selection AdamW vs PyTorch: max_abs_error norm=5.71982300e-6 clip=1.18990700e-7 weights=2.94651947e-8 first=3.16497126e-8 second=6.28982595e-9
+C0/host-bf16-fp32-selection AdamW vs Rust on emitted gradients: max_abs_error norm=7.68011060e-6 clip=1.68036064e-7 weights=6.38104861e-8 first=3.27959435e-8 second=7.03733833e-9
+C0/host-bf16-fp32-selection: exact before/reload parity, norm=6.69912863e0 clip=1.49273142e-1, loss 4.715401650 -> 4.690324780 (delta -2.507687000e-2)
+C0/host-bf16-fp32-selection causal isolation: identical earlier target and logits
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.89s
+
+test=decoder_bf16_matches_independent_oracle exit=0
+test=decoder_precision_counterfactual
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+
+running 1 test
+test diagnostics::decoder_precision_counterfactual ... T0 fixed_vs_fp32 NUMERICAL_DRIFT: max logits=7.68701430e-2 loss=7.80392000e-3 gradient=3.76938492e-1, outside=38/0/368
+T0 auto_vs_fixed WITHIN_ENVELOPE: max logits=0.00000000e0 loss=0.00000000e0 gradient=0.00000000e0, outside=0/0/0
+T0 auto_vs_fp32 NUMERICAL_DRIFT: max logits=7.68701430e-2 loss=7.80392000e-3 gradient=3.76938492e-1, outside=38/0/368
+T0 EXACT_PAIR_LISTS: lists=0 members_changed=0 order_only=0 overlap=0/0 shortlist_member_changes=[0, 0] shortlist_reorders=[0, 0] rank_sum_changes=0
+L0 fixed_vs_fp32 NUMERICAL_DRIFT: max logits=5.05796070e-2 loss=1.57166000e-3 gradient=5.17581110e-2, outside=21/0/4
+L0 auto_vs_fixed WITHIN_ENVELOPE: max logits=0.00000000e0 loss=0.00000000e0 gradient=0.00000000e0, outside=0/0/0
+L0 auto_vs_fp32 NUMERICAL_DRIFT: max logits=5.05796070e-2 loss=1.57166000e-3 gradient=5.17581110e-2, outside=21/0/4
+L0 EXACT_PAIR_LISTS: lists=0 members_changed=0 order_only=0 overlap=0/0 shortlist_member_changes=[0, 0] shortlist_reorders=[0, 0] rank_sum_changes=0
+C0 fixed_vs_fp32 NUMERICAL_DRIFT: max logits=4.77790830e-2 loss=7.65037000e-3 gradient=5.16325300e-2, outside=9/0/1
+C0 auto_vs_fixed COUNTERFACTUAL_EFFECT: max logits=9.23178190e-2 loss=9.82300000e-5 gradient=1.78686910e-2, outside=17/0/5
+C0 auto_vs_fp32 NUMERICAL_DRIFT: max logits=9.50933690e-2 loss=7.55214000e-3 gradient=5.15618300e-2, outside=26/0/10
+C0 DISCRETE_SELECTION_DRIFT: lists=360 members_changed=4 order_only=0 overlap=788/792 shortlist_member_changes=[0, 1] shortlist_reorders=[2, 1] rank_sum_changes=4
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 1.19s
+
+test=decoder_precision_counterfactual exit=0
+2026-12-01T11:51:48Z

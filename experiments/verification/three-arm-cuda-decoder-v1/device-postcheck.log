@@ -1,0 +1,14 @@
+root@fj02-ssh.gpuhome.cc's password: 
+start=2026-12-01T11:30:43Z
+72139b88599e404ff821b9f839523de2eb501e6598746c2e2658bceda151a381  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/run.log
+332a2c9764d2555ed40f2ffa295a1ab49dd732786497b91d67a5b5fef8c8c171  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/bin/cuda-f32
+76a74d2dbc1f26e7de0140183738ec0b66eb7f90b3e67c730d2e671efaf19485  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1/bin/cuda-f64
+reference/cuda/fixture_precision.cuh: OK
+reference/cuda/fixed_attention.cuh: OK
+reference/cuda/decoder_adamw.cuh: OK
+phase=decoder_and_adamw mode=f32 exit=0
+phase=decoder_and_adamw mode=f64 exit=0
+postcondition=both_precisions_passed_and_gpu_idle
+device_state=0, 40442, 0 compute_clients=0
+postcondition=read_only_recheck_passed
+end=2026-12-01T11:30:43Z

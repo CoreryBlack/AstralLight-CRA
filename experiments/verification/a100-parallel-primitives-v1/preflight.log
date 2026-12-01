@@ -1,0 +1,28 @@
+2026-12-01T13:48:55Z
+data_dir=700 root
+Filesystem                                                        Type 1K-blocks    Used Available Use% Mounted on
+/dev/mapper/lvmdata-pvc--0df2685f--2b77--45fd--b9a5--f92e4b1956b5 ext4  51290592 6098152  45176056  12% /root/rivermind-data
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cargo
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-r1
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-v1
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-fixed-fixture-20261201-v1
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-oracle-20261201-v1
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/downloads
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/home
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/logs
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/rustup
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/source
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/target
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/tmp
+0, GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0 MiB, 40442 MiB, 0 %
+/usr/local/cuda/bin/nvcc
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+/usr/local/cuda/bin/cuobjdump
+	libcuda.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcuda.so.1
+	libcuda.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcuda.so
+	libcublas.so.13 (libc6,x86-64) => /usr/local/cuda/targets/x86_64-linux/lib/libcublas.so.13
+	libcublas.so (libc6,x86-64) => /usr/local/cuda/targets/x86_64-linux/lib/libcublas.so

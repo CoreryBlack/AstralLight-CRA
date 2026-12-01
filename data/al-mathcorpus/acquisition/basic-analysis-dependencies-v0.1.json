@@ -1,0 +1,23 @@
+{
+  "source": "Jiří Lebl, Basic Analysis, v6.3, Volume I",
+  "source_commit": "00f5a8635cfba0d908cd95da53068572f30687b1",
+  "source_archive_sha256": "02fe5a7abf5ca82fefbdb04c1ea60da8ff3fc153ec0abcbf0486be9b4faf05a1",
+  "selection": "basic-analysis-verbatim-v0.1.tsv",
+  "status": "review_only",
+  "coverage": "Observed edges for three candidate theorem cards and one included lemma, not an exhaustive dependency graph. Coordinates are inclusive, one-based lines in the pinned LaTeX. No mathematical text is generated or altered here.",
+  "closure": {
+    "I-3.3.8": "open_transitive_prerequisites",
+    "I-4.2.3": "open_missing_context",
+    "I-4.2.4": "open_transitive_prerequisites"
+  },
+  "edges": [
+    {"from": "I-3.3.8", "use": ["ch-contfunc.tex", 1679, 1688], "to": "IVT:lemma", "statement": ["ch-contfunc.tex", 1574, 1579], "kind": "explicit_reference", "context": "included_but_open"},
+    {"from": "IVT:lemma", "use": ["ch-contfunc.tex", 1617, 1618], "to": "induction:thm", "statement": ["ch-vol1-intro.tex", 615, 622], "kind": "explicit_reference", "context": "absent_from_dependent_card"},
+    {"from": "IVT:lemma", "use": ["ch-contfunc.tex", 1619, 1624], "to": "thm:monotoneconv", "statement": ["ch-seq-ser.tex", 324, 336], "kind": "implicit_use", "context": "absent_from_dependent_card; decreasing proof left as exercise at line 359"},
+    {"from": "I-4.2.3", "use": ["ch-der.tex", 678, 680], "to": "extreme_value_theorem", "statement": ["ch-contfunc.tex", 1470, 1476], "kind": "implicit_use", "context": "absent_from_dependent_card"},
+    {"from": "I-4.2.3", "use": ["ch-der.tex", 680, 681], "to": "relminmax:lemma", "statement": ["ch-der.tex", 573, 578], "kind": "explicit_reference", "context": "absent_from_dependent_card"},
+    {"from": "I-4.2.4", "use": ["ch-der.tex", 761, 764], "to": "thm:rolle", "statement": ["ch-der.tex", 670, 675], "kind": "implicit_use", "context": "included_but_open"}
+  ],
+  "training_admitted": 0,
+  "retrieval_admitted": 0
+}

@@ -1,0 +1,5 @@
+target/debug/scaling-profile: OK
+target/release/deps/cra_gpu-e3a6fb17eea0346c: OK
+target/release/deps/gemm-393e8b33f4f7d858: OK
+target/release/deps/pair_proposal-ca6796232c747301: OK
+target/release/deps/rms_norm-b692e9f5f4ee0e26: OK

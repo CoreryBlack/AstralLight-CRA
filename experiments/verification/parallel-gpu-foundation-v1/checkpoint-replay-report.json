@@ -1,0 +1,10 @@
+{
+  "scope": "device-resident full-decoder recovery, gate D",
+  "status": "BLOCKED",
+  "reasons": ["SM80 preflight stopped before authentication", "device-resident optimizer and checkpoint runtime not implemented"],
+  "historical_gpu_single_update": "../three-arm-cuda-decoder-v1/device-r1.log (zero initial moments; not replay)",
+  "historical_host_replay": "../decoder-mixed-replay-v1/host-r2/train100/report.json",
+  "new_gpu_steps_executed": 0,
+  "new_gpu_resume_comparison": null,
+  "accept_next": ["1 then 10 then 100 bounded synthetic steps", "fresh process reload from the optimizer boundary", "match inputs, gradients, phase, weights, m/v, scheduler, sampler, RNG and data/source/precision bindings", "predeclare a separate policy for non-bitwise reductions"]
+}

@@ -1,0 +1,362 @@
+{
+  "assets": [
+    {
+      "blind": false,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval",
+        "formal_blind_evaluation"
+      ],
+      "files": [
+        {
+          "bytes": 665839,
+          "path": "experiments/evaluations/synthetic-smoke-v1/index.jsonl",
+          "role": "split, family and counterfactual-group index",
+          "sha256": "1bf7bdf51de1cb7e0f2b537b877f7ec6a8cd0c8802c19f5d519b14fe76783be3"
+        },
+        {
+          "bytes": 2172,
+          "path": "experiments/evaluations/synthetic-smoke-v1/manifest.json",
+          "role": "bundle manifest and pinned file hashes",
+          "sha256": "3d59cecfa2357ebfabd38b73adc44f018e4e732a6030e6a488f88f551c725c78"
+        },
+        {
+          "bytes": 29631,
+          "path": "experiments/evaluations/synthetic-smoke-v1/test.answers.jsonl",
+          "role": "reference answers kept apart from prompts",
+          "sha256": "3ebdca5fe0098c61814252e3ffd75b547f99b4a43277ce4edb7d37a154109fc3"
+        },
+        {
+          "bytes": 64021,
+          "path": "experiments/evaluations/synthetic-smoke-v1/test.problems.jsonl",
+          "role": "held-out smoke problems",
+          "sha256": "c152e94aedacfdd2912b64c001d92c08b7f646baba03859dcd40c0443bd99fad"
+        },
+        {
+          "bytes": 129212,
+          "path": "experiments/evaluations/synthetic-smoke-v1/train.text.jsonl",
+          "role": "smoke tokenizer and packing input only; not the training corpus",
+          "sha256": "391af0a674d404061c3a1588a861a528b204c265ce0a4531cd00958803a0bf23"
+        },
+        {
+          "bytes": 11272,
+          "path": "experiments/evaluations/synthetic-smoke-v1/validation.answers.jsonl",
+          "role": "reference answers kept apart from prompts",
+          "sha256": "1dd60e5f8ae7fce4847be81de64c49daa58505e1453218a03294cc7ec69a21a7"
+        },
+        {
+          "bytes": 19896,
+          "path": "experiments/evaluations/synthetic-smoke-v1/validation.problems.jsonl",
+          "role": "validation smoke problems",
+          "sha256": "1a5ee6981784b819b7cf072ea8d12c4fe202f2ace1465d2d0dfc332a415572e1"
+        }
+      ],
+      "id": "synthetic-smoke-v1",
+      "kind": "synthetic_evaluation_bundle",
+      "path": "experiments/evaluations/synthetic-smoke-v1",
+      "related_code": [
+        "crates/cra-data/tests/packed_tokenizer_smoke.rs",
+        "crates/cra-data/src/bin/score-smoke.rs",
+        "crates/cra-data/src/bin/composition-audit.rs"
+      ],
+      "role": "generated scoring, packing, tokenizer and causal-loss smoke input; not evidence of learning",
+      "status": "smoke_only_not_evidence"
+    },
+    {
+      "blind": false,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval",
+        "formal_blind_evaluation"
+      ],
+      "files": [
+        {
+          "bytes": 47567,
+          "path": "experiments/evaluations/relation-revision-smoke-v1/answers.jsonl",
+          "role": "enumerated answers and necessity certificates",
+          "sha256": "a238132c42d8d5e0db0b47733daf78d625c3bc72d8e39040a61cd5304207f002"
+        },
+        {
+          "bytes": 159156,
+          "path": "experiments/evaluations/relation-revision-smoke-v1/cohorts.jsonl",
+          "role": "keep/revise cohort and pairing metadata",
+          "sha256": "fc907fd525b34a00b7764c20e13222ae2d7aea9c906dd36a2cb3ac543b1e68dc"
+        },
+        {
+          "bytes": 1048,
+          "path": "experiments/evaluations/relation-revision-smoke-v1/manifest.json",
+          "role": "bundle manifest, pinned hashes and stated limits",
+          "sha256": "82bbe21eccb36925384f8317bdc37eac922b069b8932628c844680f862b9bc17"
+        },
+        {
+          "bytes": 237401,
+          "path": "experiments/evaluations/relation-revision-smoke-v1/prompts.jsonl",
+          "role": "problem prompts without answers",
+          "sha256": "9ab340f355dce61ede78610a1213a1dd04ba83654060f3cdd3c9217c013ba637"
+        }
+      ],
+      "id": "relation-revision-smoke-v1",
+      "kind": "public_smoke_bundle",
+      "path": "experiments/evaluations/relation-revision-smoke-v1",
+      "related_code": [
+        "crates/cra-data/src/bin/relation-revision-smoke.rs",
+        "crates/cra-data/src/bin/score-smoke.rs"
+      ],
+      "role": "public modular keep/revise paired fixture; not a blind or independent holdout",
+      "status": "public_smoke_only"
+    },
+    {
+      "blind": false,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval",
+        "formal_blind_evaluation"
+      ],
+      "files": [
+        {
+          "bytes": 22341,
+          "path": "experiments/verification/tokenizer-smoke-v1/byte-bpe-16384.json",
+          "role": "requested 16K smoke vocabulary that saturated",
+          "sha256": "76241212a94c73e77c801f61597cdb4894c854db3191a047e297720590592fa9"
+        },
+        {
+          "bytes": 22341,
+          "path": "experiments/verification/tokenizer-smoke-v1/byte-bpe-4096.json",
+          "role": "requested 4K smoke vocabulary that saturated",
+          "sha256": "76241212a94c73e77c801f61597cdb4894c854db3191a047e297720590592fa9"
+        },
+        {
+          "bytes": 22341,
+          "path": "experiments/verification/tokenizer-smoke-v1/byte-bpe-8192.json",
+          "role": "requested 8K smoke vocabulary that saturated",
+          "sha256": "76241212a94c73e77c801f61597cdb4894c854db3191a047e297720590592fa9"
+        },
+        {
+          "bytes": 18476,
+          "path": "experiments/verification/tokenizer-smoke-v1/report.json",
+          "role": "smoke comparison report; no selected tokenizer",
+          "sha256": "d54411a6f1ec188f62cf5a04d9177835ad458111bdac62278fe8aab6c3a9bb8b"
+        }
+      ],
+      "id": "tokenizer-smoke-v1",
+      "kind": "tokenizer_smoke_artifact",
+      "path": "experiments/verification/tokenizer-smoke-v1",
+      "related_code": [
+        "crates/cra-data/tests/packed_tokenizer_smoke.rs",
+        "crates/cra-data/src/bin/corpus-freeze.rs"
+      ],
+      "role": "byte-BPE smoke vocabularies saturated at 1,035 entries; not a selection candidate",
+      "status": "smoke_only_saturated"
+    },
+    {
+      "blind": null,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval"
+      ],
+      "files": [
+        {
+          "bytes": 340,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/SHA256SUMS",
+          "role": "artifact checksums",
+          "sha256": "725bd8de688fab2731ae0ad71ee3a7dedef184cf7bbeb787a9de0503d4880d62"
+        },
+        {
+          "bytes": 110705,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/causal-gradient-isolation.json",
+          "role": "prefix-only gradient isolation fixture",
+          "sha256": "73c442c3a1e65c66caf4840477dc45888d9554b2c6537980ffc5a31038bdc056"
+        },
+        {
+          "bytes": 112478,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/dual-read-rope.json",
+          "role": "dual-read fixed-round reference fixture",
+          "sha256": "bba362a8140a2299c21f80e61faf9b0b9bef7badbd7e8efd0965af0a42d50601"
+        },
+        {
+          "bytes": 23434,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/oracle.Cargo.lock",
+          "role": "pinned oracle dependency lock",
+          "sha256": "a04219b279ae8dec81a277a252d098ca41b364db5d29c9e921c79606a93b6edc"
+        },
+        {
+          "bytes": 11542,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/run.log",
+          "role": "fixture generation log",
+          "sha256": "657dd9a43237aec4d91d9ba3645057bb40a272cda85b03a8c2e3845bbd1c1fbb"
+        },
+        {
+          "bytes": 82430,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/single-read.json",
+          "role": "single-read reference fixture",
+          "sha256": "c8062274dcab34e8b4262ab1bbfe3eb223d355e3895bfe220cd7366ef69ce746"
+        },
+        {
+          "bytes": 896,
+          "path": "experiments/verification/backward/cra-fixed-torch-v1/source.SHA256SUMS",
+          "role": "pinned generator and source checksums",
+          "sha256": "a8c94f96c01bfb7206a1044f6d270b80a950530b3c9bf5eecc8744f255deed3c"
+        }
+      ],
+      "id": "cra-fixed-torch-v1",
+      "kind": "verification_fixture",
+      "path": "experiments/verification/backward/cra-fixed-torch-v1",
+      "related_code": [
+        "crates/cra-reference/tests/pytorch_oracle.rs",
+        "crates/cra-reference/tests/cuda_fixed.rs"
+      ],
+      "role": "FP64 PyTorch reference forward/gradient fixtures for analytic VJP and CUDA-parity tests",
+      "status": "verification_fixture_fp64"
+    },
+    {
+      "blind": null,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval"
+      ],
+      "files": [
+        {
+          "bytes": 236,
+          "path": "experiments/verification/composition-ambiguity-smoke-v1/SHA256SUMS",
+          "role": "artifact checksums",
+          "sha256": "78936db143d0f21cacece6d7ed4b485574c633c6c179f202324e4015581de580"
+        },
+        {
+          "bytes": 91263,
+          "path": "experiments/verification/composition-ambiguity-smoke-v1/report.json",
+          "role": "per-item shortcut versus joint-clue classification",
+          "sha256": "aabbe88908a03efdc546663b1ae3c58e838bd2eca83f2f38342e3f0afb897cdc"
+        },
+        {
+          "bytes": 2592,
+          "path": "experiments/verification/composition-ambiguity-smoke-v1/run.log",
+          "role": "audit run log",
+          "sha256": "fb980a1838740a2a8aae125ef20e6cccfbc57e672e751a3af9ecb3b250f34d3d"
+        },
+        {
+          "bytes": 188,
+          "path": "experiments/verification/composition-ambiguity-smoke-v1/source.SHA256SUMS",
+          "role": "pinned generator and input checksums",
+          "sha256": "17f56684aad19586943ca929ef4c400e080d938bc3341d1723d284b16214da03"
+        }
+      ],
+      "id": "composition-ambiguity-smoke-v1",
+      "kind": "derived_audit",
+      "path": "experiments/verification/composition-ambiguity-smoke-v1",
+      "related_code": [
+        "crates/cra-data/src/bin/composition-audit.rs"
+      ],
+      "role": "clue-removal audit of the synthetic smoke set: 265 of 276 items need both clues",
+      "status": "derived_audit"
+    },
+    {
+      "blind": null,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval"
+      ],
+      "files": [
+        {
+          "bytes": 236,
+          "path": "experiments/verification/nemotron-candidate-audit-v1/SHA256SUMS",
+          "role": "artifact checksums",
+          "sha256": "676b3eed45a45b7a840f09c3d98433305e176fac1862c68dc3add3e38779bc57"
+        },
+        {
+          "bytes": 4058,
+          "path": "experiments/verification/nemotron-candidate-audit-v1/report.json",
+          "role": "candidate, source-post and answer-variant audit",
+          "sha256": "0832dca325c5c927210677cd225299d6a179269069d1583187c5351dae426846"
+        },
+        {
+          "bytes": 3117,
+          "path": "experiments/verification/nemotron-candidate-audit-v1/run.log",
+          "role": "audit run log",
+          "sha256": "a53d332ec167309585b65147e883913ee1f96b4165b95f88f0c7aed82ee25b5a"
+        },
+        {
+          "bytes": 185,
+          "path": "experiments/verification/nemotron-candidate-audit-v1/source.SHA256SUMS",
+          "role": "pinned generator and shard checksums",
+          "sha256": "e55d89e3f1d02f6721756d625a84769da44ccd4689b9384e32a73c28745954d7"
+        }
+      ],
+      "id": "nemotron-candidate-audit-v1",
+      "kind": "derived_audit",
+      "path": "experiments/verification/nemotron-candidate-audit-v1",
+      "related_code": [
+        "crates/cra-data/src/bin/nemotron-audit.rs",
+        "crates/cra-data/src/bin/formal-corpus-audit.rs"
+      ],
+      "role": "bounded Nemotron candidate audit; every candidate remains quarantined",
+      "status": "derived_candidate_audit"
+    },
+    {
+      "blind": null,
+      "excluded_from": [
+        "formal_training",
+        "formal_tokenizer_fit",
+        "formal_retrieval"
+      ],
+      "files": [
+        {
+          "bytes": 356,
+          "path": "experiments/verification/formal-corpus-admission-v1/SHA256SUMS",
+          "role": "artifact checksums",
+          "sha256": "3067ec24a90562089f181509bca619f6371b0b6362a7940ac8d830205cb90df2"
+        },
+        {
+          "bytes": 6752,
+          "path": "experiments/verification/formal-corpus-admission-v1/admission.json",
+          "role": "admission decision, gates and blockers",
+          "sha256": "077bd1f0b6fcf24be5877737e35a5c97e8d53892dfae0a2f0620eb87b4247c18"
+        },
+        {
+          "bytes": 24601,
+          "path": "experiments/verification/formal-corpus-admission-v1/basic-analysis-inventory.json",
+          "role": "Basic Analysis review inventory with open dependencies",
+          "sha256": "88494c6437dbb93b034d7215dcfa3256257bde9639b8423e64a9250051a20223"
+        },
+        {
+          "bytes": 1496,
+          "path": "experiments/verification/formal-corpus-admission-v1/nemotron-quarantine.json",
+          "role": "Nemotron quarantine summary",
+          "sha256": "b6cc6e6d348caf626b895f0d67f1e0c039e7a6eb8db866b5f029276a28b4cb35"
+        },
+        {
+          "bytes": 25217,
+          "path": "experiments/verification/formal-corpus-admission-v1/source-excerpts.jsonl",
+          "role": "verbatim pinned-source excerpts, review candidates only",
+          "sha256": "519e9d7a5bf017f537c337a88007edf6c2a9079f7254f62b59803e4f7da5cb50"
+        }
+      ],
+      "id": "formal-corpus-admission-v1",
+      "kind": "derived_admission_evidence",
+      "path": "experiments/verification/formal-corpus-admission-v1",
+      "related_code": [
+        "crates/cra-data/src/bin/formal-corpus-audit.rs",
+        "crates/cra-data/src/bin/open-logic-review.rs"
+      ],
+      "role": "fail-closed formal corpus admission decision; zero training, dev, test or exam admissions",
+      "status": "derived_admission_evidence"
+    }
+  ],
+  "experiment": "CRA-EXP-001",
+  "policy": {
+    "formal_blind_test_assets": [],
+    "formal_training_release_authority": "experiments/manifests/corpus_manifest.json#formal_tokenizer_release",
+    "missing": [
+      "independent blind composition bank",
+      "frozen exam manifests and exclusion index"
+    ],
+    "smoke_bundles_are_not_blind_evaluation": true,
+    "test_data_is_not_training_data": true
+  },
+  "schema_version": 1
+}

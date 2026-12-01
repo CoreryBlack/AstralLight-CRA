@@ -1,0 +1,260 @@
+Started Tue Dec  1 04:55:08 UTC 2026
+rustc 1.99.0 (b940084d7 2026-09-28)
+binary: rustc
+commit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4
+commit-date: 2026-09-28
+host: aarch64-apple-darwin
+release: 1.99.0
+LLVM version: 23.1.1
+cargo 1.99.0 (5f94df478 2026-08-27)
+Darwin arm64
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+    Checking cfg-if v1.0.5
+   Compiling libc v0.2.191
+   Compiling serde_core v1.0.229
+   Compiling version_check v0.9.5
+    Checking memchr v2.8.3
+   Compiling serde v1.0.229
+   Compiling crossbeam-utils v0.8.23
+   Compiling ident_case v1.0.1
+   Compiling fnv v1.0.7
+   Compiling crossbeam-epoch v0.9.21
+   Compiling zerocopy v0.8.66
+   Compiling strsim v0.11.1
+   Compiling generic-array v0.14.7
+   Compiling getrandom v0.3.4
+   Compiling crossbeam-deque v0.8.8
+   Compiling rayon-core v1.13.0
+    Checking typenum v1.20.1
+    Checking itoa v1.0.19
+   Compiling rustversion v1.0.23
+    Checking zmij v1.0.23
+    Checking aho-corasick v1.1.5
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling getrandom v0.4.3
+    Checking regex-syntax v0.8.12
+    Checking either v1.19.0
+    Checking rand_core v0.9.5
+   Compiling ahash v0.8.15
+    Checking bit-vec v0.8.0
+    Checking minimal-lexical v0.2.1
+   Compiling crc32fast v1.5.6
+   Compiling paste v1.0.15
+   Compiling filetime v0.2.30
+    Checking serde_json v1.0.154
+   Compiling esaxx-rs v0.1.10
+   Compiling thiserror v2.0.21
+    Checking regex-automata v0.4.19
+    Checking nom v7.1.3
+    Checking castaway v0.2.4
+    Checking rayon v1.12.0
+    Checking bit-set v0.8.0
+    Checking itertools v0.14.0
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+    Checking ppv-lite86 v0.2.21
+    Checking adler2 v2.0.1
+    Checking rand_chacha v0.9.0
+    Checking base64 v0.13.1
+    Checking static_assertions v1.1.0
+    Checking smallvec v1.16.6
+    Checking unicode-segmentation v1.13.3
+    Checking simd-adler32 v0.3.10
+   Compiling darling_core v0.20.11
+    Checking ryu v1.0.23
+    Checking once_cell v1.21.4
+   Compiling pastey v0.2.3
+   Compiling macro_rules_attribute-proc_macro v0.2.3
+    Checking miniz_oxide v0.9.1
+    Checking unicode-normalization-alignments v0.1.12
+    Checking rand v0.9.5
+    Checking digest v0.10.7
+    Checking macro_rules_attribute v0.2.3
+    Checking rayon-cond v0.4.0
+    Checking fancy-regex v0.14.0
+    Checking regex v1.13.2
+    Checking cpufeatures v0.2.17
+    Checking unicode_categories v0.1.1
+    Checking log v0.4.35
+    Checking sha2 v0.10.9
+    Checking tar v0.4.46
+    Checking cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling monostate-impl v0.1.18
+   Compiling darling_macro v0.20.11
+    Checking monostate v0.1.18
+    Checking flate2 v1.1.11
+   Compiling darling v0.20.11
+   Compiling derive_builder_core v0.20.2
+    Checking dary_heap v0.3.9
+    Checking compact_str v0.9.1
+    Checking spm_precompiled v0.1.4
+   Compiling derive_builder_macro v0.20.2
+    Checking derive_builder v0.20.2
+    Checking tokenizers v0.22.2
+    Checking cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.20s
+    Checking cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Checking cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.35s
+   Compiling cfg-if v1.0.5
+   Compiling serde_core v1.0.229
+   Compiling libc v0.2.191
+   Compiling crossbeam-utils v0.8.23
+   Compiling zerocopy v0.8.66
+   Compiling typenum v1.20.1
+   Compiling aho-corasick v1.1.5
+   Compiling regex-syntax v0.8.12
+   Compiling either v1.19.0
+   Compiling bit-vec v0.8.0
+   Compiling minimal-lexical v0.2.1
+   Compiling itertools v0.14.0
+   Compiling bit-set v0.8.0
+   Compiling nom v7.1.3
+   Compiling crossbeam-epoch v0.9.21
+   Compiling castaway v0.2.4
+   Compiling crossbeam-deque v0.8.8
+   Compiling getrandom v0.3.4
+   Compiling generic-array v0.14.7
+   Compiling rayon-core v1.13.0
+   Compiling getrandom v0.4.3
+   Compiling rand_core v0.9.5
+   Compiling static_assertions v1.1.0
+   Compiling adler2 v2.0.1
+   Compiling base64 v0.13.1
+   Compiling rayon v1.12.0
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling ryu v1.0.23
+   Compiling simd-adler32 v0.3.10
+   Compiling once_cell v1.21.4
+   Compiling smallvec v1.16.6
+   Compiling unicode-segmentation v1.13.3
+   Compiling regex-automata v0.4.19
+   Compiling unicode-normalization-alignments v0.1.12
+   Compiling macro_rules_attribute v0.2.3
+   Compiling miniz_oxide v0.9.1
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling monostate v0.1.18
+   Compiling digest v0.10.7
+   Compiling thiserror v2.0.21
+   Compiling cpufeatures v0.2.17
+   Compiling filetime v0.2.30
+   Compiling derive_builder v0.20.2
+   Compiling esaxx-rs v0.1.10
+   Compiling crc32fast v1.5.6
+   Compiling unicode_categories v0.1.1
+   Compiling dary_heap v0.3.9
+   Compiling spm_precompiled v0.1.4
+   Compiling compact_str v0.9.1
+   Compiling log v0.4.35
+   Compiling tar v0.4.46
+   Compiling sha2 v0.10.9
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling rayon-cond v0.4.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling ahash v0.8.15
+   Compiling flate2 v1.1.11
+   Compiling rand_chacha v0.9.0
+   Compiling rand v0.9.5
+   Compiling fancy-regex v0.14.0
+   Compiling regex v1.13.2
+   Compiling tokenizers v0.22.2
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 6.01s
+     Running unittests src/bin/corpus-freeze.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/corpus_freeze-5cfb40d9f1075ad0)
+
+running 4 tests
+test tests::oracle_rejects_impossible_constraints ... ok
+test tests::contamination_guard_rejects_source_family_and_identity_collisions ... ok
+test tokenizer::tests::byte_level_keeps_unseen_symbols_numbers_and_whitespace ... ok
+test tests::frozen_inputs_are_deterministic_and_train_fit_is_text_only ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.20s
+
+     Running unittests src/main.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/cra_data-3945addfd67f5706)
+
+running 3 tests
+test seed::tests::arithmetic_spot_checks_against_independent_constructions ... ok
+test seed::tests::shipped_seed_has_seven_domains_and_five_levels ... ok
+test seed::tests::validation_rejects_wrong_level_missing_theorem_repeats_and_invisible_text ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/bin/mathlib-index.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/mathlib_index-b764cec203f9c9b2)
+
+running 3 tests
+test anchors::tests::ignores_comments_strings_and_non_top_level_lookalikes ... ok
+test tests::source_paths_are_limited_to_regular_mathematics_modules ... ok
+test anchors::tests::indexes_source_locations_and_preserves_surface_names ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score-smoke.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/score_smoke-c23bbc2297869cb6)
+
+running 1 test
+test tests::pair_credit_requires_both_revision_and_no_unnecessary_revision ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/theorem-review.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/theorem_review-378c80ce36b1b07b)
+
+running 2 tests
+test tests::exact_slice_preserves_spacing_comments_and_operators ... ok
+test tests::page_number_requires_a_unique_exact_heading ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/cra_reference-5cf9ae12b9665bb6)
+
+running 11 tests
+test tests::malformed_inputs_and_shapes_are_rejected_before_forward ... ok
+test tests::pair_proposal_ties_are_stable_and_the_cap_counts_unique_ordered_pairs ... ok
+test tests::v03_zero_write_preserves_read ... ok
+test tests::v02_paper_two_round_read_changes ... ok
+test tests::v05_partial_two_round_write_derivative_matches_centered_difference ... ok
+test tests::v01_single_slot_one_round_matches_independent_causal_mha_with_rope ... ok
+test tests::v08_inactive_slot_keeps_state_and_latest_read_used_by_pool ... ok
+test tests::v06_padding_and_empty_pair_pool_do_not_read_other_segments_or_samples ... ok
+test tests::v07_cpu_shared_kv_projection_count_does_not_scale_with_rounds_or_slots ... ok
+test tests::pair_reranking_uses_ordered_interactions_and_a_separate_softmax ... ok
+test tests::v04_future_does_not_change_prefix_outputs_or_candidate_traces ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pytorch_oracle.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/pytorch_oracle-2172d7e83f5eeef0)
+
+running 2 tests
+test fixed_dual_read_complete_forward_and_vector_jacobian_product ... ignored, requires an isolated PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test fixed_single_read_without_rotary_and_backward_batch_isolation ... ignored, requires an isolated PyTorch CPU runtime (CRA_TORCH_PYTHON)
+
+test result: ok. 0 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_reference
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.40s
+     Running tests/pytorch_oracle.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-torch-oracle.yDphV9eP/build/debug/deps/pytorch_oracle-144658549cbd934c)
+
+running 2 tests
+test fixed_dual_read_complete_forward_and_vector_jacobian_product ... Independent oracle: torch=2.8.0 python=3.12.15 device=cpu
+fixed dual read with rotary: 440 scalar gradients / 37 tensors, 37 active tensors, 2 exactly zero input rows; max forward errors (f64=1.665e-16, f32=6.390e-8); max gradient errors (f64=6.659e-12, f32=7.159e-8)
+ok
+test fixed_single_read_without_rotary_and_backward_batch_isolation ... Independent oracle: torch=2.8.0 python=3.12.15 device=cpu
+relation branch disabled, no rotary: 306 scalar gradients / 25 tensors, 25 active tensors, 2 exactly zero input rows; max forward errors (f64=2.220e-16, f32=8.016e-8); max gradient errors (f64=1.217e-11, f32=1.375e-7)
+Independent oracle: torch=2.8.0 python=3.12.15 device=cpu
+causal objective at sample 0 row 3 only: 440 scalar gradients / 37 tensors, 36 active tensors, 9 exactly zero input rows; max forward errors (f64=1.665e-16, f32=6.390e-8); max gradient errors (f64=2.163e-12, f32=2.196e-8)
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.82s
+
+Verified synthetic smoke bundle: experiments/evaluations/synthetic-smoke-v1
+Finished Tue Dec  1 04:55:30 UTC 2026

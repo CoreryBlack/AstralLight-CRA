@@ -1,0 +1,10 @@
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+f43fd643be60fdc25fee1bcea536b44295d7f4795d5c8e03f7cfa49930afadd4  crates/cra-data/Cargo.toml
+b2401c92c4b6a4d738f71a5478d285db9d65a7a16c7c3d4c5c654e52ea29e123  crates/cra-data/src/bin/corpus-eval-candidates.rs
+118c6eac1db4270d99fe4c9ad10c9e3dd22170c13597a1fead5764631fc0924f  crates/cra-data/src/bin/corpus-eval-candidates/relation.rs
+0fa3a7057834525169919c7f8509a18c1ad4f313d8dd113d2644bc2829074899  crates/cra-data/src/bin/corpus-eval-candidates/score.rs
+9e82d5d75cc26827e97ec02ba0987e082db7462d0a94d34419d02ea937eeb0b7  crates/cra-data/src/bin/corpus-eval-candidates/strata.rs
+dd712158da55aaa576700ebce617e4bdd4cf60d0d29cda9ad7ae46405aad6c26  crates/cra-data/src/bin/corpus-eval-candidates/train.rs
+532ce6840fbe4bc77b040676e3cde3ca7d7f8a1e7c5b8c2e272aa26f1c68d6b1  crates/cra-data/src/bin/programmatic-corpus/families.rs
+1bebec0810c2bffefb578765bea7225eec444d592e011980fa0f613beb7459c2  crates/cra-data/src/bin/programmatic-corpus/quality_keys.rs
+b38cc4c7a45e7707e00e3fe16402246d12c1ab067c4ba648e5a69792e9329175  crates/cra-data/src/bin/programmatic-corpus/audit_oracle.rs

@@ -1,0 +1,8 @@
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+88ae0c5323b2feccc66bbef6260c2db81b05c9e37c75ddff228b38ee7a548524  crates/cra-reference/src/lib.rs
+cbe66dcd2df1985f0c349210cf23ec2c42af81bfdd82a85130bf82834c3806de  crates/cra-reference/src/math.rs
+23ef702765c3c261b8f4eec94c6e81afac8d80cc191fd7f6dd7507a3c3e3bb0c  crates/cra-reference/src/vjp.rs
+8bc3f21088cc1c687c6bd7e123702b36cfa13a0edff9cb43db78904f830f6de0  crates/cra-reference/src/vjp/head.rs
+9d47913650c4979b5b201be226bfb0f42295311eae7974d7feaa1992f6b6df93  crates/cra-reference/src/vjp/tape.rs
+0c613203115a85db817dac2a5c171a3f4ec097a1208947028f05b97d6b22bb85  crates/cra-reference/tests/pytorch_oracle.rs
+425292dd3a313c5269da5c1bc1b8cf1be3f24aff55365885c82a3c6cf38461ef  crates/cra-data/src/bin/relation-revision-smoke.rs

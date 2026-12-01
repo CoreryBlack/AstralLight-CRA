@@ -1,0 +1,343 @@
+[
+  {
+    "bundle": "experiments/corpora/programmatic-math-v2",
+    "generator": "programmatic-math-v2",
+    "manifest_sha256": "a56c44b6b8c4130e37c69d06c0deb13490b0550df9d0003cb06ce17144c941d9",
+    "legacy": false,
+    "train_rows": 285000,
+    "validation_rows": 10500,
+    "train_text_bytes": 97540315,
+    "validation_text_bytes": 2538896,
+    "answers_recomputed": 295500,
+    "rows_replayed": 295500,
+    "answer_mismatches": 0,
+    "malformed_text": 0,
+    "misleading_text": 0,
+    "exact_text": {
+      "within_bundle": 0,
+      "train_validation": 0,
+      "prior_train": 0,
+      "prior_validation": 0,
+      "prior_other_split": 0
+    },
+    "normalized_prompt": {
+      "within_bundle": 0,
+      "train_validation": 0,
+      "prior_train": 0,
+      "prior_validation": 0,
+      "prior_other_split": 0
+    },
+    "normalized_math_stem": {
+      "within_bundle": 0,
+      "train_validation": 0,
+      "prior_train": 0,
+      "prior_validation": 0,
+      "prior_other_split": 0
+    },
+    "per_family": {
+      "arithmetic-series": {
+        "rows": 24000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "definite-integral": {
+        "rows": 21000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "dice-sum-count": {
+        "rows": 200,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "gcd-lcm": {
+        "rows": 24000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "geometric-series": {
+        "rows": 1050,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "integer-inequality-count": {
+        "rows": 27000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "linear-equation": {
+        "rows": 27000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "matrix-2x2-determinant": {
+        "rows": 18000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "matrix-3x3-determinant": {
+        "rows": 9250,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "modular-inverse": {
+        "rows": 24000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "polynomial-derivative": {
+        "rows": 24000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "quadratic-integer-roots": {
+        "rows": 3000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "repair-linear-proposal": {
+        "rows": 24000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 11916,
+        "repair_no": 12084
+      },
+      "series-then-remainder": {
+        "rows": 18000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "system-then-expression": {
+        "rows": 24000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "two-variable-system": {
+        "rows": 27000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      }
+    },
+    "examples": {},
+    "passed": true
+  },
+  {
+    "bundle": "experiments/corpora/programmatic-math-reserve-v2",
+    "generator": "programmatic-math-v2",
+    "manifest_sha256": "7393cf8b5e0cb13eecd4afd167d407e091589ef24cd1f0327e7ebc5001b35656",
+    "legacy": false,
+    "train_rows": 1096000,
+    "validation_rows": 0,
+    "train_text_bytes": 382853740,
+    "validation_text_bytes": 0,
+    "answers_recomputed": 1096000,
+    "rows_replayed": 1096000,
+    "answer_mismatches": 0,
+    "malformed_text": 0,
+    "misleading_text": 0,
+    "exact_text": {
+      "within_bundle": 0,
+      "train_validation": 0,
+      "prior_train": 0,
+      "prior_validation": 0,
+      "prior_other_split": 0
+    },
+    "normalized_prompt": {
+      "within_bundle": 0,
+      "train_validation": 0,
+      "prior_train": 0,
+      "prior_validation": 0,
+      "prior_other_split": 0
+    },
+    "normalized_math_stem": {
+      "within_bundle": 0,
+      "train_validation": 0,
+      "prior_train": 0,
+      "prior_validation": 0,
+      "prior_other_split": 0
+    },
+    "per_family": {
+      "arithmetic-series": {
+        "rows": 96000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "definite-integral": {
+        "rows": 84000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "gcd-lcm": {
+        "rows": 96000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "integer-inequality-count": {
+        "rows": 108000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "linear-equation": {
+        "rows": 108000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "matrix-2x2-determinant": {
+        "rows": 72000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "modular-inverse": {
+        "rows": 96000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "polynomial-derivative": {
+        "rows": 52000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "quadratic-integer-roots": {
+        "rows": 12000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "repair-linear-proposal": {
+        "rows": 96000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 48168,
+        "repair_no": 47832
+      },
+      "series-then-remainder": {
+        "rows": 72000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "system-then-expression": {
+        "rows": 96000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      },
+      "two-variable-system": {
+        "rows": 108000,
+        "answer_mismatches": 0,
+        "misleading_text": 0,
+        "repeated_stem_in_bundle": 0,
+        "repeated_training_stem_from_prior_bundle": 0,
+        "repair_yes": 0,
+        "repair_no": 0
+      }
+    },
+    "examples": {},
+    "passed": true
+  }
+]

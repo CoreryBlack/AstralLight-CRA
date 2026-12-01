@@ -1,0 +1,134 @@
+{
+  "candidate_rows": 958,
+  "collision_components": 8,
+  "collision_components_spanning_linked_and_quarantined": 0,
+  "collision_components_with_expected_answer_string_variants": 8,
+  "collision_groups": [
+    {
+      "candidate_ids": [
+        "08bbc4b6-386b-47a7-8a1a-3da21eb72754",
+        "b350ebcd-c943-4ade-84c0-b08b39314717"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/2213696"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "128e6e02-6ffa-4676-ae55-839c7e2fec40",
+        "34fbcd5b-6723-476c-b229-5af587187630"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/2994275"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "28beb0ca-2428-4815-a007-0b3720f2986a",
+        "e9aa1274-2945-4c63-baa6-07f8b24b81ae"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/1049399"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "4982fc5b-6aa5-4254-95c2-14dce00613d9",
+        "93f04c26-a131-415c-a9f9-a4e17852d66f"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/2898169"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "5424f7ff-b6c4-4d4d-9595-5e618457daaa",
+        "8382b4b3-be7c-4320-8025-f4f5e0126cc0"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/39251"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "62d1b09a-62cc-41ef-b764-7087fac065ef",
+        "7dee49e8-7f35-4632-ad4d-159249e9a0e0"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/1623512"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "796a93e4-75b0-45a6-a8b7-a72915e98ff7",
+        "c2cd6965-7d69-48e7-857d-f29586a090b8"
+      ],
+      "exact_prompt_forms": 2,
+      "expected_answer_string_forms": 2,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/2137264"
+      ],
+      "whitespace_folded_forms": 2
+    },
+    {
+      "candidate_ids": [
+        "95c75e02-8197-4411-b628-a5a578a543cb",
+        "b1bcfe79-245d-4c64-8000-f5ea29565938",
+        "f0403642-c86c-4225-a809-ee698e77f819"
+      ],
+      "exact_prompt_forms": 3,
+      "expected_answer_string_forms": 3,
+      "missing_source_rows": 0,
+      "publisher_post_ids": [
+        "math.stackexchange.com/477867"
+      ],
+      "whitespace_folded_forms": 3
+    }
+  ],
+  "components_including_singletons": 949,
+  "distinct_publisher_posts": 712,
+  "exact_prompt_collision_keys": 0,
+  "limitations": [
+    "bounded dataset sample only",
+    "publisher post ID does not pin source revision or rights",
+    "whitespace folding is only a grouping hint",
+    "answer strings are not checked for mathematical equivalence or truth",
+    "no semantic or held-out contamination clearance"
+  ],
+  "missing_source_rows": 237,
+  "pinned_dataset_revision": "ff4439c1073c87e006ab7ee5f1e5e28c4790dab3",
+  "post_collision_keys": 8,
+  "retrieval_admitted": 0,
+  "shards_sha256": {
+    "missing-source-url.jsonl": "77e881c868451782e07022225705f87b5a9d695d48b8e7b31453a7f67f6c87fa",
+    "stackexchange-cc-by-sa.jsonl": "9dc5d12665decacb1b3aa4e1d126ee5f1721bfa9adae3acad6f8a5941e242304"
+  },
+  "status": "sample_candidate_audit_only",
+  "training_admitted": 0,
+  "whitespace_folded_collision_keys": 0
+}

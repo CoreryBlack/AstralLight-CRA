@@ -1,0 +1,3 @@
+b9e6792dc81e69b59497f8d8b6193d05ffdcc75f8ff2b3756a14e99663af187b  reference/cuda/fixture_precision.cuh
+76d41932c222baf2902c69d6931a684b8c35af3d492c439e0af4816b51ac5ce9  reference/cuda/fixed_attention.cuh
+c712cb75a606bf73682f796565ebaf3c19f4a897dbbbe8c2351ad9edb2358f69  reference/cuda/decoder_adamw.cuh

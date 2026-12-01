@@ -1,0 +1,232 @@
+scope=bounded-fixture device=host steps=10 checkpoint_after=7 source_sha256=bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20 data_version=packed-decoder-vocab-shifts-v1
+executable=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/host-f32 backend=host-f32 sha256=cbac697f61399e40144caf42965f92a4009d42750bc0de6a28678825b9c86f9e
+executable=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/host-bf16 backend=host-bf16 sha256=9bf592ad9122345f179ab942a4850f075c9c66cd0349ab43b05cc5a6478a4ade
+launch T0/host-f32/anchor/0 request_sha256=cffedfd21207dbbb9e58dba8d23ce6208e33293233d354d3650005d04eebcc0f bytes=68609 args=[]
+response T0/host-f32/anchor/0 elapsed_us=7775 stdout_sha256=a42b7a6b17ba582e60478f2bc38171f596968f63f103dcbe25ff663ad5decbc6 bytes=42334
+launch T0/host-bf16/anchor/0 request_sha256=cffedfd21207dbbb9e58dba8d23ce6208e33293233d354d3650005d04eebcc0f bytes=68609 args=[]
+response T0/host-bf16/anchor/0 elapsed_us=7552 stdout_sha256=a3885a390b3ec1859eeb9258cca681e8eb271a2575d81ee0afe7f47b550640e1 bytes=42378
+launch T0/host-f32/uninterrupted/1 request_sha256=cffedfd21207dbbb9e58dba8d23ce6208e33293233d354d3650005d04eebcc0f bytes=68609 args=[]
+response T0/host-f32/uninterrupted/1 elapsed_us=7474 stdout_sha256=a42b7a6b17ba582e60478f2bc38171f596968f63f103dcbe25ff663ad5decbc6 bytes=42334
+launch T0/host-bf16/uninterrupted/1 request_sha256=cffedfd21207dbbb9e58dba8d23ce6208e33293233d354d3650005d04eebcc0f bytes=68609 args=[]
+response T0/host-bf16/uninterrupted/1 elapsed_us=7804 stdout_sha256=a3885a390b3ec1859eeb9258cca681e8eb271a2575d81ee0afe7f47b550640e1 bytes=42378
+launch T0/host-f32/anchor/1 request_sha256=516e5f08d4133bacf441a8ac26c48aa76b111b2bd2e7f20d798f4ad66868dcce bytes=68643 args=[]
+response T0/host-f32/anchor/1 elapsed_us=7852 stdout_sha256=c3330a4113eda5a7e5951c890e0bc793ab3b0a263dda6f1817c87336e54faf45 bytes=42185
+launch T0/host-bf16/anchor/1 request_sha256=1e684317bc62f199da823de2305cbd4a6bf0d7c7204c6f056b8ba0ea92b09d71 bytes=68641 args=[]
+response T0/host-bf16/anchor/1 elapsed_us=7379 stdout_sha256=06bd36df0427e5f1cfa3a4ef85a89a001885f91f7906d307b60d7cc94d0f1448 bytes=42568
+launch T0/host-f32/uninterrupted/2 request_sha256=37901cab5a69db21d82fc91894d786262feb396fb06e8d9177debb55ba7bcfa3 bytes=68649 args=[]
+response T0/host-f32/uninterrupted/2 elapsed_us=7335 stdout_sha256=3b958f5ba66837665db52ea7c5b2371e7f4edf162d3f51f83ab2bfa0eaabcc64 bytes=42423
+launch T0/host-bf16/uninterrupted/2 request_sha256=2840d5a47808f2a425b874d47808aaed38197f864a1492714ba244b48a648317 bytes=68647 args=[]
+response T0/host-bf16/uninterrupted/2 elapsed_us=7685 stdout_sha256=0c11b54e29e817c0ec164209b90ea8c4378602fce858e0960e297bad55641c4b bytes=42426
+launch T0/host-f32/uninterrupted/3 request_sha256=72c55872c40d54a267368d932f971b178cec17b1d31d316eb28efcacd506f618 bytes=68655 args=[]
+response T0/host-f32/uninterrupted/3 elapsed_us=8320 stdout_sha256=e3f2875182d0859c83f4ce4e31c41fc42a7cc4877a17e6f0a2d53f7e9cbc7790 bytes=42714
+launch T0/host-bf16/uninterrupted/3 request_sha256=2bcbcebdb37fdc721c034e6d9db96152b947eaa33092149aa2618cffddc6b7c7 bytes=68654 args=[]
+response T0/host-bf16/uninterrupted/3 elapsed_us=7611 stdout_sha256=b3b11a45347dcb2d497a3df8025589871833b997453ea953f6e15613afffecb0 bytes=42705
+launch T0/host-f32/uninterrupted/4 request_sha256=972c8bf56d244fbdf98466fefa760888020a9baf1d2c7ce42f9a4eddfb75a94c bytes=68653 args=[]
+response T0/host-f32/uninterrupted/4 elapsed_us=7645 stdout_sha256=3b82462c630d59fa8c0160bb85529e20d390f9f4626df214e3a68ee9bf71e109 bytes=43179
+launch T0/host-bf16/uninterrupted/4 request_sha256=d0bd3455737eb5d7079bab0b94104e508bb430ec8b7c2a0fb0919fbb6f0369fb bytes=68652 args=[]
+response T0/host-bf16/uninterrupted/4 elapsed_us=7279 stdout_sha256=6a7138a33b8814ef2cd795a7d053f76dacbebb00fc6d15b34efeba9ff486b539 bytes=43153
+launch T0/host-f32/uninterrupted/5 request_sha256=dabccac4876c87c4cde0f547ab85ccb1410d56861746df69d943ee3e29c662d9 bytes=68648 args=[]
+response T0/host-f32/uninterrupted/5 elapsed_us=8044 stdout_sha256=07ee3f79c954ccd215c0efc90442571cd843f97cee74805bef221828d7b76b7a bytes=43008
+launch T0/host-bf16/uninterrupted/5 request_sha256=db22b188002e4804a0e778233945cacaa6630cb86506733e4ab9e02599b0d207 bytes=68650 args=[]
+response T0/host-bf16/uninterrupted/5 elapsed_us=8041 stdout_sha256=1ef804afdbf10daa5aa760d6b6d6b5061e6f8771c5c8322473bc51c7474cecae bytes=43062
+launch T0/host-f32/uninterrupted/6 request_sha256=9a9ebd541e27e43323c7cf60fbc01e17001fee772f4611bf2349058ca72903ed bytes=68649 args=[]
+response T0/host-f32/uninterrupted/6 elapsed_us=7689 stdout_sha256=894049fa5b1f4d898ced72adf02e3ccc40974a410ec6bf4b1bf82ee2bae410bf bytes=43234
+launch T0/host-bf16/uninterrupted/6 request_sha256=b2a06a87017af0ebdd0d6e8456e2ad52d769aaa8f86b5a0a3e645e71013f688e bytes=68650 args=[]
+response T0/host-bf16/uninterrupted/6 elapsed_us=7273 stdout_sha256=e5e5b0b884531d14ee98fd074b798693dc7702f697299804d6a017850cf9a7f8 bytes=43252
+launch T0/host-f32/uninterrupted/7 request_sha256=5df3fd9b874498bb83080b575cfff2142d5dec10a6d7fe60acb68b4743d0e180 bytes=68656 args=[]
+response T0/host-f32/uninterrupted/7 elapsed_us=7407 stdout_sha256=02a458a69cfed9e2e2d6b9bd73adbd0412ed68b1102879018ed68cba186c37b2 bytes=43679
+launch T0/host-bf16/uninterrupted/7 request_sha256=84cb3de21a0ce6461d207803a618e94eac942f237ba24bc23d66d1e978e92418 bytes=68653 args=[]
+response T0/host-bf16/uninterrupted/7 elapsed_us=7551 stdout_sha256=e7b3c9fa755b709a9d703a327aceaf5588498227a7057e176458804d2e8c32f1 bytes=43667
+launch T0/host-f32/uninterrupted/8 request_sha256=239edbc75bb25e0f2f24db916fffbcee171274989f600ee500ef21d8683477b5 bytes=68652 args=[]
+response T0/host-f32/uninterrupted/8 elapsed_us=7667 stdout_sha256=8629d6ac8d272b507c49256b9f13357876ab746f3742051be03f5b5f2dcaad72 bytes=42730
+launch T0/host-bf16/uninterrupted/8 request_sha256=096f4415fe578e232fffc1dee9b79c0648d74692b62ecb5536358df00605d285 bytes=68650 args=[]
+response T0/host-bf16/uninterrupted/8 elapsed_us=7831 stdout_sha256=ff6c44ab9b216f4d045de92fd08449487073959d9fca956ecabb7d0f351980d6 bytes=42786
+launch T0/host-f32/uninterrupted/9 request_sha256=fe1c6b3666fe0003bc05d093aafc1d43c0078e685ab79f0ead5f60f5cd3f9edb bytes=68652 args=[]
+response T0/host-f32/uninterrupted/9 elapsed_us=7795 stdout_sha256=a87237911553efb263984bf41a92dcc318f636916d7df84e6a78087015b925e3 bytes=43087
+launch T0/host-bf16/uninterrupted/9 request_sha256=d3827e6cc567d69927ffadb1ba26bc038dfd1101cec0930d17d8ddb31f86288c bytes=68649 args=[]
+response T0/host-bf16/uninterrupted/9 elapsed_us=7194 stdout_sha256=408af215db8125fafb90571ecf6941a1128e6f781df15e414ba04bd476f3a1af bytes=43066
+launch T0/host-f32/uninterrupted/10 request_sha256=0a75d90e053f65e504cd4641ee31132fa956f65602040fac2d42767e351977a0 bytes=68653 args=[]
+response T0/host-f32/uninterrupted/10 elapsed_us=7643 stdout_sha256=3abb41eee528b22c5749bdefac92fad3c9cd05a933336eeeace4127ca23738d6 bytes=42673
+launch T0/host-bf16/uninterrupted/10 request_sha256=5291b738c5e72da4ccfd8c2be5c608faeee7edee09e7a96b588c1efaf02cf49a bytes=68651 args=[]
+response T0/host-bf16/uninterrupted/10 elapsed_us=7762 stdout_sha256=6c0d20af3f8e613366fcbede6e972d28c44577722c7df7bd282fb9b1452163af bytes=42748
+launch T0/host-f32/anchor/10 request_sha256=6cff2ad328ea506cbf14a1f5cef918ca180a5aa60f38ffca8edb92259fb8338b bytes=68652 args=[]
+response T0/host-f32/anchor/10 elapsed_us=7705 stdout_sha256=878160985208644730bc192c533548c05fc022dcb0c53af00d3e793acc5a8ce2 bytes=43177
+launch T0/host-bf16/anchor/10 request_sha256=632f34d403feb3f553678f48099177e6aa2eade40dd6a0caf27eaf05d217e709 bytes=68648 args=[]
+response T0/host-bf16/anchor/10 elapsed_us=7691 stdout_sha256=072bad2cdcac62c701ea5d61487dead0fb2626ccdb52a83e20f3cea510f87787 bytes=42766
+launch T0/host-f32/replay/8 request_sha256=239edbc75bb25e0f2f24db916fffbcee171274989f600ee500ef21d8683477b5 bytes=68652 args=[]
+response T0/host-f32/replay/8 elapsed_us=9939 stdout_sha256=8629d6ac8d272b507c49256b9f13357876ab746f3742051be03f5b5f2dcaad72 bytes=42730
+parity T0/host-f32/replay/8 exact
+launch T0/host-bf16/replay/8 request_sha256=096f4415fe578e232fffc1dee9b79c0648d74692b62ecb5536358df00605d285 bytes=68650 args=[]
+response T0/host-bf16/replay/8 elapsed_us=8678 stdout_sha256=ff6c44ab9b216f4d045de92fd08449487073959d9fca956ecabb7d0f351980d6 bytes=42786
+parity T0/host-bf16/replay/8 exact
+launch T0/host-f32/replay/9 request_sha256=fe1c6b3666fe0003bc05d093aafc1d43c0078e685ab79f0ead5f60f5cd3f9edb bytes=68652 args=[]
+response T0/host-f32/replay/9 elapsed_us=7554 stdout_sha256=a87237911553efb263984bf41a92dcc318f636916d7df84e6a78087015b925e3 bytes=43087
+parity T0/host-f32/replay/9 exact
+launch T0/host-bf16/replay/9 request_sha256=d3827e6cc567d69927ffadb1ba26bc038dfd1101cec0930d17d8ddb31f86288c bytes=68649 args=[]
+response T0/host-bf16/replay/9 elapsed_us=7888 stdout_sha256=408af215db8125fafb90571ecf6941a1128e6f781df15e414ba04bd476f3a1af bytes=43066
+parity T0/host-bf16/replay/9 exact
+launch T0/host-f32/replay/10 request_sha256=0a75d90e053f65e504cd4641ee31132fa956f65602040fac2d42767e351977a0 bytes=68653 args=[]
+response T0/host-f32/replay/10 elapsed_us=7952 stdout_sha256=3abb41eee528b22c5749bdefac92fad3c9cd05a933336eeeace4127ca23738d6 bytes=42673
+parity T0/host-f32/replay/10 exact
+launch T0/host-bf16/replay/10 request_sha256=5291b738c5e72da4ccfd8c2be5c608faeee7edee09e7a96b588c1efaf02cf49a bytes=68651 args=[]
+response T0/host-bf16/replay/10 elapsed_us=8329 stdout_sha256=6c0d20af3f8e613366fcbede6e972d28c44577722c7df7bd282fb9b1452163af bytes=42748
+parity T0/host-bf16/replay/10 exact
+launch T0/host-f32/replay-anchor/10 request_sha256=6cff2ad328ea506cbf14a1f5cef918ca180a5aa60f38ffca8edb92259fb8338b bytes=68652 args=[]
+response T0/host-f32/replay-anchor/10 elapsed_us=7832 stdout_sha256=878160985208644730bc192c533548c05fc022dcb0c53af00d3e793acc5a8ce2 bytes=43177
+parity T0/host-f32/final exact snapshot_sha256=fb923c259d8c85b97e46516270c8a37bfd5f3b321146b6c4cdf297945bf0d40f
+launch T0/host-bf16/replay-anchor/10 request_sha256=632f34d403feb3f553678f48099177e6aa2eade40dd6a0caf27eaf05d217e709 bytes=68648 args=[]
+response T0/host-bf16/replay-anchor/10 elapsed_us=7889 stdout_sha256=072bad2cdcac62c701ea5d61487dead0fb2626ccdb52a83e20f3cea510f87787 bytes=42766
+parity T0/host-bf16/final exact snapshot_sha256=0fb59dca9562caf4ab6c32c08485c7c61d5536aebf91c830c8041c6939048a71
+launch L0/host-f32/anchor/0 request_sha256=1800260c3febd11bbc7b3b731d5d1cd1b692e011da676e79106094b90c58d4ae bytes=68609 args=[]
+response L0/host-f32/anchor/0 elapsed_us=8445 stdout_sha256=48b5e676cec63cdd3ab54ccf5d833b9ce7b58572177c3a47ddbf45c053be5f75 bytes=42950
+launch L0/host-bf16/anchor/0 request_sha256=1800260c3febd11bbc7b3b731d5d1cd1b692e011da676e79106094b90c58d4ae bytes=68609 args=[]
+response L0/host-bf16/anchor/0 elapsed_us=8710 stdout_sha256=bca6796d8bd0caeeeaa1396e8c24dead3beb2939695d8879719193359b0ed878 bytes=42971
+launch L0/host-f32/uninterrupted/1 request_sha256=1800260c3febd11bbc7b3b731d5d1cd1b692e011da676e79106094b90c58d4ae bytes=68609 args=[]
+response L0/host-f32/uninterrupted/1 elapsed_us=7924 stdout_sha256=48b5e676cec63cdd3ab54ccf5d833b9ce7b58572177c3a47ddbf45c053be5f75 bytes=42950
+launch L0/host-bf16/uninterrupted/1 request_sha256=1800260c3febd11bbc7b3b731d5d1cd1b692e011da676e79106094b90c58d4ae bytes=68609 args=[]
+response L0/host-bf16/uninterrupted/1 elapsed_us=8615 stdout_sha256=bca6796d8bd0caeeeaa1396e8c24dead3beb2939695d8879719193359b0ed878 bytes=42971
+launch L0/host-f32/anchor/1 request_sha256=5fc2cb3f5b05b7d60cf954376fdd4b371482a0bbd13261463608299da657b852 bytes=68646 args=[]
+response L0/host-f32/anchor/1 elapsed_us=10041 stdout_sha256=4e7370dc108e78a2e9c4941e2cf76a1b2a38a03c275a779fe6471734182d5ff9 bytes=42660
+launch L0/host-bf16/anchor/1 request_sha256=c9c163ec0e1403ba07c96746389f9106ae5b6456231448bfc726bbedaa3e9abf bytes=68646 args=[]
+response L0/host-bf16/anchor/1 elapsed_us=9102 stdout_sha256=2ba58308ac6a934f97641884dfbb910b4b30f790e38d3d3adb855cde29894385 bytes=42713
+launch L0/host-f32/uninterrupted/2 request_sha256=bcb915ee76edda30f6e9e0734516ea38861d743487db43ef3850f9d4e34fa0c4 bytes=68652 args=[]
+response L0/host-f32/uninterrupted/2 elapsed_us=7960 stdout_sha256=46f054744d897833b0c6964024c413f0a2e4b92c02f0c142f86b2c0214641fd8 bytes=42537
+launch L0/host-bf16/uninterrupted/2 request_sha256=0708d93f182ce60c3579affcf8bc1c2f7bb6ee5b433c6170b34dfafebc13a38a bytes=68652 args=[]
+response L0/host-bf16/uninterrupted/2 elapsed_us=7839 stdout_sha256=a36a1aa1448f555ae56a7624474c126330506b31fd3afb0f62ee2f2754b3d6d2 bytes=42566
+launch L0/host-f32/uninterrupted/3 request_sha256=6be646b3bc2b7eaf1c9cdcb5b65f902dddf2717f1a74f549350f25f415d3304c bytes=68650 args=[]
+response L0/host-f32/uninterrupted/3 elapsed_us=7919 stdout_sha256=b10e9a855f3e2cfd3427972781918e8d98f3a23010c6430a01b280c8f6d8612b bytes=43292
+launch L0/host-bf16/uninterrupted/3 request_sha256=3b69dcae25f58bf67e1cf0414a3927680a5cac771d2272c4a7f624cbb8e05675 bytes=68649 args=[]
+response L0/host-bf16/uninterrupted/3 elapsed_us=8978 stdout_sha256=64f071180667cfb59265505c7567fbbabb34bbba14d3da9b289efbf67d23fe68 bytes=43292
+launch L0/host-f32/uninterrupted/4 request_sha256=7752ab7aec168698d023b6867ce04ff981372c760b2170de8bebc0cf6231e58b bytes=68646 args=[]
+response L0/host-f32/uninterrupted/4 elapsed_us=8383 stdout_sha256=d5e630784d7c71a3fe66d423743603fafbd3731dc0797f28e7dfbafda7ed41f8 bytes=43520
+launch L0/host-bf16/uninterrupted/4 request_sha256=bf1512cc565a455f25dac1c84bb1ece9a2019f59e9a14ac6763bf85aba2e1b3d bytes=68647 args=[]
+response L0/host-bf16/uninterrupted/4 elapsed_us=8338 stdout_sha256=fff595df85ceeaf10b95604f83c17087f11ff8924bb377b03fd5682ececaed44 bytes=43527
+launch L0/host-f32/uninterrupted/5 request_sha256=7ae80afd509d5b8a1977cff1a436c750a4c919116174507fa212bb935426e3d7 bytes=68640 args=[]
+response L0/host-f32/uninterrupted/5 elapsed_us=7722 stdout_sha256=a465bf8639ba0977b9e9d35d423af74b39f6205e0f3bd8f35da7ef4c2ce6ea32 bytes=42587
+launch L0/host-bf16/uninterrupted/5 request_sha256=10dbcdf5eea36245c0c1e19db7a9278df4c0591f9f18b10dcb3d2142f5c694b6 bytes=68641 args=[]
+response L0/host-bf16/uninterrupted/5 elapsed_us=8191 stdout_sha256=0ced8caf7ca6498589d821d9e67c57dc8df0f745708f64bfed5b44916371f708 bytes=42619
+launch L0/host-f32/uninterrupted/6 request_sha256=0b6cf4ef7ff51981d2e4023230c564422fa7b9a68f525de77cdb37a92a4806df bytes=68648 args=[]
+response L0/host-f32/uninterrupted/6 elapsed_us=8338 stdout_sha256=1da2c70c8c82fe36263b1ed9c7b048ae4c2d4a6ce8d0e2097ebb712183793082 bytes=43438
+launch L0/host-bf16/uninterrupted/6 request_sha256=036313f6cb9f41bf6cf8907ace57621fe11ea6ddfcbb0df091b3add63a0617d7 bytes=68647 args=[]
+response L0/host-bf16/uninterrupted/6 elapsed_us=8181 stdout_sha256=872834a5301d32a667a2b6b1f9fa7509d564c4ceacab892d7fd45599c9c9a70b bytes=43441
+launch L0/host-f32/uninterrupted/7 request_sha256=b3cadb0b8fbaa0e0a2d7ae47dfbc5ab7feead6c3f84b17feb97e629099ff3c47 bytes=68652 args=[]
+response L0/host-f32/uninterrupted/7 elapsed_us=9212 stdout_sha256=182b1c61c0f0663ed66aade0061eef67035a97d2dd92350e07da6648c5633948 bytes=43472
+launch L0/host-bf16/uninterrupted/7 request_sha256=4a2c5c8e74e15079e7ec3b5a30ad218494155a6b4a93958a63b0b58ecc2eeea4 bytes=68651 args=[]
+response L0/host-bf16/uninterrupted/7 elapsed_us=8089 stdout_sha256=88902190e50273b318fe55803e3dc6e11884b8c82e9d090636b29d1e6e086ce6 bytes=43474
+launch L0/host-f32/uninterrupted/8 request_sha256=93e5cb4763426c8a265c213c74269a3cbcd9b93f985c757d2424863373244e02 bytes=68644 args=[]
+response L0/host-f32/uninterrupted/8 elapsed_us=8478 stdout_sha256=1c12f900324f6086f07661f2b00a28c4db1a831e04aac387f0a6a50db907710b bytes=42324
+launch L0/host-bf16/uninterrupted/8 request_sha256=5881061e37b8fd9b6dae537716996da59111b64fd03a2399239ad19f755f51ca bytes=68643 args=[]
+response L0/host-bf16/uninterrupted/8 elapsed_us=8724 stdout_sha256=4fdd778802756e1d795f4b4b0a64df79dff455f800aa69c8e65c25eac5af04a8 bytes=42347
+launch L0/host-f32/uninterrupted/9 request_sha256=3d23a2b27327f2c03d6fb7fe3871ee2256fd4cf4ae8765233e41ebda8cb41e99 bytes=68641 args=[]
+response L0/host-f32/uninterrupted/9 elapsed_us=7866 stdout_sha256=9131b57834591f53a708a34bd22110f0e086540afd5f3294a22d5c27acd9b19e bytes=42382
+launch L0/host-bf16/uninterrupted/9 request_sha256=6f4632e8f1f776152d86390420d80112b1dfdb999df245b7deef89808cc1203e bytes=68640 args=[]
+response L0/host-bf16/uninterrupted/9 elapsed_us=7823 stdout_sha256=4ab4e79f0d6bd8d58e46eb5b550092b45595ddf5550b25bc2f17e20b84e3569f bytes=42625
+launch L0/host-f32/uninterrupted/10 request_sha256=f754a743bb16328143f70a98461f68fd44759efff9ee303db79f6c270e004045 bytes=68643 args=[]
+response L0/host-f32/uninterrupted/10 elapsed_us=7983 stdout_sha256=7e0d95179467ad28875ea56f12ec788fe2872c46a4d60f3bcddf522a2f794e98 bytes=42627
+launch L0/host-bf16/uninterrupted/10 request_sha256=69c5495edf057f4c99d0c6daff6f853b8957dce7e938041fee59dec0a98f8939 bytes=68642 args=[]
+response L0/host-bf16/uninterrupted/10 elapsed_us=7745 stdout_sha256=a928373b24d7181d75f28315e31320d2eb9351d049b95ca0b174e7802612073d bytes=42581
+launch L0/host-f32/anchor/10 request_sha256=5919147457fa2efd91e5ddcf8a75f2402dfdb27ace9b139da9bcab4c867340fd bytes=68641 args=[]
+response L0/host-f32/anchor/10 elapsed_us=8397 stdout_sha256=d3085774bd82aebfe81e198e7ad85c52dd07e03d81772c4cd30ad3c1e473e225 bytes=42277
+launch L0/host-bf16/anchor/10 request_sha256=f1118faf9e8871c9eb1c9929528365dffa2a467a151685ce84390e83eb960393 bytes=68638 args=[]
+response L0/host-bf16/anchor/10 elapsed_us=7718 stdout_sha256=b306d442c6a7c720832d3fdaea9aebb34e2637c1a4c00818ba6a0815591d83cb bytes=41979
+launch L0/host-f32/replay/8 request_sha256=93e5cb4763426c8a265c213c74269a3cbcd9b93f985c757d2424863373244e02 bytes=68644 args=[]
+response L0/host-f32/replay/8 elapsed_us=8468 stdout_sha256=1c12f900324f6086f07661f2b00a28c4db1a831e04aac387f0a6a50db907710b bytes=42324
+parity L0/host-f32/replay/8 exact
+launch L0/host-bf16/replay/8 request_sha256=5881061e37b8fd9b6dae537716996da59111b64fd03a2399239ad19f755f51ca bytes=68643 args=[]
+response L0/host-bf16/replay/8 elapsed_us=8749 stdout_sha256=4fdd778802756e1d795f4b4b0a64df79dff455f800aa69c8e65c25eac5af04a8 bytes=42347
+parity L0/host-bf16/replay/8 exact
+launch L0/host-f32/replay/9 request_sha256=3d23a2b27327f2c03d6fb7fe3871ee2256fd4cf4ae8765233e41ebda8cb41e99 bytes=68641 args=[]
+response L0/host-f32/replay/9 elapsed_us=8388 stdout_sha256=9131b57834591f53a708a34bd22110f0e086540afd5f3294a22d5c27acd9b19e bytes=42382
+parity L0/host-f32/replay/9 exact
+launch L0/host-bf16/replay/9 request_sha256=6f4632e8f1f776152d86390420d80112b1dfdb999df245b7deef89808cc1203e bytes=68640 args=[]
+response L0/host-bf16/replay/9 elapsed_us=8897 stdout_sha256=4ab4e79f0d6bd8d58e46eb5b550092b45595ddf5550b25bc2f17e20b84e3569f bytes=42625
+parity L0/host-bf16/replay/9 exact
+launch L0/host-f32/replay/10 request_sha256=f754a743bb16328143f70a98461f68fd44759efff9ee303db79f6c270e004045 bytes=68643 args=[]
+response L0/host-f32/replay/10 elapsed_us=7887 stdout_sha256=7e0d95179467ad28875ea56f12ec788fe2872c46a4d60f3bcddf522a2f794e98 bytes=42627
+parity L0/host-f32/replay/10 exact
+launch L0/host-bf16/replay/10 request_sha256=69c5495edf057f4c99d0c6daff6f853b8957dce7e938041fee59dec0a98f8939 bytes=68642 args=[]
+response L0/host-bf16/replay/10 elapsed_us=9350 stdout_sha256=a928373b24d7181d75f28315e31320d2eb9351d049b95ca0b174e7802612073d bytes=42581
+parity L0/host-bf16/replay/10 exact
+launch L0/host-f32/replay-anchor/10 request_sha256=5919147457fa2efd91e5ddcf8a75f2402dfdb27ace9b139da9bcab4c867340fd bytes=68641 args=[]
+response L0/host-f32/replay-anchor/10 elapsed_us=8735 stdout_sha256=d3085774bd82aebfe81e198e7ad85c52dd07e03d81772c4cd30ad3c1e473e225 bytes=42277
+parity L0/host-f32/final exact snapshot_sha256=32a708f1dbcbf27dab8661585e11071fca690e0acd62873ae70a2bb7054fe09d
+launch L0/host-bf16/replay-anchor/10 request_sha256=f1118faf9e8871c9eb1c9929528365dffa2a467a151685ce84390e83eb960393 bytes=68638 args=[]
+response L0/host-bf16/replay-anchor/10 elapsed_us=8707 stdout_sha256=b306d442c6a7c720832d3fdaea9aebb34e2637c1a4c00818ba6a0815591d83cb bytes=41979
+parity L0/host-bf16/final exact snapshot_sha256=aad6247add9a9aa3bb3aa25111739a83d7e089f4089fb3341e55e2e7364d4354
+launch C0/host-f32/anchor/0 request_sha256=ea4cd26bc94d5b0276ea13cd1231956a6a52c1327459cdb7d3e449e34869df64 bytes=116020 args=["--trace"]
+response C0/host-f32/anchor/0 elapsed_us=15103 stdout_sha256=874defcd75f4d782171374efd50f3f915d44a70110f0f922da47b380ec4e4d42 bytes=213254
+launch C0/host-bf16/anchor/0 request_sha256=ea4cd26bc94d5b0276ea13cd1231956a6a52c1327459cdb7d3e449e34869df64 bytes=116020 args=["--trace"]
+response C0/host-bf16/anchor/0 elapsed_us=15805 stdout_sha256=9305f407c09eaf0eff00f459722d59f706d0c6be67e514d18ee7c57020792bef bytes=213062
+launch C0/host-f32/uninterrupted/1 request_sha256=ea4cd26bc94d5b0276ea13cd1231956a6a52c1327459cdb7d3e449e34869df64 bytes=116020 args=["--trace"]
+response C0/host-f32/uninterrupted/1 elapsed_us=15462 stdout_sha256=874defcd75f4d782171374efd50f3f915d44a70110f0f922da47b380ec4e4d42 bytes=213254
+launch C0/host-bf16/uninterrupted/1 request_sha256=ea4cd26bc94d5b0276ea13cd1231956a6a52c1327459cdb7d3e449e34869df64 bytes=116020 args=["--trace"]
+response C0/host-bf16/uninterrupted/1 elapsed_us=15388 stdout_sha256=9305f407c09eaf0eff00f459722d59f706d0c6be67e514d18ee7c57020792bef bytes=213062
+launch C0/host-f32/anchor/1 request_sha256=aba3216617dac474967f234e31bd8f360279fe82ab62b8330245b662cee827c6 bytes=116055 args=["--trace"]
+response C0/host-f32/anchor/1 elapsed_us=15583 stdout_sha256=f9a9238f597baa1bb60032dd630c0f2c136e05308daebd205222e5033165cc41 bytes=212817
+launch C0/host-bf16/anchor/1 request_sha256=798f6a422d66876ec66cc35059501f00c83b713032376f4f7080c18691cdc079 bytes=116055 args=["--trace"]
+response C0/host-bf16/anchor/1 elapsed_us=16930 stdout_sha256=216711584b8147a9afc4356be902181dad6125b1d0bbf8dbf9e61c683ffa1f1d bytes=212754
+launch C0/host-f32/uninterrupted/2 request_sha256=e9481d3c33a73d3316b7952aeb2acfd81dac827b5c88082e8131d513d9aa982d bytes=116061 args=["--trace"]
+response C0/host-f32/uninterrupted/2 elapsed_us=16185 stdout_sha256=f499590d5b7970e2e59e87bd4b97fc003aa3706f4bdec2e8869ab6ec3bc83e78 bytes=213281
+launch C0/host-bf16/uninterrupted/2 request_sha256=31b8e9ebe91bd4f1a9be69575e31aa30c22ac1aa89d9c652b46af746e6e5518b bytes=116061 args=["--trace"]
+response C0/host-bf16/uninterrupted/2 elapsed_us=16915 stdout_sha256=61682337faa8fefc4693e3bfda161139e2d84304489cdc3b8d039ce28e83b036 bytes=213358
+launch C0/host-f32/uninterrupted/3 request_sha256=7d97d682fb3fdca645024069ec7f1b199be6dc7df2794561e52e25e9ac2f1224 bytes=116060 args=["--trace"]
+response C0/host-f32/uninterrupted/3 elapsed_us=14613 stdout_sha256=70dad96c4dcfcde93118ace1948df59c97c612586a82770967cbba091bca3cd7 bytes=213349
+launch C0/host-bf16/uninterrupted/3 request_sha256=9c3b282d076ac0cae69c36c9b4f95977e83d0ebb5ebbabeeb8f569ef0784bd9e bytes=116058 args=["--trace"]
+response C0/host-bf16/uninterrupted/3 elapsed_us=15262 stdout_sha256=16843cbfd9bf59b08a44b5fecd42642318c01d6726a37e6fdee24072dcc11be7 bytes=213493
+launch C0/host-f32/uninterrupted/4 request_sha256=80989ea70519ecdf1ef2c12eb83a29c4e215e3992ac599228d6eff2611d31efa bytes=116060 args=["--trace"]
+response C0/host-f32/uninterrupted/4 elapsed_us=15088 stdout_sha256=82bd99a9a120935f9db21cb72804d0576350e8bc7e8bb84dc2be98ab84ee7b1e bytes=212900
+launch C0/host-bf16/uninterrupted/4 request_sha256=45ade2f75c49da72edb91612f85a048eff041258bf41ef271c1945d4715c17a1 bytes=116059 args=["--trace"]
+response C0/host-bf16/uninterrupted/4 elapsed_us=16128 stdout_sha256=53531552f318e0b37917436d3765a2f92cc7c0a7babd8534fb22b1f7a1cd867f bytes=213165
+launch C0/host-f32/uninterrupted/5 request_sha256=76ab4e8682c59b4ccbea3be7fe0f34ca1965dbd548880f0753253cd7734a8b57 bytes=116054 args=["--trace"]
+response C0/host-f32/uninterrupted/5 elapsed_us=15147 stdout_sha256=2d5a868c8bf2fbfd5e57f7e5067a1887c7c9035de552495744deb5eaf2f7ecc9 bytes=212946
+launch C0/host-bf16/uninterrupted/5 request_sha256=d4ce326099682eb97775bb9f40b7c059f21b1773e778fa623a2d653f787b1bfb bytes=116052 args=["--trace"]
+response C0/host-bf16/uninterrupted/5 elapsed_us=15455 stdout_sha256=31ebc39a86a1696af593df34026e9085e53b3bd337d24c45e9e2a059fcc8d705 bytes=213146
+launch C0/host-f32/uninterrupted/6 request_sha256=75c405ed1c892a61829b11227a381d1888bb94b00d2fad239820b74614561e97 bytes=116056 args=["--trace"]
+response C0/host-f32/uninterrupted/6 elapsed_us=14927 stdout_sha256=8e7459d3611c389a00f976dfe3aa9800d3a916aec105c95c9b0dc24884f9a312 bytes=213740
+launch C0/host-bf16/uninterrupted/6 request_sha256=8f9ef63a528dc0c015fd43d57552f52412ceb8c44ca1557d36f4d858c04e6027 bytes=116054 args=["--trace"]
+response C0/host-bf16/uninterrupted/6 elapsed_us=16348 stdout_sha256=bba10ad1b057a5be5c345036aab619568b22aff59dfc7f3d8d3790d5abd1de12 bytes=213484
+launch C0/host-f32/uninterrupted/7 request_sha256=40a76c70121ac183edf7bb3d01400e9a63f8a83d1af064b6d3e4c0565099a44e bytes=116058 args=["--trace"]
+response C0/host-f32/uninterrupted/7 elapsed_us=14694 stdout_sha256=cd3364fd886d94feb2ef57761364a612cb180e9c0f6bf928cfed24785fab70ba bytes=213576
+launch C0/host-bf16/uninterrupted/7 request_sha256=e8f4d23c72c2faa79af548af1a86d36b5abec89b94e70b413800b06e27e53f04 bytes=116055 args=["--trace"]
+response C0/host-bf16/uninterrupted/7 elapsed_us=15888 stdout_sha256=13e19b7e0414a8de1d46a27668365018779508dfcd6d4fe66ea9b4483c0eab37 bytes=213369
+launch C0/host-f32/uninterrupted/8 request_sha256=8657d1a15f30525eabe4f09d3031d7e2c75c99fc31befaa4f203a4e91ce4b7f2 bytes=116055 args=["--trace"]
+response C0/host-f32/uninterrupted/8 elapsed_us=15012 stdout_sha256=09394572799fd955a7a035045b31acfea57abbc811bbc48ab4a070514309df08 bytes=213399
+launch C0/host-bf16/uninterrupted/8 request_sha256=a1ccfdce6ec1f939d72705c2707d10c13a7b8f10ff17d3e7213a6b3ab74f191c bytes=116057 args=["--trace"]
+response C0/host-bf16/uninterrupted/8 elapsed_us=15642 stdout_sha256=717d0de5c8c013a3c9d849872b4a556f1c4a04d9ea6d20081e32b669cd61156a bytes=213492
+launch C0/host-f32/uninterrupted/9 request_sha256=1e3e3b747253af426db04b2423e4efb5e33c18c6792b1fe79d98c2c2c0ed4aeb bytes=116053 args=["--trace"]
+response C0/host-f32/uninterrupted/9 elapsed_us=15358 stdout_sha256=fdc5e749d8aa2137f115a5c58321a7809716537970c908283bc853a6d80b6636 bytes=213819
+launch C0/host-bf16/uninterrupted/9 request_sha256=fd0b8f2d2cde68a7f10b8527308ea0b844cdc2e4675db26bcf1597b294dbfb38 bytes=116056 args=["--trace"]
+response C0/host-bf16/uninterrupted/9 elapsed_us=16260 stdout_sha256=0cab17d33767ef5ca1b7af03620f0c6b612c4e3c2d13b5461dd23f93bcd4deac bytes=213441
+launch C0/host-f32/uninterrupted/10 request_sha256=a52583646e71b75a73c3df47e9423bdbd6af242e806f7bd11710bf927fbaefc8 bytes=116055 args=["--trace"]
+response C0/host-f32/uninterrupted/10 elapsed_us=15496 stdout_sha256=618f773425946c229cb644c54ccadafc112d1d5b943c60193e052fed57ca8b37 bytes=214125
+launch C0/host-bf16/uninterrupted/10 request_sha256=0b2cb10c19b2a9b117f7740582fb7c91ca628ad8a47bc281dd572bd3677dcaa8 bytes=116055 args=["--trace"]
+response C0/host-bf16/uninterrupted/10 elapsed_us=15313 stdout_sha256=eaed622d61e58f9ea983fb5e58003c6eef99e5f549ca980ed845b6f57793ad3c bytes=214159
+launch C0/host-f32/anchor/10 request_sha256=914af13b5a1e8c0579e1dce6b7d6b96390b42da4aec345428e8f09ad390553cf bytes=116049 args=["--trace"]
+response C0/host-f32/anchor/10 elapsed_us=15210 stdout_sha256=fb6b779ae0e713b4f31f676ba0ae2ab67fcc4e3963beb03cd7bc27ec0c6674e1 bytes=214368
+launch C0/host-bf16/anchor/10 request_sha256=c11662b65879c969c959a78fd118c25fe63dd2d9a6a65f0291a673f63887e904 bytes=116055 args=["--trace"]
+response C0/host-bf16/anchor/10 elapsed_us=15759 stdout_sha256=a0c57a7257bf03a0db17009749a9326aac6385f7b71f3e52a9ed4cb5ccd101c6 bytes=213981
+launch C0/host-f32/replay/8 request_sha256=8657d1a15f30525eabe4f09d3031d7e2c75c99fc31befaa4f203a4e91ce4b7f2 bytes=116055 args=["--trace"]
+response C0/host-f32/replay/8 elapsed_us=15215 stdout_sha256=09394572799fd955a7a035045b31acfea57abbc811bbc48ab4a070514309df08 bytes=213399
+parity C0/host-f32/replay/8 exact
+launch C0/host-bf16/replay/8 request_sha256=a1ccfdce6ec1f939d72705c2707d10c13a7b8f10ff17d3e7213a6b3ab74f191c bytes=116057 args=["--trace"]
+response C0/host-bf16/replay/8 elapsed_us=15512 stdout_sha256=717d0de5c8c013a3c9d849872b4a556f1c4a04d9ea6d20081e32b669cd61156a bytes=213492
+parity C0/host-bf16/replay/8 exact
+launch C0/host-f32/replay/9 request_sha256=1e3e3b747253af426db04b2423e4efb5e33c18c6792b1fe79d98c2c2c0ed4aeb bytes=116053 args=["--trace"]
+response C0/host-f32/replay/9 elapsed_us=16323 stdout_sha256=fdc5e749d8aa2137f115a5c58321a7809716537970c908283bc853a6d80b6636 bytes=213819
+parity C0/host-f32/replay/9 exact
+launch C0/host-bf16/replay/9 request_sha256=fd0b8f2d2cde68a7f10b8527308ea0b844cdc2e4675db26bcf1597b294dbfb38 bytes=116056 args=["--trace"]
+response C0/host-bf16/replay/9 elapsed_us=15682 stdout_sha256=0cab17d33767ef5ca1b7af03620f0c6b612c4e3c2d13b5461dd23f93bcd4deac bytes=213441
+parity C0/host-bf16/replay/9 exact
+launch C0/host-f32/replay/10 request_sha256=a52583646e71b75a73c3df47e9423bdbd6af242e806f7bd11710bf927fbaefc8 bytes=116055 args=["--trace"]
+response C0/host-f32/replay/10 elapsed_us=15039 stdout_sha256=618f773425946c229cb644c54ccadafc112d1d5b943c60193e052fed57ca8b37 bytes=214125
+parity C0/host-f32/replay/10 exact
+launch C0/host-bf16/replay/10 request_sha256=0b2cb10c19b2a9b117f7740582fb7c91ca628ad8a47bc281dd572bd3677dcaa8 bytes=116055 args=["--trace"]
+response C0/host-bf16/replay/10 elapsed_us=15117 stdout_sha256=eaed622d61e58f9ea983fb5e58003c6eef99e5f549ca980ed845b6f57793ad3c bytes=214159
+parity C0/host-bf16/replay/10 exact
+launch C0/host-f32/replay-anchor/10 request_sha256=914af13b5a1e8c0579e1dce6b7d6b96390b42da4aec345428e8f09ad390553cf bytes=116049 args=["--trace"]
+response C0/host-f32/replay-anchor/10 elapsed_us=14944 stdout_sha256=fb6b779ae0e713b4f31f676ba0ae2ab67fcc4e3963beb03cd7bc27ec0c6674e1 bytes=214368
+parity C0/host-f32/final exact snapshot_sha256=5d24f759142f694a35ec692ab1e53ed2d1c3e9ea9ac599517a3a6dab2269b013
+launch C0/host-bf16/replay-anchor/10 request_sha256=c11662b65879c969c959a78fd118c25fe63dd2d9a6a65f0291a673f63887e904 bytes=116055 args=["--trace"]
+response C0/host-bf16/replay-anchor/10 elapsed_us=15386 stdout_sha256=a0c57a7257bf03a0db17009749a9326aac6385f7b71f3e52a9ed4cb5ccd101c6 bytes=213981
+parity C0/host-bf16/final exact snapshot_sha256=45d08050f716e4cb8a2bc581b97d2475b20442fdea9ca7abc0f89af378d1c4cc
+completed all arms elapsed_ms=3129 retries=0

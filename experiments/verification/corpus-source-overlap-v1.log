@@ -1,0 +1,118 @@
++zsh:3> project=/Users/coreryblack/Code/AstralLight-CRA 
++zsh:3> date -u
+Tue Dec  1 12:45:03 UTC 2026
++zsh:3> rustc --version
+rustc 1.99.0 (b940084d7 2026-09-28)
++zsh:3> tmp=+zsh:3> mktemp -d /tmp/cra-data-overlap-v1.XXXXXX
++zsh:3> tmp=/tmp/cra-data-overlap-v1.TMEgCS 
++zsh:3> trap 'rm -rf -- "$tmp"' EXIT
++zsh:3> mkdir /tmp/cra-data-overlap-v1.TMEgCS/crates
++zsh:3> cp Cargo.lock /tmp/cra-data-overlap-v1.TMEgCS/Cargo.lock
++zsh:3> cp -R crates/cra-data crates/cra-models crates/cra-reference /tmp/cra-data-overlap-v1.TMEgCS/crates/
++zsh:3> printf '[workspace]\nmembers = ["crates/cra-data", "crates/cra-models", "crates/cra-reference"]\nresolver = "3"\n\n[workspace.package]\nedition = "2024"\nrust-version = "1.85"\n'
++zsh:3> shasum -a 256 crates/cra-data/src/bin/corpus-source-overlap.rs /tmp/cra-data-overlap-v1.TMEgCS/crates/cra-data/src/bin/corpus-source-overlap.rs
+0cd9631284ca1d0b4e47a34efaf95ba1a24250ec15723b83dd8d94526c009e91  crates/cra-data/src/bin/corpus-source-overlap.rs
+0cd9631284ca1d0b4e47a34efaf95ba1a24250ec15723b83dd8d94526c009e91  /tmp/cra-data-overlap-v1.TMEgCS/crates/cra-data/src/bin/corpus-source-overlap.rs
++zsh:3> cd /tmp/cra-data-overlap-v1.TMEgCS
++zsh:3> cargo test --locked --offline -p cra-data --bin corpus-source-overlap
+   Compiling version_check v0.9.5
+   Compiling libc v0.2.191
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling cfg-if v1.0.5
+   Compiling unicode-ident v1.0.27
+   Compiling typenum v1.20.1
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.229
+   Compiling filetime v0.2.30
+   Compiling crc32fast v1.5.6
+   Compiling generic-array v0.14.7
+   Compiling serde_json v1.0.154
+   Compiling simd-adler32 v0.3.10
+   Compiling adler2 v2.0.1
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling miniz_oxide v0.9.1
+   Compiling cra-reference v0.1.0 (/private/tmp/cra-data-overlap-v1.TMEgCS/crates/cra-reference)
+   Compiling syn v3.0.10
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling cpufeatures v0.2.17
+   Compiling digest v0.10.7
+   Compiling tar v0.4.46
+   Compiling sha2 v0.10.9
+   Compiling flate2 v1.1.11
+   Compiling serde_derive v1.0.229
+   Compiling cra-models v0.1.0 (/private/tmp/cra-data-overlap-v1.TMEgCS/crates/cra-models)
+   Compiling cra-data v0.1.0 (/private/tmp/cra-data-overlap-v1.TMEgCS/crates/cra-data)
+warning: unused import: `HashMap`
+ --> crates/cra-data/src/bin/corpus-source-overlap.rs:3:44
+  |
+3 | use std::collections::{BTreeMap, BTreeSet, HashMap};
+  |                                            ^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: type alias `Pairs` is never used
+  --> crates/cra-data/src/bin/corpus-source-overlap.rs:26:6
+   |
+26 | type Pairs = Vec<(String, String)>;
+   |      ^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `cra-data` (bin "corpus-source-overlap" test) generated 2 warnings (run `cargo fix --bin "corpus-source-overlap" -p cra-data --tests` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.82s
+     Running unittests src/bin/corpus-source-overlap.rs (target/debug/deps/corpus_source_overlap-fff8ffc0533916f7)
+
+running 2 tests
+test tests::refuses_wrong_schema_and_malformed_prompt ... ok
+test tests::whitespace_overlap_does_not_fold_case_or_use_answer_payload ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++zsh:3> cargo clippy --locked --offline -p cra-data --bin corpus-source-overlap -- -D warnings
+    Checking cfg-if v1.0.5
+    Checking typenum v1.20.1
+    Checking libc v0.2.191
+    Checking serde_core v1.0.229
+    Checking simd-adler32 v0.3.10
+    Checking adler2 v2.0.1
+   Compiling serde_json v1.0.154
+    Checking zmij v1.0.23
+    Checking memchr v2.8.3
+    Checking itoa v1.0.19
+    Checking crc32fast v1.5.6
+    Checking miniz_oxide v0.9.1
+    Checking generic-array v0.14.7
+    Checking filetime v0.2.30
+    Checking cpufeatures v0.2.17
+    Checking tar v0.4.46
+    Checking crypto-common v0.1.7
+    Checking block-buffer v0.10.4
+    Checking flate2 v1.1.11
+    Checking digest v0.10.7
+    Checking sha2 v0.10.9
+    Checking serde v1.0.229
+    Checking cra-data v0.1.0 (/private/tmp/cra-data-overlap-v1.TMEgCS/crates/cra-data)
+error: unused import: `HashMap`
+ --> crates/cra-data/src/bin/corpus-source-overlap.rs:3:44
+  |
+3 | use std::collections::{BTreeMap, BTreeSet, HashMap};
+  |                                            ^^^^^^^
+  |
+  = note: `-D unused-imports` implied by `-D warnings`
+  = help: to override `-D warnings` add `#[allow(unused_imports)]`
+
+error: type alias `Pairs` is never used
+  --> crates/cra-data/src/bin/corpus-source-overlap.rs:26:6
+   |
+26 | type Pairs = Vec<(String, String)>;
+   |      ^^^^^
+   |
+   = note: `-D dead-code` implied by `-D warnings`
+   = help: to override `-D warnings` add `#[expect(dead_code)]` or `#[allow(dead_code)]`
+
+error: could not compile `cra-data` (bin "corpus-source-overlap") due to 2 previous errors
++zsh:3> rm -rf -- /tmp/cra-data-overlap-v1.TMEgCS

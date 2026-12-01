@@ -1,0 +1,17 @@
+{
+  "gate": "No independent custodian appointed, no private bundle created, no final blind coverage or isolation established.",
+  "precommit": [
+    "Freeze sampling frame, minimum item/family counts and cluster units, gates, scoring normalization, endpoint and uncertainty before any model scoring.",
+    "After corpus/tokenizer/retrieval inputs and checksums are frozen, privately author or sample using independent generators/families; do not import public generator or reuse prompts, labels, seeds, or expected outputs.",
+    "Verify with a second solver; for relations enumerate unique joint solution and witnesses for each omitted clue; reject duplicates and incomplete scoring references.",
+    "Check exact prompt, normalized identity, template and reviewed semantic overlaps against actual frozen training/tokenizer/retrieval inputs and the public exclusion index; report residual primitive overlap separately."
+  ],
+  "privacy": [
+    "Keep item prompts, seeds, pairing keys, per-item hashes, reference answers and hidden rubrics in access-controlled storage; publish only counts, versioned protocol, exclusion method, and authorized aggregate results.",
+    "Commit to the privately held package and provenance using a salted or keyed commitment; keep the salt/key private until the evaluation policy permits release.",
+    "Blind graders to arm, budget, checkpoint, seed and intervention. Do not expose answers to inference. Freeze models/checkpoints before any access, and permit only a preregistered one-shot run or custodian-controlled retries."
+  ],
+  "required_owner": "independent custodian separate from development, scaling, model selection, and training",
+  "status": "protocol_only_final_blind_absent",
+  "this_directory": "public candidates only; never a source for final blind items"
+}

@@ -1,0 +1,27 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T09:45:47Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> clang++ --version
+Apple clang version 21.0.0 (clang-2100.4.1.1)
+Target: arm64-apple-darwin27.2.0
+Thread model: posix
+InstalledDir: /Library/Developer/CommandLineTools/usr/bin
++zsh:3> shasum -a 256 reference/cuda/fixed_fixture.cu reference/cuda/fixture_precision.cuh reference/cuda/fixture_device.cuh reference/pytorch/cra_fixed.py crates/cra-reference/tests/cuda_fixed.rs crates/cra-reference/tests/cuda_fixed/precision_paths.rs Cargo.lock
+0cc8013426646a46a211af7d14b34d5e49197884e1ac1215e51df4371e241344  reference/cuda/fixed_fixture.cu
+54490dd222a7ee38ed2b5d54c88d0d79099c62a67c7e43bf73a5f26e4dcadc81  reference/cuda/fixture_precision.cuh
+275f7527940296221290185b6770c09069b709393181c05aa9e9149b523a8aad  reference/cuda/fixture_device.cuh
+917623a908568e11caf737d169f0785b32bd917963b7263a55e49b319d788d6f  reference/pytorch/cra_fixed.py
+53bb4efa6357be061108e39b8a36b1a592ddd2828fbd4322fc02a93804a5860b  crates/cra-reference/tests/cuda_fixed.rs
+d7fb8c230c9c74358eeffbe40908e7bc6b7de1435ee8e5e83cdf92bc2b3fb2a1  crates/cra-reference/tests/cuda_fixed/precision_paths.rs
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
++zsh:3> cd experiments/verification/backward/cra-fixed-torch-v1
++zsh:3> shasum -a 256 -c SHA256SUMS
+causal-gradient-isolation.json: OK
+dual-read-rope.json: OK
+single-read.json: OK
+run.log: OK
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror reference/cuda/fixed_fixture.cu -o target/cra-fixture-precision/host-f32-r3
+ld: open() failed, errno=2 (No such file or directory) for 'target/cra-fixture-precision/host-f32-r3'
+clang++: error: linker command failed with exit code 1 (use -v to see invocation)
++zsh:3> exit

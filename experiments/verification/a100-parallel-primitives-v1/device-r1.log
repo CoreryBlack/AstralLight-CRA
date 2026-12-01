@@ -1,0 +1,41 @@
+operation=cra-exp001-a100-parallel-20261201-r1
+parent=/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1
+2026-12-01T14:03:23Z
+run.log: OK
+target/release/deps/gemm-554fd57dd7725535: OK
+target/release/deps/pair_proposal-94f2e2fa8e105a6e: OK
+target/release/deps/rms_norm-caf8a968b5795af0: OK
+bin/pair.ptx: OK
+bin/norm.ptx: OK
+gpu_before_remaining attempt=1 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+gpu_before_remaining attempt=2 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+phase=rms_norm start=2026-12-01T14:03:24Z
++ timeout -k 5s 100s target/release/deps/rms_norm-caf8a968b5795af0 device::cuda_rms_norm_forward_backward --ignored --exact --nocapture --test-threads=1
+
+running 1 test
+test device::cuda_rms_norm_forward_backward ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 1.24s
+
++ rc=0
++ set +x
+phase=rms_norm exit=0 end=2026-12-01T14:03:26Z
+gpu_after_rms_norm attempt=1 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 16 compute_clients=0
+gpu_after_rms_norm attempt=2 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+gpu_after_rms_norm attempt=3 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+phase=pair_proposal start=2026-12-01T14:03:28Z
++ timeout -k 5s 100s target/release/deps/pair_proposal-94f2e2fa8e105a6e device::cuda_pair_proposal_matches_fp32_oracle --ignored --exact --nocapture --test-threads=1
+
+running 1 test
+test device::cuda_pair_proposal_matches_fp32_oracle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.71s
+
++ rc=0
++ set +x
+phase=pair_proposal exit=0 end=2026-12-01T14:03:29Z
+gpu_after_pair_proposal attempt=1 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 2 compute_clients=0
+gpu_after_pair_proposal attempt=2 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+gpu_after_pair_proposal attempt=3 gpu=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+postcondition=remaining_two_device_checks_completed_gpu_idle
+2026-12-01T14:03:31Z

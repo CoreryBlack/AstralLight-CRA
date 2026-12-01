@@ -1,0 +1,40 @@
+2026-12-01T11:59:22Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA source_sha256=74b7295e5da78fb1421df1ed93939f99bf39b99abdc307136c53a01833bb0d7c
++ case "${1:?use regression, mixed, train10 or train100}" in
++ for mode in f32 f64
++ CRA_DECODER_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-mixed-v1/host-f32
++ CRA_DECODER_BACKEND=host-f32
++ cargo test -p cra-models --test cuda_decoder --locked --offline cuda_decoder_ -- --ignored --nocapture --test-threads=1
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+error[E0433]: cannot find module or crate `env` in this scope
+  --> crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs:21:29
+   |
+21 |         if let Some(path) = env::var_os("CRA_DECODER_TRAIN_OUT") {
+   |                             ^^^ use of unresolved module or unlinked crate `env`
+   |
+   = help: if you wanted to use a crate named `env`, use `cargo add env` to add it to your `Cargo.toml`
+help: consider importing one of these modules
+   |
+ 3 + use crate::env;
+   |
+ 3 + use std::env;
+   |
+
+error[E0433]: cannot find module or crate `env` in this scope
+  --> crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs:43:13
+   |
+43 |             env::temp_dir().join(format!("cra-decoder-train-{}-{stamp}", std::process::id()));
+   |             ^^^ use of unresolved module or unlinked crate `env`
+   |
+   = help: if you wanted to use a crate named `env`, use `cargo add env` to add it to your `Cargo.toml`
+help: consider importing one of these modules
+   |
+ 3 + use crate::env;
+   |
+ 3 + use std::env;
+   |
+
+For more information about this error, try `rustc --explain E0433`.
+error: could not compile `cra-models` (test "cuda_decoder") due to 2 previous errors
+phase=regression exit=101
+2026-12-01T11:59:22Z

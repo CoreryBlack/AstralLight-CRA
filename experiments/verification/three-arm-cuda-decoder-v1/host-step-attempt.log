@@ -1,0 +1,24 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T11:04:56Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> mode=f64
++zsh:3> flags=( ) 
++zsh:3> [ f64 '=' f64 ']'
++zsh:3> flags=( -DCRA_FIXTURE_FP64 ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_FP64 reference/cuda/decoder_fixture.cu -o target/cra-decoder-fixture-v1/host-f64
++zsh:3> CRA_DECODER_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/host-f64 CRA_DECODER_BACKEND=host-f64 cargo test -p cra-models --test cuda_decoder --locked --offline -- --ignored --nocapture '--test-threads=1'
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+error[E0502]: cannot borrow `leaf.values` as immutable because it is also borrowed as mutable
+   --> crates/cra-models/tests/cuda_decoder/one_step.rs:123:60
+    |
+122 |             leaf.values
+    |             ----------- mutable borrow occurs here
+123 |                 .copy_from_slice(&weights[offset..offset + leaf.values.len()]);
+    |                  ---------------                           ^^^^^^^^^^^ immutable borrow occurs here
+    |                  |
+    |                  mutable borrow later used by call
+
+For more information about this error, try `rustc --explain E0502`.
+error: could not compile `cra-models` (test "cuda_decoder") due to 1 previous error
++zsh:3> exit

@@ -1,0 +1,66 @@
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> date -u
+Tue Dec  1 12:51:31 UTC 2026
++zsh:3> rustc --version
+rustc 1.99.0 (b940084d7 2026-09-28)
++zsh:3> tmp=+zsh:3> mktemp -d /tmp/cra-corpus-learning-final.XXXXXX
++zsh:3> tmp=/tmp/cra-corpus-learning-final.7TKu1L 
++zsh:3> trap 'rm -rf -- "$tmp"' EXIT
++zsh:3> mkdir /tmp/cra-corpus-learning-final.7TKu1L/crates
++zsh:3> cp Cargo.lock /tmp/cra-corpus-learning-final.7TKu1L/Cargo.lock
++zsh:3> cp -R crates/cra-data crates/cra-models crates/cra-reference /tmp/cra-corpus-learning-final.7TKu1L/crates/
++zsh:3> printf '[workspace]\nmembers = ["crates/cra-data", "crates/cra-models", "crates/cra-reference"]\nresolver = "3"\n\n[workspace.package]\nedition = "2024"\nrust-version = "1.85"\n'
++zsh:3> ln -s /Users/coreryblack/Code/AstralLight-CRA/experiments /tmp/cra-corpus-learning-final.7TKu1L/experiments
++zsh:3> cd /tmp/cra-corpus-learning-final.7TKu1L
++zsh:3> cargo fmt --all -- --check
++zsh:3> cargo check --offline --locked --workspace
+   Compiling version_check v0.9.5
+   Compiling proc-macro2 v1.0.107
+   Compiling libc v0.2.191
+    Checking typenum v1.20.1
+    Checking cfg-if v1.0.5
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.154
+    Checking memchr v2.8.3
+   Compiling generic-array v0.14.7
+    Checking itoa v1.0.19
+   Compiling filetime v0.2.30
+   Compiling crc32fast v1.5.6
+    Checking simd-adler32 v0.3.10
+    Checking adler2 v2.0.1
+    Checking cra-reference v0.1.0 (/private/tmp/cra-corpus-learning-final.7TKu1L/crates/cra-reference)
+    Checking miniz_oxide v0.9.1
+    Checking crypto-common v0.1.7
+    Checking block-buffer v0.10.4
+    Checking digest v0.10.7
+    Checking flate2 v1.1.11
+    Checking cpufeatures v0.2.17
+    Checking sha2 v0.10.9
+    Checking tar v0.4.46
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.229
+    Checking cra-data v0.1.0 (/private/tmp/cra-corpus-learning-final.7TKu1L/crates/cra-data)
+    Checking cra-models v0.1.0 (/private/tmp/cra-corpus-learning-final.7TKu1L/crates/cra-models)
+error: couldn't read `crates/cra-data/src/bin/../../../../data/al-mathcorpus/acquisition/basic-analysis-verbatim-v0.1.tsv`: No such file or directory (os error 2)
+  --> crates/cra-data/src/bin/theorem-review.rs:21:5
+   |
+21 |     include_str!("../../../../data/al-mathcorpus/acquisition/basic-analysis-verbatim-v0.1.tsv");
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error: couldn't read `crates/cra-data/src/bin/../../../../data/al-mathcorpus/acquisition/basic-analysis-dependency-spans-v0.1.tsv`: No such file or directory (os error 2)
+  --> crates/cra-data/src/bin/theorem-review.rs:22:28
+   |
+22 |   const DEPENDENCIES: &str = include_str!(
+   |  ____________________________^
+23 | |     "../../../../data/al-mathcorpus/acquisition/basic-analysis-dependency-spans-v0.1.tsv"
+24 | | );
+   | |_^
+
+error: could not compile `cra-data` (bin "theorem-review") due to 2 previous errors
+warning: build failed, waiting for other jobs to finish...
++zsh:3> rm -rf -- /tmp/cra-corpus-learning-final.7TKu1L

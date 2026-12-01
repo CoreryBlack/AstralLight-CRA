@@ -1,0 +1,40 @@
+{
+  "blind_exam_exclusion_checked": false,
+  "distinct_review_exact": 1020,
+  "distinct_review_normalized": 1020,
+  "fingerprint_version": "cra-corpus-text-v1",
+  "formal_admission": false,
+  "not_compared": [
+    "unsegmented textbook contents",
+    "paraphrases",
+    "mathematical equivalence",
+    "private blind/exam payloads"
+  ],
+  "review_units": 1027,
+  "schema_version": 1,
+  "scope": "complete programmatic v2 train prompts versus individually fingerprinted theorem spans and real candidate prompts",
+  "semantic_clearance": false,
+  "source_ledger_sha256": "06e12e9e32969131391a37fe3fc0571d593ab50d635fb5a68218a79f751a1df5",
+  "streams": [
+    {
+      "exact_counts_by_review_unit": {},
+      "exact_matching_train_prompts": 0,
+      "id": "programmatic-math-v2",
+      "manifest_sha256": "a56c44b6b8c4130e37c69d06c0deb13490b0550df9d0003cb06ce17144c941d9",
+      "normalized_counts_by_review_unit": {},
+      "normalized_matching_train_prompts": 0,
+      "train_payload_sha256": "a47b71ab9c7ee2d05f0f98a92fb1e481dcb29cdd24bd916bf7d41c841f243b97",
+      "train_prompts": 285000
+    },
+    {
+      "exact_counts_by_review_unit": {},
+      "exact_matching_train_prompts": 0,
+      "id": "programmatic-math-reserve-v2",
+      "manifest_sha256": "7393cf8b5e0cb13eecd4afd167d407e091589ef24cd1f0327e7ebc5001b35656",
+      "normalized_counts_by_review_unit": {},
+      "normalized_matching_train_prompts": 0,
+      "train_payload_sha256": "95bfbd514f16dab53e18a07a289fd4a3fc78c022b105d703678d478cc8d4f7a7",
+      "train_prompts": 1096000
+    }
+  ]
+}

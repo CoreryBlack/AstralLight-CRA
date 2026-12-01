@@ -1,0 +1,324 @@
+{"id":"a580023b449ad7576f54efcffbd5a2c78224ca5b609d2248626b8b10abee2092","prompt":"Find positive integers x < y such that x + y = 3 and xy = 2. Give x and y, separated by a comma."}
+{"id":"1c3ee119dcc842687056240b323de55c88b66abd3f99e98732f081bea5899ccc","prompt":"Find positive integers x < y such that x + y = 4 and xy = 3. Give x and y, separated by a comma."}
+{"id":"907eda0c7f66a77ae92a611db7a20cb51779f4c9c175e004d179a9be1a6862a4","prompt":"Find positive integers x < y such that x + y = 5 and xy = 4. Give x and y, separated by a comma."}
+{"id":"a8575bc7e01589e31cc10bd01aa3906be49558a41110e1deb7a0095d360a2885","prompt":"Find positive integers x < y such that x + y = 6 and xy = 5. Give x and y, separated by a comma."}
+{"id":"e3f44ac09e682698b8b19824d256a9aafec9c1caab857fc48562023ab2047a4d","prompt":"Find positive integers x < y such that x + y = 7 and xy = 6. Give x and y, separated by a comma."}
+{"id":"55b37380873b20ed971c9d7c7b1b88e032f167bc5f59b1f7b7eef859752a35eb","prompt":"Find positive integers x < y such that x + y = 8 and xy = 7. Give x and y, separated by a comma."}
+{"id":"80174b6c7c9400ac11fe72b4445bd57c463c32ac51b4efa11a6094aa88d9b862","prompt":"Find positive integers x < y such that x + y = 9 and xy = 8. Give x and y, separated by a comma."}
+{"id":"c5ff57826c8b55044158bfc90caa5d9f99449231249e8fed26c2770a90de96db","prompt":"Find positive integers x < y such that x + y = 10 and xy = 9. Give x and y, separated by a comma."}
+{"id":"55eb93c3877f92e27f969e64e211261061570d428b6916e068324368382b74a3","prompt":"Find positive integers x < y such that x + y = 11 and xy = 10. Give x and y, separated by a comma."}
+{"id":"5d6404e9f42049a9f375cd2840b4f075de4b3d1c28a74d9aba173109c3b5afcd","prompt":"Find positive integers x < y such that x + y = 12 and xy = 11. Give x and y, separated by a comma."}
+{"id":"ef1a172bc8b066954306a38ba081ac25b513976fb8da40f99ff2b05e3e342beb","prompt":"Find positive integers x < y such that x + y = 13 and xy = 12. Give x and y, separated by a comma."}
+{"id":"acaf5deb92ee527e24c8b07b676bd7ac38b05608035597131bdc53c523e01895","prompt":"Find positive integers x < y such that x + y = 14 and xy = 13. Give x and y, separated by a comma."}
+{"id":"c1fc7411ad8324d0ce5b369f3587df63aba7558369e191d7134569b15dd7cd9f","prompt":"Find positive integers x < y such that x + y = 15 and xy = 14. Give x and y, separated by a comma."}
+{"id":"ed905cc97faec4f79c110203430ff3cd4593ea3a201d0f31c7bd9236c743cc85","prompt":"Find positive integers x < y such that x + y = 16 and xy = 15. Give x and y, separated by a comma."}
+{"id":"09f5af0d3891b5bdd986b908d1176ed170f66972cf09c8e6ffb3728ea292cdac","prompt":"Find positive integers x < y such that x + y = 17 and xy = 16. Give x and y, separated by a comma."}
+{"id":"084e0652a05a700e99a0fd8605b82851a75300d784251d655fa195f2cbbed65e","prompt":"Find positive integers x < y such that x + y = 18 and xy = 17. Give x and y, separated by a comma."}
+{"id":"44946c1eb09822854b6fc8206ec958134683b5e645c6523c09ce6e7f33f288da","prompt":"Find positive integers x < y such that x + y = 19 and xy = 18. Give x and y, separated by a comma."}
+{"id":"ade54f1215827c9bbf9d4fd28eaf139adf3b808f87d3f6965ac6889dd436eae2","prompt":"Find positive integers x < y such that x + y = 20 and xy = 19. Give x and y, separated by a comma."}
+{"id":"1b9c1102b4c1b9b975753a9c705403c36d23e1e5213c9d3958b04de58a61cacf","prompt":"Find positive integers x < y such that x + y = 21 and xy = 20. Give x and y, separated by a comma."}
+{"id":"a4bd8579833976a80457cf1471f3ada8cc33bc4c11f7ee21c0e3413c8ade94e7","prompt":"Find positive integers x < y such that x + y = 22 and xy = 21. Give x and y, separated by a comma."}
+{"id":"2f7eecc1b56ca58d9d136e4ec5e0d0155000118452634e3d5e1731308cda8ace","prompt":"Find positive integers x < y such that x + y = 23 and xy = 22. Give x and y, separated by a comma."}
+{"id":"630b2a173bb2bf61c2d284ceb71fdf3581c3d672976279d196db34da548e1061","prompt":"Find positive integers x < y such that x + y = 24 and xy = 23. Give x and y, separated by a comma."}
+{"id":"07a946013812401dcb45a3d7e000e93275c7c70996d9fe9425d43acf33b97348","prompt":"Find positive integers x < y such that x + y = 25 and xy = 24. Give x and y, separated by a comma."}
+{"id":"6769d87de1fa5df96de640c1733b18a95665dc28613471443659ccd921cc5759","prompt":"The conditions are x^2 = 1 and x < 0, with x an integer. A proposed answer is x = 1. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"6b8daca5c0d546d5d2acb41c4794df8a9ef5de0fd38a52591a1bd054710ede3d","prompt":"The conditions are x^2 = 1 and x > 0, with x an integer. A proposed answer is x = 1. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"fc1b07f58c140f521870328e1c375788570d5ae1a0bd0e82b709865a2f9b1121","prompt":"Find positive integers x < y such that x + y = 5 and xy = 6. Give x and y, separated by a comma."}
+{"id":"f36ddea257701fcd680e1bca223980c7e40ee357ed820569ab19997bdf8ed2b9","prompt":"Find positive integers x < y such that x + y = 6 and xy = 8. Give x and y, separated by a comma."}
+{"id":"f12fa9d02073a7c970308bf34e36f8619e0d7de47c430f471472270a6e7ddb8b","prompt":"Find positive integers x < y such that x + y = 7 and xy = 10. Give x and y, separated by a comma."}
+{"id":"10efc269683deed760ba524a4b810d64a904c345ce38cb5bffa37515d47eb5e1","prompt":"Find positive integers x < y such that x + y = 8 and xy = 12. Give x and y, separated by a comma."}
+{"id":"741bb502e7890619d9dcf75f8d828b9fd8e33a9c267e3f37c880884ff8f95d62","prompt":"Find positive integers x < y such that x + y = 9 and xy = 14. Give x and y, separated by a comma."}
+{"id":"42cb83894dc4e0d45358b3db2a2d7db04c4a0a7057318d99cf98e4f02e6737e8","prompt":"Find positive integers x < y such that x + y = 10 and xy = 16. Give x and y, separated by a comma."}
+{"id":"6af84c8947d498e592b6feca24ec1ca9f744d349170b632d73634115e6e8469b","prompt":"Find positive integers x < y such that x + y = 11 and xy = 18. Give x and y, separated by a comma."}
+{"id":"ed42b466cd891b3bf1842ec1c89c7a313c1fb80db7c42bbdff9d8075f9508109","prompt":"Find positive integers x < y such that x + y = 12 and xy = 20. Give x and y, separated by a comma."}
+{"id":"16f5d5a765355c5a0b5256fb7f1016c4b826ad6ecea7abd928f344c1d0a6a9dd","prompt":"Find positive integers x < y such that x + y = 13 and xy = 22. Give x and y, separated by a comma."}
+{"id":"43c41012a82ec96f0542a78671ea416969e39e8c354044b15c0a1d29784cf3f9","prompt":"Find positive integers x < y such that x + y = 14 and xy = 24. Give x and y, separated by a comma."}
+{"id":"d81058bc8f5dbbf4289963d291b156ee97504b2ce764b57b434958c3d152dfd7","prompt":"Find positive integers x < y such that x + y = 15 and xy = 26. Give x and y, separated by a comma."}
+{"id":"f52176420c71dfe50f86f50d3192ffe018e71b0b91002b70e7970dfc8b0a7216","prompt":"Find positive integers x < y such that x + y = 16 and xy = 28. Give x and y, separated by a comma."}
+{"id":"78a53676d188c25d05122271821eee10c4768988c4c64c8ef8b2b65538b0752b","prompt":"Find positive integers x < y such that x + y = 17 and xy = 30. Give x and y, separated by a comma."}
+{"id":"597c8c4e31e2c05cba15c503f2f1a85180feb56e5256eefd0d28d4265681bda3","prompt":"Find positive integers x < y such that x + y = 18 and xy = 32. Give x and y, separated by a comma."}
+{"id":"b8f9b0da413ed961fe92c5046406a08bf6823cfb8506c89f7627f0f22a0dd5c7","prompt":"Find positive integers x < y such that x + y = 19 and xy = 34. Give x and y, separated by a comma."}
+{"id":"0d9f7f2ba354f38fe8a0c1ce7827055579b8746843e74c3cf42e30d63c2799e6","prompt":"Find positive integers x < y such that x + y = 20 and xy = 36. Give x and y, separated by a comma."}
+{"id":"85620a80878af38779195cf338476f58ebcd1fd68434cdb3b9f9038fba911402","prompt":"Find positive integers x < y such that x + y = 21 and xy = 38. Give x and y, separated by a comma."}
+{"id":"73a89b77068c764ffefec2e69a73365c2acb7966769d1bb309a5fddc2f1143e2","prompt":"Find positive integers x < y such that x + y = 22 and xy = 40. Give x and y, separated by a comma."}
+{"id":"653bec17380336e8f0fe13bb9f53573d4dad0abdc418711c8e7e932cd1e6239e","prompt":"Find positive integers x < y such that x + y = 23 and xy = 42. Give x and y, separated by a comma."}
+{"id":"da64934077192ea35ab35a7552bf8301373843951526d3d32fc93b404390b538","prompt":"Find positive integers x < y such that x + y = 24 and xy = 44. Give x and y, separated by a comma."}
+{"id":"69daa2f8c3cefdc34e3a7b885593b2a50022b6ca20145030218f01810ec2aec7","prompt":"Find positive integers x < y such that x + y = 25 and xy = 46. Give x and y, separated by a comma."}
+{"id":"a89fd5885bc552748ef529c6eec265748b3986d3a8856c1414e55c7083356c9a","prompt":"Find positive integers x < y such that x + y = 26 and xy = 48. Give x and y, separated by a comma."}
+{"id":"1c2a4454a19ed89fb54945f77f9640ecb5c1f2d0460065b8d3375ac234a40a1b","prompt":"The conditions are x^2 = 4 and x < 0, with x an integer. A proposed answer is x = 2. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"f336d72f6622e66445208379aee18cd9921e7e8d06da55cb1652895d63dd5405","prompt":"The conditions are x^2 = 4 and x > 0, with x an integer. A proposed answer is x = 2. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"580ef70643ba21bdc0c4020acfa43cd52360c90137d582a4e86fe115b41bdcd2","prompt":"Find positive integers x < y such that x + y = 7 and xy = 12. Give x and y, separated by a comma."}
+{"id":"33817eb9621cfd67fe5ea85595f1e3cd4da1ef4789950d3287acd1e30c6afb75","prompt":"Find positive integers x < y such that x + y = 8 and xy = 15. Give x and y, separated by a comma."}
+{"id":"3133873b494dce467e94b9430828e8d8c0bab414970e5d04645a04b91f900020","prompt":"Find positive integers x < y such that x + y = 9 and xy = 18. Give x and y, separated by a comma."}
+{"id":"f420336c8d7539ee3683df9cd95090042dfd4b7f2e038705c3f45f2aceb4d387","prompt":"Find positive integers x < y such that x + y = 10 and xy = 21. Give x and y, separated by a comma."}
+{"id":"f1c06f03f56360bf5706793ab036061315d969b42e624f6351199f2c7685a15a","prompt":"Find positive integers x < y such that x + y = 11 and xy = 24. Give x and y, separated by a comma."}
+{"id":"13236fb65ba57fc02ee528d9a5cb166d10e0253d58b086403f6b683e7492e4f3","prompt":"Find positive integers x < y such that x + y = 12 and xy = 27. Give x and y, separated by a comma."}
+{"id":"e1d598576a0e15ff18e340ad86675e4ec78d9491e1aa83320acd1c33ad550b0f","prompt":"Find positive integers x < y such that x + y = 13 and xy = 30. Give x and y, separated by a comma."}
+{"id":"db8c8842382ab5e4667b6aa230872ecc12a3b33ab66b41ccc1e2c886c82453a7","prompt":"Find positive integers x < y such that x + y = 14 and xy = 33. Give x and y, separated by a comma."}
+{"id":"e54a838992eb915aa475d549e35007a8f8b36f2d8e1838bff4af7b355a7f0efa","prompt":"Find positive integers x < y such that x + y = 15 and xy = 36. Give x and y, separated by a comma."}
+{"id":"b739db09cd231accc370c6c9500375c746b46994db08160ec913226a78d9cda2","prompt":"Find positive integers x < y such that x + y = 16 and xy = 39. Give x and y, separated by a comma."}
+{"id":"4801a240f8d43a027224175db3a4cb0a9ce73b84f541257a50e87f2c536b2657","prompt":"Find positive integers x < y such that x + y = 17 and xy = 42. Give x and y, separated by a comma."}
+{"id":"1c17aa1a296e4c736c707b52c30bfed45cb968c1580a16c74739a93380ecf207","prompt":"Find positive integers x < y such that x + y = 18 and xy = 45. Give x and y, separated by a comma."}
+{"id":"d501fb13035f6fe536115f1955a10cd76c0266ba976fb8f52d9f566f2387ae34","prompt":"Find positive integers x < y such that x + y = 19 and xy = 48. Give x and y, separated by a comma."}
+{"id":"80707756ac1cbf27d2ee581c61d7a8fb359755595eb5e62227462c091259938d","prompt":"Find positive integers x < y such that x + y = 20 and xy = 51. Give x and y, separated by a comma."}
+{"id":"5d5767e3db3b0c42ee69d1d50e5e2e5dec870cfe60d70313f54ccb39a5d5d3d0","prompt":"Find positive integers x < y such that x + y = 21 and xy = 54. Give x and y, separated by a comma."}
+{"id":"c47f53304c80293fbdacb5286eef92fda59eacf05c2009a83aa3d87b3106745d","prompt":"Find positive integers x < y such that x + y = 22 and xy = 57. Give x and y, separated by a comma."}
+{"id":"4eab838ccebf71ce372931985faf0a36d6e9667e15ed3767fcc5680e927515ed","prompt":"Find positive integers x < y such that x + y = 23 and xy = 60. Give x and y, separated by a comma."}
+{"id":"aebbdc5632b56539f4fe245fa91bede68724f20a8d9f528e62febeaecc8b6c09","prompt":"Find positive integers x < y such that x + y = 24 and xy = 63. Give x and y, separated by a comma."}
+{"id":"16ba99e6a4b4a822441cda3f0387e1da431d501d1ab0de2f9caed93770ea42a8","prompt":"Find positive integers x < y such that x + y = 25 and xy = 66. Give x and y, separated by a comma."}
+{"id":"7647ba8afb82d611ce60e14b70ab4e62a627822b39a908e6f082dfac0e341558","prompt":"Find positive integers x < y such that x + y = 26 and xy = 69. Give x and y, separated by a comma."}
+{"id":"9b4b66869dfa950a643f2463d2f8bffb18792ca7a953d6836bfac1f8979b838e","prompt":"Find positive integers x < y such that x + y = 27 and xy = 72. Give x and y, separated by a comma."}
+{"id":"82c47f3f87c42cdd0aa5ab7439d4cdadbfbe2351e47c080001a8e94cf8207466","prompt":"The conditions are x^2 = 9 and x < 0, with x an integer. A proposed answer is x = 3. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"1f83a7c8e4c837e4090973b7d8d3e0c32ccc61df3c74bcc865da41dd71b9c44f","prompt":"The conditions are x^2 = 9 and x > 0, with x an integer. A proposed answer is x = 3. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"e87e2452d1e0aa08369171b3950079d6b65a5760b3f8f785e0ef92f37c115685","prompt":"Find positive integers x < y such that x + y = 9 and xy = 20. Give x and y, separated by a comma."}
+{"id":"a1448ae855f5740d985b1778ad4a8ba695df421eb433a36f298a22f52572a091","prompt":"Find positive integers x < y such that x + y = 10 and xy = 24. Give x and y, separated by a comma."}
+{"id":"35e09d401b874aad6834caf271961e2543ab7f40a78900c9a5177afc15ae8527","prompt":"Find positive integers x < y such that x + y = 11 and xy = 28. Give x and y, separated by a comma."}
+{"id":"f3ca0ae52f5c825c923e64f6a20a286061243090538d3364e9606850b7d6afb7","prompt":"Find positive integers x < y such that x + y = 12 and xy = 32. Give x and y, separated by a comma."}
+{"id":"8da877396a43bfa774163095210804b1e6ba04e2ea9e3dcbd35dab36a964f13f","prompt":"Find positive integers x < y such that x + y = 13 and xy = 36. Give x and y, separated by a comma."}
+{"id":"b6d030deb5397d44386cbbf57eaf1787882a3555b3432e7d50e8263835402714","prompt":"Find positive integers x < y such that x + y = 14 and xy = 40. Give x and y, separated by a comma."}
+{"id":"c52c57310d3857fc84a77e7c2c77e3feb966a559d01ef721f83b3f32f59645d8","prompt":"Find positive integers x < y such that x + y = 15 and xy = 44. Give x and y, separated by a comma."}
+{"id":"a908c32c7be637f0e7d41bc2a776bd540eec869935f5790e5a81ef4b8a86af0a","prompt":"Find positive integers x < y such that x + y = 16 and xy = 48. Give x and y, separated by a comma."}
+{"id":"218ef7ed6bd961141c5533ea0d0507efe18910c7a84f8080608e8ee43e78af29","prompt":"Find positive integers x < y such that x + y = 17 and xy = 52. Give x and y, separated by a comma."}
+{"id":"3cbe632298bcc71a8f3a84dc3a5fcb9343df5e73c84c67b4a8cdd174c8ca2250","prompt":"Find positive integers x < y such that x + y = 18 and xy = 56. Give x and y, separated by a comma."}
+{"id":"3e9865480cd0070c9dbd6c4aaefe862a06395f80f8a10d5838e98781fce85077","prompt":"Find positive integers x < y such that x + y = 19 and xy = 60. Give x and y, separated by a comma."}
+{"id":"82aa027a2df6dfd96964024dd7efb26de167888b0513ff0763c731bfa5381607","prompt":"Find positive integers x < y such that x + y = 20 and xy = 64. Give x and y, separated by a comma."}
+{"id":"062ca03f9014178afb25850873cb89af4ba989c1d5134f2ffdb1552e9597a667","prompt":"Find positive integers x < y such that x + y = 21 and xy = 68. Give x and y, separated by a comma."}
+{"id":"15d1d1c0f4bf8e3de1034f7dca80189142f325bf94edf3347ab3040eb6818841","prompt":"Find positive integers x < y such that x + y = 22 and xy = 72. Give x and y, separated by a comma."}
+{"id":"99967f66fb55e1f79cf72f9653f5256abeb3c8f85cfac5b412278adc23346274","prompt":"Find positive integers x < y such that x + y = 23 and xy = 76. Give x and y, separated by a comma."}
+{"id":"6cd172c2c6270c002a16e256735ebe6511f40f108452054300b889a83d70a0c8","prompt":"Find positive integers x < y such that x + y = 24 and xy = 80. Give x and y, separated by a comma."}
+{"id":"998fe9023e7ea28538cd04304a6157085daea235f747f6c321eec326e9c6f877","prompt":"Find positive integers x < y such that x + y = 25 and xy = 84. Give x and y, separated by a comma."}
+{"id":"99bcc35c8f52a7bac98d223df32cac86c2ccddc21acb37e074448d8af9ed1db3","prompt":"Find positive integers x < y such that x + y = 26 and xy = 88. Give x and y, separated by a comma."}
+{"id":"846204bab91e40a978b7b2fc79da9d626379839a00a64c63cf991503df9f9f9c","prompt":"Find positive integers x < y such that x + y = 27 and xy = 92. Give x and y, separated by a comma."}
+{"id":"bc915c9f7dbe131d3b20ae12f101b5c1732d0171b4f925fde4c93c31783f2ffc","prompt":"Find positive integers x < y such that x + y = 28 and xy = 96. Give x and y, separated by a comma."}
+{"id":"6f3922a730ab2ab6d1e120967ffddf5745f7f266e991d5578143288bd32f522f","prompt":"The conditions are x^2 = 16 and x < 0, with x an integer. A proposed answer is x = 4. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"ccec4e0e03eaa082f34f98f657c3038f354ab37dcf1467f026c73a385078cb8b","prompt":"The conditions are x^2 = 16 and x > 0, with x an integer. A proposed answer is x = 4. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"d767bb8e1a2d0976ead8f9122d15d5094bbace0c65f6852e5b58b8527d641b73","prompt":"Find positive integers x < y such that x + y = 11 and xy = 30. Give x and y, separated by a comma."}
+{"id":"94bf00b18bbc6cda53fef4889066acb211d281980af9a34dd6b98909e54d0c1d","prompt":"Find positive integers x < y such that x + y = 12 and xy = 35. Give x and y, separated by a comma."}
+{"id":"fad53f7d4f62d8a77b42af1c0834950ae2dd2530dbc07d30c6ee198788c385b4","prompt":"Find positive integers x < y such that x + y = 13 and xy = 40. Give x and y, separated by a comma."}
+{"id":"bcde257e3083a91e433b2a3b46091133b9869c3805385bac8da2815f1a6d640b","prompt":"Find positive integers x < y such that x + y = 14 and xy = 45. Give x and y, separated by a comma."}
+{"id":"73c76028652ffaa16c7576cc93f9961c9995ce80db5b5e572b6434043b0cfdea","prompt":"Find positive integers x < y such that x + y = 15 and xy = 50. Give x and y, separated by a comma."}
+{"id":"817459ad9d9a74ea3dbbbba611abb15ece1d3187111fe97d6ec24d1e6c289606","prompt":"Find positive integers x < y such that x + y = 16 and xy = 55. Give x and y, separated by a comma."}
+{"id":"8b7fc0e1bc5b74b29009005c384e60885f64c83d9e74e9ac744405d5d864ccdd","prompt":"Find positive integers x < y such that x + y = 17 and xy = 60. Give x and y, separated by a comma."}
+{"id":"6f91e550d5d1bb871dfed0578fcc124a18370a31f036aeb72e46cbb217658850","prompt":"Find positive integers x < y such that x + y = 18 and xy = 65. Give x and y, separated by a comma."}
+{"id":"9be0d975d3c001112b839e90e59fbbaf872c85a739ec41f68e834bba42741cd1","prompt":"Find positive integers x < y such that x + y = 19 and xy = 70. Give x and y, separated by a comma."}
+{"id":"8fa1cb92a2f09ad489760ea93af51f2f74e59af71b567962809423b5de3b3029","prompt":"Find positive integers x < y such that x + y = 20 and xy = 75. Give x and y, separated by a comma."}
+{"id":"a62790b950cd0aa0561277d2e805cfa8a32dbbe61398667f963d76f97bcea0d8","prompt":"Find positive integers x < y such that x + y = 21 and xy = 80. Give x and y, separated by a comma."}
+{"id":"4de720ae8a676020fbf7e9da1ea32542f550cfa01b6670798b989526a299a76f","prompt":"Find positive integers x < y such that x + y = 22 and xy = 85. Give x and y, separated by a comma."}
+{"id":"1e6dbe5c105d076aa99186a93f33c0ffe8771a2502a773c741c173fc27acf0be","prompt":"Find positive integers x < y such that x + y = 23 and xy = 90. Give x and y, separated by a comma."}
+{"id":"574e3e67339618379c863de27cfee053fea011fed9ecc4cd305137cb8616539e","prompt":"Find positive integers x < y such that x + y = 24 and xy = 95. Give x and y, separated by a comma."}
+{"id":"62725a1fd5e95b7b8a4a8ee96ee126c059b8c858675742c93988bf685efe1fe0","prompt":"Find positive integers x < y such that x + y = 25 and xy = 100. Give x and y, separated by a comma."}
+{"id":"946da8452d40507a018022bed620abae39b2d9943c7cb1876cc2458ee459a65c","prompt":"Find positive integers x < y such that x + y = 26 and xy = 105. Give x and y, separated by a comma."}
+{"id":"c04087d1563182ae17c9ef34a89b11e8d35bc2c23d121ca1baaa7f20eb1d0166","prompt":"Find positive integers x < y such that x + y = 27 and xy = 110. Give x and y, separated by a comma."}
+{"id":"9728683680c89e901cba34b4393d28e211fcb119cb8e28a5da438e0b751b7d90","prompt":"Find positive integers x < y such that x + y = 28 and xy = 115. Give x and y, separated by a comma."}
+{"id":"32fd455e9f21490b841a202af4fbda59711418caddfa1f4a946c8f0b53462c4f","prompt":"Find positive integers x < y such that x + y = 29 and xy = 120. Give x and y, separated by a comma."}
+{"id":"ca32d1f65aab3e2b36f01fdecd776fdfd57ed2d87a9a7cb2d2dfa5871c6ec7a6","prompt":"The conditions are x^2 = 25 and x < 0, with x an integer. A proposed answer is x = 5. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"66c6d4e3d42bd4cb877650e1081bed4188af5b62eb0452d01f0ffc03e3a83150","prompt":"The conditions are x^2 = 25 and x > 0, with x an integer. A proposed answer is x = 5. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"7e3768a3c05895e4d88d78b3b2331a02f56adc172e585790877a849a821263bc","prompt":"Find positive integers x < y such that x + y = 13 and xy = 42. Give x and y, separated by a comma."}
+{"id":"6dd92d64507e73ece337f06a77a39fd9ac40de5c530616b68257e1cf18eee413","prompt":"Find positive integers x < y such that x + y = 14 and xy = 48. Give x and y, separated by a comma."}
+{"id":"d68c10e5bab0862e0533aa5d684a11569a4cd40b5065e99d01bd71e29c56534b","prompt":"Find positive integers x < y such that x + y = 15 and xy = 54. Give x and y, separated by a comma."}
+{"id":"1b861bfa23e85d6bfe6bad2c123579afa1ce1d01fdc5e8c274c1821191f906ac","prompt":"Find positive integers x < y such that x + y = 16 and xy = 60. Give x and y, separated by a comma."}
+{"id":"8b6588bbd129894b33c8518385acab4a66f65fb524cd89e02304f22a69926f59","prompt":"Find positive integers x < y such that x + y = 17 and xy = 66. Give x and y, separated by a comma."}
+{"id":"0f1ade74bcfc0aeed4de0fbdb6946a3facccdd553c12d99124b58a0127ba0f23","prompt":"Find positive integers x < y such that x + y = 18 and xy = 72. Give x and y, separated by a comma."}
+{"id":"7d32d2a5a2171f3cc949162c4a901f91bf6ead2955bca5d5dd3ab2746e0fdb75","prompt":"Find positive integers x < y such that x + y = 19 and xy = 78. Give x and y, separated by a comma."}
+{"id":"cf60798f33a914772f51fd5c8c415ba604aa9737b64e42a57e6df8157a2316f7","prompt":"Find positive integers x < y such that x + y = 20 and xy = 84. Give x and y, separated by a comma."}
+{"id":"2693e4e28a17aad02ae08cbb7a709f78ab804ed27cfa3c69422f2fdd87320c4d","prompt":"Find positive integers x < y such that x + y = 21 and xy = 90. Give x and y, separated by a comma."}
+{"id":"72cd20aa64de57d418c6b2ca81540ce98f093fe2234bee4fbc1269a76d6a7226","prompt":"Find positive integers x < y such that x + y = 22 and xy = 96. Give x and y, separated by a comma."}
+{"id":"bc910c0a5cec78f29a34e297bb42a229d20cae42a3a8c1620d5f47016cdd418f","prompt":"Find positive integers x < y such that x + y = 23 and xy = 102. Give x and y, separated by a comma."}
+{"id":"2dabf17b93ff9de6f15d41bd1bc7a18784b445d38442475e8ed12d6146c0ee61","prompt":"Find positive integers x < y such that x + y = 24 and xy = 108. Give x and y, separated by a comma."}
+{"id":"92f6db95230c1027cad7bd91ca29df04c55a0e7593f2b42d2a9fa172011b5d11","prompt":"Find positive integers x < y such that x + y = 25 and xy = 114. Give x and y, separated by a comma."}
+{"id":"4fe3ec3bdd0ad0ea07678f0bd29631f80dd2e0221e872d5f532bdc8dc6588fb9","prompt":"Find positive integers x < y such that x + y = 26 and xy = 120. Give x and y, separated by a comma."}
+{"id":"92828a1ee5c94c0b57f802dcf5f7af446f0c1da5f3b49bd87bc4c1e77512ecc8","prompt":"Find positive integers x < y such that x + y = 27 and xy = 126. Give x and y, separated by a comma."}
+{"id":"00ef1264f7d32c990d179950b72cfa0a64b0ade0e495e616ef74fb4bacbe5fb7","prompt":"Find positive integers x < y such that x + y = 28 and xy = 132. Give x and y, separated by a comma."}
+{"id":"31630f88210e6c021682a5caa001fcb9ff6d9d96957f2d58c6d4d4f6a3c4a66d","prompt":"Find positive integers x < y such that x + y = 29 and xy = 138. Give x and y, separated by a comma."}
+{"id":"d68e43b574b890fd8c04b832756185288b18435ddff472dceaec9173ebb419d4","prompt":"Find positive integers x < y such that x + y = 30 and xy = 144. Give x and y, separated by a comma."}
+{"id":"7f4894836a67a90ecb62d42644a64a4894ef935a55dd4911623e43da6b43a73b","prompt":"The conditions are x^2 = 36 and x < 0, with x an integer. A proposed answer is x = 6. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"4472c179f8489e0477394d4fd3591da7ced5e98f696d02ce2c672b0fa28e0c18","prompt":"The conditions are x^2 = 36 and x > 0, with x an integer. A proposed answer is x = 6. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"4e0f3de7638f3d44866d37c3de1a8905b4b85635b52415212d9d2a083b635065","prompt":"Find positive integers x < y such that x + y = 15 and xy = 56. Give x and y, separated by a comma."}
+{"id":"10f9bdccbf38c15a54c1dcff83a44435b37b0d0a1138625c06f22eb1cf4d9fc7","prompt":"Find positive integers x < y such that x + y = 16 and xy = 63. Give x and y, separated by a comma."}
+{"id":"5fef9ee48e2185b361e516af8ca8f11c2d5652ede061a60f506e1dc97519f5ce","prompt":"Find positive integers x < y such that x + y = 17 and xy = 70. Give x and y, separated by a comma."}
+{"id":"e2804161b894ce93d9dcb5c585500d3f1799c59528b2102053e22d72e75fa037","prompt":"Find positive integers x < y such that x + y = 18 and xy = 77. Give x and y, separated by a comma."}
+{"id":"3319d8ae8ffa21608ebbbbe10f04ef63a877fe720a55a1663c6e9b63e143d636","prompt":"Find positive integers x < y such that x + y = 19 and xy = 84. Give x and y, separated by a comma."}
+{"id":"d4b69d900c46e72fbf503cb93af0213e1b66e6d01efa0e44ca5f3ce96a498336","prompt":"Find positive integers x < y such that x + y = 20 and xy = 91. Give x and y, separated by a comma."}
+{"id":"3df60fc191653dc5113c395fa3f5356f68d109e596d69141c0d7f900e6e7f53e","prompt":"Find positive integers x < y such that x + y = 21 and xy = 98. Give x and y, separated by a comma."}
+{"id":"4e8d85a78b6df193c9a8a67af3e434673c1bcee1e3dfc67ecf59d8707704ef5c","prompt":"Find positive integers x < y such that x + y = 22 and xy = 105. Give x and y, separated by a comma."}
+{"id":"4095660356a8a3fddfa0ac71735c96b8a55cb993e5b0853141f8a719edecbe99","prompt":"Find positive integers x < y such that x + y = 23 and xy = 112. Give x and y, separated by a comma."}
+{"id":"c4ef0cec1623ee2f680ee19ad8d908880c73af4cb709a6d4304902f5de89b353","prompt":"Find positive integers x < y such that x + y = 24 and xy = 119. Give x and y, separated by a comma."}
+{"id":"58b06bd465c38a8819ca0ba36161994f427d29b09f4dbcacc63dad0a259fdb62","prompt":"Find positive integers x < y such that x + y = 25 and xy = 126. Give x and y, separated by a comma."}
+{"id":"6ba98375bd9cd0b3db3a807ce86615c759b8452babf2c08a9c15ffc84e4b747e","prompt":"Find positive integers x < y such that x + y = 26 and xy = 133. Give x and y, separated by a comma."}
+{"id":"6dd602ae2582e7bd4785fd78b82be80ff96a1761bbc5bd81c3dbf0ddeaacc6c8","prompt":"Find positive integers x < y such that x + y = 27 and xy = 140. Give x and y, separated by a comma."}
+{"id":"65050eb0722c290e4086458ed332463e54b9b7da166a201c8ac481ef5d20d5cc","prompt":"Find positive integers x < y such that x + y = 28 and xy = 147. Give x and y, separated by a comma."}
+{"id":"601b0dc87a4a31fa4a01c3ff3f6fe1a055dd8c204c0cb8c2a8af731a4abdabac","prompt":"Find positive integers x < y such that x + y = 29 and xy = 154. Give x and y, separated by a comma."}
+{"id":"3aa6d2666e275988bee5df5ac3154fb073195602e4f653be0b8bf12e00a66114","prompt":"Find positive integers x < y such that x + y = 30 and xy = 161. Give x and y, separated by a comma."}
+{"id":"4bb67f0edd4177fd6a7b00c3d7393f5209dec22e40d20698b305411f4044fabb","prompt":"Find positive integers x < y such that x + y = 31 and xy = 168. Give x and y, separated by a comma."}
+{"id":"d4b5ead72c9a4a2bf73efa02e2fa909b4d665188d89d850f3821697769f5ca6e","prompt":"The conditions are x^2 = 49 and x < 0, with x an integer. A proposed answer is x = 7. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"1a6cdf2c9fc7d99a401190b393f9b608f89bfb16da00e9034f5d93e01bdfb732","prompt":"The conditions are x^2 = 49 and x > 0, with x an integer. A proposed answer is x = 7. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"1abbf62a4054f2d87933413b42d164dcbea40f8295270475c55d4e89862c38b5","prompt":"Find positive integers x < y such that x + y = 17 and xy = 72. Give x and y, separated by a comma."}
+{"id":"b0cce19775cbf165e9963f31dea784d593c020cda0d1d7485965c04dc79cee85","prompt":"Find positive integers x < y such that x + y = 18 and xy = 80. Give x and y, separated by a comma."}
+{"id":"6c4ef927e1b64fa5970f6a1aa55d1a3d882533b25caaaf6dee12b0a66c308058","prompt":"Find positive integers x < y such that x + y = 19 and xy = 88. Give x and y, separated by a comma."}
+{"id":"5bcab252a8b95f3c670f29b9ffd03d3951439c5123844c8b7c278c6b793e47b8","prompt":"Find positive integers x < y such that x + y = 20 and xy = 96. Give x and y, separated by a comma."}
+{"id":"261ee415a2dabaa28e000dd298f4b2188779361f4a264bf13f064927aaf7ccc9","prompt":"Find positive integers x < y such that x + y = 21 and xy = 104. Give x and y, separated by a comma."}
+{"id":"7ea6f4432668d8cdf88d4a7def57cfa9bf90c78b725f978d67d70c2926ad2487","prompt":"Find positive integers x < y such that x + y = 22 and xy = 112. Give x and y, separated by a comma."}
+{"id":"256440d45685d9ab58bd6087abbd46ce7d31ad9320ab647d081d2bf66bf0c95c","prompt":"Find positive integers x < y such that x + y = 23 and xy = 120. Give x and y, separated by a comma."}
+{"id":"8238d35182c10d0714b584dc1c4e82018ba1c0fa37f203e15487f1343382413d","prompt":"Find positive integers x < y such that x + y = 24 and xy = 128. Give x and y, separated by a comma."}
+{"id":"f3630cdc54348677a2d5c99325356e5e62ed1e137344ada8e56e998a2367c376","prompt":"Find positive integers x < y such that x + y = 25 and xy = 136. Give x and y, separated by a comma."}
+{"id":"2f43af8706be2d68dff6ec6264e84dc3cfc686749a5cf945c6fccdaac38cf823","prompt":"Find positive integers x < y such that x + y = 26 and xy = 144. Give x and y, separated by a comma."}
+{"id":"4ef09fd6ccdab8a662029dda6f321b806085d4ebe436d5cb10a981045eaae04a","prompt":"Find positive integers x < y such that x + y = 27 and xy = 152. Give x and y, separated by a comma."}
+{"id":"541f2b72b685fd65095ea4260eba178e80f8c3741058e72528c5949a674a6073","prompt":"Find positive integers x < y such that x + y = 28 and xy = 160. Give x and y, separated by a comma."}
+{"id":"5855858f89e600e1a6ab3f913416d5698091b6ef60dce61a58cd9a9345621568","prompt":"Find positive integers x < y such that x + y = 29 and xy = 168. Give x and y, separated by a comma."}
+{"id":"8ab5280fa97c54e2c47b1b5e983b6e97c68692169744891eb77f83e91b33820f","prompt":"Find positive integers x < y such that x + y = 30 and xy = 176. Give x and y, separated by a comma."}
+{"id":"8c8c2fde34fc842b4ca42cf67146877701563869b34d4a6881c8d1b6c52f530b","prompt":"Find positive integers x < y such that x + y = 31 and xy = 184. Give x and y, separated by a comma."}
+{"id":"ecef31ab0ed2ef414a4a3aaf6e446bf6f27bb9edb212ce9244ce7c3dbd16430e","prompt":"Find positive integers x < y such that x + y = 32 and xy = 192. Give x and y, separated by a comma."}
+{"id":"55a99f5a973d2e53690527341168bb67094737cca379ec34c9a69d8be98d5b44","prompt":"The conditions are x^2 = 64 and x < 0, with x an integer. A proposed answer is x = 8. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"64feef23e60d81cc6b76b9cd257ae33d9ef9512f9927dee900138de4dd17840c","prompt":"The conditions are x^2 = 64 and x > 0, with x an integer. A proposed answer is x = 8. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"c63f3af00c714f8c3cb01f4cb757651220edcc480e99907268fab9a947b40bac","prompt":"Find positive integers x < y such that x + y = 19 and xy = 90. Give x and y, separated by a comma."}
+{"id":"7e3e7e604fd5de379a1d3ded92c757dc624742678b774c4d2c9d93f8b876f6af","prompt":"Find positive integers x < y such that x + y = 20 and xy = 99. Give x and y, separated by a comma."}
+{"id":"36c0fcd212f051b07c93087c8dc603aaec373fa8e700ec77fecd48d0514380fa","prompt":"Find positive integers x < y such that x + y = 21 and xy = 108. Give x and y, separated by a comma."}
+{"id":"bad3b6999c160cc1922fe5fe3bad5318d12d9138c838e4ce942cd78c7f4a1c3e","prompt":"Find positive integers x < y such that x + y = 22 and xy = 117. Give x and y, separated by a comma."}
+{"id":"9fc20ad41a1a6bce2da14287788e93c81e7ea699cedd6f46e96d83f93ff1ed5e","prompt":"Find positive integers x < y such that x + y = 23 and xy = 126. Give x and y, separated by a comma."}
+{"id":"90b8ede77a7785a757e7cbf522a792c916ad5d2fa57f5534926181ed74cd9964","prompt":"Find positive integers x < y such that x + y = 24 and xy = 135. Give x and y, separated by a comma."}
+{"id":"2570880a645e6d1c6ff501efff15b6fcdb42fb2c50180ce44b413e5a56050e96","prompt":"Find positive integers x < y such that x + y = 25 and xy = 144. Give x and y, separated by a comma."}
+{"id":"3b5aec58997924067029ab25723a692cc37b5e71fba0aef62398daff6a9fcdc6","prompt":"Find positive integers x < y such that x + y = 26 and xy = 153. Give x and y, separated by a comma."}
+{"id":"cc98e433351cb736e2b12cfd980bc790ccc44c3b52b345307546b9d8c91dc5ab","prompt":"Find positive integers x < y such that x + y = 27 and xy = 162. Give x and y, separated by a comma."}
+{"id":"f9a2eb26edc57d40ddae1befa87fe6052ab757abeef2c31f7eaebde4c5b2a95c","prompt":"Find positive integers x < y such that x + y = 28 and xy = 171. Give x and y, separated by a comma."}
+{"id":"e699c5d753317c49aeaf79d70a56d9127b61a250c9e5da3d18c4b9de25d595df","prompt":"Find positive integers x < y such that x + y = 29 and xy = 180. Give x and y, separated by a comma."}
+{"id":"6216a2db5819d645ffb032b453533809bdd120d85ceb916df23afe341f5ecb6a","prompt":"Find positive integers x < y such that x + y = 30 and xy = 189. Give x and y, separated by a comma."}
+{"id":"8b60dec61b71877f97f89dcca3c3f9585754d7ee2090f3c14a4507e5f829869e","prompt":"Find positive integers x < y such that x + y = 31 and xy = 198. Give x and y, separated by a comma."}
+{"id":"e9a1a3b38545b1d395bcfa77132a85f7ec5ff0e9ff9b7d48e3b3bffac2d77c2b","prompt":"Find positive integers x < y such that x + y = 32 and xy = 207. Give x and y, separated by a comma."}
+{"id":"7d15f6259e5d16abfbccea0edb2feb17e3c7086e708806ce166d47ae624623a2","prompt":"Find positive integers x < y such that x + y = 33 and xy = 216. Give x and y, separated by a comma."}
+{"id":"10aa5622c123cc62ae0f0cd990e2a2a20a6eba7f9c5435fa1fc70ccdac2ac0ff","prompt":"The conditions are x^2 = 81 and x < 0, with x an integer. A proposed answer is x = 9. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"c964b8249b557ae45ee4000f72cc29ef00a2db1b6902fb503bed608a4c6b2873","prompt":"The conditions are x^2 = 81 and x > 0, with x an integer. A proposed answer is x = 9. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"dd551a10a0964304d7926d0e9fa97cec9650be26866fd6142e6d12366334872a","prompt":"Find positive integers x < y such that x + y = 21 and xy = 110. Give x and y, separated by a comma."}
+{"id":"56c92cd24d971da8c568ab9f68ae2b54a89157aa3ceb2dddce956d46569470f2","prompt":"Find positive integers x < y such that x + y = 22 and xy = 120. Give x and y, separated by a comma."}
+{"id":"04ab6f3c555fab9982dc986f86ac30abd7d039050c326bea9dccf29dc1e46705","prompt":"Find positive integers x < y such that x + y = 23 and xy = 130. Give x and y, separated by a comma."}
+{"id":"9f2e3a5c97eb1ecf13bd63a7de0ef74291015076a6a089ebf61ac9e4c494454b","prompt":"Find positive integers x < y such that x + y = 24 and xy = 140. Give x and y, separated by a comma."}
+{"id":"9e455adea437d25f9315e3be4c993f772ff45ad027f1c4dc69c1c78266397acb","prompt":"Find positive integers x < y such that x + y = 25 and xy = 150. Give x and y, separated by a comma."}
+{"id":"2942d5f9cfd5890bc8d47a90cc528f3b38c6b0edace9b01b22ced076f7375f50","prompt":"Find positive integers x < y such that x + y = 26 and xy = 160. Give x and y, separated by a comma."}
+{"id":"9bca0b5edb8dc0c3bd58dbeab3aa59ec1a1baedb88e408e7d7e925dbc1e8b04d","prompt":"Find positive integers x < y such that x + y = 27 and xy = 170. Give x and y, separated by a comma."}
+{"id":"674d37628b1e9e7480d6a0213584e3479f3d6eedbe7da61f81a3bdbccae61ad4","prompt":"Find positive integers x < y such that x + y = 28 and xy = 180. Give x and y, separated by a comma."}
+{"id":"e2db54659a3213b44a2e0a17c24bc5757f9634de8739b0336345b45048a76ec6","prompt":"Find positive integers x < y such that x + y = 29 and xy = 190. Give x and y, separated by a comma."}
+{"id":"c9efb1b3100155f5aab49eec211c637de1802d6a1a61417f47e072313091ada4","prompt":"Find positive integers x < y such that x + y = 30 and xy = 200. Give x and y, separated by a comma."}
+{"id":"9765230ecbf5aa554e79039e865ae2059cfe48e8b8c90fc7c96587d2cc3fd879","prompt":"Find positive integers x < y such that x + y = 31 and xy = 210. Give x and y, separated by a comma."}
+{"id":"cd2a0d2b252652f35592e03f2d6a7ec704661bfc579e24bb4b377c2a1cb6df00","prompt":"Find positive integers x < y such that x + y = 32 and xy = 220. Give x and y, separated by a comma."}
+{"id":"fb990df74f95d1a5b0af8917ced2875d7252dfd966ae46b79bee00fd4adcc5e2","prompt":"Find positive integers x < y such that x + y = 33 and xy = 230. Give x and y, separated by a comma."}
+{"id":"5e787ca9ff443521ceadc82b496f4fa59b05800330abb38e711b6979ba9f9aa9","prompt":"Find positive integers x < y such that x + y = 34 and xy = 240. Give x and y, separated by a comma."}
+{"id":"cf896ea7f939712315f33c7e75252fd0613cc8a003aafe95bbf73857925b3cda","prompt":"The conditions are x^2 = 100 and x < 0, with x an integer. A proposed answer is x = 10. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"377b17ead6dc175a5de8a3e9bce87592352d9542ffb926cd51486e525c577241","prompt":"The conditions are x^2 = 100 and x > 0, with x an integer. A proposed answer is x = 10. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"0c077e4b6053e6e5af5cbcfcb3144dbb12be41eba393b3b5a436c30793441398","prompt":"Find positive integers x < y such that x + y = 23 and xy = 132. Give x and y, separated by a comma."}
+{"id":"c09a29b304c416211fc46e05bab96df93fdd41b1b9de40500dc90121467b330b","prompt":"Find positive integers x < y such that x + y = 24 and xy = 143. Give x and y, separated by a comma."}
+{"id":"ddfcf1ae391df7da58d57b9f0dd8838bb2b2c9d1c1e1fe0706189b9a8c90e7c6","prompt":"Find positive integers x < y such that x + y = 25 and xy = 154. Give x and y, separated by a comma."}
+{"id":"4f5e4af262595dc3c761d327905a9173996693d78343e68daea0d94b6e1665f3","prompt":"Find positive integers x < y such that x + y = 26 and xy = 165. Give x and y, separated by a comma."}
+{"id":"bb857c50101ce4394ec08928d7df5edba010e64bec48e292146f5c245d27bc08","prompt":"Find positive integers x < y such that x + y = 27 and xy = 176. Give x and y, separated by a comma."}
+{"id":"3e34205de607172244465b3031a4faef490206511edb64aef5877207fe10fd52","prompt":"Find positive integers x < y such that x + y = 28 and xy = 187. Give x and y, separated by a comma."}
+{"id":"1e3122901e77b9045c667c8c30cc114351fa3a6021c0e935335fe36902ff9f27","prompt":"Find positive integers x < y such that x + y = 29 and xy = 198. Give x and y, separated by a comma."}
+{"id":"7ea23982c4601800d6617bdd4b9c334f19d9bd2dd67912acc35492056b82948c","prompt":"Find positive integers x < y such that x + y = 30 and xy = 209. Give x and y, separated by a comma."}
+{"id":"f921bb39f96af41f97e2051a5c28a0a99cc45ac0028433cfadf2703cef36bfcc","prompt":"Find positive integers x < y such that x + y = 31 and xy = 220. Give x and y, separated by a comma."}
+{"id":"4e52c57f18571c6c6d6119fc70e83eef8b55de839a6d609fc110581671102399","prompt":"Find positive integers x < y such that x + y = 32 and xy = 231. Give x and y, separated by a comma."}
+{"id":"6ef2ac9475678a1d02f5bfe658e011333aa71f0ba90f31af6c04f55ea0e2e05a","prompt":"Find positive integers x < y such that x + y = 33 and xy = 242. Give x and y, separated by a comma."}
+{"id":"d16347f54cee37c1d68a771b7a8d24bd15b5daa1dfdb92d3692752440ea05a19","prompt":"Find positive integers x < y such that x + y = 34 and xy = 253. Give x and y, separated by a comma."}
+{"id":"630dd52eb881ff6d78bf604c589fbb55a1b6399b63cde24f92f2dfe759e9d758","prompt":"Find positive integers x < y such that x + y = 35 and xy = 264. Give x and y, separated by a comma."}
+{"id":"f70d58274779fb880be7b324d671f7636f0c6aa10a729896cfb4587769f53821","prompt":"The conditions are x^2 = 121 and x < 0, with x an integer. A proposed answer is x = 11. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"126fa341e2e0a34a871e1303fd2570ae2997c1f52e4612b0d81ea10537c021e1","prompt":"The conditions are x^2 = 121 and x > 0, with x an integer. A proposed answer is x = 11. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"6cb4a94d22aad44c2f3ac0b1e79257bec93b84fb305f27fa0e860e03a7499860","prompt":"Find positive integers x < y such that x + y = 25 and xy = 156. Give x and y, separated by a comma."}
+{"id":"2ed39df96c6fc6c7fb54863fb5d596e5fd7aa7c15b6b2ac11b5e03fa3cec47e8","prompt":"Find positive integers x < y such that x + y = 26 and xy = 168. Give x and y, separated by a comma."}
+{"id":"d72b1662edca2903cac7454e26d2a986b38892d13c410ae91c99db1e59cb2a3f","prompt":"Find positive integers x < y such that x + y = 27 and xy = 180. Give x and y, separated by a comma."}
+{"id":"b93c48e98b2d2baa7273d92a2da3f40d1642c68ad29d01db0243e3a14642cb08","prompt":"Find positive integers x < y such that x + y = 28 and xy = 192. Give x and y, separated by a comma."}
+{"id":"4868df5c7542ef1dd8d734f56cd33238150b14d89d0534fe6fa6e8a3dde97427","prompt":"Find positive integers x < y such that x + y = 29 and xy = 204. Give x and y, separated by a comma."}
+{"id":"fd90ae6535284c0b840548addfec10be94e909dcd5c991bd7f7dcb86d9fa6a93","prompt":"Find positive integers x < y such that x + y = 30 and xy = 216. Give x and y, separated by a comma."}
+{"id":"20c484999db9b9046a19bb74062e634fd413f46b91cc48a65a4bcc3391c80f10","prompt":"Find positive integers x < y such that x + y = 31 and xy = 228. Give x and y, separated by a comma."}
+{"id":"db5bc0fe7baeacf3352b3ca12fcbdb50174c345d2eda9ccc9d9364a30358852a","prompt":"Find positive integers x < y such that x + y = 32 and xy = 240. Give x and y, separated by a comma."}
+{"id":"a7bf5792cade0a58d3bd1670bff9f59dc3376ae582dff77bedecfc33028f075e","prompt":"Find positive integers x < y such that x + y = 33 and xy = 252. Give x and y, separated by a comma."}
+{"id":"b51bd928f65bdf649358095a45fe261652476da39800431493ae5a15e87dcdd0","prompt":"Find positive integers x < y such that x + y = 34 and xy = 264. Give x and y, separated by a comma."}
+{"id":"9fffb386b175651e654d0a05e1339183c569033042bf5a97f39b02213c4b5be5","prompt":"Find positive integers x < y such that x + y = 35 and xy = 276. Give x and y, separated by a comma."}
+{"id":"3b0aa3759b59d3ae145cb6ad0f608ffc7143ed4dcb2242bd7967a5c8f38137b8","prompt":"Find positive integers x < y such that x + y = 36 and xy = 288. Give x and y, separated by a comma."}
+{"id":"70cce39b53f2df47c3cd76ac62cb299e1ae846ce50faf064840ca6907bfc3475","prompt":"The conditions are x^2 = 144 and x < 0, with x an integer. A proposed answer is x = 12. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"ed5ea2b626efa3af1977f772d5f2ab69148505c799a31c45853d85f0e73c075a","prompt":"The conditions are x^2 = 144 and x > 0, with x an integer. A proposed answer is x = 12. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"331aa54ffcd1eec16dbed771c86fbad21e78b48e5f49ac0e0e599d544233fac4","prompt":"Find positive integers x < y such that x + y = 27 and xy = 182. Give x and y, separated by a comma."}
+{"id":"32cc726a63bd2410c9c260cbab3024916e981b00a1708eee8a13bd88c87713bf","prompt":"Find positive integers x < y such that x + y = 28 and xy = 195. Give x and y, separated by a comma."}
+{"id":"fe16b63b5022957740dccd0da304c81e5f4fff194efb636c137c0f61bc4b20cb","prompt":"Find positive integers x < y such that x + y = 29 and xy = 208. Give x and y, separated by a comma."}
+{"id":"58a6ceaf1c7e15873bcf97497b9db209107eb291ed77e33741f0e077133ecac3","prompt":"Find positive integers x < y such that x + y = 30 and xy = 221. Give x and y, separated by a comma."}
+{"id":"6d09d908c731086a5c2a580752b7f85256b7c2a6bf8f246d84d56da1e672ebec","prompt":"Find positive integers x < y such that x + y = 31 and xy = 234. Give x and y, separated by a comma."}
+{"id":"67538eccedef61f92dc7fd2ad3cdb0a36c26535f9f4e1679629e9135a0970d19","prompt":"Find positive integers x < y such that x + y = 32 and xy = 247. Give x and y, separated by a comma."}
+{"id":"24eb671926c29dab357303fdf07b0de92f8fc699d6f3e1588a8824caa95b1850","prompt":"Find positive integers x < y such that x + y = 33 and xy = 260. Give x and y, separated by a comma."}
+{"id":"ffaa182cdc419d1ecc32cc913eeef719b65c45c01de9b5498b1d0b9bec27da8e","prompt":"Find positive integers x < y such that x + y = 34 and xy = 273. Give x and y, separated by a comma."}
+{"id":"75830a7c133cf919f7bf687d3158a8471715c6973e8fc6ef115e56254d2e940a","prompt":"Find positive integers x < y such that x + y = 35 and xy = 286. Give x and y, separated by a comma."}
+{"id":"b86704f5430cd2fd71a027f9b40b5ad879cbc9852e1319c77aaea3da36ab9570","prompt":"Find positive integers x < y such that x + y = 36 and xy = 299. Give x and y, separated by a comma."}
+{"id":"b136a8ca8b48e18dda04a7163839e82613b809f984f9ddfe1f56cd57e675a025","prompt":"Find positive integers x < y such that x + y = 37 and xy = 312. Give x and y, separated by a comma."}
+{"id":"60e64a10bcb71b0eb8cbb38c0997ff959c615bdd525273bb62bcc4715ad261ef","prompt":"The conditions are x^2 = 169 and x < 0, with x an integer. A proposed answer is x = 13. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"a15c9898ebe36d618c3ea4820b8d50b90abd48558cf05fbfe38de7891bb340eb","prompt":"The conditions are x^2 = 169 and x > 0, with x an integer. A proposed answer is x = 13. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"fe6d51bd2c76057752859d67f66c8c8a196f9f8828ea70a4f948681fb1226870","prompt":"Find positive integers x < y such that x + y = 29 and xy = 210. Give x and y, separated by a comma."}
+{"id":"1f0450a92799bb3ac96cf36ae8f7e2f454ce71cc8b2b4826f1dce44695bee8f9","prompt":"Find positive integers x < y such that x + y = 30 and xy = 224. Give x and y, separated by a comma."}
+{"id":"6db9b55f51a120b88e5a857af19678a6a29fdca9069094ba83321e6651b73747","prompt":"Find positive integers x < y such that x + y = 31 and xy = 238. Give x and y, separated by a comma."}
+{"id":"dcb52136afc32c2a8403725b24e2e273bec923082eafc7eee3c4cfc78fa68e98","prompt":"Find positive integers x < y such that x + y = 32 and xy = 252. Give x and y, separated by a comma."}
+{"id":"44d4958775df6c59df68e0f9f6c74b687c77c41854d435cf3dbd0081990b5099","prompt":"Find positive integers x < y such that x + y = 33 and xy = 266. Give x and y, separated by a comma."}
+{"id":"898ab9d95e468a0304e5906d94807d598154a400bf5f2e1d122b56898b067c83","prompt":"Find positive integers x < y such that x + y = 34 and xy = 280. Give x and y, separated by a comma."}
+{"id":"775fbf75a712562edea95aa5af6ec589d94e82942e28d7348fcc787d4dd8f73d","prompt":"Find positive integers x < y such that x + y = 35 and xy = 294. Give x and y, separated by a comma."}
+{"id":"66c07d236218ae3070869c53701047a9ec96eca5a58cf48494df6f3ea71c43fb","prompt":"Find positive integers x < y such that x + y = 36 and xy = 308. Give x and y, separated by a comma."}
+{"id":"84d4937b9f3903464b690fcedc2504db9d92bfd253e88160485822cd9e0c8c00","prompt":"Find positive integers x < y such that x + y = 37 and xy = 322. Give x and y, separated by a comma."}
+{"id":"f30c5656f11486245ec5121ae13befc47fd172485eb0108af27c5bbdf704877f","prompt":"Find positive integers x < y such that x + y = 38 and xy = 336. Give x and y, separated by a comma."}
+{"id":"6c2af16ceed9fd85514c06aa9e7b9703d7190858ec5a3e77468e8270f65929e9","prompt":"The conditions are x^2 = 196 and x < 0, with x an integer. A proposed answer is x = 14. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"986e60b0fa214ff74f58f16d55ff0840e93ccc90d3a705d68216b2d55b7b01e9","prompt":"The conditions are x^2 = 196 and x > 0, with x an integer. A proposed answer is x = 14. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"208a5dd8b64698ab8b2e695b7d6e539c9cc0ad78970001ef273891e4b1b45156","prompt":"Find positive integers x < y such that x + y = 31 and xy = 240. Give x and y, separated by a comma."}
+{"id":"775268afc000b7c66ae746bd67ca8c8ccdcf74693fa4e175584558eba9025d40","prompt":"Find positive integers x < y such that x + y = 32 and xy = 255. Give x and y, separated by a comma."}
+{"id":"564e40121fb0b932a71e19437867f975558d8d7f294523e15bcb44227a31e3ce","prompt":"Find positive integers x < y such that x + y = 33 and xy = 270. Give x and y, separated by a comma."}
+{"id":"39baeafa2f5146acc2d84e9adbde5f3a62a5cbfca0388e8f9fa5a6fb6af795a6","prompt":"Find positive integers x < y such that x + y = 34 and xy = 285. Give x and y, separated by a comma."}
+{"id":"a1d59793b2b0f227719dfefe5120f359ce1b14f74f8b5907d2abea5521e59a33","prompt":"Find positive integers x < y such that x + y = 35 and xy = 300. Give x and y, separated by a comma."}
+{"id":"6c3231e3936df80db15033f2405e56e7795056b851b99615a9bc786596df3887","prompt":"Find positive integers x < y such that x + y = 36 and xy = 315. Give x and y, separated by a comma."}
+{"id":"2004d59ad8d3fed463218a9fb590d690b1a0af7a5e2f349d469562298d7cc6fb","prompt":"Find positive integers x < y such that x + y = 37 and xy = 330. Give x and y, separated by a comma."}
+{"id":"eb2d838cc2648e33fb15e98a2537750c89cd4f3f43ee849cffd68fd1540fd76b","prompt":"Find positive integers x < y such that x + y = 38 and xy = 345. Give x and y, separated by a comma."}
+{"id":"67ef851577e8fba88582aa584532b54c69d141144ef18e863ca0a3d3ec74e2d5","prompt":"Find positive integers x < y such that x + y = 39 and xy = 360. Give x and y, separated by a comma."}
+{"id":"50fc7c8ee49c7768a77f527f5f604ed11fa47aad5e2609db5f995383bb1c8940","prompt":"The conditions are x^2 = 225 and x < 0, with x an integer. A proposed answer is x = 15. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"7c4b2d7a3bfb3f89bda4c06aee9d9458252d1d1de05e477664b482b001291931","prompt":"The conditions are x^2 = 225 and x > 0, with x an integer. A proposed answer is x = 15. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"4b0fcf92fb0e3c752f4150226f7c1095a4acacd08ccc7ea29e3b1e521231e7f7","prompt":"Find positive integers x < y such that x + y = 33 and xy = 272. Give x and y, separated by a comma."}
+{"id":"127895ab57798090d7a27fb1acc3408d9683b4ed251353ba74ec88fde207192f","prompt":"Find positive integers x < y such that x + y = 34 and xy = 288. Give x and y, separated by a comma."}
+{"id":"b2fbed7df1e36dc6c5c709c462fcc4d549f9542ccedd3a6d6d5c9f72c12658d0","prompt":"Find positive integers x < y such that x + y = 35 and xy = 304. Give x and y, separated by a comma."}
+{"id":"0d85a2d0f5d75d31427b1e7e4010a4fc1fa54fa5a3daf98e7b6e29137e14422d","prompt":"Find positive integers x < y such that x + y = 36 and xy = 320. Give x and y, separated by a comma."}
+{"id":"22a7cedf772c06caaf8588edbff48b17ad53c9e140febb9fc208ff79c09a3e51","prompt":"Find positive integers x < y such that x + y = 37 and xy = 336. Give x and y, separated by a comma."}
+{"id":"cb2fb8cbfd86b7a2d93dd62c872cf40d94f67d512a70a7276da36ffc99cfe5cc","prompt":"Find positive integers x < y such that x + y = 38 and xy = 352. Give x and y, separated by a comma."}
+{"id":"aac4159f33dd534f5fc754e35c9b49f13b6bf68d10673b25663edaa1a95df5d3","prompt":"Find positive integers x < y such that x + y = 39 and xy = 368. Give x and y, separated by a comma."}
+{"id":"3e681d3471d4eb7b1801509f25ed6256ac16c9c5d1bef2a6d2fabaeb5fc37e63","prompt":"Find positive integers x < y such that x + y = 40 and xy = 384. Give x and y, separated by a comma."}
+{"id":"3e4caa5f09e35693822ec5d5473ed4bcceada80143288fd0636800362ff00cbf","prompt":"The conditions are x^2 = 256 and x < 0, with x an integer. A proposed answer is x = 16. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"12363713433025e8dba944d351425a6faf5c298e02b75d2402d1aaa5ac556db5","prompt":"The conditions are x^2 = 256 and x > 0, with x an integer. A proposed answer is x = 16. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"0e062fcc4fc9ef084797c96936685185fb415b58094c176fa7faeff436ad288a","prompt":"Find positive integers x < y such that x + y = 35 and xy = 306. Give x and y, separated by a comma."}
+{"id":"85d460fff32c704d6f2dab6badc7c0c32012cbd7cc25d8da6e46598ec326254f","prompt":"Find positive integers x < y such that x + y = 36 and xy = 323. Give x and y, separated by a comma."}
+{"id":"647e96e9a40f4b2cfac4884538c5088ac687277fbb61ec75c9130118230462f1","prompt":"Find positive integers x < y such that x + y = 37 and xy = 340. Give x and y, separated by a comma."}
+{"id":"c5180b1f4028c6117ba1c225173eb8d8ff2dd7a180899aac1471e8b778c4c298","prompt":"Find positive integers x < y such that x + y = 38 and xy = 357. Give x and y, separated by a comma."}
+{"id":"deaced04baf67c05c8df8a668197930288c1248d03f25d8e7ed3dedd7054f9cf","prompt":"Find positive integers x < y such that x + y = 39 and xy = 374. Give x and y, separated by a comma."}
+{"id":"059acb093816de0ff1a4fa5ce6d8baadcadbad6ebcbf2734fe4f798d3661d423","prompt":"Find positive integers x < y such that x + y = 40 and xy = 391. Give x and y, separated by a comma."}
+{"id":"f01fcfd0afb3deffc20e18e437f17f980ad3fa2d400696cfc021fc925e1a7f72","prompt":"Find positive integers x < y such that x + y = 41 and xy = 408. Give x and y, separated by a comma."}
+{"id":"a751c95eefd1d77840bdcf95df15fb9e9f3588a50403b2552d0ab4494fcef3e1","prompt":"The conditions are x^2 = 289 and x < 0, with x an integer. A proposed answer is x = 17. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"505d2c3a77e949eed3a8de09b108981d012eca2373c58e77e07bdbf358633923","prompt":"The conditions are x^2 = 289 and x > 0, with x an integer. A proposed answer is x = 17. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"0e8c061eaa8c0916454dc23853c30130d0be9c63c66643981c90e07ce70b404d","prompt":"Find positive integers x < y such that x + y = 37 and xy = 342. Give x and y, separated by a comma."}
+{"id":"4c50a8dc4b155d87e170b9daeed843704c03ecb0ee27298bf76aae7916e3e674","prompt":"Find positive integers x < y such that x + y = 38 and xy = 360. Give x and y, separated by a comma."}
+{"id":"a5b5ef56cccbb1cfe74a33aae3a1b7431c5a03ed952377bd038b5ac2258a54e9","prompt":"Find positive integers x < y such that x + y = 39 and xy = 378. Give x and y, separated by a comma."}
+{"id":"a4f35467887c1928c87c22261af54d0033f1edb3dc07b14d361dc5868bb07da8","prompt":"Find positive integers x < y such that x + y = 40 and xy = 396. Give x and y, separated by a comma."}
+{"id":"5292fe85ea5e189782fb56bdc96153f2e6744d54053578d2170475eae19293b7","prompt":"Find positive integers x < y such that x + y = 41 and xy = 414. Give x and y, separated by a comma."}
+{"id":"9334387bf235f8561c495e7f19a6a33d3871f89c25d0142197f74de83d120606","prompt":"Find positive integers x < y such that x + y = 42 and xy = 432. Give x and y, separated by a comma."}
+{"id":"3d0e4799195285db3a2b50b20464d7399a1ce056ed37467ea51cf0faf5bf9c81","prompt":"The conditions are x^2 = 324 and x < 0, with x an integer. A proposed answer is x = 18. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"dd4c89a0b7b38a86fdcb4c96162a56bc6a5f4c5f6d11f5fae429382ecdddde45","prompt":"The conditions are x^2 = 324 and x > 0, with x an integer. A proposed answer is x = 18. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"b7221e9288f9c289747edee7bb431e5b49e8ea354ed8fb64788c692af7a9dec5","prompt":"Find positive integers x < y such that x + y = 39 and xy = 380. Give x and y, separated by a comma."}
+{"id":"cde58c3348d97b184c6311fc629f8f631bab47a4c1fefc6411ea0b2f98e070c5","prompt":"Find positive integers x < y such that x + y = 40 and xy = 399. Give x and y, separated by a comma."}
+{"id":"73367f5da209e90a8318024417eed362d95d8173d5a28c5dba24e8f65548d4a6","prompt":"Find positive integers x < y such that x + y = 41 and xy = 418. Give x and y, separated by a comma."}
+{"id":"a549508297ee2723cc7d99c3b8c9ec5f9e09450c677a640598440a73c9d5aeae","prompt":"Find positive integers x < y such that x + y = 42 and xy = 437. Give x and y, separated by a comma."}
+{"id":"d55ffb8d1cde005f70c55195e65a2ed414188add2a3061249e38a68ea02a71a1","prompt":"Find positive integers x < y such that x + y = 43 and xy = 456. Give x and y, separated by a comma."}
+{"id":"0c9c70dde2d40f96e215d312a64b0e369318975aa1f842d83584786e00e44896","prompt":"The conditions are x^2 = 361 and x < 0, with x an integer. A proposed answer is x = 19. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"6a98326e5630995f18391039d3e71fbafbad9105a7039a84ba6cb211a41d8f95","prompt":"The conditions are x^2 = 361 and x > 0, with x an integer. A proposed answer is x = 19. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"1dd23f606032a8a282f84abfab3720e2ee96acd2fa68d1459fc83f1d0ef1e862","prompt":"Find positive integers x < y such that x + y = 41 and xy = 420. Give x and y, separated by a comma."}
+{"id":"e7a7acd6a7defefc8253fe6ba613fa9c2069a8a3255e967cf428c34ce6581539","prompt":"Find positive integers x < y such that x + y = 42 and xy = 440. Give x and y, separated by a comma."}
+{"id":"546c769f741598cfd4394837e88211eb9968c79d67ef076857035a8d2ddcd3a8","prompt":"Find positive integers x < y such that x + y = 43 and xy = 460. Give x and y, separated by a comma."}
+{"id":"a87c9b991438060fc6799f0352fd17870253665e4e2332fb9e88f5d0a1d12b90","prompt":"Find positive integers x < y such that x + y = 44 and xy = 480. Give x and y, separated by a comma."}
+{"id":"12a1c0532e8160f52c9ecb3ccd43ae83cb7fcfad61715e76bf0834e3ebe8195f","prompt":"The conditions are x^2 = 400 and x < 0, with x an integer. A proposed answer is x = 20. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"b601deb6a4196ea45f57720d9c3c2fc17fea92b93e97e0221ddb189d500d53a9","prompt":"The conditions are x^2 = 400 and x > 0, with x an integer. A proposed answer is x = 20. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"9f0a860cd4c786af42f299830744025f8c39499e314427c79e1079a6f3e53907","prompt":"Find positive integers x < y such that x + y = 43 and xy = 462. Give x and y, separated by a comma."}
+{"id":"5b6d25c5040c70586731d9f00eda75477ecfcf364fb956a0245e85fbd8edb914","prompt":"Find positive integers x < y such that x + y = 44 and xy = 483. Give x and y, separated by a comma."}
+{"id":"06488a3165d3b108b944888c4f722b04d119beea4fd10f6454596730d31bf2ea","prompt":"Find positive integers x < y such that x + y = 45 and xy = 504. Give x and y, separated by a comma."}
+{"id":"4a5e3910ab07c2d3ace195369e26f630f144224c365120478c7fe468ac8cc398","prompt":"The conditions are x^2 = 441 and x < 0, with x an integer. A proposed answer is x = 21. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"054ab8315307c6fd4e5738e56eb4952f15c411e19aba7dd1b1b7ced4b7293456","prompt":"The conditions are x^2 = 441 and x > 0, with x an integer. A proposed answer is x = 21. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"7f91212eac170de70c1ed51c0da16c0d791e6ecc367769a497b64f09517bf81e","prompt":"Find positive integers x < y such that x + y = 45 and xy = 506. Give x and y, separated by a comma."}
+{"id":"d5699ada673294736be834cb3ca7642ce6b63ca47dca3955c150b7c347b7c6d2","prompt":"Find positive integers x < y such that x + y = 46 and xy = 528. Give x and y, separated by a comma."}
+{"id":"e77a44b3962f66c919e18c5907db382d5cc4ccb154e98eba20c389fb811f045a","prompt":"The conditions are x^2 = 484 and x < 0, with x an integer. A proposed answer is x = 22. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"4fa092eae2cfc2160521f308b7f5b557334cd2d9e8c276a115cab8129cdd7812","prompt":"The conditions are x^2 = 484 and x > 0, with x an integer. A proposed answer is x = 22. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"87ecd86036e5c8e38135537b87e63e1ec82ccfe52e8c7df590191f57151ae4c7","prompt":"Find positive integers x < y such that x + y = 47 and xy = 552. Give x and y, separated by a comma."}
+{"id":"f90926450554e93e9f27121588452012ac83212b84a066de1a6b33eb2871b69b","prompt":"The conditions are x^2 = 529 and x < 0, with x an integer. A proposed answer is x = 23. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"8c3c19104277973f402f21eb962185e59543541f078da12955c3c346e7759957","prompt":"The conditions are x^2 = 529 and x > 0, with x an integer. A proposed answer is x = 23. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"8d4f2f6216e156947c42717718124296a9b896ce7638d183e2ab463be7839d25","prompt":"The conditions are x^2 = 576 and x < 0, with x an integer. A proposed answer is x = 24. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}
+{"id":"de8ad5d4e723aa7d4f4c242880ea9374933ed33f6fb4d89dd2ecbfe9d77c4763","prompt":"The conditions are x^2 = 576 and x > 0, with x an integer. A proposed answer is x = 24. Is the proposal valid? Give yes or no, a comma, and the unique integer x satisfying both conditions."}

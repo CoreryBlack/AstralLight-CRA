@@ -1,0 +1,53 @@
+{
+  "blind_test": false,
+  "corpus_id": "cra-exp-001-synthetic-smoke-v1",
+  "counterfactual_groups": 24,
+  "counts": {
+    "test": 324,
+    "train": 1896,
+    "validation": 128
+  },
+  "experiment": "CRA-EXP-001",
+  "external_data_admitted": [],
+  "external_knowledge_access": {
+    "cra": "disabled",
+    "loop_transformer": "disabled",
+    "transformer": "disabled"
+  },
+  "families": {
+    "integer-add": "train",
+    "integer-multiply": "train",
+    "positive-integer-square": "train",
+    "positive-ordered-pair-from-sum-and-product": "test",
+    "repair-root-using-sign-constraint": "test",
+    "single-affine-equation": "train",
+    "two-assigned-affine-transforms": "validation"
+  },
+  "formal_training_ready": false,
+  "generator_sha256": {
+    "corpus-freeze.rs": "3d6211ec0bf9fd439ae824f16168ab85276a1aae5f87626ac4f47f14a6e0241c",
+    "synthetic.rs": "5229cac8479a510cf65a0920976afad91e0341b99c0ca0f059ba7f6367536b9c"
+  },
+  "schema": 1,
+  "sha256": {
+    "index.jsonl": "1bf7bdf51de1cb7e0f2b537b877f7ec6a8cd0c8802c19f5d519b14fe76783be3",
+    "test.answers.jsonl": "3ebdca5fe0098c61814252e3ffd75b547f99b4a43277ce4edb7d37a154109fc3",
+    "test.problems.jsonl": "c152e94aedacfdd2912b64c001d92c08b7f646baba03859dcd40c0443bd99fad",
+    "train.text.jsonl": "391af0a674d404061c3a1588a861a528b204c265ce0a4531cd00958803a0bf23",
+    "validation.answers.jsonl": "1dd60e5f8ae7fce4847be81de64c49daa58505e1453218a03294cc7ec69a21a7",
+    "validation.problems.jsonl": "1a5ee6981784b819b7cf072ea8d12c4fe202f2ace1465d2d0dfc332a415572e1"
+  },
+  "source_groups": {
+    "cra-exp-001-synthetic-smoke-v1/integer-add": "train",
+    "cra-exp-001-synthetic-smoke-v1/integer-multiply": "train",
+    "cra-exp-001-synthetic-smoke-v1/positive-integer-square": "train",
+    "cra-exp-001-synthetic-smoke-v1/positive-ordered-pair-from-sum-and-product": "test",
+    "cra-exp-001-synthetic-smoke-v1/repair-root-using-sign-constraint": "test",
+    "cra-exp-001-synthetic-smoke-v1/single-affine-equation": "train",
+    "cra-exp-001-synthetic-smoke-v1/two-assigned-affine-transforms": "validation"
+  },
+  "status": "synthetic_smoke_only",
+  "tokenizer_fit_allowlist": [
+    "train.text.jsonl"
+  ]
+}

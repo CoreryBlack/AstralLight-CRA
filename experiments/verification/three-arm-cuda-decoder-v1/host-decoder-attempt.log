@@ -1,0 +1,48 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T10:52:38Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> rustc -V
+rustc 1.99.0 (b940084d7 2026-09-28)
++zsh:3> shasum -a 256 crates/cra-models/tests/cuda_decoder.rs reference/cuda/decoder_fixture.cu reference/cuda/decoder_device.cuh reference/cuda/fixture_tape.cuh reference/cuda/fixed_attention.cuh reference/cuda/fixture_precision.cuh reference/cuda/CMakeLists.txt
+8d60bc48393dc1f4f9a2f47eafcf1b75851059b7066cbd5956cbcc3039b0a322  crates/cra-models/tests/cuda_decoder.rs
+a79c88e1a36ea17c0121d2422fe3ee8b29eb1c4feeaf5d4042800990f16aa844  reference/cuda/decoder_fixture.cu
+982c9920992799b73d9f952970148d0ef896813d553f153538c44c0dc7733ee3  reference/cuda/decoder_device.cuh
+f27364a5b6b3d3a40e5c4fbbf3fdb99765d7dad8af746ae4ba387d0b66b4fcbb  reference/cuda/fixture_tape.cuh
+4917e119877bd5fd3360d11e62cc8482eefa31c8d87d9745882d1bb36275b24d  reference/cuda/fixed_attention.cuh
+16a85b8232a19554d178b5f70f1e4c4ebd929dd304d8df6fc513e1890d8a6d28  reference/cuda/fixture_precision.cuh
++zsh:3> mode=f64
++zsh:3> CRA_DECODER_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/host-f64 CRA_DECODER_BACKEND=host-f64 cargo test -p cra-models --test cuda_decoder --locked --offline -- --ignored --exact cuda_decoder_matches_archived_torch --nocapture
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.18s
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+
+running 1 test
+T0/host-f64: tape_nodes=69995, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=3.663735981e-15 loss=0.000000000e0 gradients=1.873501354e-14
+T0/host-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+L0/host-f64: tape_nodes=116615, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=2.664535259e-15 loss=0.000000000e0 gradients=5.329070518e-15
+L0/host-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+C0/host-f64: tape_nodes=309929, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=3.108624469e-15 loss=0.000000000e0 gradients=1.776356839e-15
+C0/host-f64 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+test cuda_decoder_matches_archived_torch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.38s
+
++zsh:3> mode=f32
++zsh:3> CRA_DECODER_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/host-f32 CRA_DECODER_BACKEND=host-f32 cargo test -p cra-models --test cuda_decoder --locked --offline -- --ignored --exact cuda_decoder_matches_archived_torch --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+
+running 1 test
+T0/host-f32: tape_nodes=69995, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.251406830e-6 loss=4.782006835e-7 gradients=2.738479004e-6
+T0/host-f32 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+L0/host-f32: tape_nodes=116615, checked logits=348, targets=12, pair_lists=[0, 0], gradients=2864 across 50 tensors; max_abs_error logits=1.042807373e-6 loss=2.984618774e-9 gradients=5.126451904e-6
+L0/host-f32 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+C0/host-f32: tape_nodes=309929, checked logits=348, targets=12, pair_lists=[252, 108], gradients=4718 across 146 tensors; max_abs_error logits=2.503534729e-6 loss=4.841308687e-9 gradients=1.251748932e-6
+C0/host-f32 causal isolation: max_abs_error logits[0][4]=0.000000000e0
+test cuda_decoder_matches_archived_torch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T10:52:40Z

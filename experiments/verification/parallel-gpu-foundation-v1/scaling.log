@@ -1,0 +1,9 @@
+2026-12-01T13:02:27Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> cargo run --locked --offline -p cra-models --bin scaling-profile --
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.38s
+     Running `target/debug/scaling-profile`
++zsh:3> set +x
+exit=0
+2026-12-01T13:02:28Z

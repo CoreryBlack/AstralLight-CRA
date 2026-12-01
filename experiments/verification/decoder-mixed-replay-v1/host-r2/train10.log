@@ -1,0 +1,32 @@
+2026-12-01T12:01:10Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA source_sha256=bc45bea5bb5b8ea5de94b5ead262fdd4560261640ae06c93d7d6bea9bd44dd20
++ case "${1:?use regression, mixed, train10 or train100}" in
++ CRA_DECODER_TRAIN_OUT=/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/decoder-mixed-replay-v1/host-r2/train10
++ CRA_DECODER_TRAIN_STEPS=10
++ cargo test -p cra-models --test cuda_decoder --locked --offline decoder_micro_adamw_checkpoint_replay -- --ignored --nocapture --test-threads=1
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-bcbee45b846e1090)
+
+running 1 test
+test multi_step::decoder_micro_adamw_checkpoint_replay ... decoder micro AdamW evidence: /Users/coreryblack/Code/AstralLight-CRA/experiments/verification/decoder-mixed-replay-v1/host-r2/train10 (temporary: false)
+T0 step 0: fixed anchor loss host-f32=4.491456510 host-bf16=4.483652590
+T0 step 1: fixed anchor loss host-f32=4.356818200 host-bf16=4.319349290
+T0 step 10: fixed anchor loss host-f32=3.633100030 host-bf16=3.600010160
+T0/host-f32/final: 3 replay steps exact, final SHA-256 fb923c259d8c85b97e46516270c8a37bfd5f3b321146b6c4cdf297945bf0d40f
+T0/host-bf16/final: 3 replay steps exact, final SHA-256 0fb59dca9562caf4ab6c32c08485c7c61d5536aebf91c830c8041c6939048a71
+L0 step 0: fixed anchor loss host-f32=4.122903350 host-bf16=4.121331690
+L0 step 1: fixed anchor loss host-f32=3.947801590 host-bf16=3.951379780
+L0 step 10: fixed anchor loss host-f32=3.643668170 host-bf16=3.633370880
+L0/host-f32/final: 3 replay steps exact, final SHA-256 32a708f1dbcbf27dab8661585e11071fca690e0acd62873ae70a2bb7054fe09d
+L0/host-bf16/final: 3 replay steps exact, final SHA-256 aad6247add9a9aa3bb3aa25111739a83d7e089f4089fb3341e55e2e7364d4354
+C0 step 0: fixed anchor loss host-f32=4.723052020 host-bf16=4.715499880
+C0 step 1: fixed anchor loss host-f32=4.485204700 host-bf16=4.484583850
+C0 step 10: fixed anchor loss host-f32=3.152843710 host-bf16=3.178008790
+C0/host-f32/final: 3 replay steps exact, final SHA-256 5d24f759142f694a35ec692ab1e53ed2d1c3e9ea9ac599517a3a6dab2269b013
+C0/host-bf16/final: 3 replay steps exact, final SHA-256 45d08050f716e4cb8a2bc581b97d2475b20442fdea9ca7abc0f89af378d1c4cc
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 3.21s
+
+phase=train10 exit=0
+2026-12-01T12:01:13Z

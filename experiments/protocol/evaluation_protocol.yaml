@@ -1,0 +1,41 @@
+experiment_id: CRA-EXP-001
+status: draft_not_frozen
+fixtures_not_formal_eval:
+  registry: manifests/test_data_manifest.json
+  enforced_by: cargo run -p cra-data --bin test-data-index
+  exact_synthetic_smoke: evaluations/synthetic-smoke-v1
+  relation_revision_smoke: evaluations/relation-revision-smoke-v1
+  smoke_is_excluded_from_formal_training_tokenizer_and_retrieval: true
+  reference_answers_separate_from_model_input: true
+  in_repo_smoke_is_not_blind: true
+primary_endpoint_candidate:
+  contrast: C0_vs_L0_at_matched_training_flops
+  dataset: structurally_held_out_math_composition
+  metric: exact_item_accuracy
+  external_knowledge: disabled_for_every_arm
+secondary_endpoints:
+  quality: [atomic_accuracy, structure_and_length_ood_accuracy, counterevidence_revision_accuracy, unchanged_correct_hypothesis_accuracy]
+  systems: [training_tok_per_s, ttft_ms, decode_tok_per_s, tokens_per_joule, correct_answers_per_kwh, peak_allocated_and_reserved_vram, kv_bytes, executed_flops]
+  stability: [training_loss, grad_norm, nonfinite_updates, slot_collapse]
+  cra: [candidate_diversity, slot_utilization, gate_activation, query_delta_norm, pair_selection_distribution, loopwise_accuracy, per_module_grad_norm, intervention_effect]
+scoring:
+  precedence: deterministic_oracle_then_independent_proof_rubrics_then_dispute_adjudication
+  exam_scores_separate_from_research_scores: true
+  grader_inputs_hide_arm_seed_and_budget: true
+  model_ids: not_yet_verified
+  math_exam: original_separate_exam_scales_and_source_specific_attribution
+statistics:
+  experimental_unit: independent_training_seed
+  comparison: paired_by_seed_and_problem
+  uncertainty: resample_seeds_and_predeclared_problem_family_or_exam_clusters_not_tokens
+  report_all_predeclared_seeds_and_failures: true
+interventions:
+  compare_training_ablations_and_checkpoint_interventions_separately: true
+  arms: [dense, deeper_dense, fixed_loop, relations_off, writeback_off, one_slot, full_fixed_cra]
+  adaptive_routing_comparison: later_gate_with_equal_update_budget_and_mixture_of_recursions_baseline
+systems_controls:
+  same_hardware_runtime_and_session: true
+  interleave_method_order_and_replicates: true
+  include_same_code_drift_control: true
+  prefill_and_decode_report_separately: true
+  energy_scope: integrate_gpu_power_over_declared_measurement_window

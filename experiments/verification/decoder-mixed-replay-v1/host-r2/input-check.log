@@ -1,0 +1,11 @@
+target/cra-mixed-v1/host-f32: OK
+target/cra-mixed-v1/host-f64: OK
+target/cra-mixed-v1/host-bf16: OK
+target/cra-mixed-v1/host-bf16-fp32-selection: OK
+target/cra-mixed-v1/fixed-host-f32: OK
+target/cra-mixed-v1/fixed-host-f64: OK
+target/cra-mixed-v1/fixed-host-bf16: OK
+target/cra-mixed-v1/fixed-host-bf16-fp32-selection: OK
+experiments/verification/decoder-mixed-replay-v1/oracle/T0.json: OK
+experiments/verification/decoder-mixed-replay-v1/oracle/L0.json: OK
+experiments/verification/decoder-mixed-replay-v1/oracle/C0.json: OK

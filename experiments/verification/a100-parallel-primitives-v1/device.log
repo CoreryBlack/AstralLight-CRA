@@ -1,0 +1,303 @@
+operation=cra-exp001-a100-parallel-20261201-v1
+2026-12-01T13:56:05Z
+source-snapshot.tar.gz: OK
+source.SHA256SUMS: OK
+device-command.sh: OK
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+cwd=/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/tree
+Cargo.lock: OK
+Cargo.toml: OK
+crates/cra-data/Cargo.toml: OK
+crates/cra-data/src/bin/composition-audit.rs: OK
+crates/cra-data/src/bin/corpus-eval-candidates.rs: OK
+crates/cra-data/src/bin/corpus-eval-candidates/relation.rs: OK
+crates/cra-data/src/bin/corpus-eval-candidates/score.rs: OK
+crates/cra-data/src/bin/corpus-eval-candidates/strata.rs: OK
+crates/cra-data/src/bin/corpus-eval-candidates/train.rs: OK
+crates/cra-data/src/bin/corpus-freeze.rs: OK
+crates/cra-data/src/bin/corpus-freeze/synthetic.rs: OK
+crates/cra-data/src/bin/corpus-freeze/tokenizer.rs: OK
+crates/cra-data/src/bin/corpus-learning-profile.rs: OK
+crates/cra-data/src/bin/corpus-learning-profile/catalog.rs: OK
+crates/cra-data/src/bin/corpus-learning-profile/fixed.rs: OK
+crates/cra-data/src/bin/corpus-learning-profile/identify.rs: OK
+crates/cra-data/src/bin/corpus-learning-profile/input.rs: OK
+crates/cra-data/src/bin/corpus-learning-profile/stats.rs: OK
+crates/cra-data/src/bin/corpus-source-ledger.rs: OK
+crates/cra-data/src/bin/corpus-source-ledger/compare.rs: OK
+crates/cra-data/src/bin/corpus-source-ledger/contract.rs: OK
+crates/cra-data/src/bin/corpus-source-ledger/inventory.rs: OK
+crates/cra-data/src/bin/corpus-source-ledger/spans.rs: OK
+crates/cra-data/src/bin/corpus-source-overlap.rs: OK
+crates/cra-data/src/bin/formal-corpus-audit.rs: OK
+crates/cra-data/src/bin/formal-fit-input.rs: OK
+crates/cra-data/src/bin/mathlib-index.rs: OK
+crates/cra-data/src/bin/mathlib-index/anchors.rs: OK
+crates/cra-data/src/bin/nemotron-audit.rs: OK
+crates/cra-data/src/bin/open-logic-review.rs: OK
+crates/cra-data/src/bin/programmatic-corpus.rs: OK
+crates/cra-data/src/bin/programmatic-corpus/audit.rs: OK
+crates/cra-data/src/bin/programmatic-corpus/audit_oracle.rs: OK
+crates/cra-data/src/bin/programmatic-corpus/families.rs: OK
+crates/cra-data/src/bin/programmatic-corpus/quality_keys.rs: OK
+crates/cra-data/src/bin/relation-revision-smoke.rs: OK
+crates/cra-data/src/bin/scaling-stream.rs: OK
+crates/cra-data/src/bin/scaling-stream/schedule.rs: OK
+crates/cra-data/src/bin/score-smoke.rs: OK
+crates/cra-data/src/bin/test-data-index.rs: OK
+crates/cra-data/src/bin/theorem-review.rs: OK
+crates/cra-data/src/bin/tokenizer-compare.rs: OK
+crates/cra-data/src/bin/tokenizer-compare/fit.rs: OK
+crates/cra-data/src/bin/tokenizer-compare/input.rs: OK
+crates/cra-data/src/bin/tokenizer-compare/metrics.rs: OK
+crates/cra-data/src/bin/tokenizer-compare/mod.rs: OK
+crates/cra-data/src/formal_fit.rs: OK
+crates/cra-data/src/formal_fit/tests.rs: OK
+crates/cra-data/src/lib.rs: OK
+crates/cra-data/src/main.rs: OK
+crates/cra-data/src/seed.rs: OK
+crates/cra-data/src/seed/tests.rs: OK
+crates/cra-data/tests/packed_tokenizer_smoke.rs: OK
+crates/cra-gpu/Cargo.toml: OK
+crates/cra-gpu/kernels/pair_proposal.cu: OK
+crates/cra-gpu/kernels/rms_norm.cu: OK
+crates/cra-gpu/src/cuda.rs: OK
+crates/cra-gpu/src/ffi.rs: OK
+crates/cra-gpu/src/gemm.rs: OK
+crates/cra-gpu/src/layout.rs: OK
+crates/cra-gpu/src/lib.rs: OK
+crates/cra-gpu/src/norm.rs: OK
+crates/cra-gpu/src/pair.rs: OK
+crates/cra-gpu/tests/gemm.rs: OK
+crates/cra-gpu/tests/pair_proposal.rs: OK
+crates/cra-gpu/tests/rms_norm.rs: OK
+crates/cra-models/Cargo.toml: OK
+crates/cra-models/src/attention.rs: OK
+crates/cra-models/src/bin/model-inventory.rs: OK
+crates/cra-models/src/bin/parameter-control.rs: OK
+crates/cra-models/src/bin/scaling-profile.rs: OK
+crates/cra-models/src/bin/scaling_profile/counts.rs: OK
+crates/cra-models/src/bin/scaling_profile/ledger.rs: OK
+crates/cra-models/src/bin/scaling_profile/tests.rs: OK
+crates/cra-models/src/decode.rs: OK
+crates/cra-models/src/lib.rs: OK
+crates/cra-models/src/objective.rs: OK
+crates/cra-models/src/optimizer.rs: OK
+crates/cra-models/src/oracle_tests.rs: OK
+crates/cra-models/src/packing.rs: OK
+crates/cra-models/src/tests.rs: OK
+crates/cra-models/src/weights.rs: OK
+crates/cra-models/tests/adamw.rs: OK
+crates/cra-models/tests/cuda_decoder.rs: OK
+crates/cra-models/tests/cuda_decoder/diagnostics.rs: OK
+crates/cra-models/tests/cuda_decoder/mixed.rs: OK
+crates/cra-models/tests/cuda_decoder/multi_step.rs: OK
+crates/cra-models/tests/cuda_decoder/multi_step/evidence.rs: OK
+crates/cra-models/tests/cuda_decoder/multi_step/runtime.rs: OK
+crates/cra-models/tests/cuda_decoder/one_step.rs: OK
+crates/cra-models/tests/decoder_cache.rs: OK
+crates/cra-models/tests/packed_stream.rs: OK
+crates/cra-reference/Cargo.toml: OK
+crates/cra-reference/src/cache.rs: OK
+crates/cra-reference/src/head.rs: OK
+crates/cra-reference/src/lib.rs: OK
+crates/cra-reference/src/math.rs: OK
+crates/cra-reference/src/proposal.rs: OK
+crates/cra-reference/src/tests.rs: OK
+crates/cra-reference/src/vjp.rs: OK
+crates/cra-reference/src/vjp/head.rs: OK
+crates/cra-reference/src/vjp/tape.rs: OK
+crates/cra-reference/tests/cuda_fixed.rs: OK
+crates/cra-reference/tests/cuda_fixed/precision_paths.rs: OK
+crates/cra-reference/tests/pytorch_oracle.rs: OK
+experiments/manifests/environment_manifest.json: OK
+experiments/protocol/acceptance_criteria.yaml: OK
+experiments/protocol/experiment_spec.yaml: OK
+experiments/reports/readiness-audit.md: OK
+experiments/verification/forward/three-arm-cpu-v1/model-inventory.json: OK
+experiments/verification/forward/three-arm-parameter-control-cpu-v1/parameter-control.json: OK
+reference/cuda/README.md: OK
+reference/cuda/decoder_adamw.cuh: OK
+reference/cuda/decoder_device.cuh: OK
+reference/cuda/decoder_diagnostics.cuh: OK
+reference/cuda/decoder_fixture.cu: OK
+reference/cuda/fixed_attention.cuh: OK
+reference/cuda/fixed_fixture.cu: OK
+reference/cuda/fixture_device.cuh: OK
+reference/cuda/fixture_precision.cuh: OK
+reference/cuda/fixture_tape.cuh: OK
+reference/pytorch/README.md: OK
+reference/pytorch/cra_fixed.py: OK
+reference/pytorch/decoder.py: OK
+reference/pytorch/decoder_mixed.py: OK
+reference/pytorch/optimizer.py: OK
+reference/pytorch/requirements-darwin-arm64.txt: OK
+rustc 1.99.0 (b940084d7 2026-09-28)
+binary: rustc
+commit-hash: b940084d7eb6a299eb4bfeb8e34901bc051e7ac4
+commit-date: 2026-09-28
+host: x86_64-unknown-linux-gnu
+release: 1.99.0
+LLVM version: 23.1.1
+cargo 1.99.0 (5f94df478 2026-08-27)
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+gpu_before=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 0 compute_clients=0
+phase=compile start=2026-12-01T13:56:05Z
++ timeout -k 5s 120s nvcc --ptx -arch=compute_80 --fmad=false --ftz=false --prec-div=true --prec-sqrt=true crates/cra-gpu/kernels/pair_proposal.cu -o /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/bin/pair.ptx
++ timeout -k 5s 120s nvcc --ptx -arch=compute_80 --fmad=false --ftz=false --prec-div=true --prec-sqrt=true crates/cra-gpu/kernels/rms_norm.cu -o /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/bin/norm.ptx
++ timeout -k 5s 120s cargo test --release -p cra-gpu --locked --offline --no-run --message-format=json
+   Compiling cra-gpu v0.1.0 (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/tree/crates/cra-gpu)
+    Finished `release` profile [optimized] target(s) in 1.66s
++ set +x
+8d129b19a2926219a75c19ba08b5afa1bf07b1825b77868260af9ccbf8f8bede  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/target/release/deps/cra_gpu-3057cbde7ffc1eb6
+4969ee93b10e8f3fb0457f6768682e7cabb08d96cfb0ad0377dca8fb75f00d8a  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/target/release/deps/gemm-554fd57dd7725535
+c8e5e9397cfdc2fe301e816101f2a6334b42c0ac984c2f4d2d04d265479a2cc6  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/target/release/deps/pair_proposal-94f2e2fa8e105a6e
+132fdd36351b11178932d17fae2f066d127f9c2957da690beeea9eced838181d  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/target/release/deps/rms_norm-caf8a968b5795af0
+1afa02350f140d097168e30547af4852037d6699e073524fbc242d93e43862fd  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/bin/pair.ptx
+365b71d0ed0448c4f2b16ba33481dcce80a63ba7cd11660b483d9a5b5aaf03cb  /root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/bin/norm.ptx
+phase=compile exit=0 end=2026-12-01T13:56:08Z
+phase=gemm start=2026-12-01T13:56:08Z
++ timeout -k 5s 150s cargo test --release -p cra-gpu --test gemm --locked --offline -- --ignored --nocapture --test-threads=1
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running tests/gemm.rs (/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-parallel-20261201-v1/target/release/deps/gemm-554fd57dd7725535)
+
+running 1 test
+test fp32_gemm_forward_vjp_and_batched_reuse_on_sm80 ... SM80 GEMM/VJP correctness: event_elapsed_ms=121.20269, explicit_peak=336, device_free_before=41960407040 after=41958309888
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+
++ rc=0
++ set +x
+phase=gemm exit=0 end=2026-12-01T13:56:08Z
+gpu_after_gemm=GPU-9fa6138c-37ec-2bf8-b4ea-ccefa87be0c5, NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 0, 40442, 2 compute_clients=0

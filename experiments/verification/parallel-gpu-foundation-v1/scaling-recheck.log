@@ -1,0 +1,9 @@
+2026-12-01T13:18:26Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> cargo run --locked --offline -p cra-models --bin scaling-profile --
++zsh:3> cmp - experiments/verification/parallel-gpu-foundation-v1/scaling-profile.json
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.12s
+     Running `target/debug/scaling-profile`
++zsh:3> set +x
+generated_profile_byte_equality=PASS
+2026-12-01T13:18:27Z

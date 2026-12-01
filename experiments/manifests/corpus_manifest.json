@@ -1,0 +1,29 @@
+{
+  "experiment": "CRA-EXP-001",
+  "status": "formal_admission_blocked",
+  "formal_training_ready": false,
+  "formal_training_shards": [],
+  "formal_tokenizer_release": null,
+  "smoke_bundle": "../evaluations/synthetic-smoke-v1/manifest.json",
+  "external_sources": "../../data/al-mathcorpus/acquisition/textbook-sources.tsv",
+  "nemotron_status": "candidate_only_separate_control_after_audit",
+  "nemotron_candidate_audit": "../verification/nemotron-candidate-audit-v1/report.json",
+  "admission_audit": "../verification/formal-corpus-admission-v1/admission.json",
+  "programmatic_candidate": "../corpora/programmatic-math-v2/manifest.json",
+  "programmatic_candidate_status": "training_candidate_not_admitted",
+  "programmatic_quality_audit": "../verification/programmatic-quality-v2.json",
+  "superseded_programmatic_bundles": {
+    "status": "excluded_from_formal_use_and_training_mix",
+    "manifests": ["../corpora/programmatic-math-v1/manifest.json", "../corpora/programmatic-math-reserve-v1/manifest.json"],
+    "quality_audit": "../verification/programmatic-quality-legacy-v1.json"
+  },
+  "programmatic_reserve": {
+    "manifest": "../corpora/programmatic-math-reserve-v2/manifest.json",
+    "status": "training_candidate_not_admitted",
+    "train_items": 1096000,
+    "validation_items": 0,
+    "validation_policy": "use_validation_from_hash_pinned_programmatic_candidate",
+    "estimated_tokens_mid": 109386782
+  },
+  "pending": ["verbatim_dependency_closure", "cross_source_exact_and_semantic_deduplication", "formal_source_and_family_splits", "blind_test_and_exam_exclusion_index", "programmatic_candidate_admission", "measured_token_mix"]
+}

@@ -1,0 +1,92 @@
+2026-12-01T13:22:09Z
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+archive=decoder-mixed-replay-v1/
+./compile-attempt.log: OK
+./compile-r1.log: OK
+./counterfactual.json: OK
+./device-preflight.log: OK
+./fixed-host-regression.log: OK
+./host-commands.sh: OK
+./host-final/binary.SHA256SUMS: OK
+./host-final/oracle.SHA256SUMS: OK
+./host-final/regression.log: OK
+./host-final/source-check.log: OK
+./host-final/source.SHA256SUMS: OK
+./host-mixed.log: OK
+./host-r2/binary.SHA256SUMS: OK
+./host-r2/counterfactual.json: OK
+./host-r2/environment.log: OK
+./host-r2/host-binaries.tar.gz: OK
+./host-r2/input-check.log: OK
+./host-r2/mixed.log: OK
+./host-r2/oracle.SHA256SUMS: OK
+./host-r2/regression.log: OK
+./host-r2/source-check.log: OK
+./host-r2/source-snapshot.tar.gz: OK
+./host-r2/source.SHA256SUMS: OK
+./host-r2/train10.log: OK
+./host-r2/train10/C0.host-bf16.step7.ckpt: OK
+./host-r2/train10/C0.host-f32.step7.ckpt: OK
+./host-r2/train10/L0.host-bf16.step7.ckpt: OK
+./host-r2/train10/L0.host-f32.step7.ckpt: OK
+./host-r2/train10/T0.host-bf16.step7.ckpt: OK
+./host-r2/train10/T0.host-f32.step7.ckpt: OK
+./host-r2/train10/modules.csv: OK
+./host-r2/train10/report.json: OK
+./host-r2/train10/state_norms.jsonl: OK
+./host-r2/train10/steps.csv: OK
+./host-r2/train10/train.log: OK
+./host-r2/train100.log: OK
+./host-r2/train100/C0.host-bf16.step73.ckpt: OK
+./host-r2/train100/C0.host-f32.step73.ckpt: OK
+./host-r2/train100/L0.host-bf16.step73.ckpt: OK
+./host-r2/train100/L0.host-f32.step73.ckpt: OK
+./host-r2/train100/T0.host-bf16.step73.ckpt: OK
+./host-r2/train100/T0.host-f32.step73.ckpt: OK
+./host-r2/train100/modules.csv: OK
+./host-r2/train100/report.json: OK
+./host-r2/train100/state_norms.jsonl: OK
+./host-r2/train100/steps.csv: OK
+./host-r2/train100/train.log: OK
+./host-r2/trajectory-summary.json: OK
+./legacy-oracle-controlled.log: OK
+./legacy-oracle-regression.log: OK
+./oracle-generation.log: OK
+./oracle/C0.json: OK
+./oracle/L0.json: OK
+./oracle/T0.json: OK
+./precision-and-gates.md: OK
+./results.md: OK
+./workspace-r2.log: OK
+./workspace.log: OK
+archive=three-arm-cuda-decoder-v1/
+a100-decoder-overlay.tar.gz: OK
+overlay-source.SHA256SUMS: OK
+host-final.log: OK
+workspace-and-fixed-regression.log: OK
+archive=a100-fixed-fixture-v1/
+device.log: OK
+device-bf16-oracle.log: OK
+oracle-generation.log: OK
+local-workspace.log: OK
+device-postcondition.log: OK
+remote-command.sh: OK
+remote-oracle-command.sh: OK
+bf16-oracle.SHA256SUMS: OK
+archive=forward/three-arm-cpu-v1/
+model-inventory.json: OK
+run.log: OK
+archive=forward/three-arm-parameter-control-cpu-v1/
+parameter-control.json: OK
+run.log: OK
+source.SHA256SUMS: OK
+device.log: OK
+device-r1.log: OK
+device-postcheck.log: OK
+device-command.sh: OK
+device-retry-command.sh: OK
+cuda-portability.tar.gz: OK
+cuda-portability.SHA256SUMS: OK
+host-cuda-portability.log: OK
+workspace-cuda-portability.log: OK
+2026-12-01T13:22:09Z

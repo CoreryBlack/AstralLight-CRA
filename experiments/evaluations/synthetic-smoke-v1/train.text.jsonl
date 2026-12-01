@@ -1,0 +1,1896 @@
+{"text":"Compute 1 + 1. Give a single integer.\nAnswer: 2"}
+{"text":"Compute 1 times 1. Give a single integer.\nAnswer: 1"}
+{"text":"Compute 1 + 2. Give a single integer.\nAnswer: 3"}
+{"text":"Compute 1 times 2. Give a single integer.\nAnswer: 2"}
+{"text":"Compute 1 + 3. Give a single integer.\nAnswer: 4"}
+{"text":"Compute 1 times 3. Give a single integer.\nAnswer: 3"}
+{"text":"Compute 1 + 4. Give a single integer.\nAnswer: 5"}
+{"text":"Compute 1 times 4. Give a single integer.\nAnswer: 4"}
+{"text":"Compute 1 + 5. Give a single integer.\nAnswer: 6"}
+{"text":"Compute 1 times 5. Give a single integer.\nAnswer: 5"}
+{"text":"Compute 1 + 6. Give a single integer.\nAnswer: 7"}
+{"text":"Compute 1 times 6. Give a single integer.\nAnswer: 6"}
+{"text":"Compute 1 + 7. Give a single integer.\nAnswer: 8"}
+{"text":"Compute 1 times 7. Give a single integer.\nAnswer: 7"}
+{"text":"Compute 1 + 8. Give a single integer.\nAnswer: 9"}
+{"text":"Compute 1 times 8. Give a single integer.\nAnswer: 8"}
+{"text":"Compute 1 + 9. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 1 times 9. Give a single integer.\nAnswer: 9"}
+{"text":"Compute 1 + 10. Give a single integer.\nAnswer: 11"}
+{"text":"Compute 1 times 10. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 1 + 11. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 1 times 11. Give a single integer.\nAnswer: 11"}
+{"text":"Compute 1 + 12. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 1 times 12. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 1 + 13. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 1 times 13. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 1 + 14. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 1 times 14. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 1 + 15. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 1 times 15. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 1 + 16. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 1 times 16. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 1 + 17. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 1 times 17. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 1 + 18. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 1 times 18. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 1 + 19. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 1 times 19. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 1 + 20. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 1 times 20. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 1 + 21. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 1 times 21. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 1 + 22. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 1 times 22. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 1 + 23. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 1 times 23. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 1 + 24. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 1 times 24. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 1 + 25. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 1 times 25. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 1 + 26. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 1 times 26. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 1 + 27. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 1 times 27. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 1 + 28. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 1 times 28. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 1 + 29. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 1 times 29. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 1 + 30. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 1 times 30. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 1 + 31. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 1 times 31. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 1 + 32. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 1 times 32. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 1 + 33. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 1 times 33. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 1 + 34. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 1 times 34. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 1 + 35. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 1 times 35. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 1 + 36. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 1 times 36. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 1 + 37. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 1 times 37. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 1 + 38. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 1 times 38. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 1 + 39. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 1 times 39. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 1 + 40. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 1 times 40. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 2 + 2. Give a single integer.\nAnswer: 4"}
+{"text":"Compute 2 times 2. Give a single integer.\nAnswer: 4"}
+{"text":"Compute 2 + 3. Give a single integer.\nAnswer: 5"}
+{"text":"Compute 2 times 3. Give a single integer.\nAnswer: 6"}
+{"text":"Compute 2 + 4. Give a single integer.\nAnswer: 6"}
+{"text":"Compute 2 times 4. Give a single integer.\nAnswer: 8"}
+{"text":"Compute 2 + 5. Give a single integer.\nAnswer: 7"}
+{"text":"Compute 2 times 5. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 2 + 6. Give a single integer.\nAnswer: 8"}
+{"text":"Compute 2 times 6. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 2 + 7. Give a single integer.\nAnswer: 9"}
+{"text":"Compute 2 times 7. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 2 + 8. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 2 times 8. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 2 + 9. Give a single integer.\nAnswer: 11"}
+{"text":"Compute 2 times 9. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 2 + 10. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 2 times 10. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 2 + 11. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 2 times 11. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 2 + 12. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 2 times 12. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 2 + 13. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 2 times 13. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 2 + 14. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 2 times 14. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 2 + 15. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 2 times 15. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 2 + 16. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 2 times 16. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 2 + 17. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 2 times 17. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 2 + 18. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 2 times 18. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 2 + 19. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 2 times 19. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 2 + 20. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 2 times 20. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 2 + 21. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 2 times 21. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 2 + 22. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 2 times 22. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 2 + 23. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 2 times 23. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 2 + 24. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 2 times 24. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 2 + 25. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 2 times 25. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 2 + 26. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 2 times 26. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 2 + 27. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 2 times 27. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 2 + 28. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 2 times 28. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 2 + 29. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 2 times 29. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 2 + 30. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 2 times 30. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 2 + 31. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 2 times 31. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 2 + 32. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 2 times 32. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 2 + 33. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 2 times 33. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 2 + 34. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 2 times 34. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 2 + 35. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 2 times 35. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 2 + 36. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 2 times 36. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 2 + 37. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 2 times 37. Give a single integer.\nAnswer: 74"}
+{"text":"Compute 2 + 38. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 2 times 38. Give a single integer.\nAnswer: 76"}
+{"text":"Compute 2 + 39. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 2 times 39. Give a single integer.\nAnswer: 78"}
+{"text":"Compute 2 + 40. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 2 times 40. Give a single integer.\nAnswer: 80"}
+{"text":"Compute 3 + 3. Give a single integer.\nAnswer: 6"}
+{"text":"Compute 3 times 3. Give a single integer.\nAnswer: 9"}
+{"text":"Compute 3 + 4. Give a single integer.\nAnswer: 7"}
+{"text":"Compute 3 times 4. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 3 + 5. Give a single integer.\nAnswer: 8"}
+{"text":"Compute 3 times 5. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 3 + 6. Give a single integer.\nAnswer: 9"}
+{"text":"Compute 3 times 6. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 3 + 7. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 3 times 7. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 3 + 8. Give a single integer.\nAnswer: 11"}
+{"text":"Compute 3 times 8. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 3 + 9. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 3 times 9. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 3 + 10. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 3 times 10. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 3 + 11. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 3 times 11. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 3 + 12. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 3 times 12. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 3 + 13. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 3 times 13. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 3 + 14. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 3 times 14. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 3 + 15. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 3 times 15. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 3 + 16. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 3 times 16. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 3 + 17. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 3 times 17. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 3 + 18. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 3 times 18. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 3 + 19. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 3 times 19. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 3 + 20. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 3 times 20. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 3 + 21. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 3 times 21. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 3 + 22. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 3 times 22. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 3 + 23. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 3 times 23. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 3 + 24. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 3 times 24. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 3 + 25. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 3 times 25. Give a single integer.\nAnswer: 75"}
+{"text":"Compute 3 + 26. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 3 times 26. Give a single integer.\nAnswer: 78"}
+{"text":"Compute 3 + 27. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 3 times 27. Give a single integer.\nAnswer: 81"}
+{"text":"Compute 3 + 28. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 3 times 28. Give a single integer.\nAnswer: 84"}
+{"text":"Compute 3 + 29. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 3 times 29. Give a single integer.\nAnswer: 87"}
+{"text":"Compute 3 + 30. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 3 times 30. Give a single integer.\nAnswer: 90"}
+{"text":"Compute 3 + 31. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 3 times 31. Give a single integer.\nAnswer: 93"}
+{"text":"Compute 3 + 32. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 3 times 32. Give a single integer.\nAnswer: 96"}
+{"text":"Compute 3 + 33. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 3 times 33. Give a single integer.\nAnswer: 99"}
+{"text":"Compute 3 + 34. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 3 times 34. Give a single integer.\nAnswer: 102"}
+{"text":"Compute 3 + 35. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 3 times 35. Give a single integer.\nAnswer: 105"}
+{"text":"Compute 3 + 36. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 3 times 36. Give a single integer.\nAnswer: 108"}
+{"text":"Compute 3 + 37. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 3 times 37. Give a single integer.\nAnswer: 111"}
+{"text":"Compute 3 + 38. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 3 times 38. Give a single integer.\nAnswer: 114"}
+{"text":"Compute 3 + 39. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 3 times 39. Give a single integer.\nAnswer: 117"}
+{"text":"Compute 3 + 40. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 3 times 40. Give a single integer.\nAnswer: 120"}
+{"text":"Compute 4 + 4. Give a single integer.\nAnswer: 8"}
+{"text":"Compute 4 times 4. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 4 + 5. Give a single integer.\nAnswer: 9"}
+{"text":"Compute 4 times 5. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 4 + 6. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 4 times 6. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 4 + 7. Give a single integer.\nAnswer: 11"}
+{"text":"Compute 4 times 7. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 4 + 8. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 4 times 8. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 4 + 9. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 4 times 9. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 4 + 10. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 4 times 10. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 4 + 11. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 4 times 11. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 4 + 12. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 4 times 12. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 4 + 13. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 4 times 13. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 4 + 14. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 4 times 14. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 4 + 15. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 4 times 15. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 4 + 16. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 4 times 16. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 4 + 17. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 4 times 17. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 4 + 18. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 4 times 18. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 4 + 19. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 4 times 19. Give a single integer.\nAnswer: 76"}
+{"text":"Compute 4 + 20. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 4 times 20. Give a single integer.\nAnswer: 80"}
+{"text":"Compute 4 + 21. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 4 times 21. Give a single integer.\nAnswer: 84"}
+{"text":"Compute 4 + 22. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 4 times 22. Give a single integer.\nAnswer: 88"}
+{"text":"Compute 4 + 23. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 4 times 23. Give a single integer.\nAnswer: 92"}
+{"text":"Compute 4 + 24. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 4 times 24. Give a single integer.\nAnswer: 96"}
+{"text":"Compute 4 + 25. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 4 times 25. Give a single integer.\nAnswer: 100"}
+{"text":"Compute 4 + 26. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 4 times 26. Give a single integer.\nAnswer: 104"}
+{"text":"Compute 4 + 27. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 4 times 27. Give a single integer.\nAnswer: 108"}
+{"text":"Compute 4 + 28. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 4 times 28. Give a single integer.\nAnswer: 112"}
+{"text":"Compute 4 + 29. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 4 times 29. Give a single integer.\nAnswer: 116"}
+{"text":"Compute 4 + 30. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 4 times 30. Give a single integer.\nAnswer: 120"}
+{"text":"Compute 4 + 31. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 4 times 31. Give a single integer.\nAnswer: 124"}
+{"text":"Compute 4 + 32. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 4 times 32. Give a single integer.\nAnswer: 128"}
+{"text":"Compute 4 + 33. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 4 times 33. Give a single integer.\nAnswer: 132"}
+{"text":"Compute 4 + 34. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 4 times 34. Give a single integer.\nAnswer: 136"}
+{"text":"Compute 4 + 35. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 4 times 35. Give a single integer.\nAnswer: 140"}
+{"text":"Compute 4 + 36. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 4 times 36. Give a single integer.\nAnswer: 144"}
+{"text":"Compute 4 + 37. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 4 times 37. Give a single integer.\nAnswer: 148"}
+{"text":"Compute 4 + 38. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 4 times 38. Give a single integer.\nAnswer: 152"}
+{"text":"Compute 4 + 39. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 4 times 39. Give a single integer.\nAnswer: 156"}
+{"text":"Compute 4 + 40. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 4 times 40. Give a single integer.\nAnswer: 160"}
+{"text":"Compute 5 + 5. Give a single integer.\nAnswer: 10"}
+{"text":"Compute 5 times 5. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 5 + 6. Give a single integer.\nAnswer: 11"}
+{"text":"Compute 5 times 6. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 5 + 7. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 5 times 7. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 5 + 8. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 5 times 8. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 5 + 9. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 5 times 9. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 5 + 10. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 5 times 10. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 5 + 11. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 5 times 11. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 5 + 12. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 5 times 12. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 5 + 13. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 5 times 13. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 5 + 14. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 5 times 14. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 5 + 15. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 5 times 15. Give a single integer.\nAnswer: 75"}
+{"text":"Compute 5 + 16. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 5 times 16. Give a single integer.\nAnswer: 80"}
+{"text":"Compute 5 + 17. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 5 times 17. Give a single integer.\nAnswer: 85"}
+{"text":"Compute 5 + 18. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 5 times 18. Give a single integer.\nAnswer: 90"}
+{"text":"Compute 5 + 19. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 5 times 19. Give a single integer.\nAnswer: 95"}
+{"text":"Compute 5 + 20. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 5 times 20. Give a single integer.\nAnswer: 100"}
+{"text":"Compute 5 + 21. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 5 times 21. Give a single integer.\nAnswer: 105"}
+{"text":"Compute 5 + 22. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 5 times 22. Give a single integer.\nAnswer: 110"}
+{"text":"Compute 5 + 23. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 5 times 23. Give a single integer.\nAnswer: 115"}
+{"text":"Compute 5 + 24. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 5 times 24. Give a single integer.\nAnswer: 120"}
+{"text":"Compute 5 + 25. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 5 times 25. Give a single integer.\nAnswer: 125"}
+{"text":"Compute 5 + 26. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 5 times 26. Give a single integer.\nAnswer: 130"}
+{"text":"Compute 5 + 27. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 5 times 27. Give a single integer.\nAnswer: 135"}
+{"text":"Compute 5 + 28. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 5 times 28. Give a single integer.\nAnswer: 140"}
+{"text":"Compute 5 + 29. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 5 times 29. Give a single integer.\nAnswer: 145"}
+{"text":"Compute 5 + 30. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 5 times 30. Give a single integer.\nAnswer: 150"}
+{"text":"Compute 5 + 31. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 5 times 31. Give a single integer.\nAnswer: 155"}
+{"text":"Compute 5 + 32. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 5 times 32. Give a single integer.\nAnswer: 160"}
+{"text":"Compute 5 + 33. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 5 times 33. Give a single integer.\nAnswer: 165"}
+{"text":"Compute 5 + 34. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 5 times 34. Give a single integer.\nAnswer: 170"}
+{"text":"Compute 5 + 35. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 5 times 35. Give a single integer.\nAnswer: 175"}
+{"text":"Compute 5 + 36. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 5 times 36. Give a single integer.\nAnswer: 180"}
+{"text":"Compute 5 + 37. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 5 times 37. Give a single integer.\nAnswer: 185"}
+{"text":"Compute 5 + 38. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 5 times 38. Give a single integer.\nAnswer: 190"}
+{"text":"Compute 5 + 39. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 5 times 39. Give a single integer.\nAnswer: 195"}
+{"text":"Compute 5 + 40. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 5 times 40. Give a single integer.\nAnswer: 200"}
+{"text":"Compute 6 + 6. Give a single integer.\nAnswer: 12"}
+{"text":"Compute 6 times 6. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 6 + 7. Give a single integer.\nAnswer: 13"}
+{"text":"Compute 6 times 7. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 6 + 8. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 6 times 8. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 6 + 9. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 6 times 9. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 6 + 10. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 6 times 10. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 6 + 11. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 6 times 11. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 6 + 12. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 6 times 12. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 6 + 13. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 6 times 13. Give a single integer.\nAnswer: 78"}
+{"text":"Compute 6 + 14. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 6 times 14. Give a single integer.\nAnswer: 84"}
+{"text":"Compute 6 + 15. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 6 times 15. Give a single integer.\nAnswer: 90"}
+{"text":"Compute 6 + 16. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 6 times 16. Give a single integer.\nAnswer: 96"}
+{"text":"Compute 6 + 17. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 6 times 17. Give a single integer.\nAnswer: 102"}
+{"text":"Compute 6 + 18. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 6 times 18. Give a single integer.\nAnswer: 108"}
+{"text":"Compute 6 + 19. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 6 times 19. Give a single integer.\nAnswer: 114"}
+{"text":"Compute 6 + 20. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 6 times 20. Give a single integer.\nAnswer: 120"}
+{"text":"Compute 6 + 21. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 6 times 21. Give a single integer.\nAnswer: 126"}
+{"text":"Compute 6 + 22. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 6 times 22. Give a single integer.\nAnswer: 132"}
+{"text":"Compute 6 + 23. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 6 times 23. Give a single integer.\nAnswer: 138"}
+{"text":"Compute 6 + 24. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 6 times 24. Give a single integer.\nAnswer: 144"}
+{"text":"Compute 6 + 25. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 6 times 25. Give a single integer.\nAnswer: 150"}
+{"text":"Compute 6 + 26. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 6 times 26. Give a single integer.\nAnswer: 156"}
+{"text":"Compute 6 + 27. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 6 times 27. Give a single integer.\nAnswer: 162"}
+{"text":"Compute 6 + 28. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 6 times 28. Give a single integer.\nAnswer: 168"}
+{"text":"Compute 6 + 29. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 6 times 29. Give a single integer.\nAnswer: 174"}
+{"text":"Compute 6 + 30. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 6 times 30. Give a single integer.\nAnswer: 180"}
+{"text":"Compute 6 + 31. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 6 times 31. Give a single integer.\nAnswer: 186"}
+{"text":"Compute 6 + 32. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 6 times 32. Give a single integer.\nAnswer: 192"}
+{"text":"Compute 6 + 33. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 6 times 33. Give a single integer.\nAnswer: 198"}
+{"text":"Compute 6 + 34. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 6 times 34. Give a single integer.\nAnswer: 204"}
+{"text":"Compute 6 + 35. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 6 times 35. Give a single integer.\nAnswer: 210"}
+{"text":"Compute 6 + 36. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 6 times 36. Give a single integer.\nAnswer: 216"}
+{"text":"Compute 6 + 37. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 6 times 37. Give a single integer.\nAnswer: 222"}
+{"text":"Compute 6 + 38. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 6 times 38. Give a single integer.\nAnswer: 228"}
+{"text":"Compute 6 + 39. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 6 times 39. Give a single integer.\nAnswer: 234"}
+{"text":"Compute 6 + 40. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 6 times 40. Give a single integer.\nAnswer: 240"}
+{"text":"Compute 7 + 7. Give a single integer.\nAnswer: 14"}
+{"text":"Compute 7 times 7. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 7 + 8. Give a single integer.\nAnswer: 15"}
+{"text":"Compute 7 times 8. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 7 + 9. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 7 times 9. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 7 + 10. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 7 times 10. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 7 + 11. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 7 times 11. Give a single integer.\nAnswer: 77"}
+{"text":"Compute 7 + 12. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 7 times 12. Give a single integer.\nAnswer: 84"}
+{"text":"Compute 7 + 13. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 7 times 13. Give a single integer.\nAnswer: 91"}
+{"text":"Compute 7 + 14. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 7 times 14. Give a single integer.\nAnswer: 98"}
+{"text":"Compute 7 + 15. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 7 times 15. Give a single integer.\nAnswer: 105"}
+{"text":"Compute 7 + 16. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 7 times 16. Give a single integer.\nAnswer: 112"}
+{"text":"Compute 7 + 17. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 7 times 17. Give a single integer.\nAnswer: 119"}
+{"text":"Compute 7 + 18. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 7 times 18. Give a single integer.\nAnswer: 126"}
+{"text":"Compute 7 + 19. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 7 times 19. Give a single integer.\nAnswer: 133"}
+{"text":"Compute 7 + 20. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 7 times 20. Give a single integer.\nAnswer: 140"}
+{"text":"Compute 7 + 21. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 7 times 21. Give a single integer.\nAnswer: 147"}
+{"text":"Compute 7 + 22. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 7 times 22. Give a single integer.\nAnswer: 154"}
+{"text":"Compute 7 + 23. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 7 times 23. Give a single integer.\nAnswer: 161"}
+{"text":"Compute 7 + 24. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 7 times 24. Give a single integer.\nAnswer: 168"}
+{"text":"Compute 7 + 25. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 7 times 25. Give a single integer.\nAnswer: 175"}
+{"text":"Compute 7 + 26. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 7 times 26. Give a single integer.\nAnswer: 182"}
+{"text":"Compute 7 + 27. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 7 times 27. Give a single integer.\nAnswer: 189"}
+{"text":"Compute 7 + 28. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 7 times 28. Give a single integer.\nAnswer: 196"}
+{"text":"Compute 7 + 29. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 7 times 29. Give a single integer.\nAnswer: 203"}
+{"text":"Compute 7 + 30. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 7 times 30. Give a single integer.\nAnswer: 210"}
+{"text":"Compute 7 + 31. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 7 times 31. Give a single integer.\nAnswer: 217"}
+{"text":"Compute 7 + 32. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 7 times 32. Give a single integer.\nAnswer: 224"}
+{"text":"Compute 7 + 33. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 7 times 33. Give a single integer.\nAnswer: 231"}
+{"text":"Compute 7 + 34. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 7 times 34. Give a single integer.\nAnswer: 238"}
+{"text":"Compute 7 + 35. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 7 times 35. Give a single integer.\nAnswer: 245"}
+{"text":"Compute 7 + 36. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 7 times 36. Give a single integer.\nAnswer: 252"}
+{"text":"Compute 7 + 37. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 7 times 37. Give a single integer.\nAnswer: 259"}
+{"text":"Compute 7 + 38. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 7 times 38. Give a single integer.\nAnswer: 266"}
+{"text":"Compute 7 + 39. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 7 times 39. Give a single integer.\nAnswer: 273"}
+{"text":"Compute 7 + 40. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 7 times 40. Give a single integer.\nAnswer: 280"}
+{"text":"Compute 8 + 8. Give a single integer.\nAnswer: 16"}
+{"text":"Compute 8 times 8. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 8 + 9. Give a single integer.\nAnswer: 17"}
+{"text":"Compute 8 times 9. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 8 + 10. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 8 times 10. Give a single integer.\nAnswer: 80"}
+{"text":"Compute 8 + 11. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 8 times 11. Give a single integer.\nAnswer: 88"}
+{"text":"Compute 8 + 12. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 8 times 12. Give a single integer.\nAnswer: 96"}
+{"text":"Compute 8 + 13. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 8 times 13. Give a single integer.\nAnswer: 104"}
+{"text":"Compute 8 + 14. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 8 times 14. Give a single integer.\nAnswer: 112"}
+{"text":"Compute 8 + 15. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 8 times 15. Give a single integer.\nAnswer: 120"}
+{"text":"Compute 8 + 16. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 8 times 16. Give a single integer.\nAnswer: 128"}
+{"text":"Compute 8 + 17. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 8 times 17. Give a single integer.\nAnswer: 136"}
+{"text":"Compute 8 + 18. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 8 times 18. Give a single integer.\nAnswer: 144"}
+{"text":"Compute 8 + 19. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 8 times 19. Give a single integer.\nAnswer: 152"}
+{"text":"Compute 8 + 20. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 8 times 20. Give a single integer.\nAnswer: 160"}
+{"text":"Compute 8 + 21. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 8 times 21. Give a single integer.\nAnswer: 168"}
+{"text":"Compute 8 + 22. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 8 times 22. Give a single integer.\nAnswer: 176"}
+{"text":"Compute 8 + 23. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 8 times 23. Give a single integer.\nAnswer: 184"}
+{"text":"Compute 8 + 24. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 8 times 24. Give a single integer.\nAnswer: 192"}
+{"text":"Compute 8 + 25. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 8 times 25. Give a single integer.\nAnswer: 200"}
+{"text":"Compute 8 + 26. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 8 times 26. Give a single integer.\nAnswer: 208"}
+{"text":"Compute 8 + 27. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 8 times 27. Give a single integer.\nAnswer: 216"}
+{"text":"Compute 8 + 28. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 8 times 28. Give a single integer.\nAnswer: 224"}
+{"text":"Compute 8 + 29. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 8 times 29. Give a single integer.\nAnswer: 232"}
+{"text":"Compute 8 + 30. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 8 times 30. Give a single integer.\nAnswer: 240"}
+{"text":"Compute 8 + 31. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 8 times 31. Give a single integer.\nAnswer: 248"}
+{"text":"Compute 8 + 32. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 8 times 32. Give a single integer.\nAnswer: 256"}
+{"text":"Compute 8 + 33. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 8 times 33. Give a single integer.\nAnswer: 264"}
+{"text":"Compute 8 + 34. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 8 times 34. Give a single integer.\nAnswer: 272"}
+{"text":"Compute 8 + 35. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 8 times 35. Give a single integer.\nAnswer: 280"}
+{"text":"Compute 8 + 36. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 8 times 36. Give a single integer.\nAnswer: 288"}
+{"text":"Compute 8 + 37. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 8 times 37. Give a single integer.\nAnswer: 296"}
+{"text":"Compute 8 + 38. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 8 times 38. Give a single integer.\nAnswer: 304"}
+{"text":"Compute 8 + 39. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 8 times 39. Give a single integer.\nAnswer: 312"}
+{"text":"Compute 8 + 40. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 8 times 40. Give a single integer.\nAnswer: 320"}
+{"text":"Compute 9 + 9. Give a single integer.\nAnswer: 18"}
+{"text":"Compute 9 times 9. Give a single integer.\nAnswer: 81"}
+{"text":"Compute 9 + 10. Give a single integer.\nAnswer: 19"}
+{"text":"Compute 9 times 10. Give a single integer.\nAnswer: 90"}
+{"text":"Compute 9 + 11. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 9 times 11. Give a single integer.\nAnswer: 99"}
+{"text":"Compute 9 + 12. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 9 times 12. Give a single integer.\nAnswer: 108"}
+{"text":"Compute 9 + 13. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 9 times 13. Give a single integer.\nAnswer: 117"}
+{"text":"Compute 9 + 14. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 9 times 14. Give a single integer.\nAnswer: 126"}
+{"text":"Compute 9 + 15. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 9 times 15. Give a single integer.\nAnswer: 135"}
+{"text":"Compute 9 + 16. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 9 times 16. Give a single integer.\nAnswer: 144"}
+{"text":"Compute 9 + 17. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 9 times 17. Give a single integer.\nAnswer: 153"}
+{"text":"Compute 9 + 18. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 9 times 18. Give a single integer.\nAnswer: 162"}
+{"text":"Compute 9 + 19. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 9 times 19. Give a single integer.\nAnswer: 171"}
+{"text":"Compute 9 + 20. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 9 times 20. Give a single integer.\nAnswer: 180"}
+{"text":"Compute 9 + 21. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 9 times 21. Give a single integer.\nAnswer: 189"}
+{"text":"Compute 9 + 22. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 9 times 22. Give a single integer.\nAnswer: 198"}
+{"text":"Compute 9 + 23. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 9 times 23. Give a single integer.\nAnswer: 207"}
+{"text":"Compute 9 + 24. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 9 times 24. Give a single integer.\nAnswer: 216"}
+{"text":"Compute 9 + 25. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 9 times 25. Give a single integer.\nAnswer: 225"}
+{"text":"Compute 9 + 26. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 9 times 26. Give a single integer.\nAnswer: 234"}
+{"text":"Compute 9 + 27. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 9 times 27. Give a single integer.\nAnswer: 243"}
+{"text":"Compute 9 + 28. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 9 times 28. Give a single integer.\nAnswer: 252"}
+{"text":"Compute 9 + 29. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 9 times 29. Give a single integer.\nAnswer: 261"}
+{"text":"Compute 9 + 30. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 9 times 30. Give a single integer.\nAnswer: 270"}
+{"text":"Compute 9 + 31. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 9 times 31. Give a single integer.\nAnswer: 279"}
+{"text":"Compute 9 + 32. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 9 times 32. Give a single integer.\nAnswer: 288"}
+{"text":"Compute 9 + 33. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 9 times 33. Give a single integer.\nAnswer: 297"}
+{"text":"Compute 9 + 34. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 9 times 34. Give a single integer.\nAnswer: 306"}
+{"text":"Compute 9 + 35. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 9 times 35. Give a single integer.\nAnswer: 315"}
+{"text":"Compute 9 + 36. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 9 times 36. Give a single integer.\nAnswer: 324"}
+{"text":"Compute 9 + 37. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 9 times 37. Give a single integer.\nAnswer: 333"}
+{"text":"Compute 9 + 38. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 9 times 38. Give a single integer.\nAnswer: 342"}
+{"text":"Compute 9 + 39. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 9 times 39. Give a single integer.\nAnswer: 351"}
+{"text":"Compute 9 + 40. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 9 times 40. Give a single integer.\nAnswer: 360"}
+{"text":"Compute 10 + 10. Give a single integer.\nAnswer: 20"}
+{"text":"Compute 10 times 10. Give a single integer.\nAnswer: 100"}
+{"text":"Compute 10 + 11. Give a single integer.\nAnswer: 21"}
+{"text":"Compute 10 times 11. Give a single integer.\nAnswer: 110"}
+{"text":"Compute 10 + 12. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 10 times 12. Give a single integer.\nAnswer: 120"}
+{"text":"Compute 10 + 13. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 10 times 13. Give a single integer.\nAnswer: 130"}
+{"text":"Compute 10 + 14. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 10 times 14. Give a single integer.\nAnswer: 140"}
+{"text":"Compute 10 + 15. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 10 times 15. Give a single integer.\nAnswer: 150"}
+{"text":"Compute 10 + 16. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 10 times 16. Give a single integer.\nAnswer: 160"}
+{"text":"Compute 10 + 17. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 10 times 17. Give a single integer.\nAnswer: 170"}
+{"text":"Compute 10 + 18. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 10 times 18. Give a single integer.\nAnswer: 180"}
+{"text":"Compute 10 + 19. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 10 times 19. Give a single integer.\nAnswer: 190"}
+{"text":"Compute 10 + 20. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 10 times 20. Give a single integer.\nAnswer: 200"}
+{"text":"Compute 10 + 21. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 10 times 21. Give a single integer.\nAnswer: 210"}
+{"text":"Compute 10 + 22. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 10 times 22. Give a single integer.\nAnswer: 220"}
+{"text":"Compute 10 + 23. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 10 times 23. Give a single integer.\nAnswer: 230"}
+{"text":"Compute 10 + 24. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 10 times 24. Give a single integer.\nAnswer: 240"}
+{"text":"Compute 10 + 25. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 10 times 25. Give a single integer.\nAnswer: 250"}
+{"text":"Compute 10 + 26. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 10 times 26. Give a single integer.\nAnswer: 260"}
+{"text":"Compute 10 + 27. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 10 times 27. Give a single integer.\nAnswer: 270"}
+{"text":"Compute 10 + 28. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 10 times 28. Give a single integer.\nAnswer: 280"}
+{"text":"Compute 10 + 29. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 10 times 29. Give a single integer.\nAnswer: 290"}
+{"text":"Compute 10 + 30. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 10 times 30. Give a single integer.\nAnswer: 300"}
+{"text":"Compute 10 + 31. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 10 times 31. Give a single integer.\nAnswer: 310"}
+{"text":"Compute 10 + 32. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 10 times 32. Give a single integer.\nAnswer: 320"}
+{"text":"Compute 10 + 33. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 10 times 33. Give a single integer.\nAnswer: 330"}
+{"text":"Compute 10 + 34. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 10 times 34. Give a single integer.\nAnswer: 340"}
+{"text":"Compute 10 + 35. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 10 times 35. Give a single integer.\nAnswer: 350"}
+{"text":"Compute 10 + 36. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 10 times 36. Give a single integer.\nAnswer: 360"}
+{"text":"Compute 10 + 37. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 10 times 37. Give a single integer.\nAnswer: 370"}
+{"text":"Compute 10 + 38. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 10 times 38. Give a single integer.\nAnswer: 380"}
+{"text":"Compute 10 + 39. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 10 times 39. Give a single integer.\nAnswer: 390"}
+{"text":"Compute 10 + 40. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 10 times 40. Give a single integer.\nAnswer: 400"}
+{"text":"Compute 11 + 11. Give a single integer.\nAnswer: 22"}
+{"text":"Compute 11 times 11. Give a single integer.\nAnswer: 121"}
+{"text":"Compute 11 + 12. Give a single integer.\nAnswer: 23"}
+{"text":"Compute 11 times 12. Give a single integer.\nAnswer: 132"}
+{"text":"Compute 11 + 13. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 11 times 13. Give a single integer.\nAnswer: 143"}
+{"text":"Compute 11 + 14. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 11 times 14. Give a single integer.\nAnswer: 154"}
+{"text":"Compute 11 + 15. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 11 times 15. Give a single integer.\nAnswer: 165"}
+{"text":"Compute 11 + 16. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 11 times 16. Give a single integer.\nAnswer: 176"}
+{"text":"Compute 11 + 17. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 11 times 17. Give a single integer.\nAnswer: 187"}
+{"text":"Compute 11 + 18. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 11 times 18. Give a single integer.\nAnswer: 198"}
+{"text":"Compute 11 + 19. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 11 times 19. Give a single integer.\nAnswer: 209"}
+{"text":"Compute 11 + 20. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 11 times 20. Give a single integer.\nAnswer: 220"}
+{"text":"Compute 11 + 21. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 11 times 21. Give a single integer.\nAnswer: 231"}
+{"text":"Compute 11 + 22. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 11 times 22. Give a single integer.\nAnswer: 242"}
+{"text":"Compute 11 + 23. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 11 times 23. Give a single integer.\nAnswer: 253"}
+{"text":"Compute 11 + 24. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 11 times 24. Give a single integer.\nAnswer: 264"}
+{"text":"Compute 11 + 25. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 11 times 25. Give a single integer.\nAnswer: 275"}
+{"text":"Compute 11 + 26. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 11 times 26. Give a single integer.\nAnswer: 286"}
+{"text":"Compute 11 + 27. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 11 times 27. Give a single integer.\nAnswer: 297"}
+{"text":"Compute 11 + 28. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 11 times 28. Give a single integer.\nAnswer: 308"}
+{"text":"Compute 11 + 29. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 11 times 29. Give a single integer.\nAnswer: 319"}
+{"text":"Compute 11 + 30. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 11 times 30. Give a single integer.\nAnswer: 330"}
+{"text":"Compute 11 + 31. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 11 times 31. Give a single integer.\nAnswer: 341"}
+{"text":"Compute 11 + 32. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 11 times 32. Give a single integer.\nAnswer: 352"}
+{"text":"Compute 11 + 33. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 11 times 33. Give a single integer.\nAnswer: 363"}
+{"text":"Compute 11 + 34. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 11 times 34. Give a single integer.\nAnswer: 374"}
+{"text":"Compute 11 + 35. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 11 times 35. Give a single integer.\nAnswer: 385"}
+{"text":"Compute 11 + 36. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 11 times 36. Give a single integer.\nAnswer: 396"}
+{"text":"Compute 11 + 37. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 11 times 37. Give a single integer.\nAnswer: 407"}
+{"text":"Compute 11 + 38. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 11 times 38. Give a single integer.\nAnswer: 418"}
+{"text":"Compute 11 + 39. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 11 times 39. Give a single integer.\nAnswer: 429"}
+{"text":"Compute 11 + 40. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 11 times 40. Give a single integer.\nAnswer: 440"}
+{"text":"Compute 12 + 12. Give a single integer.\nAnswer: 24"}
+{"text":"Compute 12 times 12. Give a single integer.\nAnswer: 144"}
+{"text":"Compute 12 + 13. Give a single integer.\nAnswer: 25"}
+{"text":"Compute 12 times 13. Give a single integer.\nAnswer: 156"}
+{"text":"Compute 12 + 14. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 12 times 14. Give a single integer.\nAnswer: 168"}
+{"text":"Compute 12 + 15. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 12 times 15. Give a single integer.\nAnswer: 180"}
+{"text":"Compute 12 + 16. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 12 times 16. Give a single integer.\nAnswer: 192"}
+{"text":"Compute 12 + 17. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 12 times 17. Give a single integer.\nAnswer: 204"}
+{"text":"Compute 12 + 18. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 12 times 18. Give a single integer.\nAnswer: 216"}
+{"text":"Compute 12 + 19. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 12 times 19. Give a single integer.\nAnswer: 228"}
+{"text":"Compute 12 + 20. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 12 times 20. Give a single integer.\nAnswer: 240"}
+{"text":"Compute 12 + 21. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 12 times 21. Give a single integer.\nAnswer: 252"}
+{"text":"Compute 12 + 22. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 12 times 22. Give a single integer.\nAnswer: 264"}
+{"text":"Compute 12 + 23. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 12 times 23. Give a single integer.\nAnswer: 276"}
+{"text":"Compute 12 + 24. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 12 times 24. Give a single integer.\nAnswer: 288"}
+{"text":"Compute 12 + 25. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 12 times 25. Give a single integer.\nAnswer: 300"}
+{"text":"Compute 12 + 26. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 12 times 26. Give a single integer.\nAnswer: 312"}
+{"text":"Compute 12 + 27. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 12 times 27. Give a single integer.\nAnswer: 324"}
+{"text":"Compute 12 + 28. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 12 times 28. Give a single integer.\nAnswer: 336"}
+{"text":"Compute 12 + 29. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 12 times 29. Give a single integer.\nAnswer: 348"}
+{"text":"Compute 12 + 30. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 12 times 30. Give a single integer.\nAnswer: 360"}
+{"text":"Compute 12 + 31. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 12 times 31. Give a single integer.\nAnswer: 372"}
+{"text":"Compute 12 + 32. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 12 times 32. Give a single integer.\nAnswer: 384"}
+{"text":"Compute 12 + 33. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 12 times 33. Give a single integer.\nAnswer: 396"}
+{"text":"Compute 12 + 34. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 12 times 34. Give a single integer.\nAnswer: 408"}
+{"text":"Compute 12 + 35. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 12 times 35. Give a single integer.\nAnswer: 420"}
+{"text":"Compute 12 + 36. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 12 times 36. Give a single integer.\nAnswer: 432"}
+{"text":"Compute 12 + 37. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 12 times 37. Give a single integer.\nAnswer: 444"}
+{"text":"Compute 12 + 38. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 12 times 38. Give a single integer.\nAnswer: 456"}
+{"text":"Compute 12 + 39. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 12 times 39. Give a single integer.\nAnswer: 468"}
+{"text":"Compute 12 + 40. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 12 times 40. Give a single integer.\nAnswer: 480"}
+{"text":"Compute 13 + 13. Give a single integer.\nAnswer: 26"}
+{"text":"Compute 13 times 13. Give a single integer.\nAnswer: 169"}
+{"text":"Compute 13 + 14. Give a single integer.\nAnswer: 27"}
+{"text":"Compute 13 times 14. Give a single integer.\nAnswer: 182"}
+{"text":"Compute 13 + 15. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 13 times 15. Give a single integer.\nAnswer: 195"}
+{"text":"Compute 13 + 16. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 13 times 16. Give a single integer.\nAnswer: 208"}
+{"text":"Compute 13 + 17. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 13 times 17. Give a single integer.\nAnswer: 221"}
+{"text":"Compute 13 + 18. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 13 times 18. Give a single integer.\nAnswer: 234"}
+{"text":"Compute 13 + 19. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 13 times 19. Give a single integer.\nAnswer: 247"}
+{"text":"Compute 13 + 20. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 13 times 20. Give a single integer.\nAnswer: 260"}
+{"text":"Compute 13 + 21. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 13 times 21. Give a single integer.\nAnswer: 273"}
+{"text":"Compute 13 + 22. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 13 times 22. Give a single integer.\nAnswer: 286"}
+{"text":"Compute 13 + 23. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 13 times 23. Give a single integer.\nAnswer: 299"}
+{"text":"Compute 13 + 24. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 13 times 24. Give a single integer.\nAnswer: 312"}
+{"text":"Compute 13 + 25. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 13 times 25. Give a single integer.\nAnswer: 325"}
+{"text":"Compute 13 + 26. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 13 times 26. Give a single integer.\nAnswer: 338"}
+{"text":"Compute 13 + 27. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 13 times 27. Give a single integer.\nAnswer: 351"}
+{"text":"Compute 13 + 28. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 13 times 28. Give a single integer.\nAnswer: 364"}
+{"text":"Compute 13 + 29. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 13 times 29. Give a single integer.\nAnswer: 377"}
+{"text":"Compute 13 + 30. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 13 times 30. Give a single integer.\nAnswer: 390"}
+{"text":"Compute 13 + 31. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 13 times 31. Give a single integer.\nAnswer: 403"}
+{"text":"Compute 13 + 32. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 13 times 32. Give a single integer.\nAnswer: 416"}
+{"text":"Compute 13 + 33. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 13 times 33. Give a single integer.\nAnswer: 429"}
+{"text":"Compute 13 + 34. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 13 times 34. Give a single integer.\nAnswer: 442"}
+{"text":"Compute 13 + 35. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 13 times 35. Give a single integer.\nAnswer: 455"}
+{"text":"Compute 13 + 36. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 13 times 36. Give a single integer.\nAnswer: 468"}
+{"text":"Compute 13 + 37. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 13 times 37. Give a single integer.\nAnswer: 481"}
+{"text":"Compute 13 + 38. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 13 times 38. Give a single integer.\nAnswer: 494"}
+{"text":"Compute 13 + 39. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 13 times 39. Give a single integer.\nAnswer: 507"}
+{"text":"Compute 13 + 40. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 13 times 40. Give a single integer.\nAnswer: 520"}
+{"text":"Compute 14 + 14. Give a single integer.\nAnswer: 28"}
+{"text":"Compute 14 times 14. Give a single integer.\nAnswer: 196"}
+{"text":"Compute 14 + 15. Give a single integer.\nAnswer: 29"}
+{"text":"Compute 14 times 15. Give a single integer.\nAnswer: 210"}
+{"text":"Compute 14 + 16. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 14 times 16. Give a single integer.\nAnswer: 224"}
+{"text":"Compute 14 + 17. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 14 times 17. Give a single integer.\nAnswer: 238"}
+{"text":"Compute 14 + 18. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 14 times 18. Give a single integer.\nAnswer: 252"}
+{"text":"Compute 14 + 19. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 14 times 19. Give a single integer.\nAnswer: 266"}
+{"text":"Compute 14 + 20. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 14 times 20. Give a single integer.\nAnswer: 280"}
+{"text":"Compute 14 + 21. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 14 times 21. Give a single integer.\nAnswer: 294"}
+{"text":"Compute 14 + 22. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 14 times 22. Give a single integer.\nAnswer: 308"}
+{"text":"Compute 14 + 23. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 14 times 23. Give a single integer.\nAnswer: 322"}
+{"text":"Compute 14 + 24. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 14 times 24. Give a single integer.\nAnswer: 336"}
+{"text":"Compute 14 + 25. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 14 times 25. Give a single integer.\nAnswer: 350"}
+{"text":"Compute 14 + 26. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 14 times 26. Give a single integer.\nAnswer: 364"}
+{"text":"Compute 14 + 27. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 14 times 27. Give a single integer.\nAnswer: 378"}
+{"text":"Compute 14 + 28. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 14 times 28. Give a single integer.\nAnswer: 392"}
+{"text":"Compute 14 + 29. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 14 times 29. Give a single integer.\nAnswer: 406"}
+{"text":"Compute 14 + 30. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 14 times 30. Give a single integer.\nAnswer: 420"}
+{"text":"Compute 14 + 31. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 14 times 31. Give a single integer.\nAnswer: 434"}
+{"text":"Compute 14 + 32. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 14 times 32. Give a single integer.\nAnswer: 448"}
+{"text":"Compute 14 + 33. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 14 times 33. Give a single integer.\nAnswer: 462"}
+{"text":"Compute 14 + 34. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 14 times 34. Give a single integer.\nAnswer: 476"}
+{"text":"Compute 14 + 35. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 14 times 35. Give a single integer.\nAnswer: 490"}
+{"text":"Compute 14 + 36. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 14 times 36. Give a single integer.\nAnswer: 504"}
+{"text":"Compute 14 + 37. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 14 times 37. Give a single integer.\nAnswer: 518"}
+{"text":"Compute 14 + 38. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 14 times 38. Give a single integer.\nAnswer: 532"}
+{"text":"Compute 14 + 39. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 14 times 39. Give a single integer.\nAnswer: 546"}
+{"text":"Compute 14 + 40. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 14 times 40. Give a single integer.\nAnswer: 560"}
+{"text":"Compute 15 + 15. Give a single integer.\nAnswer: 30"}
+{"text":"Compute 15 times 15. Give a single integer.\nAnswer: 225"}
+{"text":"Compute 15 + 16. Give a single integer.\nAnswer: 31"}
+{"text":"Compute 15 times 16. Give a single integer.\nAnswer: 240"}
+{"text":"Compute 15 + 17. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 15 times 17. Give a single integer.\nAnswer: 255"}
+{"text":"Compute 15 + 18. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 15 times 18. Give a single integer.\nAnswer: 270"}
+{"text":"Compute 15 + 19. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 15 times 19. Give a single integer.\nAnswer: 285"}
+{"text":"Compute 15 + 20. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 15 times 20. Give a single integer.\nAnswer: 300"}
+{"text":"Compute 15 + 21. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 15 times 21. Give a single integer.\nAnswer: 315"}
+{"text":"Compute 15 + 22. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 15 times 22. Give a single integer.\nAnswer: 330"}
+{"text":"Compute 15 + 23. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 15 times 23. Give a single integer.\nAnswer: 345"}
+{"text":"Compute 15 + 24. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 15 times 24. Give a single integer.\nAnswer: 360"}
+{"text":"Compute 15 + 25. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 15 times 25. Give a single integer.\nAnswer: 375"}
+{"text":"Compute 15 + 26. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 15 times 26. Give a single integer.\nAnswer: 390"}
+{"text":"Compute 15 + 27. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 15 times 27. Give a single integer.\nAnswer: 405"}
+{"text":"Compute 15 + 28. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 15 times 28. Give a single integer.\nAnswer: 420"}
+{"text":"Compute 15 + 29. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 15 times 29. Give a single integer.\nAnswer: 435"}
+{"text":"Compute 15 + 30. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 15 times 30. Give a single integer.\nAnswer: 450"}
+{"text":"Compute 15 + 31. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 15 times 31. Give a single integer.\nAnswer: 465"}
+{"text":"Compute 15 + 32. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 15 times 32. Give a single integer.\nAnswer: 480"}
+{"text":"Compute 15 + 33. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 15 times 33. Give a single integer.\nAnswer: 495"}
+{"text":"Compute 15 + 34. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 15 times 34. Give a single integer.\nAnswer: 510"}
+{"text":"Compute 15 + 35. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 15 times 35. Give a single integer.\nAnswer: 525"}
+{"text":"Compute 15 + 36. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 15 times 36. Give a single integer.\nAnswer: 540"}
+{"text":"Compute 15 + 37. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 15 times 37. Give a single integer.\nAnswer: 555"}
+{"text":"Compute 15 + 38. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 15 times 38. Give a single integer.\nAnswer: 570"}
+{"text":"Compute 15 + 39. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 15 times 39. Give a single integer.\nAnswer: 585"}
+{"text":"Compute 15 + 40. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 15 times 40. Give a single integer.\nAnswer: 600"}
+{"text":"Compute 16 + 16. Give a single integer.\nAnswer: 32"}
+{"text":"Compute 16 times 16. Give a single integer.\nAnswer: 256"}
+{"text":"Compute 16 + 17. Give a single integer.\nAnswer: 33"}
+{"text":"Compute 16 times 17. Give a single integer.\nAnswer: 272"}
+{"text":"Compute 16 + 18. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 16 times 18. Give a single integer.\nAnswer: 288"}
+{"text":"Compute 16 + 19. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 16 times 19. Give a single integer.\nAnswer: 304"}
+{"text":"Compute 16 + 20. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 16 times 20. Give a single integer.\nAnswer: 320"}
+{"text":"Compute 16 + 21. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 16 times 21. Give a single integer.\nAnswer: 336"}
+{"text":"Compute 16 + 22. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 16 times 22. Give a single integer.\nAnswer: 352"}
+{"text":"Compute 16 + 23. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 16 times 23. Give a single integer.\nAnswer: 368"}
+{"text":"Compute 16 + 24. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 16 times 24. Give a single integer.\nAnswer: 384"}
+{"text":"Compute 16 + 25. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 16 times 25. Give a single integer.\nAnswer: 400"}
+{"text":"Compute 16 + 26. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 16 times 26. Give a single integer.\nAnswer: 416"}
+{"text":"Compute 16 + 27. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 16 times 27. Give a single integer.\nAnswer: 432"}
+{"text":"Compute 16 + 28. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 16 times 28. Give a single integer.\nAnswer: 448"}
+{"text":"Compute 16 + 29. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 16 times 29. Give a single integer.\nAnswer: 464"}
+{"text":"Compute 16 + 30. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 16 times 30. Give a single integer.\nAnswer: 480"}
+{"text":"Compute 16 + 31. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 16 times 31. Give a single integer.\nAnswer: 496"}
+{"text":"Compute 16 + 32. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 16 times 32. Give a single integer.\nAnswer: 512"}
+{"text":"Compute 16 + 33. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 16 times 33. Give a single integer.\nAnswer: 528"}
+{"text":"Compute 16 + 34. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 16 times 34. Give a single integer.\nAnswer: 544"}
+{"text":"Compute 16 + 35. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 16 times 35. Give a single integer.\nAnswer: 560"}
+{"text":"Compute 16 + 36. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 16 times 36. Give a single integer.\nAnswer: 576"}
+{"text":"Compute 16 + 37. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 16 times 37. Give a single integer.\nAnswer: 592"}
+{"text":"Compute 16 + 38. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 16 times 38. Give a single integer.\nAnswer: 608"}
+{"text":"Compute 16 + 39. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 16 times 39. Give a single integer.\nAnswer: 624"}
+{"text":"Compute 16 + 40. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 16 times 40. Give a single integer.\nAnswer: 640"}
+{"text":"Compute 17 + 17. Give a single integer.\nAnswer: 34"}
+{"text":"Compute 17 times 17. Give a single integer.\nAnswer: 289"}
+{"text":"Compute 17 + 18. Give a single integer.\nAnswer: 35"}
+{"text":"Compute 17 times 18. Give a single integer.\nAnswer: 306"}
+{"text":"Compute 17 + 19. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 17 times 19. Give a single integer.\nAnswer: 323"}
+{"text":"Compute 17 + 20. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 17 times 20. Give a single integer.\nAnswer: 340"}
+{"text":"Compute 17 + 21. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 17 times 21. Give a single integer.\nAnswer: 357"}
+{"text":"Compute 17 + 22. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 17 times 22. Give a single integer.\nAnswer: 374"}
+{"text":"Compute 17 + 23. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 17 times 23. Give a single integer.\nAnswer: 391"}
+{"text":"Compute 17 + 24. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 17 times 24. Give a single integer.\nAnswer: 408"}
+{"text":"Compute 17 + 25. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 17 times 25. Give a single integer.\nAnswer: 425"}
+{"text":"Compute 17 + 26. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 17 times 26. Give a single integer.\nAnswer: 442"}
+{"text":"Compute 17 + 27. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 17 times 27. Give a single integer.\nAnswer: 459"}
+{"text":"Compute 17 + 28. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 17 times 28. Give a single integer.\nAnswer: 476"}
+{"text":"Compute 17 + 29. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 17 times 29. Give a single integer.\nAnswer: 493"}
+{"text":"Compute 17 + 30. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 17 times 30. Give a single integer.\nAnswer: 510"}
+{"text":"Compute 17 + 31. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 17 times 31. Give a single integer.\nAnswer: 527"}
+{"text":"Compute 17 + 32. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 17 times 32. Give a single integer.\nAnswer: 544"}
+{"text":"Compute 17 + 33. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 17 times 33. Give a single integer.\nAnswer: 561"}
+{"text":"Compute 17 + 34. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 17 times 34. Give a single integer.\nAnswer: 578"}
+{"text":"Compute 17 + 35. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 17 times 35. Give a single integer.\nAnswer: 595"}
+{"text":"Compute 17 + 36. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 17 times 36. Give a single integer.\nAnswer: 612"}
+{"text":"Compute 17 + 37. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 17 times 37. Give a single integer.\nAnswer: 629"}
+{"text":"Compute 17 + 38. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 17 times 38. Give a single integer.\nAnswer: 646"}
+{"text":"Compute 17 + 39. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 17 times 39. Give a single integer.\nAnswer: 663"}
+{"text":"Compute 17 + 40. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 17 times 40. Give a single integer.\nAnswer: 680"}
+{"text":"Compute 18 + 18. Give a single integer.\nAnswer: 36"}
+{"text":"Compute 18 times 18. Give a single integer.\nAnswer: 324"}
+{"text":"Compute 18 + 19. Give a single integer.\nAnswer: 37"}
+{"text":"Compute 18 times 19. Give a single integer.\nAnswer: 342"}
+{"text":"Compute 18 + 20. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 18 times 20. Give a single integer.\nAnswer: 360"}
+{"text":"Compute 18 + 21. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 18 times 21. Give a single integer.\nAnswer: 378"}
+{"text":"Compute 18 + 22. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 18 times 22. Give a single integer.\nAnswer: 396"}
+{"text":"Compute 18 + 23. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 18 times 23. Give a single integer.\nAnswer: 414"}
+{"text":"Compute 18 + 24. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 18 times 24. Give a single integer.\nAnswer: 432"}
+{"text":"Compute 18 + 25. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 18 times 25. Give a single integer.\nAnswer: 450"}
+{"text":"Compute 18 + 26. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 18 times 26. Give a single integer.\nAnswer: 468"}
+{"text":"Compute 18 + 27. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 18 times 27. Give a single integer.\nAnswer: 486"}
+{"text":"Compute 18 + 28. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 18 times 28. Give a single integer.\nAnswer: 504"}
+{"text":"Compute 18 + 29. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 18 times 29. Give a single integer.\nAnswer: 522"}
+{"text":"Compute 18 + 30. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 18 times 30. Give a single integer.\nAnswer: 540"}
+{"text":"Compute 18 + 31. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 18 times 31. Give a single integer.\nAnswer: 558"}
+{"text":"Compute 18 + 32. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 18 times 32. Give a single integer.\nAnswer: 576"}
+{"text":"Compute 18 + 33. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 18 times 33. Give a single integer.\nAnswer: 594"}
+{"text":"Compute 18 + 34. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 18 times 34. Give a single integer.\nAnswer: 612"}
+{"text":"Compute 18 + 35. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 18 times 35. Give a single integer.\nAnswer: 630"}
+{"text":"Compute 18 + 36. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 18 times 36. Give a single integer.\nAnswer: 648"}
+{"text":"Compute 18 + 37. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 18 times 37. Give a single integer.\nAnswer: 666"}
+{"text":"Compute 18 + 38. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 18 times 38. Give a single integer.\nAnswer: 684"}
+{"text":"Compute 18 + 39. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 18 times 39. Give a single integer.\nAnswer: 702"}
+{"text":"Compute 18 + 40. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 18 times 40. Give a single integer.\nAnswer: 720"}
+{"text":"Compute 19 + 19. Give a single integer.\nAnswer: 38"}
+{"text":"Compute 19 times 19. Give a single integer.\nAnswer: 361"}
+{"text":"Compute 19 + 20. Give a single integer.\nAnswer: 39"}
+{"text":"Compute 19 times 20. Give a single integer.\nAnswer: 380"}
+{"text":"Compute 19 + 21. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 19 times 21. Give a single integer.\nAnswer: 399"}
+{"text":"Compute 19 + 22. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 19 times 22. Give a single integer.\nAnswer: 418"}
+{"text":"Compute 19 + 23. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 19 times 23. Give a single integer.\nAnswer: 437"}
+{"text":"Compute 19 + 24. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 19 times 24. Give a single integer.\nAnswer: 456"}
+{"text":"Compute 19 + 25. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 19 times 25. Give a single integer.\nAnswer: 475"}
+{"text":"Compute 19 + 26. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 19 times 26. Give a single integer.\nAnswer: 494"}
+{"text":"Compute 19 + 27. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 19 times 27. Give a single integer.\nAnswer: 513"}
+{"text":"Compute 19 + 28. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 19 times 28. Give a single integer.\nAnswer: 532"}
+{"text":"Compute 19 + 29. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 19 times 29. Give a single integer.\nAnswer: 551"}
+{"text":"Compute 19 + 30. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 19 times 30. Give a single integer.\nAnswer: 570"}
+{"text":"Compute 19 + 31. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 19 times 31. Give a single integer.\nAnswer: 589"}
+{"text":"Compute 19 + 32. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 19 times 32. Give a single integer.\nAnswer: 608"}
+{"text":"Compute 19 + 33. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 19 times 33. Give a single integer.\nAnswer: 627"}
+{"text":"Compute 19 + 34. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 19 times 34. Give a single integer.\nAnswer: 646"}
+{"text":"Compute 19 + 35. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 19 times 35. Give a single integer.\nAnswer: 665"}
+{"text":"Compute 19 + 36. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 19 times 36. Give a single integer.\nAnswer: 684"}
+{"text":"Compute 19 + 37. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 19 times 37. Give a single integer.\nAnswer: 703"}
+{"text":"Compute 19 + 38. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 19 times 38. Give a single integer.\nAnswer: 722"}
+{"text":"Compute 19 + 39. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 19 times 39. Give a single integer.\nAnswer: 741"}
+{"text":"Compute 19 + 40. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 19 times 40. Give a single integer.\nAnswer: 760"}
+{"text":"Compute 20 + 20. Give a single integer.\nAnswer: 40"}
+{"text":"Compute 20 times 20. Give a single integer.\nAnswer: 400"}
+{"text":"Compute 20 + 21. Give a single integer.\nAnswer: 41"}
+{"text":"Compute 20 times 21. Give a single integer.\nAnswer: 420"}
+{"text":"Compute 20 + 22. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 20 times 22. Give a single integer.\nAnswer: 440"}
+{"text":"Compute 20 + 23. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 20 times 23. Give a single integer.\nAnswer: 460"}
+{"text":"Compute 20 + 24. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 20 times 24. Give a single integer.\nAnswer: 480"}
+{"text":"Compute 20 + 25. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 20 times 25. Give a single integer.\nAnswer: 500"}
+{"text":"Compute 20 + 26. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 20 times 26. Give a single integer.\nAnswer: 520"}
+{"text":"Compute 20 + 27. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 20 times 27. Give a single integer.\nAnswer: 540"}
+{"text":"Compute 20 + 28. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 20 times 28. Give a single integer.\nAnswer: 560"}
+{"text":"Compute 20 + 29. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 20 times 29. Give a single integer.\nAnswer: 580"}
+{"text":"Compute 20 + 30. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 20 times 30. Give a single integer.\nAnswer: 600"}
+{"text":"Compute 20 + 31. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 20 times 31. Give a single integer.\nAnswer: 620"}
+{"text":"Compute 20 + 32. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 20 times 32. Give a single integer.\nAnswer: 640"}
+{"text":"Compute 20 + 33. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 20 times 33. Give a single integer.\nAnswer: 660"}
+{"text":"Compute 20 + 34. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 20 times 34. Give a single integer.\nAnswer: 680"}
+{"text":"Compute 20 + 35. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 20 times 35. Give a single integer.\nAnswer: 700"}
+{"text":"Compute 20 + 36. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 20 times 36. Give a single integer.\nAnswer: 720"}
+{"text":"Compute 20 + 37. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 20 times 37. Give a single integer.\nAnswer: 740"}
+{"text":"Compute 20 + 38. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 20 times 38. Give a single integer.\nAnswer: 760"}
+{"text":"Compute 20 + 39. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 20 times 39. Give a single integer.\nAnswer: 780"}
+{"text":"Compute 20 + 40. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 20 times 40. Give a single integer.\nAnswer: 800"}
+{"text":"Compute 21 + 21. Give a single integer.\nAnswer: 42"}
+{"text":"Compute 21 times 21. Give a single integer.\nAnswer: 441"}
+{"text":"Compute 21 + 22. Give a single integer.\nAnswer: 43"}
+{"text":"Compute 21 times 22. Give a single integer.\nAnswer: 462"}
+{"text":"Compute 21 + 23. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 21 times 23. Give a single integer.\nAnswer: 483"}
+{"text":"Compute 21 + 24. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 21 times 24. Give a single integer.\nAnswer: 504"}
+{"text":"Compute 21 + 25. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 21 times 25. Give a single integer.\nAnswer: 525"}
+{"text":"Compute 21 + 26. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 21 times 26. Give a single integer.\nAnswer: 546"}
+{"text":"Compute 21 + 27. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 21 times 27. Give a single integer.\nAnswer: 567"}
+{"text":"Compute 21 + 28. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 21 times 28. Give a single integer.\nAnswer: 588"}
+{"text":"Compute 21 + 29. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 21 times 29. Give a single integer.\nAnswer: 609"}
+{"text":"Compute 21 + 30. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 21 times 30. Give a single integer.\nAnswer: 630"}
+{"text":"Compute 21 + 31. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 21 times 31. Give a single integer.\nAnswer: 651"}
+{"text":"Compute 21 + 32. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 21 times 32. Give a single integer.\nAnswer: 672"}
+{"text":"Compute 21 + 33. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 21 times 33. Give a single integer.\nAnswer: 693"}
+{"text":"Compute 21 + 34. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 21 times 34. Give a single integer.\nAnswer: 714"}
+{"text":"Compute 21 + 35. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 21 times 35. Give a single integer.\nAnswer: 735"}
+{"text":"Compute 21 + 36. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 21 times 36. Give a single integer.\nAnswer: 756"}
+{"text":"Compute 21 + 37. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 21 times 37. Give a single integer.\nAnswer: 777"}
+{"text":"Compute 21 + 38. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 21 times 38. Give a single integer.\nAnswer: 798"}
+{"text":"Compute 21 + 39. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 21 times 39. Give a single integer.\nAnswer: 819"}
+{"text":"Compute 21 + 40. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 21 times 40. Give a single integer.\nAnswer: 840"}
+{"text":"Compute 22 + 22. Give a single integer.\nAnswer: 44"}
+{"text":"Compute 22 times 22. Give a single integer.\nAnswer: 484"}
+{"text":"Compute 22 + 23. Give a single integer.\nAnswer: 45"}
+{"text":"Compute 22 times 23. Give a single integer.\nAnswer: 506"}
+{"text":"Compute 22 + 24. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 22 times 24. Give a single integer.\nAnswer: 528"}
+{"text":"Compute 22 + 25. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 22 times 25. Give a single integer.\nAnswer: 550"}
+{"text":"Compute 22 + 26. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 22 times 26. Give a single integer.\nAnswer: 572"}
+{"text":"Compute 22 + 27. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 22 times 27. Give a single integer.\nAnswer: 594"}
+{"text":"Compute 22 + 28. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 22 times 28. Give a single integer.\nAnswer: 616"}
+{"text":"Compute 22 + 29. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 22 times 29. Give a single integer.\nAnswer: 638"}
+{"text":"Compute 22 + 30. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 22 times 30. Give a single integer.\nAnswer: 660"}
+{"text":"Compute 22 + 31. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 22 times 31. Give a single integer.\nAnswer: 682"}
+{"text":"Compute 22 + 32. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 22 times 32. Give a single integer.\nAnswer: 704"}
+{"text":"Compute 22 + 33. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 22 times 33. Give a single integer.\nAnswer: 726"}
+{"text":"Compute 22 + 34. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 22 times 34. Give a single integer.\nAnswer: 748"}
+{"text":"Compute 22 + 35. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 22 times 35. Give a single integer.\nAnswer: 770"}
+{"text":"Compute 22 + 36. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 22 times 36. Give a single integer.\nAnswer: 792"}
+{"text":"Compute 22 + 37. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 22 times 37. Give a single integer.\nAnswer: 814"}
+{"text":"Compute 22 + 38. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 22 times 38. Give a single integer.\nAnswer: 836"}
+{"text":"Compute 22 + 39. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 22 times 39. Give a single integer.\nAnswer: 858"}
+{"text":"Compute 22 + 40. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 22 times 40. Give a single integer.\nAnswer: 880"}
+{"text":"Compute 23 + 23. Give a single integer.\nAnswer: 46"}
+{"text":"Compute 23 times 23. Give a single integer.\nAnswer: 529"}
+{"text":"Compute 23 + 24. Give a single integer.\nAnswer: 47"}
+{"text":"Compute 23 times 24. Give a single integer.\nAnswer: 552"}
+{"text":"Compute 23 + 25. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 23 times 25. Give a single integer.\nAnswer: 575"}
+{"text":"Compute 23 + 26. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 23 times 26. Give a single integer.\nAnswer: 598"}
+{"text":"Compute 23 + 27. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 23 times 27. Give a single integer.\nAnswer: 621"}
+{"text":"Compute 23 + 28. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 23 times 28. Give a single integer.\nAnswer: 644"}
+{"text":"Compute 23 + 29. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 23 times 29. Give a single integer.\nAnswer: 667"}
+{"text":"Compute 23 + 30. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 23 times 30. Give a single integer.\nAnswer: 690"}
+{"text":"Compute 23 + 31. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 23 times 31. Give a single integer.\nAnswer: 713"}
+{"text":"Compute 23 + 32. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 23 times 32. Give a single integer.\nAnswer: 736"}
+{"text":"Compute 23 + 33. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 23 times 33. Give a single integer.\nAnswer: 759"}
+{"text":"Compute 23 + 34. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 23 times 34. Give a single integer.\nAnswer: 782"}
+{"text":"Compute 23 + 35. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 23 times 35. Give a single integer.\nAnswer: 805"}
+{"text":"Compute 23 + 36. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 23 times 36. Give a single integer.\nAnswer: 828"}
+{"text":"Compute 23 + 37. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 23 times 37. Give a single integer.\nAnswer: 851"}
+{"text":"Compute 23 + 38. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 23 times 38. Give a single integer.\nAnswer: 874"}
+{"text":"Compute 23 + 39. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 23 times 39. Give a single integer.\nAnswer: 897"}
+{"text":"Compute 23 + 40. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 23 times 40. Give a single integer.\nAnswer: 920"}
+{"text":"Compute 24 + 24. Give a single integer.\nAnswer: 48"}
+{"text":"Compute 24 times 24. Give a single integer.\nAnswer: 576"}
+{"text":"Compute 24 + 25. Give a single integer.\nAnswer: 49"}
+{"text":"Compute 24 times 25. Give a single integer.\nAnswer: 600"}
+{"text":"Compute 24 + 26. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 24 times 26. Give a single integer.\nAnswer: 624"}
+{"text":"Compute 24 + 27. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 24 times 27. Give a single integer.\nAnswer: 648"}
+{"text":"Compute 24 + 28. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 24 times 28. Give a single integer.\nAnswer: 672"}
+{"text":"Compute 24 + 29. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 24 times 29. Give a single integer.\nAnswer: 696"}
+{"text":"Compute 24 + 30. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 24 times 30. Give a single integer.\nAnswer: 720"}
+{"text":"Compute 24 + 31. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 24 times 31. Give a single integer.\nAnswer: 744"}
+{"text":"Compute 24 + 32. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 24 times 32. Give a single integer.\nAnswer: 768"}
+{"text":"Compute 24 + 33. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 24 times 33. Give a single integer.\nAnswer: 792"}
+{"text":"Compute 24 + 34. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 24 times 34. Give a single integer.\nAnswer: 816"}
+{"text":"Compute 24 + 35. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 24 times 35. Give a single integer.\nAnswer: 840"}
+{"text":"Compute 24 + 36. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 24 times 36. Give a single integer.\nAnswer: 864"}
+{"text":"Compute 24 + 37. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 24 times 37. Give a single integer.\nAnswer: 888"}
+{"text":"Compute 24 + 38. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 24 times 38. Give a single integer.\nAnswer: 912"}
+{"text":"Compute 24 + 39. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 24 times 39. Give a single integer.\nAnswer: 936"}
+{"text":"Compute 24 + 40. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 24 times 40. Give a single integer.\nAnswer: 960"}
+{"text":"Compute 25 + 25. Give a single integer.\nAnswer: 50"}
+{"text":"Compute 25 times 25. Give a single integer.\nAnswer: 625"}
+{"text":"Compute 25 + 26. Give a single integer.\nAnswer: 51"}
+{"text":"Compute 25 times 26. Give a single integer.\nAnswer: 650"}
+{"text":"Compute 25 + 27. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 25 times 27. Give a single integer.\nAnswer: 675"}
+{"text":"Compute 25 + 28. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 25 times 28. Give a single integer.\nAnswer: 700"}
+{"text":"Compute 25 + 29. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 25 times 29. Give a single integer.\nAnswer: 725"}
+{"text":"Compute 25 + 30. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 25 times 30. Give a single integer.\nAnswer: 750"}
+{"text":"Compute 25 + 31. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 25 times 31. Give a single integer.\nAnswer: 775"}
+{"text":"Compute 25 + 32. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 25 times 32. Give a single integer.\nAnswer: 800"}
+{"text":"Compute 25 + 33. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 25 times 33. Give a single integer.\nAnswer: 825"}
+{"text":"Compute 25 + 34. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 25 times 34. Give a single integer.\nAnswer: 850"}
+{"text":"Compute 25 + 35. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 25 times 35. Give a single integer.\nAnswer: 875"}
+{"text":"Compute 25 + 36. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 25 times 36. Give a single integer.\nAnswer: 900"}
+{"text":"Compute 25 + 37. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 25 times 37. Give a single integer.\nAnswer: 925"}
+{"text":"Compute 25 + 38. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 25 times 38. Give a single integer.\nAnswer: 950"}
+{"text":"Compute 25 + 39. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 25 times 39. Give a single integer.\nAnswer: 975"}
+{"text":"Compute 25 + 40. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 25 times 40. Give a single integer.\nAnswer: 1000"}
+{"text":"Compute 26 + 26. Give a single integer.\nAnswer: 52"}
+{"text":"Compute 26 times 26. Give a single integer.\nAnswer: 676"}
+{"text":"Compute 26 + 27. Give a single integer.\nAnswer: 53"}
+{"text":"Compute 26 times 27. Give a single integer.\nAnswer: 702"}
+{"text":"Compute 26 + 28. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 26 times 28. Give a single integer.\nAnswer: 728"}
+{"text":"Compute 26 + 29. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 26 times 29. Give a single integer.\nAnswer: 754"}
+{"text":"Compute 26 + 30. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 26 times 30. Give a single integer.\nAnswer: 780"}
+{"text":"Compute 26 + 31. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 26 times 31. Give a single integer.\nAnswer: 806"}
+{"text":"Compute 26 + 32. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 26 times 32. Give a single integer.\nAnswer: 832"}
+{"text":"Compute 26 + 33. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 26 times 33. Give a single integer.\nAnswer: 858"}
+{"text":"Compute 26 + 34. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 26 times 34. Give a single integer.\nAnswer: 884"}
+{"text":"Compute 26 + 35. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 26 times 35. Give a single integer.\nAnswer: 910"}
+{"text":"Compute 26 + 36. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 26 times 36. Give a single integer.\nAnswer: 936"}
+{"text":"Compute 26 + 37. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 26 times 37. Give a single integer.\nAnswer: 962"}
+{"text":"Compute 26 + 38. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 26 times 38. Give a single integer.\nAnswer: 988"}
+{"text":"Compute 26 + 39. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 26 times 39. Give a single integer.\nAnswer: 1014"}
+{"text":"Compute 26 + 40. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 26 times 40. Give a single integer.\nAnswer: 1040"}
+{"text":"Compute 27 + 27. Give a single integer.\nAnswer: 54"}
+{"text":"Compute 27 times 27. Give a single integer.\nAnswer: 729"}
+{"text":"Compute 27 + 28. Give a single integer.\nAnswer: 55"}
+{"text":"Compute 27 times 28. Give a single integer.\nAnswer: 756"}
+{"text":"Compute 27 + 29. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 27 times 29. Give a single integer.\nAnswer: 783"}
+{"text":"Compute 27 + 30. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 27 times 30. Give a single integer.\nAnswer: 810"}
+{"text":"Compute 27 + 31. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 27 times 31. Give a single integer.\nAnswer: 837"}
+{"text":"Compute 27 + 32. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 27 times 32. Give a single integer.\nAnswer: 864"}
+{"text":"Compute 27 + 33. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 27 times 33. Give a single integer.\nAnswer: 891"}
+{"text":"Compute 27 + 34. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 27 times 34. Give a single integer.\nAnswer: 918"}
+{"text":"Compute 27 + 35. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 27 times 35. Give a single integer.\nAnswer: 945"}
+{"text":"Compute 27 + 36. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 27 times 36. Give a single integer.\nAnswer: 972"}
+{"text":"Compute 27 + 37. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 27 times 37. Give a single integer.\nAnswer: 999"}
+{"text":"Compute 27 + 38. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 27 times 38. Give a single integer.\nAnswer: 1026"}
+{"text":"Compute 27 + 39. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 27 times 39. Give a single integer.\nAnswer: 1053"}
+{"text":"Compute 27 + 40. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 27 times 40. Give a single integer.\nAnswer: 1080"}
+{"text":"Compute 28 + 28. Give a single integer.\nAnswer: 56"}
+{"text":"Compute 28 times 28. Give a single integer.\nAnswer: 784"}
+{"text":"Compute 28 + 29. Give a single integer.\nAnswer: 57"}
+{"text":"Compute 28 times 29. Give a single integer.\nAnswer: 812"}
+{"text":"Compute 28 + 30. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 28 times 30. Give a single integer.\nAnswer: 840"}
+{"text":"Compute 28 + 31. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 28 times 31. Give a single integer.\nAnswer: 868"}
+{"text":"Compute 28 + 32. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 28 times 32. Give a single integer.\nAnswer: 896"}
+{"text":"Compute 28 + 33. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 28 times 33. Give a single integer.\nAnswer: 924"}
+{"text":"Compute 28 + 34. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 28 times 34. Give a single integer.\nAnswer: 952"}
+{"text":"Compute 28 + 35. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 28 times 35. Give a single integer.\nAnswer: 980"}
+{"text":"Compute 28 + 36. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 28 times 36. Give a single integer.\nAnswer: 1008"}
+{"text":"Compute 28 + 37. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 28 times 37. Give a single integer.\nAnswer: 1036"}
+{"text":"Compute 28 + 38. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 28 times 38. Give a single integer.\nAnswer: 1064"}
+{"text":"Compute 28 + 39. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 28 times 39. Give a single integer.\nAnswer: 1092"}
+{"text":"Compute 28 + 40. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 28 times 40. Give a single integer.\nAnswer: 1120"}
+{"text":"Compute 29 + 29. Give a single integer.\nAnswer: 58"}
+{"text":"Compute 29 times 29. Give a single integer.\nAnswer: 841"}
+{"text":"Compute 29 + 30. Give a single integer.\nAnswer: 59"}
+{"text":"Compute 29 times 30. Give a single integer.\nAnswer: 870"}
+{"text":"Compute 29 + 31. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 29 times 31. Give a single integer.\nAnswer: 899"}
+{"text":"Compute 29 + 32. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 29 times 32. Give a single integer.\nAnswer: 928"}
+{"text":"Compute 29 + 33. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 29 times 33. Give a single integer.\nAnswer: 957"}
+{"text":"Compute 29 + 34. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 29 times 34. Give a single integer.\nAnswer: 986"}
+{"text":"Compute 29 + 35. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 29 times 35. Give a single integer.\nAnswer: 1015"}
+{"text":"Compute 29 + 36. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 29 times 36. Give a single integer.\nAnswer: 1044"}
+{"text":"Compute 29 + 37. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 29 times 37. Give a single integer.\nAnswer: 1073"}
+{"text":"Compute 29 + 38. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 29 times 38. Give a single integer.\nAnswer: 1102"}
+{"text":"Compute 29 + 39. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 29 times 39. Give a single integer.\nAnswer: 1131"}
+{"text":"Compute 29 + 40. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 29 times 40. Give a single integer.\nAnswer: 1160"}
+{"text":"Compute 30 + 30. Give a single integer.\nAnswer: 60"}
+{"text":"Compute 30 times 30. Give a single integer.\nAnswer: 900"}
+{"text":"Compute 30 + 31. Give a single integer.\nAnswer: 61"}
+{"text":"Compute 30 times 31. Give a single integer.\nAnswer: 930"}
+{"text":"Compute 30 + 32. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 30 times 32. Give a single integer.\nAnswer: 960"}
+{"text":"Compute 30 + 33. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 30 times 33. Give a single integer.\nAnswer: 990"}
+{"text":"Compute 30 + 34. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 30 times 34. Give a single integer.\nAnswer: 1020"}
+{"text":"Compute 30 + 35. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 30 times 35. Give a single integer.\nAnswer: 1050"}
+{"text":"Compute 30 + 36. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 30 times 36. Give a single integer.\nAnswer: 1080"}
+{"text":"Compute 30 + 37. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 30 times 37. Give a single integer.\nAnswer: 1110"}
+{"text":"Compute 30 + 38. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 30 times 38. Give a single integer.\nAnswer: 1140"}
+{"text":"Compute 30 + 39. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 30 times 39. Give a single integer.\nAnswer: 1170"}
+{"text":"Compute 30 + 40. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 30 times 40. Give a single integer.\nAnswer: 1200"}
+{"text":"Compute 31 + 31. Give a single integer.\nAnswer: 62"}
+{"text":"Compute 31 times 31. Give a single integer.\nAnswer: 961"}
+{"text":"Compute 31 + 32. Give a single integer.\nAnswer: 63"}
+{"text":"Compute 31 times 32. Give a single integer.\nAnswer: 992"}
+{"text":"Compute 31 + 33. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 31 times 33. Give a single integer.\nAnswer: 1023"}
+{"text":"Compute 31 + 34. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 31 times 34. Give a single integer.\nAnswer: 1054"}
+{"text":"Compute 31 + 35. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 31 times 35. Give a single integer.\nAnswer: 1085"}
+{"text":"Compute 31 + 36. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 31 times 36. Give a single integer.\nAnswer: 1116"}
+{"text":"Compute 31 + 37. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 31 times 37. Give a single integer.\nAnswer: 1147"}
+{"text":"Compute 31 + 38. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 31 times 38. Give a single integer.\nAnswer: 1178"}
+{"text":"Compute 31 + 39. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 31 times 39. Give a single integer.\nAnswer: 1209"}
+{"text":"Compute 31 + 40. Give a single integer.\nAnswer: 71"}
+{"text":"Compute 31 times 40. Give a single integer.\nAnswer: 1240"}
+{"text":"Compute 32 + 32. Give a single integer.\nAnswer: 64"}
+{"text":"Compute 32 times 32. Give a single integer.\nAnswer: 1024"}
+{"text":"Compute 32 + 33. Give a single integer.\nAnswer: 65"}
+{"text":"Compute 32 times 33. Give a single integer.\nAnswer: 1056"}
+{"text":"Compute 32 + 34. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 32 times 34. Give a single integer.\nAnswer: 1088"}
+{"text":"Compute 32 + 35. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 32 times 35. Give a single integer.\nAnswer: 1120"}
+{"text":"Compute 32 + 36. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 32 times 36. Give a single integer.\nAnswer: 1152"}
+{"text":"Compute 32 + 37. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 32 times 37. Give a single integer.\nAnswer: 1184"}
+{"text":"Compute 32 + 38. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 32 times 38. Give a single integer.\nAnswer: 1216"}
+{"text":"Compute 32 + 39. Give a single integer.\nAnswer: 71"}
+{"text":"Compute 32 times 39. Give a single integer.\nAnswer: 1248"}
+{"text":"Compute 32 + 40. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 32 times 40. Give a single integer.\nAnswer: 1280"}
+{"text":"Compute 33 + 33. Give a single integer.\nAnswer: 66"}
+{"text":"Compute 33 times 33. Give a single integer.\nAnswer: 1089"}
+{"text":"Compute 33 + 34. Give a single integer.\nAnswer: 67"}
+{"text":"Compute 33 times 34. Give a single integer.\nAnswer: 1122"}
+{"text":"Compute 33 + 35. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 33 times 35. Give a single integer.\nAnswer: 1155"}
+{"text":"Compute 33 + 36. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 33 times 36. Give a single integer.\nAnswer: 1188"}
+{"text":"Compute 33 + 37. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 33 times 37. Give a single integer.\nAnswer: 1221"}
+{"text":"Compute 33 + 38. Give a single integer.\nAnswer: 71"}
+{"text":"Compute 33 times 38. Give a single integer.\nAnswer: 1254"}
+{"text":"Compute 33 + 39. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 33 times 39. Give a single integer.\nAnswer: 1287"}
+{"text":"Compute 33 + 40. Give a single integer.\nAnswer: 73"}
+{"text":"Compute 33 times 40. Give a single integer.\nAnswer: 1320"}
+{"text":"Compute 34 + 34. Give a single integer.\nAnswer: 68"}
+{"text":"Compute 34 times 34. Give a single integer.\nAnswer: 1156"}
+{"text":"Compute 34 + 35. Give a single integer.\nAnswer: 69"}
+{"text":"Compute 34 times 35. Give a single integer.\nAnswer: 1190"}
+{"text":"Compute 34 + 36. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 34 times 36. Give a single integer.\nAnswer: 1224"}
+{"text":"Compute 34 + 37. Give a single integer.\nAnswer: 71"}
+{"text":"Compute 34 times 37. Give a single integer.\nAnswer: 1258"}
+{"text":"Compute 34 + 38. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 34 times 38. Give a single integer.\nAnswer: 1292"}
+{"text":"Compute 34 + 39. Give a single integer.\nAnswer: 73"}
+{"text":"Compute 34 times 39. Give a single integer.\nAnswer: 1326"}
+{"text":"Compute 34 + 40. Give a single integer.\nAnswer: 74"}
+{"text":"Compute 34 times 40. Give a single integer.\nAnswer: 1360"}
+{"text":"Compute 35 + 35. Give a single integer.\nAnswer: 70"}
+{"text":"Compute 35 times 35. Give a single integer.\nAnswer: 1225"}
+{"text":"Compute 35 + 36. Give a single integer.\nAnswer: 71"}
+{"text":"Compute 35 times 36. Give a single integer.\nAnswer: 1260"}
+{"text":"Compute 35 + 37. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 35 times 37. Give a single integer.\nAnswer: 1295"}
+{"text":"Compute 35 + 38. Give a single integer.\nAnswer: 73"}
+{"text":"Compute 35 times 38. Give a single integer.\nAnswer: 1330"}
+{"text":"Compute 35 + 39. Give a single integer.\nAnswer: 74"}
+{"text":"Compute 35 times 39. Give a single integer.\nAnswer: 1365"}
+{"text":"Compute 35 + 40. Give a single integer.\nAnswer: 75"}
+{"text":"Compute 35 times 40. Give a single integer.\nAnswer: 1400"}
+{"text":"Compute 36 + 36. Give a single integer.\nAnswer: 72"}
+{"text":"Compute 36 times 36. Give a single integer.\nAnswer: 1296"}
+{"text":"Compute 36 + 37. Give a single integer.\nAnswer: 73"}
+{"text":"Compute 36 times 37. Give a single integer.\nAnswer: 1332"}
+{"text":"Compute 36 + 38. Give a single integer.\nAnswer: 74"}
+{"text":"Compute 36 times 38. Give a single integer.\nAnswer: 1368"}
+{"text":"Compute 36 + 39. Give a single integer.\nAnswer: 75"}
+{"text":"Compute 36 times 39. Give a single integer.\nAnswer: 1404"}
+{"text":"Compute 36 + 40. Give a single integer.\nAnswer: 76"}
+{"text":"Compute 36 times 40. Give a single integer.\nAnswer: 1440"}
+{"text":"Compute 37 + 37. Give a single integer.\nAnswer: 74"}
+{"text":"Compute 37 times 37. Give a single integer.\nAnswer: 1369"}
+{"text":"Compute 37 + 38. Give a single integer.\nAnswer: 75"}
+{"text":"Compute 37 times 38. Give a single integer.\nAnswer: 1406"}
+{"text":"Compute 37 + 39. Give a single integer.\nAnswer: 76"}
+{"text":"Compute 37 times 39. Give a single integer.\nAnswer: 1443"}
+{"text":"Compute 37 + 40. Give a single integer.\nAnswer: 77"}
+{"text":"Compute 37 times 40. Give a single integer.\nAnswer: 1480"}
+{"text":"Compute 38 + 38. Give a single integer.\nAnswer: 76"}
+{"text":"Compute 38 times 38. Give a single integer.\nAnswer: 1444"}
+{"text":"Compute 38 + 39. Give a single integer.\nAnswer: 77"}
+{"text":"Compute 38 times 39. Give a single integer.\nAnswer: 1482"}
+{"text":"Compute 38 + 40. Give a single integer.\nAnswer: 78"}
+{"text":"Compute 38 times 40. Give a single integer.\nAnswer: 1520"}
+{"text":"Compute 39 + 39. Give a single integer.\nAnswer: 78"}
+{"text":"Compute 39 times 39. Give a single integer.\nAnswer: 1521"}
+{"text":"Compute 39 + 40. Give a single integer.\nAnswer: 79"}
+{"text":"Compute 39 times 40. Give a single integer.\nAnswer: 1560"}
+{"text":"Compute 40 + 40. Give a single integer.\nAnswer: 80"}
+{"text":"Compute 40 times 40. Give a single integer.\nAnswer: 1600"}
+{"text":"Solve 3x + 2 = 5 over the integers. Give the integer x.\nAnswer: 1"}
+{"text":"Find the positive integer x such that x^2 = 1. Give a single integer.\nAnswer: 1"}
+{"text":"Solve 4x + 3 = 11 over the integers. Give the integer x.\nAnswer: 2"}
+{"text":"Find the positive integer x such that x^2 = 4. Give a single integer.\nAnswer: 2"}
+{"text":"Solve 5x + 4 = 19 over the integers. Give the integer x.\nAnswer: 3"}
+{"text":"Find the positive integer x such that x^2 = 9. Give a single integer.\nAnswer: 3"}
+{"text":"Solve 6x + 5 = 29 over the integers. Give the integer x.\nAnswer: 4"}
+{"text":"Find the positive integer x such that x^2 = 16. Give a single integer.\nAnswer: 4"}
+{"text":"Solve 7x + 1 = 36 over the integers. Give the integer x.\nAnswer: 5"}
+{"text":"Find the positive integer x such that x^2 = 25. Give a single integer.\nAnswer: 5"}
+{"text":"Solve 8x + 2 = 50 over the integers. Give the integer x.\nAnswer: 6"}
+{"text":"Find the positive integer x such that x^2 = 36. Give a single integer.\nAnswer: 6"}
+{"text":"Solve 2x + 3 = 17 over the integers. Give the integer x.\nAnswer: 7"}
+{"text":"Find the positive integer x such that x^2 = 49. Give a single integer.\nAnswer: 7"}
+{"text":"Solve 3x + 4 = 28 over the integers. Give the integer x.\nAnswer: 8"}
+{"text":"Find the positive integer x such that x^2 = 64. Give a single integer.\nAnswer: 8"}
+{"text":"Solve 4x + 5 = 41 over the integers. Give the integer x.\nAnswer: 9"}
+{"text":"Find the positive integer x such that x^2 = 81. Give a single integer.\nAnswer: 9"}
+{"text":"Solve 5x + 1 = 51 over the integers. Give the integer x.\nAnswer: 10"}
+{"text":"Find the positive integer x such that x^2 = 100. Give a single integer.\nAnswer: 10"}
+{"text":"Solve 6x + 2 = 68 over the integers. Give the integer x.\nAnswer: 11"}
+{"text":"Find the positive integer x such that x^2 = 121. Give a single integer.\nAnswer: 11"}
+{"text":"Solve 7x + 3 = 87 over the integers. Give the integer x.\nAnswer: 12"}
+{"text":"Find the positive integer x such that x^2 = 144. Give a single integer.\nAnswer: 12"}
+{"text":"Solve 8x + 4 = 108 over the integers. Give the integer x.\nAnswer: 13"}
+{"text":"Find the positive integer x such that x^2 = 169. Give a single integer.\nAnswer: 13"}
+{"text":"Solve 2x + 5 = 33 over the integers. Give the integer x.\nAnswer: 14"}
+{"text":"Find the positive integer x such that x^2 = 196. Give a single integer.\nAnswer: 14"}
+{"text":"Solve 3x + 1 = 46 over the integers. Give the integer x.\nAnswer: 15"}
+{"text":"Find the positive integer x such that x^2 = 225. Give a single integer.\nAnswer: 15"}
+{"text":"Solve 4x + 2 = 66 over the integers. Give the integer x.\nAnswer: 16"}
+{"text":"Find the positive integer x such that x^2 = 256. Give a single integer.\nAnswer: 16"}
+{"text":"Solve 5x + 3 = 88 over the integers. Give the integer x.\nAnswer: 17"}
+{"text":"Find the positive integer x such that x^2 = 289. Give a single integer.\nAnswer: 17"}
+{"text":"Solve 6x + 4 = 112 over the integers. Give the integer x.\nAnswer: 18"}
+{"text":"Find the positive integer x such that x^2 = 324. Give a single integer.\nAnswer: 18"}
+{"text":"Solve 7x + 5 = 138 over the integers. Give the integer x.\nAnswer: 19"}
+{"text":"Find the positive integer x such that x^2 = 361. Give a single integer.\nAnswer: 19"}
+{"text":"Solve 8x + 1 = 161 over the integers. Give the integer x.\nAnswer: 20"}
+{"text":"Find the positive integer x such that x^2 = 400. Give a single integer.\nAnswer: 20"}
+{"text":"Solve 2x + 2 = 44 over the integers. Give the integer x.\nAnswer: 21"}
+{"text":"Find the positive integer x such that x^2 = 441. Give a single integer.\nAnswer: 21"}
+{"text":"Solve 3x + 3 = 69 over the integers. Give the integer x.\nAnswer: 22"}
+{"text":"Find the positive integer x such that x^2 = 484. Give a single integer.\nAnswer: 22"}
+{"text":"Solve 4x + 4 = 96 over the integers. Give the integer x.\nAnswer: 23"}
+{"text":"Find the positive integer x such that x^2 = 529. Give a single integer.\nAnswer: 23"}
+{"text":"Solve 5x + 5 = 125 over the integers. Give the integer x.\nAnswer: 24"}
+{"text":"Find the positive integer x such that x^2 = 576. Give a single integer.\nAnswer: 24"}
+{"text":"Solve 6x + 1 = 151 over the integers. Give the integer x.\nAnswer: 25"}
+{"text":"Find the positive integer x such that x^2 = 625. Give a single integer.\nAnswer: 25"}
+{"text":"Solve 7x + 2 = 184 over the integers. Give the integer x.\nAnswer: 26"}
+{"text":"Find the positive integer x such that x^2 = 676. Give a single integer.\nAnswer: 26"}
+{"text":"Solve 8x + 3 = 219 over the integers. Give the integer x.\nAnswer: 27"}
+{"text":"Find the positive integer x such that x^2 = 729. Give a single integer.\nAnswer: 27"}
+{"text":"Solve 2x + 4 = 60 over the integers. Give the integer x.\nAnswer: 28"}
+{"text":"Find the positive integer x such that x^2 = 784. Give a single integer.\nAnswer: 28"}
+{"text":"Solve 3x + 5 = 92 over the integers. Give the integer x.\nAnswer: 29"}
+{"text":"Find the positive integer x such that x^2 = 841. Give a single integer.\nAnswer: 29"}
+{"text":"Solve 4x + 1 = 121 over the integers. Give the integer x.\nAnswer: 30"}
+{"text":"Find the positive integer x such that x^2 = 900. Give a single integer.\nAnswer: 30"}
+{"text":"Solve 5x + 2 = 157 over the integers. Give the integer x.\nAnswer: 31"}
+{"text":"Find the positive integer x such that x^2 = 961. Give a single integer.\nAnswer: 31"}
+{"text":"Solve 6x + 3 = 195 over the integers. Give the integer x.\nAnswer: 32"}
+{"text":"Find the positive integer x such that x^2 = 1024. Give a single integer.\nAnswer: 32"}
+{"text":"Solve 7x + 4 = 235 over the integers. Give the integer x.\nAnswer: 33"}
+{"text":"Find the positive integer x such that x^2 = 1089. Give a single integer.\nAnswer: 33"}
+{"text":"Solve 8x + 5 = 277 over the integers. Give the integer x.\nAnswer: 34"}
+{"text":"Find the positive integer x such that x^2 = 1156. Give a single integer.\nAnswer: 34"}
+{"text":"Solve 2x + 1 = 71 over the integers. Give the integer x.\nAnswer: 35"}
+{"text":"Find the positive integer x such that x^2 = 1225. Give a single integer.\nAnswer: 35"}
+{"text":"Solve 3x + 2 = 110 over the integers. Give the integer x.\nAnswer: 36"}
+{"text":"Find the positive integer x such that x^2 = 1296. Give a single integer.\nAnswer: 36"}
+{"text":"Solve 4x + 3 = 151 over the integers. Give the integer x.\nAnswer: 37"}
+{"text":"Find the positive integer x such that x^2 = 1369. Give a single integer.\nAnswer: 37"}
+{"text":"Solve 5x + 4 = 194 over the integers. Give the integer x.\nAnswer: 38"}
+{"text":"Find the positive integer x such that x^2 = 1444. Give a single integer.\nAnswer: 38"}
+{"text":"Solve 6x + 5 = 239 over the integers. Give the integer x.\nAnswer: 39"}
+{"text":"Find the positive integer x such that x^2 = 1521. Give a single integer.\nAnswer: 39"}
+{"text":"Solve 7x + 1 = 281 over the integers. Give the integer x.\nAnswer: 40"}
+{"text":"Find the positive integer x such that x^2 = 1600. Give a single integer.\nAnswer: 40"}
+{"text":"Solve 8x + 2 = 330 over the integers. Give the integer x.\nAnswer: 41"}
+{"text":"Find the positive integer x such that x^2 = 1681. Give a single integer.\nAnswer: 41"}
+{"text":"Solve 2x + 3 = 87 over the integers. Give the integer x.\nAnswer: 42"}
+{"text":"Find the positive integer x such that x^2 = 1764. Give a single integer.\nAnswer: 42"}
+{"text":"Solve 3x + 4 = 133 over the integers. Give the integer x.\nAnswer: 43"}
+{"text":"Find the positive integer x such that x^2 = 1849. Give a single integer.\nAnswer: 43"}
+{"text":"Solve 4x + 5 = 181 over the integers. Give the integer x.\nAnswer: 44"}
+{"text":"Find the positive integer x such that x^2 = 1936. Give a single integer.\nAnswer: 44"}
+{"text":"Solve 5x + 1 = 226 over the integers. Give the integer x.\nAnswer: 45"}
+{"text":"Find the positive integer x such that x^2 = 2025. Give a single integer.\nAnswer: 45"}
+{"text":"Solve 6x + 2 = 278 over the integers. Give the integer x.\nAnswer: 46"}
+{"text":"Find the positive integer x such that x^2 = 2116. Give a single integer.\nAnswer: 46"}
+{"text":"Solve 7x + 3 = 332 over the integers. Give the integer x.\nAnswer: 47"}
+{"text":"Find the positive integer x such that x^2 = 2209. Give a single integer.\nAnswer: 47"}
+{"text":"Solve 8x + 4 = 388 over the integers. Give the integer x.\nAnswer: 48"}
+{"text":"Find the positive integer x such that x^2 = 2304. Give a single integer.\nAnswer: 48"}
+{"text":"Solve 2x + 5 = 103 over the integers. Give the integer x.\nAnswer: 49"}
+{"text":"Find the positive integer x such that x^2 = 2401. Give a single integer.\nAnswer: 49"}
+{"text":"Solve 3x + 1 = 151 over the integers. Give the integer x.\nAnswer: 50"}
+{"text":"Find the positive integer x such that x^2 = 2500. Give a single integer.\nAnswer: 50"}
+{"text":"Solve 4x + 2 = 206 over the integers. Give the integer x.\nAnswer: 51"}
+{"text":"Find the positive integer x such that x^2 = 2601. Give a single integer.\nAnswer: 51"}
+{"text":"Solve 5x + 3 = 263 over the integers. Give the integer x.\nAnswer: 52"}
+{"text":"Find the positive integer x such that x^2 = 2704. Give a single integer.\nAnswer: 52"}
+{"text":"Solve 6x + 4 = 322 over the integers. Give the integer x.\nAnswer: 53"}
+{"text":"Find the positive integer x such that x^2 = 2809. Give a single integer.\nAnswer: 53"}
+{"text":"Solve 7x + 5 = 383 over the integers. Give the integer x.\nAnswer: 54"}
+{"text":"Find the positive integer x such that x^2 = 2916. Give a single integer.\nAnswer: 54"}
+{"text":"Solve 8x + 1 = 441 over the integers. Give the integer x.\nAnswer: 55"}
+{"text":"Find the positive integer x such that x^2 = 3025. Give a single integer.\nAnswer: 55"}
+{"text":"Solve 2x + 2 = 114 over the integers. Give the integer x.\nAnswer: 56"}
+{"text":"Find the positive integer x such that x^2 = 3136. Give a single integer.\nAnswer: 56"}
+{"text":"Solve 3x + 3 = 174 over the integers. Give the integer x.\nAnswer: 57"}
+{"text":"Find the positive integer x such that x^2 = 3249. Give a single integer.\nAnswer: 57"}
+{"text":"Solve 4x + 4 = 236 over the integers. Give the integer x.\nAnswer: 58"}
+{"text":"Find the positive integer x such that x^2 = 3364. Give a single integer.\nAnswer: 58"}
+{"text":"Solve 5x + 5 = 300 over the integers. Give the integer x.\nAnswer: 59"}
+{"text":"Find the positive integer x such that x^2 = 3481. Give a single integer.\nAnswer: 59"}
+{"text":"Solve 6x + 1 = 361 over the integers. Give the integer x.\nAnswer: 60"}
+{"text":"Find the positive integer x such that x^2 = 3600. Give a single integer.\nAnswer: 60"}
+{"text":"Solve 7x + 2 = 429 over the integers. Give the integer x.\nAnswer: 61"}
+{"text":"Find the positive integer x such that x^2 = 3721. Give a single integer.\nAnswer: 61"}
+{"text":"Solve 8x + 3 = 499 over the integers. Give the integer x.\nAnswer: 62"}
+{"text":"Find the positive integer x such that x^2 = 3844. Give a single integer.\nAnswer: 62"}
+{"text":"Solve 2x + 4 = 130 over the integers. Give the integer x.\nAnswer: 63"}
+{"text":"Find the positive integer x such that x^2 = 3969. Give a single integer.\nAnswer: 63"}
+{"text":"Solve 3x + 5 = 197 over the integers. Give the integer x.\nAnswer: 64"}
+{"text":"Find the positive integer x such that x^2 = 4096. Give a single integer.\nAnswer: 64"}
+{"text":"Solve 4x + 1 = 261 over the integers. Give the integer x.\nAnswer: 65"}
+{"text":"Find the positive integer x such that x^2 = 4225. Give a single integer.\nAnswer: 65"}
+{"text":"Solve 5x + 2 = 332 over the integers. Give the integer x.\nAnswer: 66"}
+{"text":"Find the positive integer x such that x^2 = 4356. Give a single integer.\nAnswer: 66"}
+{"text":"Solve 6x + 3 = 405 over the integers. Give the integer x.\nAnswer: 67"}
+{"text":"Find the positive integer x such that x^2 = 4489. Give a single integer.\nAnswer: 67"}
+{"text":"Solve 7x + 4 = 480 over the integers. Give the integer x.\nAnswer: 68"}
+{"text":"Find the positive integer x such that x^2 = 4624. Give a single integer.\nAnswer: 68"}
+{"text":"Solve 8x + 5 = 557 over the integers. Give the integer x.\nAnswer: 69"}
+{"text":"Find the positive integer x such that x^2 = 4761. Give a single integer.\nAnswer: 69"}
+{"text":"Solve 2x + 1 = 141 over the integers. Give the integer x.\nAnswer: 70"}
+{"text":"Find the positive integer x such that x^2 = 4900. Give a single integer.\nAnswer: 70"}
+{"text":"Solve 3x + 2 = 215 over the integers. Give the integer x.\nAnswer: 71"}
+{"text":"Find the positive integer x such that x^2 = 5041. Give a single integer.\nAnswer: 71"}
+{"text":"Solve 4x + 3 = 291 over the integers. Give the integer x.\nAnswer: 72"}
+{"text":"Find the positive integer x such that x^2 = 5184. Give a single integer.\nAnswer: 72"}
+{"text":"Solve 5x + 4 = 369 over the integers. Give the integer x.\nAnswer: 73"}
+{"text":"Find the positive integer x such that x^2 = 5329. Give a single integer.\nAnswer: 73"}
+{"text":"Solve 6x + 5 = 449 over the integers. Give the integer x.\nAnswer: 74"}
+{"text":"Find the positive integer x such that x^2 = 5476. Give a single integer.\nAnswer: 74"}
+{"text":"Solve 7x + 1 = 526 over the integers. Give the integer x.\nAnswer: 75"}
+{"text":"Find the positive integer x such that x^2 = 5625. Give a single integer.\nAnswer: 75"}
+{"text":"Solve 8x + 2 = 610 over the integers. Give the integer x.\nAnswer: 76"}
+{"text":"Find the positive integer x such that x^2 = 5776. Give a single integer.\nAnswer: 76"}
+{"text":"Solve 2x + 3 = 157 over the integers. Give the integer x.\nAnswer: 77"}
+{"text":"Find the positive integer x such that x^2 = 5929. Give a single integer.\nAnswer: 77"}
+{"text":"Solve 3x + 4 = 238 over the integers. Give the integer x.\nAnswer: 78"}
+{"text":"Find the positive integer x such that x^2 = 6084. Give a single integer.\nAnswer: 78"}
+{"text":"Solve 4x + 5 = 321 over the integers. Give the integer x.\nAnswer: 79"}
+{"text":"Find the positive integer x such that x^2 = 6241. Give a single integer.\nAnswer: 79"}
+{"text":"Solve 5x + 1 = 401 over the integers. Give the integer x.\nAnswer: 80"}
+{"text":"Find the positive integer x such that x^2 = 6400. Give a single integer.\nAnswer: 80"}
+{"text":"Solve 6x + 2 = 488 over the integers. Give the integer x.\nAnswer: 81"}
+{"text":"Find the positive integer x such that x^2 = 6561. Give a single integer.\nAnswer: 81"}
+{"text":"Solve 7x + 3 = 577 over the integers. Give the integer x.\nAnswer: 82"}
+{"text":"Find the positive integer x such that x^2 = 6724. Give a single integer.\nAnswer: 82"}
+{"text":"Solve 8x + 4 = 668 over the integers. Give the integer x.\nAnswer: 83"}
+{"text":"Find the positive integer x such that x^2 = 6889. Give a single integer.\nAnswer: 83"}
+{"text":"Solve 2x + 5 = 173 over the integers. Give the integer x.\nAnswer: 84"}
+{"text":"Find the positive integer x such that x^2 = 7056. Give a single integer.\nAnswer: 84"}
+{"text":"Solve 3x + 1 = 256 over the integers. Give the integer x.\nAnswer: 85"}
+{"text":"Find the positive integer x such that x^2 = 7225. Give a single integer.\nAnswer: 85"}
+{"text":"Solve 4x + 2 = 346 over the integers. Give the integer x.\nAnswer: 86"}
+{"text":"Find the positive integer x such that x^2 = 7396. Give a single integer.\nAnswer: 86"}
+{"text":"Solve 5x + 3 = 438 over the integers. Give the integer x.\nAnswer: 87"}
+{"text":"Find the positive integer x such that x^2 = 7569. Give a single integer.\nAnswer: 87"}
+{"text":"Solve 6x + 4 = 532 over the integers. Give the integer x.\nAnswer: 88"}
+{"text":"Find the positive integer x such that x^2 = 7744. Give a single integer.\nAnswer: 88"}
+{"text":"Solve 7x + 5 = 628 over the integers. Give the integer x.\nAnswer: 89"}
+{"text":"Find the positive integer x such that x^2 = 7921. Give a single integer.\nAnswer: 89"}
+{"text":"Solve 8x + 1 = 721 over the integers. Give the integer x.\nAnswer: 90"}
+{"text":"Find the positive integer x such that x^2 = 8100. Give a single integer.\nAnswer: 90"}
+{"text":"Solve 2x + 2 = 184 over the integers. Give the integer x.\nAnswer: 91"}
+{"text":"Find the positive integer x such that x^2 = 8281. Give a single integer.\nAnswer: 91"}
+{"text":"Solve 3x + 3 = 279 over the integers. Give the integer x.\nAnswer: 92"}
+{"text":"Find the positive integer x such that x^2 = 8464. Give a single integer.\nAnswer: 92"}
+{"text":"Solve 4x + 4 = 376 over the integers. Give the integer x.\nAnswer: 93"}
+{"text":"Find the positive integer x such that x^2 = 8649. Give a single integer.\nAnswer: 93"}
+{"text":"Solve 5x + 5 = 475 over the integers. Give the integer x.\nAnswer: 94"}
+{"text":"Find the positive integer x such that x^2 = 8836. Give a single integer.\nAnswer: 94"}
+{"text":"Solve 6x + 1 = 571 over the integers. Give the integer x.\nAnswer: 95"}
+{"text":"Find the positive integer x such that x^2 = 9025. Give a single integer.\nAnswer: 95"}
+{"text":"Solve 7x + 2 = 674 over the integers. Give the integer x.\nAnswer: 96"}
+{"text":"Find the positive integer x such that x^2 = 9216. Give a single integer.\nAnswer: 96"}
+{"text":"Solve 8x + 3 = 779 over the integers. Give the integer x.\nAnswer: 97"}
+{"text":"Find the positive integer x such that x^2 = 9409. Give a single integer.\nAnswer: 97"}
+{"text":"Solve 2x + 4 = 200 over the integers. Give the integer x.\nAnswer: 98"}
+{"text":"Find the positive integer x such that x^2 = 9604. Give a single integer.\nAnswer: 98"}
+{"text":"Solve 3x + 5 = 302 over the integers. Give the integer x.\nAnswer: 99"}
+{"text":"Find the positive integer x such that x^2 = 9801. Give a single integer.\nAnswer: 99"}
+{"text":"Solve 4x + 1 = 401 over the integers. Give the integer x.\nAnswer: 100"}
+{"text":"Find the positive integer x such that x^2 = 10000. Give a single integer.\nAnswer: 100"}
+{"text":"Solve 5x + 2 = 507 over the integers. Give the integer x.\nAnswer: 101"}
+{"text":"Find the positive integer x such that x^2 = 10201. Give a single integer.\nAnswer: 101"}
+{"text":"Solve 6x + 3 = 615 over the integers. Give the integer x.\nAnswer: 102"}
+{"text":"Find the positive integer x such that x^2 = 10404. Give a single integer.\nAnswer: 102"}
+{"text":"Solve 7x + 4 = 725 over the integers. Give the integer x.\nAnswer: 103"}
+{"text":"Find the positive integer x such that x^2 = 10609. Give a single integer.\nAnswer: 103"}
+{"text":"Solve 8x + 5 = 837 over the integers. Give the integer x.\nAnswer: 104"}
+{"text":"Find the positive integer x such that x^2 = 10816. Give a single integer.\nAnswer: 104"}
+{"text":"Solve 2x + 1 = 211 over the integers. Give the integer x.\nAnswer: 105"}
+{"text":"Find the positive integer x such that x^2 = 11025. Give a single integer.\nAnswer: 105"}
+{"text":"Solve 3x + 2 = 320 over the integers. Give the integer x.\nAnswer: 106"}
+{"text":"Find the positive integer x such that x^2 = 11236. Give a single integer.\nAnswer: 106"}
+{"text":"Solve 4x + 3 = 431 over the integers. Give the integer x.\nAnswer: 107"}
+{"text":"Find the positive integer x such that x^2 = 11449. Give a single integer.\nAnswer: 107"}
+{"text":"Solve 5x + 4 = 544 over the integers. Give the integer x.\nAnswer: 108"}
+{"text":"Find the positive integer x such that x^2 = 11664. Give a single integer.\nAnswer: 108"}
+{"text":"Solve 6x + 5 = 659 over the integers. Give the integer x.\nAnswer: 109"}
+{"text":"Find the positive integer x such that x^2 = 11881. Give a single integer.\nAnswer: 109"}
+{"text":"Solve 7x + 1 = 771 over the integers. Give the integer x.\nAnswer: 110"}
+{"text":"Find the positive integer x such that x^2 = 12100. Give a single integer.\nAnswer: 110"}
+{"text":"Solve 8x + 2 = 890 over the integers. Give the integer x.\nAnswer: 111"}
+{"text":"Find the positive integer x such that x^2 = 12321. Give a single integer.\nAnswer: 111"}
+{"text":"Solve 2x + 3 = 227 over the integers. Give the integer x.\nAnswer: 112"}
+{"text":"Find the positive integer x such that x^2 = 12544. Give a single integer.\nAnswer: 112"}
+{"text":"Solve 3x + 4 = 343 over the integers. Give the integer x.\nAnswer: 113"}
+{"text":"Find the positive integer x such that x^2 = 12769. Give a single integer.\nAnswer: 113"}
+{"text":"Solve 4x + 5 = 461 over the integers. Give the integer x.\nAnswer: 114"}
+{"text":"Find the positive integer x such that x^2 = 12996. Give a single integer.\nAnswer: 114"}
+{"text":"Solve 5x + 1 = 576 over the integers. Give the integer x.\nAnswer: 115"}
+{"text":"Find the positive integer x such that x^2 = 13225. Give a single integer.\nAnswer: 115"}
+{"text":"Solve 6x + 2 = 698 over the integers. Give the integer x.\nAnswer: 116"}
+{"text":"Find the positive integer x such that x^2 = 13456. Give a single integer.\nAnswer: 116"}
+{"text":"Solve 7x + 3 = 822 over the integers. Give the integer x.\nAnswer: 117"}
+{"text":"Find the positive integer x such that x^2 = 13689. Give a single integer.\nAnswer: 117"}
+{"text":"Solve 8x + 4 = 948 over the integers. Give the integer x.\nAnswer: 118"}
+{"text":"Find the positive integer x such that x^2 = 13924. Give a single integer.\nAnswer: 118"}
+{"text":"Solve 2x + 5 = 243 over the integers. Give the integer x.\nAnswer: 119"}
+{"text":"Find the positive integer x such that x^2 = 14161. Give a single integer.\nAnswer: 119"}
+{"text":"Solve 3x + 1 = 361 over the integers. Give the integer x.\nAnswer: 120"}
+{"text":"Find the positive integer x such that x^2 = 14400. Give a single integer.\nAnswer: 120"}
+{"text":"Solve 4x + 2 = 486 over the integers. Give the integer x.\nAnswer: 121"}
+{"text":"Find the positive integer x such that x^2 = 14641. Give a single integer.\nAnswer: 121"}
+{"text":"Solve 5x + 3 = 613 over the integers. Give the integer x.\nAnswer: 122"}
+{"text":"Find the positive integer x such that x^2 = 14884. Give a single integer.\nAnswer: 122"}
+{"text":"Solve 6x + 4 = 742 over the integers. Give the integer x.\nAnswer: 123"}
+{"text":"Find the positive integer x such that x^2 = 15129. Give a single integer.\nAnswer: 123"}
+{"text":"Solve 7x + 5 = 873 over the integers. Give the integer x.\nAnswer: 124"}
+{"text":"Find the positive integer x such that x^2 = 15376. Give a single integer.\nAnswer: 124"}
+{"text":"Solve 8x + 1 = 1001 over the integers. Give the integer x.\nAnswer: 125"}
+{"text":"Find the positive integer x such that x^2 = 15625. Give a single integer.\nAnswer: 125"}
+{"text":"Solve 2x + 2 = 254 over the integers. Give the integer x.\nAnswer: 126"}
+{"text":"Find the positive integer x such that x^2 = 15876. Give a single integer.\nAnswer: 126"}
+{"text":"Solve 3x + 3 = 384 over the integers. Give the integer x.\nAnswer: 127"}
+{"text":"Find the positive integer x such that x^2 = 16129. Give a single integer.\nAnswer: 127"}
+{"text":"Solve 4x + 4 = 516 over the integers. Give the integer x.\nAnswer: 128"}
+{"text":"Find the positive integer x such that x^2 = 16384. Give a single integer.\nAnswer: 128"}

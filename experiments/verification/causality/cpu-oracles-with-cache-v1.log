@@ -1,0 +1,124 @@
+taskId=cpu-oracles-with-cache-v1
+responsible=main-agent
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T06:21:41Z
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+Using CPython 3.12.15
+Creating virtual environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-cpu-oracle-recheck.SeNiINnZ/venv
+Activate with: source /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-cpu-oracle-recheck.SeNiINnZ/venv/bin/activate
+Using Python 3.12.15 environment at: /var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T/cra-cpu-oracle-recheck.SeNiINnZ/venv
+Resolved 11 packages in 3.04s
+Downloading sympy (6.0MiB)
+Downloading networkx (2.0MiB)
+Downloading numpy (4.8MiB)
+Downloading torch (70.2MiB)
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded sympy
+ Downloaded torch
+Prepared 11 packages in 44.49s
+Installed 11 packages in 745ms
+ + filelock==4.3.2
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.2.6
+ + setuptools==84.2.1
+ + sympy==1.14.0
+ + torch==2.8.0
+ + typing-extensions==4.16.0
+dependency_seconds=50
+command=cargo test -p cra-reference --locked --offline --test pytorch_oracle -- --ignored --nocapture --test-threads=1
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling serde_core v1.0.229
+   Compiling zmij v1.0.23
+   Compiling serde_json v1.0.154
+   Compiling serde v1.0.229
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.19
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling syn v3.0.10
+   Compiling serde_derive v1.0.229
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 32.23s
+     Running tests/pytorch_oracle.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-cpu-oracle-recheck.SeNiINnZ/build/debug/deps/pytorch_oracle-144658549cbd934c)
+
+running 2 tests
+test fixed_dual_read_complete_forward_and_vector_jacobian_product ... Independent oracle: torch=2.8.0 python=3.12.15 device=cpu
+fixed dual read with rotary: 440 scalar gradients / 37 tensors, 37 active tensors, 2 exactly zero input rows; max forward errors (f64=1.665e-16, f32=6.390e-8); max gradient errors (f64=6.659e-12, f32=7.159e-8)
+ok
+test fixed_single_read_without_rotary_and_backward_batch_isolation ... Independent oracle: torch=2.8.0 python=3.12.15 device=cpu
+relation branch disabled, no rotary: 306 scalar gradients / 25 tensors, 25 active tensors, 2 exactly zero input rows; max forward errors (f64=2.220e-16, f32=8.016e-8); max gradient errors (f64=1.217e-11, f32=1.375e-7)
+Independent oracle: torch=2.8.0 python=3.12.15 device=cpu
+causal objective at sample 0 row 3 only: 440 scalar gradients / 37 tensors, 36 active tensors, 9 exactly zero input rows; max forward errors (f64=1.665e-16, f32=6.390e-8); max gradient errors (f64=2.163e-12, f32=2.196e-8)
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 35.83s
+
+phase=fixed exit=0 elapsed_seconds=70
+command=cargo test -p cra-models --locked --offline --lib decoder_pytorch_oracle -- --ignored --nocapture --test-threads=1
+   Compiling version_check v0.9.5
+   Compiling typenum v1.20.1
+   Compiling libc v0.2.191
+   Compiling serde_json v1.0.154
+   Compiling cfg-if v1.0.5
+   Compiling generic-array v0.14.7
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling digest v0.10.7
+   Compiling cpufeatures v0.2.17
+   Compiling sha2 v0.10.9
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 4.09s
+     Running unittests src/lib.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-cpu-oracle-recheck.SeNiINnZ/build/debug/deps/cra_models-baecefc3ab2c9a86)
+
+running 1 test
+test oracle_tests::decoder_pytorch_oracle ... {"active_directions":50,"arm":"T0","directions":50,"epsilon":0.00001,"matched_pair_indices":true,"max_fp32_abs":{"directions":2.717847756364411e-7,"logits":8.776746767136245e-7,"loss":3.9910689331179583e-7},"max_fp64_abs":{"directions":4.298307668126888e-9,"logits":5.6066262743570405e-15,"loss":0.0},"pair_read_count":0,"python":"3.12.15","seed":42,"torch":"2.8.0"}
+{"active_directions":50,"arm":"L0","directions":50,"epsilon":0.00001,"matched_pair_indices":true,"max_fp32_abs":{"directions":1.1859998662530624e-6,"logits":1.9406641700858707e-6,"loss":5.924577095584027e-8},"max_fp64_abs":{"directions":7.499365017871185e-11,"logits":2.192690473634684e-15,"loss":0.0},"pair_read_count":0,"python":"3.12.15","seed":42,"torch":"2.8.0"}
+{"active_directions":146,"arm":"C0","directions":146,"epsilon":0.00001,"matched_pair_indices":true,"max_fp32_abs":{"directions":1.9819669891396607e-7,"logits":1.251380224109866e-6,"loss":4.363275474261741e-7},"max_fp64_abs":{"directions":9.704036792873572e-11,"logits":2.7755575615628914e-15,"loss":0.0},"pair_read_count":360,"python":"3.12.15","seed":42,"torch":"2.8.0"}
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 7 filtered out; finished in 6.56s
+
+phase=decoder exit=0 elapsed_seconds=11
+command=cargo test -p cra-models --locked --offline --test adamw cpu_adamw_matches_pytorch_updates_and_moments -- --ignored --nocapture
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.62s
+     Running tests/adamw.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-cpu-oracle-recheck.SeNiINnZ/build/debug/deps/adamw-c1b4fd533177e3a1)
+
+running 1 test
+CPU FP64: steps=4 unique_tensors=2 scalar_parameters=6 torch=2.8.0 max_abs_difference=1.110223025e-16
+test cpu_adamw_matches_pytorch_updates_and_moments ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 10.07s
+
+phase=optimizer exit=0 elapsed_seconds=12
+retry=0
+end=2026-12-01T06:24:05Z
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+00596d26cba8752e3f16d9fb264c54e4c2d497b86a6ea7acb2e5842ffb0752f8  crates/cra-models/Cargo.toml
+48579113ccfa6c85dc2cb2cb0b2474b12f7de06a8522d15a0f40593f7ba19621  crates/cra-reference/Cargo.toml
+b9ef59cf6fa4dabc6b0c9902b879f4baa5e0cd77d0bb49b155c06ea3b627778c  crates/cra-models/src/attention.rs
+38d5a5c4b643b07f1e7598b38e4cea8ca58c667a6c8179e45161f94f82c94747  crates/cra-models/src/decode.rs
+19a35984a31dce495a05ceea21c05724db8ec412aaa693b1299393f466fdac78  crates/cra-models/src/lib.rs
+bb3369896d56bb32633202d88a61bdd498cebdba62cd1b87fd5c2a524b049683  crates/cra-models/src/objective.rs
+75ac621535067597f975f477c8a79e864ebb1a6be637149553feba71a2b9babe  crates/cra-models/src/optimizer.rs
+be28a861adcd201f5c3be66763a4c6a4a7e81fa3247d52dd5641bf3194755e22  crates/cra-models/src/oracle_tests.rs
+9b48ec692a5b8ee0773afa404a7f03b5d3edee2545ae7893723c71a1ff2b24a4  crates/cra-models/src/packing.rs
+3928d412d261d5da520ab1e4302f3c0c2ababce973212a1b945f20eedae52a0d  crates/cra-models/src/tests.rs
+9238579e1918f767bd5e54bc99acc767fdbde999d3b9b6da3b4b86ce69ed22cb  crates/cra-models/src/weights.rs
+6f59d486c406402890f58a42a5c6be09911ffed655c84f2edffef092bf9f3088  crates/cra-reference/src/cache.rs
+65a3380c863a47d90501c03907579a5d6c2296096fd7d468b256aa491278bdfa  crates/cra-reference/src/head.rs
+3279830a70d76418776593107b72f10371bdbf2058ac05a2f78a96c36d44e5a9  crates/cra-reference/src/lib.rs
+094b2129c0795b2bcc9b3d50a53215940f32328f7518a77123925116e3020060  crates/cra-reference/src/math.rs
+cf14c6a9b9eb61686e60613c420255622eb6b7ca05dd1dd355ef56787906f4bb  crates/cra-reference/src/proposal.rs
+71339e130b332554f52671f796c3ffc2f04fa663225744e79af500584439bf79  crates/cra-reference/src/tests.rs
+f8b7e0a12d90ed917fc676701c0dbf5bedde81ae0324f0d41233e01f7d6621ba  crates/cra-reference/tests/pytorch_oracle.rs
+156902f17bad86f2e570f7cc8315719dd5717ed01b2035d56a5a634d9626d331  crates/cra-models/tests/adamw.rs
+bbad65d470b3088019d9bfe82e1c449f292dce368b99b522384850a184d2b4c5  reference/pytorch/cra_fixed.py
+f77f52724e355fcaa6a805943d3a7f25c66d1fd05960c0a8ddd360d7fcc41623  reference/pytorch/decoder.py
+9b3480830569a47eccf2c0c74a2dedc800118972053d4b938529d15edd70b2eb  reference/pytorch/optimizer.py

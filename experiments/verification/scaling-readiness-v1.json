@@ -1,0 +1,88 @@
+{
+  "arms": [
+    "T0",
+    "L0",
+    "C0"
+  ],
+  "base_formal_budget_changed": false,
+  "checkpoint_unit_proposed": "loss-bearing non-padding causal target edges",
+  "checkpoints": [
+    {
+      "complete_retraversals": null,
+      "measured_unique_corpus_tokens": null,
+      "planned_realized_source_mix": null,
+      "prefix_sha256": null,
+      "requested": 32000000,
+      "run_consumed_input_tokens": null,
+      "run_consumed_target_tokens": null,
+      "state": "blocked_not_materialized"
+    },
+    {
+      "complete_retraversals": null,
+      "measured_unique_corpus_tokens": null,
+      "planned_realized_source_mix": null,
+      "prefix_sha256": null,
+      "requested": 64000000,
+      "run_consumed_input_tokens": null,
+      "run_consumed_target_tokens": null,
+      "state": "blocked_not_materialized"
+    },
+    {
+      "complete_retraversals": null,
+      "measured_unique_corpus_tokens": null,
+      "planned_realized_source_mix": null,
+      "prefix_sha256": null,
+      "requested": 128000000,
+      "run_consumed_input_tokens": null,
+      "run_consumed_target_tokens": null,
+      "state": "blocked_not_materialized"
+    },
+    {
+      "complete_retraversals": null,
+      "measured_unique_corpus_tokens": null,
+      "planned_realized_source_mix": null,
+      "prefix_sha256": null,
+      "requested": 268435456,
+      "run_consumed_input_tokens": null,
+      "run_consumed_target_tokens": null,
+      "state": "blocked_not_materialized"
+    },
+    {
+      "complete_retraversals": null,
+      "measured_unique_corpus_tokens": null,
+      "planned_realized_source_mix": null,
+      "prefix_sha256": null,
+      "requested": 500000000,
+      "run_consumed_input_tokens": null,
+      "run_consumed_target_tokens": null,
+      "state": "blocked_not_materialized"
+    },
+    {
+      "complete_retraversals": null,
+      "measured_unique_corpus_tokens": null,
+      "planned_realized_source_mix": null,
+      "prefix_sha256": null,
+      "requested": 1000000000,
+      "run_consumed_input_tokens": null,
+      "run_consumed_target_tokens": null,
+      "state": "blocked_not_materialized"
+    }
+  ],
+  "corpus_manifest_sha256": "7c426498e1ea3c32ea6c4c2f5199c5ff8ac48878a8616c18f0f9341ce3aa9f9e",
+  "experiment": "CRA-EXP-001",
+  "formal_manifest_training_ready": false,
+  "formal_registered_training_shards": 0,
+  "mode": "read_only_readiness_no_production_stream",
+  "production_stream_materializer_implemented": false,
+  "schema_version": 1,
+  "seed_candidates": [
+    42,
+    43,
+    44
+  ],
+  "selected_tokenizer_present": false,
+  "tokenizer_fitted_by_this_tool": false,
+  "tokenizer_manifest_sha256": "e1ab04aa3fa8bb673adad3bbb0e6b68567edfb7669e2387e66b7124214957283",
+  "tokenizer_release_present": false,
+  "training_started_by_this_tool": false
+}

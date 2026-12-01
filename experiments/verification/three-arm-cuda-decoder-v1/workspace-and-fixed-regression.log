@@ -1,0 +1,383 @@
++zsh:3> date -u '+start=%FT%TZ'
+start=2026-12-01T11:12:33Z
++zsh:3> pwd
+/Users/coreryblack/Code/AstralLight-CRA
++zsh:3> rustc -V
+rustc 1.99.0 (b940084d7 2026-09-28)
++zsh:3> cargo fmt --all -- --check
++zsh:3> cargo check --workspace --locked --offline
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
++zsh:3> cargo clippy --workspace --all-targets --locked --offline -- -D warnings
+    Checking cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.44s
++zsh:3> cargo test --workspace --locked --offline
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.69s
+     Running unittests src/lib.rs (target/debug/deps/cra_data-b0c893741caa2434)
+
+running 4 tests
+test formal_fit::tests::needs_heldout_index_and_exact_payload_not_just_normalized_match ... ok
+test formal_fit::tests::only_approved_train_and_validation_payloads_pass ... ok
+test formal_fit::tests::source_family_structure_and_content_conflicts_are_independently_rejected ... ok
+test formal_fit::tests::only_manifest_pinned_approved_artifacts_pass ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/composition-audit.rs (target/debug/deps/composition_audit-d75fc8064fbc5676)
+
+running 2 tests
+test tests::excludes_equal_factors_and_bounds_the_search ... ok
+test tests::ambiguity_requires_an_alternative_after_removing_either_clue ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/corpus-freeze.rs (target/debug/deps/corpus_freeze-8e48f8a48c07069f)
+
+running 3 tests
+test tests::oracle_rejects_impossible_constraints ... ok
+test tests::contamination_guard_rejects_source_family_and_identity_collisions ... ok
+test tests::frozen_inputs_are_deterministic_and_train_fit_is_text_only ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+
+     Running unittests src/main.rs (target/debug/deps/cra_data-247237930b1dcbd7)
+
+running 3 tests
+test seed::tests::shipped_seed_has_seven_domains_and_five_levels ... ok
+test seed::tests::arithmetic_spot_checks_against_independent_constructions ... ok
+test seed::tests::validation_rejects_wrong_level_missing_theorem_repeats_and_invisible_text ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/formal-corpus-audit.rs (target/debug/deps/formal_corpus_audit-6bc7011b6d564d1d)
+
+running 2 tests
+test tests::digest_is_sha256 ... ok
+test tests::create_new_refuses_overwrite ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/bin/formal-fit-input.rs (target/debug/deps/formal_fit_input-4370a5fc5a7428ef)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/mathlib-index.rs (target/debug/deps/mathlib_index-b5be5c9a502520c4)
+
+running 3 tests
+test anchors::tests::ignores_comments_strings_and_non_top_level_lookalikes ... ok
+test tests::source_paths_are_limited_to_regular_mathematics_modules ... ok
+test anchors::tests::indexes_source_locations_and_preserves_surface_names ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/nemotron-audit.rs (target/debug/deps/nemotron_audit-bbd33ccea80e7f48)
+
+running 2 tests
+test tests::post_identity_ignores_slug_but_keeps_the_publisher ... ok
+test tests::a_shared_post_and_a_cross_shard_prompt_form_one_component ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/open-logic-review.rs (target/debug/deps/open_logic_review-521368dbdd240f00)
+
+running 2 tests
+test tests::requires_same_number_physical_footer_and_edition ... ok
+test tests::copies_author_whitespace_and_never_infers_a_missing_end ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/programmatic-corpus.rs (target/debug/deps/programmatic_corpus-2dc50797b19e6d53)
+
+running 9 tests
+test families::tests::composition_and_repair_families_declare_two_knowledge_tags ... ok
+test audit::tests::checks_solution_sections_and_numbering ... ok
+test audit::tests::distinguishes_shared_validation_from_training_duplicates_or_leakage ... ok
+test quality_keys::tests::normalizes_targeted_equivalences_and_shared_stems ... ok
+test tests::refuses_to_overwrite_an_existing_output ... ok
+test families::tests::every_family_is_deterministic_and_oracle_consistent ... ok
+test tests::rejects_rehashed_solution_edit ... ok
+test tests::bundle_is_deterministic_and_keeps_split_families_disjoint ... ok
+test tests::reserve_requires_base_and_excludes_its_training_stems ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running unittests src/bin/relation-revision-smoke.rs (target/debug/deps/relation_revision_smoke-eff0b726ca5f0819)
+
+running 3 tests
+test tests::full_problem_is_unique_but_neither_clue_alone_is_sufficient ... ok
+test tests::groups_have_unique_ids_and_both_revision_branches ... ok
+test tests::both_counterfactual_branches_are_required_for_paired_credit ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running unittests src/bin/score-smoke.rs (target/debug/deps/score_smoke-6437bb8166d1bf9c)
+
+running 2 tests
+test tests::shortcut_credit_cannot_inflate_the_joint_clue_cohort ... ok
+test tests::pair_credit_requires_both_revision_and_no_unnecessary_revision ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/test-data-index.rs (target/debug/deps/test_data_index-1ce85f3890a05ffe)
+
+running 3 tests
+test tests::refuses_blind_or_trainable_test_data ... ok
+test tests::rejects_missing_files_directories_and_unclassified_code ... ok
+test tests::builds_deterministically_and_detects_hash_and_shape_drift ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/theorem-review.rs (target/debug/deps/theorem_review-0d704b5d4265a5b0)
+
+running 2 tests
+test tests::exact_slice_preserves_spacing_comments_and_operators ... ok
+test tests::page_number_requires_a_unique_exact_heading ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/tokenizer-compare.rs (target/debug/deps/tokenizer_compare-5ca04211c36ceae8)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/packed_tokenizer_smoke.rs (target/debug/deps/packed_tokenizer_smoke-bbbc2f20815b9a0a)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/cra_models-c90b37b41ed10e71)
+
+running 8 tests
+test oracle_tests::decoder_pytorch_oracle ... ignored, requires the pinned PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test tests::causal_loss_is_stable_and_rejects_unusable_batches ... ok
+test tests::causal_targets_follow_each_packed_segment_without_crossing_padding ... ok
+test tests::invalid_specifications_or_tokens_fail_before_model_execution ... ok
+test tests::three_arms_share_the_lm_boundary_and_loop_reuses_storage ... ok
+test tests::all_arms_produce_a_finite_shared_causal_loss_with_padding_ignored ... ok
+test tests::all_arms_preserve_prefixes_and_isolate_packed_segments_and_batches ... ok
+test tests::all_arms_replay_the_same_packed_suffix_with_exact_cpu_losses ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/bin/model-inventory.rs (target/debug/deps/model_inventory-0a65ad81c9f09d13)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/parameter-control.rs (target/debug/deps/parameter_control-653f5569d7b26759)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adamw.rs (target/debug/deps/adamw-2d5ef641beb6fc48)
+
+running 5 tests
+test cpu_adamw_matches_pytorch_updates_and_moments ... ignored, requires the pinned PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test global_clip_precedes_moments_and_decay_is_decoupled ... ok
+test unusable_gradient_or_overflow_does_not_publish_a_partial_step ... ok
+test checkpoint_replays_weights_and_moments_byte_for_byte ... ok
+test corrupt_or_mismatched_checkpoint_does_not_mutate_the_target ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cuda_decoder.rs (target/debug/deps/cuda_decoder-4d555fd3f96dbe1c)
+
+running 2 tests
+test cuda_decoder_matches_archived_torch ... ignored, requires the local CRA_DECODER_EXECUTABLE and exact CRA_DECODER_BACKEND tag
+test one_step::cuda_decoder_adamw_one_step ... ignored, requires the local CRA_DECODER_EXECUTABLE and exact CRA_DECODER_BACKEND tag
+
+test result: ok. 0 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/decoder_cache.rs (target/debug/deps/decoder_cache-8bda7d31c3d54683)
+
+running 1 test
+test cached_full_and_prefix_decodes_match_for_all_arms ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+
+     Running tests/packed_stream.rs (target/debug/deps/packed_stream-edf2976a3037d5f0)
+
+running 4 tests
+test long_document_replays_the_last_token_but_not_the_last_transition ... ok
+test invalid_data_or_mismatched_cursor_cannot_move_the_stream ... ok
+test deserialized_cursor_replays_every_remaining_batch_and_end ... ok
+test each_next_token_edge_is_supervised_once_for_every_packing ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/cra_reference-b6cef3164677807c)
+
+running 12 tests
+test tests::malformed_inputs_and_shapes_are_rejected_before_forward ... ok
+test tests::v03_zero_write_preserves_read ... ok
+test tests::v02_paper_two_round_read_changes ... ok
+test tests::v01_single_slot_one_round_matches_independent_causal_mha_with_rope ... ok
+test tests::pair_proposal_ties_are_stable_and_the_cap_counts_unique_ordered_pairs ... ok
+test tests::v05_partial_two_round_write_derivative_matches_centered_difference ... ok
+test tests::v08_inactive_slot_keeps_state_and_latest_read_used_by_pool ... ok
+test tests::v06_padding_and_empty_pair_pool_do_not_read_other_segments_or_samples ... ok
+test tests::pair_reranking_uses_ordered_interactions_and_a_separate_softmax ... ok
+test tests::v07_cpu_shared_kv_projection_count_does_not_scale_with_rounds_or_slots ... ok
+test tests::fixed_cache_matches_every_pair_read_and_write_in_the_packed_prefix ... ok
+test tests::v04_future_does_not_change_prefix_outputs_or_candidate_traces ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-c1844e04febcd71f)
+
+running 5 tests
+test cuda_fixed_exec_l1_fixture_verification ... ignored, requires CRA_FIXED_EXECUTABLE and CRA_FIXED_BACKEND for the local Exec-L1 runner
+test precision_paths::archive_bf16_oracle ... ignored, requires independent PyTorch and an empty output directory
+test precision_paths::bf16_counterfactual_drift_only ... ignored, requires FP32, BF16 and P3 fixture executables; does not run the BF16 oracle
+test precision_paths::bf16_fixed_pair_counterfactual ... ignored, requires FP32, BF16 and P3 fixture executables and independent PyTorch runtime
+test precision_paths::bf16_fixed_pair_counterfactual_archived ... ignored, requires FP32, BF16 and P3 executables and an archived BF16 oracle
+
+test result: ok. 0 passed; 0 failed; 5 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/pytorch_oracle.rs (target/debug/deps/pytorch_oracle-154123f33a237c1b)
+
+running 3 tests
+test fixed_dual_read_complete_forward_and_vector_jacobian_product ... ignored, requires an isolated PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test fixed_single_read_without_rotary_and_backward_batch_isolation ... ignored, requires an isolated PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test analytic_fp64_vjp_matches_archived_pytorch_and_causal_zeros ... ok
+
+test result: ok. 1 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests cra_data
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_models
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_reference
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
++zsh:3> cargo run -p cra-data --bin test-data-index --locked --offline
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running `target/debug/test-data-index`
+{"assets":7,"schema_version":1,"verified":"experiments/manifests/test_data_manifest.json"}
++zsh:3> mode=f32
++zsh:3> flags=( ) 
++zsh:3> case f32 (f64)
++zsh:3> case f32 (bf16)
++zsh:3> case f32 (p3)
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror reference/cuda/fixed_fixture.cu -o target/cra-decoder-fixture-v1/fixed-f32
++zsh:3> mode=f64
++zsh:3> flags=( ) 
++zsh:3> case f64 (f64)
++zsh:3> flags=( -DCRA_FIXTURE_FP64 ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_FP64 reference/cuda/fixed_fixture.cu -o target/cra-decoder-fixture-v1/fixed-f64
++zsh:3> mode=bf16
++zsh:3> flags=( ) 
++zsh:3> case bf16 (f64)
++zsh:3> case bf16 (bf16)
++zsh:3> flags=( -DCRA_FIXTURE_BF16 ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 reference/cuda/fixed_fixture.cu -o target/cra-decoder-fixture-v1/fixed-bf16
++zsh:3> mode=p3
++zsh:3> flags=( ) 
++zsh:3> case p3 (f64)
++zsh:3> case p3 (bf16)
++zsh:3> case p3 (p3)
++zsh:3> flags=( -DCRA_FIXTURE_BF16 -DCRA_FIXTURE_FP32_SELECTION ) 
++zsh:3> clang++ -x c++ '-std=c++17' -O2 '-ffp-contract=off' -Wall -Wextra -Werror -DCRA_FIXTURE_BF16 -DCRA_FIXTURE_FP32_SELECTION reference/cuda/fixed_fixture.cu -o target/cra-decoder-fixture-v1/fixed-p3
++zsh:3> mode=f32
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/fixed-f32 CRA_FIXED_BACKEND=host-f32 CRA_FIXED_REPEATS=32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: backend=host-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=6.009489439e-8
+single-read: backend=host-f32, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=6.002444458e-8 trace=6.009677123e-8 gradient=1.490088577e-7
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f32, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=5.979727169e-8 trace=1.193994751e-7 gradient=2.968504717e-8
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.32s
+
++zsh:3> mode=f64
++zsh:3> CRA_FIXED_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/fixed-f64 CRA_FIXED_BACKEND=host-f64 CRA_FIXED_REPEATS=32 cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact cuda_fixed_exec_l1_fixture_verification --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: backend=host-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=1.665334537e-16
+single-read: backend=host-f64, tape_nodes=19225, projections=18, bf16_cast_count=0, increments=44, trace=954, pair_lists=108, gradients=306, exact_zero_rows=2; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=1.665334537e-16
+causal-gradient-isolation: perturbed 9 blocked rows; exact target increment, read/write trace, pair lists and full VJP
+causal-gradient-isolation: backend=host-f64, tape_nodes=36411, projections=18, bf16_cast_count=0, increments=44, trace=1146, pair_lists=108, gradients=440, exact_zero_rows=9; max_abs_error increment=1.665334537e-16 trace=1.665334537e-16 gradient=9.714451465e-17
+test cuda_fixed_exec_l1_fixture_verification ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.33s
+
++zsh:3> CRA_PRECISION_PLATFORM=host CRA_FIXED_REPEATS=32 CRA_P1_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/fixed-f32 CRA_P2_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/fixed-bf16 CRA_P3_EXECUTABLE=/Users/coreryblack/Code/AstralLight-CRA/target/cra-decoder-fixture-v1/fixed-p3 CRA_BF16_ORACLE_DIR=/Users/coreryblack/Code/AstralLight-CRA/experiments/verification/a100-fixed-fixture-v1/bf16-oracle cargo test -p cra-reference --test cuda_fixed --locked --offline -- --ignored --exact precision_paths::bf16_fixed_pair_counterfactual_archived --nocapture
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running tests/cuda_fixed.rs (target/debug/deps/cuda_fixed-596b06582b5a4c97)
+
+running 1 test
+dual-read-rope: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+dual-read-rope: oracle=pytorch-2.8.0 device=cpu
+dual-read-rope/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=3.774850844e-8 scalars=440
+dual-read-rope/fixed: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=3.768056107e-8 scalars=440
+dual-read-rope: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+dual-read-rope: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+dual-read-rope: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+dual-read-rope: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+dual-read-rope: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+dual-read-rope: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+dual-read-rope: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+dual-read-rope: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+dual-read-rope: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=1.169146000e-3
+dual-read-rope: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+dual-read-rope: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+single-read: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=19225
+
+single-read: oracle=pytorch-2.8.0 device=cpu
+single-read/autonomous: same_policy_abs_errors output=4.863281167e-10 trace=8.980526733e-8 gradients=4.506587220e-8 scalars=306
+single-read/fixed: same_policy_abs_errors output=4.863281167e-10 trace=8.980526733e-8 gradients=4.506587220e-8 scalars=306
+single-read: pair_lists=108 ordered_changed=0 membership_changed=0 reference_pair_overlap=0/0
+single-read: largest_autonomous_output_error index=26 row_component=2 fp32=2.831508220e-1 fixed=2.812652590e-1 autonomous=2.812652590e-1 fixed_minus_fp32=-1.885563000e-3 autonomous_minus_fixed=0.000000000e0 fixed_envelope=9.663016440e-3 all_fixed_output_in_envelope=true
+single-read: max_abs_output fixed_vs_fp32=1.885563000e-3 auto_vs_fixed=0.000000000e0 auto_vs_fp32=1.885563000e-3 fixed_vs_fp32_gradient=1.967892000e-3
+single-read: round=1 max_state_drift fixed_vs_fp32=1.693122100e-3 autonomous_vs_fixed=0.000000000e0
+single-read: round=2 max_state_drift fixed_vs_fp32=1.939358200e-3 autonomous_vs_fixed=0.000000000e0
+causal-gradient-isolation: runner stderr:
+selection_shadow_projections=18 selection_shadow_tape_nodes=36411
+
+causal-gradient-isolation: oracle=pytorch-2.8.0 device=cpu
+causal-gradient-isolation/autonomous: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=1.861793671e-8 scalars=440
+causal-gradient-isolation/fixed: same_policy_abs_errors output=4.375000084e-10 trace=5.988369756e-8 gradients=1.861793671e-8 scalars=440
+causal-gradient-isolation: changed_list=50 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 2], [3, 1]]) pair_cap_keys_bf16=Some([[2, 1], [2, 2]])
+causal-gradient-isolation: changed_list=50 role=left fp32_rank=[5, 3, 4, 0] bf16_rank=[5, 4, 3, 0] fp32_cutoff_score_margin=Some(0.016958835534751415) bf16_cutoff_score_margin=Some(0.016980694606900215) max_score_drift=4.946086556e-4
+causal-gradient-isolation: changed_list=50 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.08046019822359085) bf16_cutoff_score_margin=Some(0.08053022623062134) max_score_drift=9.022541344e-4
+causal-gradient-isolation: changed_list=53 prefix=[0, 3, 4, 5] pair_cap_keys_fp32=Some([[2, 1], [2, 2]]) pair_cap_keys_bf16=Some([[2, 2], [3, 1]])
+causal-gradient-isolation: changed_list=53 role=left fp32_rank=[5, 4, 3, 0] bf16_rank=[5, 3, 4, 0] fp32_cutoff_score_margin=Some(0.01908449688926339) bf16_cutoff_score_margin=Some(0.018459624145179987) max_score_drift=2.369567752e-3
+causal-gradient-isolation: changed_list=53 role=right fp32_rank=[0, 3, 5, 4] bf16_rank=[0, 3, 5, 4] fp32_cutoff_score_margin=Some(0.07539118826389313) bf16_cutoff_score_margin=Some(0.0704035758972168) max_score_drift=5.201116204e-3
+causal-gradient-isolation: exact BF16 gradient zeros on 9 inaccessible rows
+causal-gradient-isolation: pair_lists=108 ordered_changed=2 membership_changed=2 reference_pair_overlap=190/192
+causal-gradient-isolation: largest_autonomous_output_error index=20 row_component=0 fp32=-2.465156170e-1 fixed=-2.468299870e-1 autonomous=-2.257633210e-1 fixed_minus_fp32=-3.143700000e-4 autonomous_minus_fixed=2.106666600e-2 fixed_envelope=8.936599740e-3 all_fixed_output_in_envelope=true
+causal-gradient-isolation: max_abs_output fixed_vs_fp32=1.193643000e-3 auto_vs_fixed=2.106666600e-2 auto_vs_fp32=2.075229600e-2 fixed_vs_fp32_gradient=2.720728000e-4
+causal-gradient-isolation: round=1 max_state_drift fixed_vs_fp32=2.701148000e-3 autonomous_vs_fixed=2.554623040e-2
+causal-gradient-isolation: round=2 max_state_drift fixed_vs_fp32=3.224254000e-3 autonomous_vs_fixed=6.275438000e-4
+host: autonomous BF16 changed pair lists in 2 archived cases
+test precision_paths::bf16_fixed_pair_counterfactual_archived ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 4 filtered out; finished in 0.70s
+
++zsh:3> date -u '+end=%FT%TZ'
+end=2026-12-01T11:12:40Z

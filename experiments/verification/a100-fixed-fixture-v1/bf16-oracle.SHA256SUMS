@@ -1,0 +1,6 @@
+9f2fa1da22b8d7373ee50a1e02dc8c47dab50e32963d780c7052426598bcb817  bf16-oracle/causal-gradient-isolation-autonomous.json
+f5ad29410068241cc4129f34ce2aec270157b389e47a58e559e6399b9de3f6d3  bf16-oracle/causal-gradient-isolation-fixed.json
+ba7f96e0d76fecdb91b27ae1169e7723acb821e8090ba2520280e35f1b04e971  bf16-oracle/dual-read-rope-autonomous.json
+fae3a4929f3365ca2266374b458fb545ab420ff82b916b2bab6223b801ef1b5a  bf16-oracle/dual-read-rope-fixed.json
+37f5bd328c25ba43c05b8b395ad3eb1a96919d87b7019848e4f9ad8678a87b4c  bf16-oracle/single-read-autonomous.json
+d2b790e65178ade815e5fb81a749f7bc3192f7ef47011f8ff066696fca33cbed  bf16-oracle/single-read-fixed.json

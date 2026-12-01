@@ -1,0 +1,36 @@
+{
+  "blockers": [
+    "AoPS rows have no distinct source URLs in the bounded candidate sample",
+    "publisher post IDs do not pin source revision or rights",
+    "answer strings are not checked for mathematical equivalence or truth",
+    "semantic contamination and held-out family clearance are absent"
+  ],
+  "candidate_rows": 958,
+  "collision_components": 8,
+  "collision_components_with_expected_answer_string_variants": 8,
+  "distinct_publisher_posts": 712,
+  "exam_eligible": false,
+  "gates": {
+    "mathematical_truth_and_equivalence": "BLOCKED",
+    "original_problem_rights": "BLOCKED",
+    "semantic_contamination_clearance": "BLOCKED",
+    "source_family_holdout": "BLOCKED",
+    "source_revision_and_attribution": "BLOCKED"
+  },
+  "limitations": [
+    "bounded dataset sample only",
+    "publisher post ID does not pin source revision or rights",
+    "whitespace folding is only a grouping hint",
+    "answer strings are not checked for mathematical equivalence or truth",
+    "no semantic or held-out contamination clearance"
+  ],
+  "missing_source_rows": 237,
+  "pinned_dataset_revision": "ff4439c1073c87e006ab7ee5f1e5e28c4790dab3",
+  "retrieval_admitted": false,
+  "shards_sha256": {
+    "missing-source-url.jsonl": "77e881c868451782e07022225705f87b5a9d695d48b8e7b31453a7f67f6c87fa",
+    "stackexchange-cc-by-sa.jsonl": "9dc5d12665decacb1b3aa4e1d126ee5f1721bfa9adae3acad6f8a5941e242304"
+  },
+  "status": "sample_candidate_audit_only_quarantined",
+  "training_admitted": false
+}

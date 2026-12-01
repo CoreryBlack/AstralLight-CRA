@@ -1,0 +1,361 @@
+taskId=local-readiness-cpu-v3
+responsible=main-agent
+cwd=/Users/coreryblack/Code/AstralLight-CRA
+start=2026-12-01T06:29:34Z
+Darwin arm64
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+command=cargo fmt --all -- --check
+phase=format exit=0 elapsed_seconds=0
+command=cargo check --workspace --all-targets --all-features --locked --offline
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+    Checking cfg-if v1.0.5
+   Compiling libc v0.2.191
+   Compiling serde_core v1.0.229
+   Compiling version_check v0.9.5
+    Checking memchr v2.8.3
+   Compiling serde v1.0.229
+   Compiling zmij v1.0.23
+    Checking itoa v1.0.19
+   Compiling serde_json v1.0.154
+    Checking typenum v1.20.1
+   Compiling generic-array v0.14.7
+   Compiling crossbeam-utils v0.8.23
+   Compiling strsim v0.11.1
+   Compiling ident_case v1.0.1
+   Compiling fnv v1.0.7
+   Compiling crossbeam-epoch v0.9.21
+   Compiling zerocopy v0.8.66
+   Compiling crossbeam-deque v0.8.8
+   Compiling getrandom v0.3.4
+   Compiling rustversion v1.0.23
+   Compiling rayon-core v1.13.0
+    Checking aho-corasick v1.1.5
+   Compiling getrandom v0.4.3
+    Checking regex-syntax v0.8.12
+    Checking either v1.19.0
+    Checking crypto-common v0.1.7
+    Checking block-buffer v0.10.4
+    Checking digest v0.10.7
+   Compiling ahash v0.8.15
+    Checking cpufeatures v0.2.17
+    Checking sha2 v0.10.9
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+    Checking rand_core v0.9.5
+   Compiling paste v1.0.15
+   Compiling filetime v0.2.30
+   Compiling crc32fast v1.5.6
+    Checking bit-vec v0.8.0
+    Checking minimal-lexical v0.2.1
+   Compiling esaxx-rs v0.1.10
+   Compiling thiserror v2.0.21
+    Checking bit-set v0.8.0
+    Checking nom v7.1.3
+    Checking rayon v1.12.0
+    Checking castaway v0.2.4
+    Checking itertools v0.14.0
+    Checking simd-adler32 v0.3.10
+    Checking smallvec v1.16.6
+    Checking unicode-segmentation v1.13.3
+    Checking cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Checking ryu v1.0.23
+    Checking regex-automata v0.4.19
+    Checking once_cell v1.21.4
+   Compiling pastey v0.2.3
+   Compiling macro_rules_attribute-proc_macro v0.2.3
+    Checking adler2 v2.0.1
+    Checking base64 v0.13.1
+    Checking static_assertions v1.1.0
+    Checking miniz_oxide v0.9.1
+    Checking macro_rules_attribute v0.2.3
+    Checking unicode-normalization-alignments v0.1.12
+    Checking log v0.4.35
+    Checking unicode_categories v0.1.1
+    Checking tar v0.4.46
+    Checking rayon-cond v0.4.0
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+    Checking flate2 v1.1.11
+   Compiling darling_core v0.20.11
+    Checking ppv-lite86 v0.2.21
+    Checking rand_chacha v0.9.0
+   Compiling monostate-impl v0.1.18
+    Checking rand v0.9.5
+    Checking fancy-regex v0.14.0
+    Checking regex v1.13.2
+    Checking monostate v0.1.18
+   Compiling darling_macro v0.20.11
+    Checking compact_str v0.9.1
+    Checking spm_precompiled v0.1.4
+    Checking dary_heap v0.3.9
+    Checking cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+   Compiling darling v0.20.11
+   Compiling derive_builder_core v0.20.2
+   Compiling derive_builder_macro v0.20.2
+    Checking derive_builder v0.20.2
+    Checking tokenizers v0.22.2
+    Checking cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1m 21s
+phase=check exit=0 elapsed_seconds=82
+command=cargo clippy --workspace --all-targets --all-features --locked --offline -- -D warnings
+    Checking cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+    Checking cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Checking cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.29s
+phase=clippy exit=0 elapsed_seconds=2
+command=cargo test --workspace --all-features --locked --offline
+   Compiling cfg-if v1.0.5
+   Compiling memchr v2.8.3
+   Compiling libc v0.2.191
+   Compiling serde_core v1.0.229
+   Compiling itoa v1.0.19
+   Compiling zmij v1.0.23
+   Compiling typenum v1.20.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling zerocopy v0.8.66
+   Compiling cra-reference v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-reference)
+   Compiling regex-syntax v0.8.12
+   Compiling either v1.19.0
+   Compiling bit-vec v0.8.0
+   Compiling crossbeam-epoch v0.9.21
+   Compiling aho-corasick v1.1.5
+   Compiling minimal-lexical v0.2.1
+   Compiling bit-set v0.8.0
+   Compiling crossbeam-deque v0.8.8
+   Compiling generic-array v0.14.7
+   Compiling nom v7.1.3
+   Compiling itertools v0.14.0
+   Compiling cpufeatures v0.2.17
+   Compiling getrandom v0.3.4
+   Compiling rayon-core v1.13.0
+   Compiling rand_core v0.9.5
+   Compiling getrandom v0.4.3
+   Compiling crypto-common v0.1.7
+   Compiling block-buffer v0.10.4
+   Compiling rayon v1.12.0
+   Compiling castaway v0.2.4
+   Compiling digest v0.10.7
+   Compiling base64 v0.13.1
+   Compiling sha2 v0.10.9
+   Compiling simd-adler32 v0.3.10
+   Compiling regex-automata v0.4.19
+   Compiling ryu v1.0.23
+   Compiling smallvec v1.16.6
+   Compiling serde v1.0.229
+   Compiling serde_json v1.0.154
+   Compiling unicode-segmentation v1.13.3
+   Compiling once_cell v1.21.4
+   Compiling adler2 v2.0.1
+   Compiling static_assertions v1.1.0
+   Compiling miniz_oxide v0.9.1
+   Compiling macro_rules_attribute v0.2.3
+   Compiling unicode-normalization-alignments v0.1.12
+   Compiling monostate v0.1.18
+   Compiling thiserror v2.0.21
+   Compiling derive_builder v0.20.2
+   Compiling filetime v0.2.30
+   Compiling spm_precompiled v0.1.4
+   Compiling compact_str v0.9.1
+   Compiling dary_heap v0.3.9
+   Compiling crc32fast v1.5.6
+   Compiling esaxx-rs v0.1.10
+   Compiling unicode_categories v0.1.1
+   Compiling log v0.4.35
+   Compiling tar v0.4.46
+   Compiling cra-models v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-models)
+   Compiling rayon-cond v0.4.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling ahash v0.8.15
+   Compiling flate2 v1.1.11
+   Compiling rand_chacha v0.9.0
+   Compiling rand v0.9.5
+   Compiling fancy-regex v0.14.0
+   Compiling regex v1.13.2
+   Compiling tokenizers v0.22.2
+   Compiling cra-data v0.1.0 (/Users/coreryblack/Code/AstralLight-CRA/crates/cra-data)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1m 21s
+     Running unittests src/bin/composition-audit.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/composition_audit-2f2078c2afbba8d9)
+
+running 2 tests
+test tests::ambiguity_requires_an_alternative_after_removing_either_clue ... ok
+test tests::excludes_equal_factors_and_bounds_the_search ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/corpus-freeze.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/corpus_freeze-ad05b5750ccd54d5)
+
+running 4 tests
+test tests::oracle_rejects_impossible_constraints ... ok
+test tests::contamination_guard_rejects_source_family_and_identity_collisions ... ok
+test tokenizer::tests::byte_level_keeps_unseen_symbols_numbers_and_whitespace ... ok
+test tests::frozen_inputs_are_deterministic_and_train_fit_is_text_only ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.36s
+
+     Running unittests src/main.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/cra_data-f6f178b140a5eae0)
+
+running 3 tests
+test seed::tests::shipped_seed_has_seven_domains_and_five_levels ... ok
+test seed::tests::arithmetic_spot_checks_against_independent_constructions ... ok
+test seed::tests::validation_rejects_wrong_level_missing_theorem_repeats_and_invisible_text ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src/bin/mathlib-index.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/mathlib_index-e91f634ffa29565d)
+
+running 3 tests
+test anchors::tests::ignores_comments_strings_and_non_top_level_lookalikes ... ok
+test tests::source_paths_are_limited_to_regular_mathematics_modules ... ok
+test anchors::tests::indexes_source_locations_and_preserves_surface_names ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/nemotron-audit.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/nemotron_audit-2a19b6584ab04687)
+
+running 2 tests
+test tests::post_identity_ignores_slug_but_keeps_the_publisher ... ok
+test tests::a_shared_post_and_a_cross_shard_prompt_form_one_component ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/open-logic-review.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/open_logic_review-157a9b882210a933)
+
+running 2 tests
+test tests::requires_same_number_physical_footer_and_edition ... ok
+test tests::copies_author_whitespace_and_never_infers_a_missing_end ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/score-smoke.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/score_smoke-a9afc46359415284)
+
+running 2 tests
+test tests::shortcut_credit_cannot_inflate_the_joint_clue_cohort ... ok
+test tests::pair_credit_requires_both_revision_and_no_unnecessary_revision ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/theorem-review.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/theorem_review-5c44dfab6658c6a5)
+
+running 2 tests
+test tests::exact_slice_preserves_spacing_comments_and_operators ... ok
+test tests::page_number_requires_a_unique_exact_heading ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/packed_tokenizer_smoke.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/packed_tokenizer_smoke-4dfb8d8ab0617e4f)
+
+running 1 test
+test frozen_smoke_training_shard_replays_after_byte_bpe_and_packing ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.00s
+
+     Running unittests src/lib.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/cra_models-c098da62a97bef36)
+
+running 8 tests
+test oracle_tests::decoder_pytorch_oracle ... ignored, requires the pinned PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test tests::causal_loss_is_stable_and_rejects_unusable_batches ... ok
+test tests::causal_targets_follow_each_packed_segment_without_crossing_padding ... ok
+test tests::invalid_specifications_or_tokens_fail_before_model_execution ... ok
+test tests::three_arms_share_the_lm_boundary_and_loop_reuses_storage ... ok
+test tests::all_arms_produce_a_finite_shared_causal_loss_with_padding_ignored ... ok
+test tests::all_arms_preserve_prefixes_and_isolate_packed_segments_and_batches ... ok
+test tests::all_arms_replay_the_same_packed_suffix_with_exact_cpu_losses ... ok
+
+test result: ok. 7 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.16s
+
+     Running unittests src/bin/model-inventory.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/model_inventory-6184157af695e041)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/parameter-control.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/parameter_control-66a370ed481caecf)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/adamw.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/adamw-0876543f46960ad9)
+
+running 5 tests
+test cpu_adamw_matches_pytorch_updates_and_moments ... ignored, requires the pinned PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test global_clip_precedes_moments_and_decay_is_decoupled ... ok
+test unusable_gradient_or_overflow_does_not_publish_a_partial_step ... ok
+test corrupt_or_mismatched_checkpoint_does_not_mutate_the_target ... ok
+test checkpoint_replays_weights_and_moments_byte_for_byte ... ok
+
+test result: ok. 4 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running tests/decoder_cache.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/decoder_cache-c1d274c261956ba7)
+
+running 1 test
+test cached_full_and_prefix_decodes_match_for_all_arms ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.33s
+
+     Running tests/packed_stream.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/packed_stream-14fb9050e37dd59c)
+
+running 4 tests
+test long_document_replays_the_last_token_but_not_the_last_transition ... ok
+test invalid_data_or_mismatched_cursor_cannot_move_the_stream ... ok
+test deserialized_cursor_replays_every_remaining_batch_and_end ... ok
+test each_next_token_edge_is_supervised_once_for_every_packing ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running unittests src/lib.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/cra_reference-7ca50188bf473293)
+
+running 12 tests
+test tests::malformed_inputs_and_shapes_are_rejected_before_forward ... ok
+test tests::pair_proposal_ties_are_stable_and_the_cap_counts_unique_ordered_pairs ... ok
+test tests::v01_single_slot_one_round_matches_independent_causal_mha_with_rope ... ok
+test tests::v02_paper_two_round_read_changes ... ok
+test tests::v03_zero_write_preserves_read ... ok
+test tests::v05_partial_two_round_write_derivative_matches_centered_difference ... ok
+test tests::fixed_cache_matches_every_pair_read_and_write_in_the_packed_prefix ... ok
+test tests::v06_padding_and_empty_pair_pool_do_not_read_other_segments_or_samples ... ok
+test tests::pair_reranking_uses_ordered_interactions_and_a_separate_softmax ... ok
+test tests::v08_inactive_slot_keeps_state_and_latest_read_used_by_pool ... ok
+test tests::v07_cpu_shared_kv_projection_count_does_not_scale_with_rounds_or_slots ... ok
+test tests::v04_future_does_not_change_prefix_outputs_or_candidate_traces ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/pytorch_oracle.rs (/var/folders/d4/94kz4b716pv80cwd0k2p_tzh0000gn/T//cra-local-gate.rzS1WJaj/build/debug/deps/pytorch_oracle-b1485c61d189e55f)
+
+running 2 tests
+test fixed_dual_read_complete_forward_and_vector_jacobian_product ... ignored, requires an isolated PyTorch CPU runtime (CRA_TORCH_PYTHON)
+test fixed_single_read_without_rotary_and_backward_batch_isolation ... ignored, requires an isolated PyTorch CPU runtime (CRA_TORCH_PYTHON)
+
+test result: ok. 0 passed; 0 failed; 2 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_models
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_reference
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+phase=tests exit=0 elapsed_seconds=97
+retry=0
+end=2026-12-01T06:32:35Z
+cc7e5bb9b6b7908fbeb4acdd806f46cd7d056937ca65731dac81688097a57908  Cargo.lock
+d1be59dec17dd5f6532f5d576de74f7d5e4e8fc2c5131ddf6398799b75fae839  crates/cra-data/src/bin/open-logic-review.rs
+65a3380c863a47d90501c03907579a5d6c2296096fd7d468b256aa491278bdfa  crates/cra-reference/src/head.rs
+3279830a70d76418776593107b72f10371bdbf2058ac05a2f78a96c36d44e5a9  crates/cra-reference/src/lib.rs
+6f59d486c406402890f58a42a5c6be09911ffed655c84f2edffef092bf9f3088  crates/cra-reference/src/cache.rs
+71339e130b332554f52671f796c3ffc2f04fa663225744e79af500584439bf79  crates/cra-reference/src/tests.rs
+b9ef59cf6fa4dabc6b0c9902b879f4baa5e0cd77d0bb49b155c06ea3b627778c  crates/cra-models/src/attention.rs
+19a35984a31dce495a05ceea21c05724db8ec412aaa693b1299393f466fdac78  crates/cra-models/src/lib.rs
+38d5a5c4b643b07f1e7598b38e4cea8ca58c667a6c8179e45161f94f82c94747  crates/cra-models/src/decode.rs
+75ac621535067597f975f477c8a79e864ebb1a6be637149553feba71a2b9babe  crates/cra-models/src/optimizer.rs
+156902f17bad86f2e570f7cc8315719dd5717ed01b2035d56a5a634d9626d331  crates/cra-models/tests/adamw.rs
+ec93d33b6f54e6d57fae0b8840bea1e17185a8516bc2f5b190f5b3d050083700  crates/cra-models/tests/decoder_cache.rs

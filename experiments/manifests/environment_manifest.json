@@ -1,0 +1,9 @@
+{
+  "experiment": "CRA-EXP-001",
+  "status": "local_cpu_only",
+  "verified_host": {"os": "Darwin", "architecture": "arm64"},
+  "formal_git_revision": null,
+  "rust_dependency_lock": "../../Cargo.lock",
+  "target_accelerator": {"architecture": "SM80", "model": "NVIDIA A100", "validated": false},
+  "required_run_fields": ["git_commit", "corpus_sha256", "tokenizer_sha256", "config_sha256", "random_seed", "gpu_model", "gpu_count", "driver", "cuda", "rustc", "dtype", "hyperparameters", "tokens", "executed_flops", "power_series", "stdout_sha256", "checkpoint_sha256"]
+}

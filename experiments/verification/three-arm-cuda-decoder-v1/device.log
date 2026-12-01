@@ -1,0 +1,86 @@
+root@fj02-ssh.gpuhome.cc's password: 
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/source/snapshot.tar.gz: OK
+operation=cra-exp001-a100-decoder-20261201-v1
+start=2026-12-01T11:22:16Z
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-v1/bundle.tgz: OK
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-v1/payload/a100-decoder-overlay.tar.gz: OK
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+cwd=/root/rivermind-data/cra-exp001-sm80-prep-20261201-v1/cra-exp001-a100-decoder-20261201-v1/tree
+Cargo.toml: OK
+Cargo.lock: OK
+reference/cuda/README.md: OK
+reference/cuda/decoder_fixture.cu: OK
+reference/cuda/decoder_device.cuh: OK
+reference/cuda/decoder_adamw.cuh: OK
+reference/cuda/fixed_fixture.cu: OK
+reference/cuda/fixture_device.cuh: OK
+reference/cuda/fixture_precision.cuh: OK
+reference/cuda/fixture_tape.cuh: OK
+reference/cuda/fixed_attention.cuh: OK
+crates/cra-models/tests/cuda_decoder.rs: OK
+crates/cra-models/tests/cuda_decoder/one_step.rs: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/T0.input.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/T0.torch.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/L0.input.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/L0.torch.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/C0.input.json: OK
+experiments/verification/backward/three-arm-decoder-torch-cpu-v1/C0.torch.json: OK
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+NVIDIA A100-PCIE-40GB, 580.119.02, 8.0, 40960
+phase_start=2026-12-01T11:22:17Z
+phase=compile mode=f32
+reference/cuda/fixed_attention.cuh(7): warning #20012-D: __host__ annotation is ignored on a non-virtual function("Weights") that is explicitly defaulted on its first declaration
+      __attribute__((host)) __attribute__((device)) Weights() = default;
+                     ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+reference/cuda/fixed_attention.cuh(7): warning #20012-D: __device__ annotation is ignored on a non-virtual function("Weights") that is explicitly defaulted on its first declaration
+      __attribute__((host)) __attribute__((device)) Weights() = default;
+                                           ^
+
+reference/cuda/fixed_attention.cuh(7): warning #20012-D: __host__ annotation is ignored on a non-virtual function("Weights") that is explicitly defaulted on its first declaration
+      __attribute__((host)) __attribute__((device)) Weights() = default;
+                     ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+reference/cuda/fixed_attention.cuh(7): warning #20012-D: __device__ annotation is ignored on a non-virtual function("Weights") that is explicitly defaulted on its first declaration
+      __attribute__((host)) __attribute__((device)) Weights() = default;
+                                           ^
+
+reference/cuda/decoder_adamw.cuh(22): error: calling a constexpr __host__ function("max") from a __device__ function("evaluate_step") is not allowed. The experimental flag '--expt-relaxed-constexpr' can be used to allow this.
+      if (!(step->norm <= std::numeric_limits<Real>::max())) return;
+                          ^
+
+reference/cuda/decoder_adamw.cuh(33): error: calling a constexpr __host__ function("max") from a __device__ function("evaluate_step") is not allowed. The experimental flag '--expt-relaxed-constexpr' can be used to allow this.
+          if (!(precision::magnitude(in.values[i]) <= std::numeric_limits<Real>::max())) return;
+                                                      ^
+
+2 errors detected in the compilation of "reference/cuda/decoder_fixture.cu".
