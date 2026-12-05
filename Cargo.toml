@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/cra-data", "crates/cra-gpu", "crates/cra-models", "crates/cra-reference"]
+members = ["crates/cra-data", "crates/cra-general", "crates/cra-gpu", "crates/cra-models", "crates/cra-reference"]
 resolver = "3"
 
 [workspace.package]

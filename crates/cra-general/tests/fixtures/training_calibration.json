@@ -1,0 +1,35 @@
+{
+ "format": "cra-general-training-calibration-v1",
+ "encoding": "f64-sentinel-v1",
+ "dtype": "f64",
+ "torch_version": "2.8.0",
+ "config": {
+  "vocab_size": 16,
+  "width": 8,
+  "slots": 1,
+  "pair_cap": 2,
+  "max_tokens": 16
+ },
+ "seed": 0,
+ "optimizer": {
+  "lr": 0.05,
+  "beta1": 0.9,
+  "beta2": 0.95,
+  "epsilon": 1e-08,
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0
+ },
+ "steps": 100,
+ "initial": {
+  "train": 2.805877421935264,
+  "held": 2.7982346061581556
+ },
+ "step50": {
+  "train": 0.0028482576353328756,
+  "held": 0.05306202344027547
+ },
+ "step100": {
+  "train": 0.0006932541477917971,
+  "held": 0.058546304648592014
+ }
+}
