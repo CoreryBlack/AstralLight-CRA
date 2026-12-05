@@ -9,6 +9,62 @@ default-run = "cra-data"
 [features]
 tokenizer-smoke = ["dep:tokenizers"]
 
+[[bin]]
+name = "hv-audit"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "hv-encode"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "hve-encode"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "mmp-encode"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "formal-math-v1-encode"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "formal-math-v1-encode-bank"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "formal-math-v1-measure"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "hv2-bundle"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "hv2-continuations"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "corpus-freeze"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "tokenizer-compare"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "tokenizer-decode-ids"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "tokenizer-encode-offsets"
+required-features = ["tokenizer-smoke"]
+
+[[bin]]
+name = "tokenizer-encode-text"
+required-features = ["tokenizer-smoke"]
+
 [dependencies]
 flate2 = "1.1"
 serde = { version = "1.0", features = ["derive"] }

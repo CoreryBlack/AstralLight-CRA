@@ -120,6 +120,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "cra-general"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "cra-gpu"
 version = "0.1.0"
 
