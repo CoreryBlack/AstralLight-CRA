@@ -72,6 +72,7 @@ api!(Driver, [c"libcuda.so.1"], {
     mem_info = c"cuMemGetInfo_v2"(*mut usize, *mut usize);
     mem_alloc = c"cuMemAlloc_v2"(*mut Ptr, usize);
     mem_free = c"cuMemFree_v2"(Ptr);
+    memset_d32 = c"cuMemsetD32Async"(Ptr, u32, usize, Handle);
     htod = c"cuMemcpyHtoD_v2"(Ptr, *const c_void, usize);
     dtoh = c"cuMemcpyDtoH_v2"(*mut c_void, Ptr, usize);
     stream_create = c"cuStreamCreate"(*mut Handle, u32);

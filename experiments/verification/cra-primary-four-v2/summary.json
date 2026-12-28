@@ -1,0 +1,5246 @@
+{
+  "dev": {
+    "11": {
+      "native": {
+        "accept_own_correct": 11,
+        "accept_true": 27,
+        "both": 9,
+        "rank_true_first": 21,
+        "raw_correct": 13,
+        "reject_foil": 13,
+        "reject_own_wrong": 9
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 21,
+          "broken": 5,
+          "correct": [
+            8,
+            8,
+            0,
+            5
+          ],
+          "fixed": 13,
+          "gate": 17,
+          "no_answer": 2,
+          "paired": 21,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "demos": {
+          "accept_true": 29,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            2,
+            11
+          ],
+          "fixed": 17,
+          "gate": 18,
+          "no_answer": 1,
+          "paired": 29,
+          "reject_foil": 38,
+          "slope_good": [
+            8,
+            8,
+            0,
+            11
+          ],
+          "zero": 26
+        },
+        "feedback": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 26,
+          "gate": 22,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 33
+        },
+        "guided": {
+          "accept_true": 32,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            3,
+            11
+          ],
+          "fixed": 18,
+          "gate": 18,
+          "no_answer": 0,
+          "paired": 32,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            11
+          ],
+          "zero": 29
+        },
+        "receipts": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 26,
+          "gate": 22,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 30
+        },
+        "shuffled": {
+          "accept_true": 26,
+          "broken": 1,
+          "correct": [
+            6,
+            6,
+            3,
+            5
+          ],
+          "fixed": 8,
+          "gate": 16,
+          "no_answer": 3,
+          "paired": 23,
+          "reject_foil": 32,
+          "slope_good": [
+            3,
+            4,
+            0,
+            5
+          ],
+          "zero": 7
+        }
+      },
+      "sham": {
+        "accept_own_correct": 6,
+        "accept_true": 19,
+        "both": 6,
+        "rank_true_first": 17,
+        "raw_correct": 12,
+        "reject_foil": 18,
+        "reject_own_wrong": 12
+      },
+      "single": {
+        "affine": {
+          "accept_true": 21,
+          "broken": 5,
+          "correct": [
+            8,
+            8,
+            0,
+            5
+          ],
+          "fixed": 13,
+          "gate": 17,
+          "no_answer": 2,
+          "paired": 21,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "demos": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 26,
+          "gate": 22,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 35
+        },
+        "feedback": {
+          "accept_true": 29,
+          "broken": 2,
+          "correct": [
+            8,
+            8,
+            1,
+            11
+          ],
+          "fixed": 17,
+          "gate": 18,
+          "no_answer": 0,
+          "paired": 29,
+          "reject_foil": 38,
+          "slope_good": [
+            8,
+            8,
+            0,
+            11
+          ],
+          "zero": 23
+        },
+        "guided": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 26,
+          "gate": 22,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 30
+        },
+        "receipts": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            9
+          ],
+          "fixed": 24,
+          "gate": 21,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 29
+        },
+        "shuffled": {
+          "accept_true": 28,
+          "broken": 2,
+          "correct": [
+            6,
+            5,
+            6,
+            4
+          ],
+          "fixed": 10,
+          "gate": 15,
+          "no_answer": 2,
+          "paired": 23,
+          "reject_foil": 32,
+          "slope_good": [
+            5,
+            4,
+            4,
+            0
+          ],
+          "zero": 7
+        }
+      }
+    },
+    "23": {
+      "native": {
+        "accept_own_correct": 9,
+        "accept_true": 20,
+        "both": 8,
+        "rank_true_first": 28,
+        "raw_correct": 20,
+        "reject_foil": 23,
+        "reject_own_wrong": 13
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 21,
+          "broken": 7,
+          "correct": [
+            8,
+            8,
+            0,
+            5
+          ],
+          "fixed": 8,
+          "gate": 22,
+          "no_answer": 2,
+          "paired": 21,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "demos": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 19,
+          "gate": 33,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            10,
+            11
+          ],
+          "zero": 29
+        },
+        "feedback": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 19,
+          "gate": 33,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 27
+        },
+        "guided": {
+          "accept_true": 28,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            4,
+            7
+          ],
+          "fixed": 8,
+          "gate": 24,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 35,
+          "slope_good": [
+            8,
+            8,
+            3,
+            3
+          ],
+          "zero": 22
+        },
+        "receipts": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 19,
+          "gate": 33,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 33
+        },
+        "shuffled": {
+          "accept_true": 27,
+          "broken": 2,
+          "correct": [
+            8,
+            7,
+            5,
+            5
+          ],
+          "fixed": 7,
+          "gate": 23,
+          "no_answer": 1,
+          "paired": 27,
+          "reject_foil": 36,
+          "slope_good": [
+            8,
+            6,
+            1,
+            0
+          ],
+          "zero": 15
+        }
+      },
+      "sham": {
+        "accept_own_correct": 18,
+        "accept_true": 32,
+        "both": 6,
+        "rank_true_first": 19,
+        "raw_correct": 22,
+        "reject_foil": 6,
+        "reject_own_wrong": 3
+      },
+      "single": {
+        "affine": {
+          "accept_true": 21,
+          "broken": 7,
+          "correct": [
+            8,
+            8,
+            0,
+            5
+          ],
+          "fixed": 8,
+          "gate": 22,
+          "no_answer": 2,
+          "paired": 21,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "demos": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 19,
+          "gate": 33,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 27
+        },
+        "feedback": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 19,
+          "gate": 33,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 27
+        },
+        "guided": {
+          "accept_true": 35,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            12,
+            7
+          ],
+          "fixed": 16,
+          "gate": 31,
+          "no_answer": 0,
+          "paired": 35,
+          "reject_foil": 36,
+          "slope_good": [
+            8,
+            8,
+            12,
+            3
+          ],
+          "zero": 26
+        },
+        "receipts": {
+          "accept_true": 37,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            12,
+            8
+          ],
+          "fixed": 17,
+          "gate": 31,
+          "no_answer": 1,
+          "paired": 36,
+          "reject_foil": 38,
+          "slope_good": [
+            8,
+            8,
+            12,
+            4
+          ],
+          "zero": 26
+        },
+        "shuffled": {
+          "accept_true": 27,
+          "broken": 2,
+          "correct": [
+            8,
+            7,
+            5,
+            5
+          ],
+          "fixed": 7,
+          "gate": 23,
+          "no_answer": 0,
+          "paired": 26,
+          "reject_foil": 34,
+          "slope_good": [
+            8,
+            5,
+            1,
+            0
+          ],
+          "zero": 14
+        }
+      }
+    },
+    "37": {
+      "native": {
+        "accept_own_correct": 6,
+        "accept_true": 28,
+        "both": 12,
+        "rank_true_first": 16,
+        "raw_correct": 7,
+        "reject_foil": 17,
+        "reject_own_wrong": 14
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 21,
+          "broken": 6,
+          "correct": [
+            8,
+            8,
+            0,
+            5
+          ],
+          "fixed": 20,
+          "gate": 15,
+          "no_answer": 2,
+          "paired": 21,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "demos": {
+          "accept_true": 33,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            4,
+            11
+          ],
+          "fixed": 24,
+          "gate": 17,
+          "no_answer": 1,
+          "paired": 31,
+          "reject_foil": 32,
+          "slope_good": [
+            8,
+            8,
+            2,
+            11
+          ],
+          "zero": 23
+        },
+        "feedback": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 32,
+          "gate": 21,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "zero": 25
+        },
+        "guided": {
+          "accept_true": 28,
+          "broken": 2,
+          "correct": [
+            8,
+            8,
+            4,
+            7
+          ],
+          "fixed": 22,
+          "gate": 15,
+          "no_answer": 1,
+          "paired": 26,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            3
+          ],
+          "zero": 24
+        },
+        "receipts": {
+          "accept_true": 30,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            3,
+            11
+          ],
+          "fixed": 24,
+          "gate": 16,
+          "no_answer": 0,
+          "paired": 30,
+          "reject_foil": 38,
+          "slope_good": [
+            8,
+            8,
+            0,
+            11
+          ],
+          "zero": 26
+        },
+        "shuffled": {
+          "accept_true": 26,
+          "broken": 2,
+          "correct": [
+            3,
+            1,
+            3,
+            5
+          ],
+          "fixed": 7,
+          "gate": 7,
+          "no_answer": 2,
+          "paired": 24,
+          "reject_foil": 32,
+          "slope_good": [
+            5,
+            4,
+            0,
+            4
+          ],
+          "zero": 6
+        }
+      },
+      "sham": {
+        "accept_own_correct": 6,
+        "accept_true": 27,
+        "both": 6,
+        "rank_true_first": 25,
+        "raw_correct": 7,
+        "reject_foil": 12,
+        "reject_own_wrong": 17
+      },
+      "single": {
+        "affine": {
+          "accept_true": 21,
+          "broken": 6,
+          "correct": [
+            8,
+            8,
+            0,
+            5
+          ],
+          "fixed": 20,
+          "gate": 15,
+          "no_answer": 2,
+          "paired": 21,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "demos": {
+          "accept_true": 29,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            2,
+            11
+          ],
+          "fixed": 23,
+          "gate": 16,
+          "no_answer": 1,
+          "paired": 27,
+          "reject_foil": 36,
+          "slope_good": [
+            8,
+            8,
+            0,
+            11
+          ],
+          "zero": 29
+        },
+        "feedback": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            8,
+            12,
+            11
+          ],
+          "fixed": 32,
+          "gate": 21,
+          "no_answer": 0,
+          "paired": 39,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            10,
+            11
+          ],
+          "zero": 23
+        },
+        "guided": {
+          "accept_true": 30,
+          "broken": 1,
+          "correct": [
+            8,
+            8,
+            3,
+            11
+          ],
+          "fixed": 24,
+          "gate": 16,
+          "no_answer": 0,
+          "paired": 30,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            8,
+            0,
+            11
+          ],
+          "zero": 29
+        },
+        "receipts": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            8,
+            4,
+            12,
+            11
+          ],
+          "fixed": 28,
+          "gate": 17,
+          "no_answer": 1,
+          "paired": 37,
+          "reject_foil": 37,
+          "slope_good": [
+            8,
+            8,
+            10,
+            11
+          ],
+          "zero": 27
+        },
+        "shuffled": {
+          "accept_true": 25,
+          "broken": 2,
+          "correct": [
+            1,
+            1,
+            3,
+            5
+          ],
+          "fixed": 5,
+          "gate": 7,
+          "no_answer": 2,
+          "paired": 19,
+          "reject_foil": 28,
+          "slope_good": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "zero": 4
+        }
+      }
+    },
+    "legacy": 39,
+    "n": 39,
+    "total": [
+      8,
+      8,
+      12,
+      11
+    ]
+  },
+  "far": {
+    "11": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 29,
+        "both": 12,
+        "rank_true_first": 41,
+        "raw_correct": 0,
+        "reject_foil": 51,
+        "reject_own_wrong": 19
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "demos": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            1
+          ],
+          "fixed": 41,
+          "gate": 14,
+          "no_answer": 0,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 27
+        },
+        "feedback": {
+          "accept_true": 41,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 5,
+          "paired": 41,
+          "reject_foil": 79,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 29
+        },
+        "guided": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            14
+          ],
+          "fixed": 54,
+          "gate": 14,
+          "no_answer": 15,
+          "paired": 40,
+          "reject_foil": 76,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "receipts": {
+          "accept_true": 42,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 0,
+          "paired": 42,
+          "reject_foil": 78,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 26
+        },
+        "shuffled": {
+          "accept_true": 0,
+          "broken": 0,
+          "correct": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "fixed": 1,
+          "gate": 0,
+          "no_answer": 7,
+          "paired": 0,
+          "reject_foil": 80,
+          "slope_good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 28,
+        "both": 7,
+        "rank_true_first": 37,
+        "raw_correct": 0,
+        "reject_foil": 51,
+        "reject_own_wrong": 46
+      },
+      "single": {
+        "affine": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "demos": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 7,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 35
+        },
+        "feedback": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 11,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 37
+        },
+        "guided": {
+          "accept_true": 54,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 19,
+          "paired": 54,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            16
+          ],
+          "zero": 40
+        },
+        "receipts": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 17,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 34
+        },
+        "shuffled": {
+          "accept_true": 11,
+          "broken": 0,
+          "correct": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "fixed": 3,
+          "gate": 0,
+          "no_answer": 5,
+          "paired": 11,
+          "reject_foil": 70,
+          "slope_good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      }
+    },
+    "23": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 69,
+        "both": 8,
+        "rank_true_first": 40,
+        "raw_correct": 0,
+        "reject_foil": 12,
+        "reject_own_wrong": 30
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "demos": {
+          "accept_true": 45,
+          "broken": 0,
+          "correct": [
+            14,
+            20,
+            5,
+            0
+          ],
+          "fixed": 39,
+          "gate": 14,
+          "no_answer": 0,
+          "paired": 45,
+          "reject_foil": 76,
+          "slope_good": [
+            20,
+            20,
+            4,
+            0
+          ],
+          "zero": 20
+        },
+        "feedback": {
+          "accept_true": 42,
+          "broken": 0,
+          "correct": [
+            14,
+            20,
+            3,
+            0
+          ],
+          "fixed": 37,
+          "gate": 13,
+          "no_answer": 2,
+          "paired": 42,
+          "reject_foil": 78,
+          "slope_good": [
+            20,
+            20,
+            2,
+            0
+          ],
+          "zero": 21
+        },
+        "guided": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            14,
+            20,
+            0,
+            0
+          ],
+          "fixed": 34,
+          "gate": 13,
+          "no_answer": 0,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 20
+        },
+        "receipts": {
+          "accept_true": 42,
+          "broken": 0,
+          "correct": [
+            14,
+            20,
+            0,
+            0
+          ],
+          "fixed": 34,
+          "gate": 13,
+          "no_answer": 0,
+          "paired": 42,
+          "reject_foil": 73,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 20
+        },
+        "shuffled": {
+          "accept_true": 20,
+          "broken": 0,
+          "correct": [
+            14,
+            0,
+            0,
+            0
+          ],
+          "fixed": 14,
+          "gate": 2,
+          "no_answer": 29,
+          "paired": 20,
+          "reject_foil": 70,
+          "slope_good": [
+            20,
+            0,
+            0,
+            3
+          ],
+          "zero": 0
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 52,
+        "both": 16,
+        "rank_true_first": 36,
+        "raw_correct": 0,
+        "reject_foil": 22,
+        "reject_own_wrong": 21
+      },
+      "single": {
+        "affine": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "demos": {
+          "accept_true": 43,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 0,
+          "paired": 43,
+          "reject_foil": 78,
+          "slope_good": [
+            20,
+            20,
+            0,
+            2
+          ],
+          "zero": 40
+        },
+        "feedback": {
+          "accept_true": 53,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            3,
+            0
+          ],
+          "fixed": 43,
+          "gate": 14,
+          "no_answer": 2,
+          "paired": 53,
+          "reject_foil": 72,
+          "slope_good": [
+            20,
+            20,
+            2,
+            4
+          ],
+          "zero": 41
+        },
+        "guided": {
+          "accept_true": 42,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            1,
+            0
+          ],
+          "fixed": 41,
+          "gate": 14,
+          "no_answer": 1,
+          "paired": 42,
+          "reject_foil": 78,
+          "slope_good": [
+            20,
+            20,
+            4,
+            0
+          ],
+          "zero": 41
+        },
+        "receipts": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 14,
+          "no_answer": 20,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "shuffled": {
+          "accept_true": 20,
+          "broken": 0,
+          "correct": [
+            20,
+            0,
+            0,
+            0
+          ],
+          "fixed": 20,
+          "gate": 3,
+          "no_answer": 49,
+          "paired": 20,
+          "reject_foil": 70,
+          "slope_good": [
+            20,
+            0,
+            0,
+            3
+          ],
+          "zero": 20
+        }
+      }
+    },
+    "37": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 51,
+        "both": 20,
+        "rank_true_first": 43,
+        "raw_correct": 0,
+        "reject_foil": 37,
+        "reject_own_wrong": 43
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 25,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "demos": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            16,
+            0,
+            0
+          ],
+          "fixed": 36,
+          "gate": 22,
+          "no_answer": 2,
+          "paired": 40,
+          "reject_foil": 79,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 17
+        },
+        "feedback": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            3,
+            8
+          ],
+          "fixed": 51,
+          "gate": 28,
+          "no_answer": 3,
+          "paired": 40,
+          "reject_foil": 79,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 29
+        },
+        "guided": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 25,
+          "no_answer": 20,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "receipts": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 25,
+          "no_answer": 34,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 27
+        },
+        "shuffled": {
+          "accept_true": 20,
+          "broken": 0,
+          "correct": [
+            0,
+            2,
+            1,
+            1
+          ],
+          "fixed": 4,
+          "gate": 2,
+          "no_answer": 10,
+          "paired": 20,
+          "reject_foil": 80,
+          "slope_good": [
+            0,
+            20,
+            0,
+            0
+          ],
+          "zero": 5
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 44,
+        "both": 14,
+        "rank_true_first": 34,
+        "raw_correct": 0,
+        "reject_foil": 34,
+        "reject_own_wrong": 23
+      },
+      "single": {
+        "affine": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 25,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "demos": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 25,
+          "no_answer": 19,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "feedback": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            8
+          ],
+          "fixed": 48,
+          "gate": 28,
+          "no_answer": 10,
+          "paired": 40,
+          "reject_foil": 80,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 40
+        },
+        "guided": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "fixed": 40,
+          "gate": 25,
+          "no_answer": 17,
+          "paired": 40,
+          "reject_foil": 75,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 45
+        },
+        "receipts": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            0,
+            0,
+            0
+          ],
+          "fixed": 20,
+          "gate": 15,
+          "no_answer": 32,
+          "paired": 40,
+          "reject_foil": 78,
+          "slope_good": [
+            20,
+            20,
+            0,
+            0
+          ],
+          "zero": 21
+        },
+        "shuffled": {
+          "accept_true": 31,
+          "broken": 0,
+          "correct": [
+            5,
+            2,
+            1,
+            0
+          ],
+          "fixed": 8,
+          "gate": 5,
+          "no_answer": 7,
+          "paired": 31,
+          "reject_foil": 75,
+          "slope_good": [
+            0,
+            20,
+            0,
+            0
+          ],
+          "zero": 7
+        }
+      }
+    },
+    "legacy": 80,
+    "n": 80,
+    "total": [
+      20,
+      20,
+      20,
+      20
+    ]
+  },
+  "fresh": {
+    "11": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 35,
+        "both": 25,
+        "rank_true_first": 59,
+        "raw_correct": 0,
+        "reject_foil": 81,
+        "reject_own_wrong": 50
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 36,
+          "no_answer": 1,
+          "paired": 72,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 72
+        },
+        "demos": {
+          "accept_true": 87,
+          "broken": 0,
+          "correct": [
+            31,
+            36,
+            0,
+            16
+          ],
+          "fixed": 83,
+          "gate": 32,
+          "no_answer": 13,
+          "paired": 87,
+          "reject_foil": 118,
+          "slope_good": [
+            36,
+            36,
+            0,
+            13
+          ],
+          "zero": 72
+        },
+        "feedback": {
+          "accept_true": 104,
+          "broken": 0,
+          "correct": [
+            32,
+            36,
+            2,
+            12
+          ],
+          "fixed": 82,
+          "gate": 35,
+          "no_answer": 1,
+          "paired": 104,
+          "reject_foil": 119,
+          "slope_good": [
+            36,
+            36,
+            15,
+            17
+          ],
+          "zero": 79
+        },
+        "guided": {
+          "accept_true": 93,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            25
+          ],
+          "fixed": 97,
+          "gate": 38,
+          "no_answer": 12,
+          "paired": 93,
+          "reject_foil": 117,
+          "slope_good": [
+            36,
+            36,
+            0,
+            15
+          ],
+          "zero": 93
+        },
+        "receipts": {
+          "accept_true": 92,
+          "broken": 0,
+          "correct": [
+            31,
+            36,
+            0,
+            11
+          ],
+          "fixed": 78,
+          "gate": 32,
+          "no_answer": 0,
+          "paired": 92,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            11,
+            6
+          ],
+          "zero": 72
+        },
+        "shuffled": {
+          "accept_true": 1,
+          "broken": 0,
+          "correct": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "fixed": 3,
+          "gate": 1,
+          "no_answer": 3,
+          "paired": 1,
+          "reject_foil": 122,
+          "slope_good": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 31,
+        "both": 9,
+        "rank_true_first": 57,
+        "raw_correct": 0,
+        "reject_foil": 86,
+        "reject_own_wrong": 75
+      },
+      "single": {
+        "affine": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 36,
+          "no_answer": 1,
+          "paired": 72,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 72
+        },
+        "demos": {
+          "accept_true": 98,
+          "broken": 0,
+          "correct": [
+            33,
+            36,
+            6,
+            13
+          ],
+          "fixed": 88,
+          "gate": 37,
+          "no_answer": 1,
+          "paired": 98,
+          "reject_foil": 114,
+          "slope_good": [
+            36,
+            36,
+            13,
+            13
+          ],
+          "zero": 86
+        },
+        "feedback": {
+          "accept_true": 85,
+          "broken": 0,
+          "correct": [
+            33,
+            36,
+            0,
+            7
+          ],
+          "fixed": 76,
+          "gate": 33,
+          "no_answer": 13,
+          "paired": 85,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            0,
+            11
+          ],
+          "zero": 72
+        },
+        "guided": {
+          "accept_true": 107,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            3,
+            17
+          ],
+          "fixed": 92,
+          "gate": 40,
+          "no_answer": 11,
+          "paired": 107,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            13,
+            25
+          ],
+          "zero": 72
+        },
+        "receipts": {
+          "accept_true": 87,
+          "broken": 0,
+          "correct": [
+            33,
+            36,
+            0,
+            5
+          ],
+          "fixed": 74,
+          "gate": 33,
+          "no_answer": 9,
+          "paired": 87,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            11,
+            1
+          ],
+          "zero": 72
+        },
+        "shuffled": {
+          "accept_true": 22,
+          "broken": 0,
+          "correct": [
+            2,
+            0,
+            0,
+            6
+          ],
+          "fixed": 8,
+          "gate": 3,
+          "no_answer": 5,
+          "paired": 22,
+          "reject_foil": 111,
+          "slope_good": [
+            0,
+            4,
+            0,
+            3
+          ],
+          "zero": 3
+        }
+      }
+    },
+    "23": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 94,
+        "both": 21,
+        "rank_true_first": 63,
+        "raw_correct": 0,
+        "reject_foil": 35,
+        "reject_own_wrong": 53
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 43,
+          "no_answer": 1,
+          "paired": 72,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 72
+        },
+        "demos": {
+          "accept_true": 102,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            13,
+            13
+          ],
+          "fixed": 82,
+          "gate": 44,
+          "no_answer": 0,
+          "paired": 102,
+          "reject_foil": 112,
+          "slope_good": [
+            36,
+            36,
+            25,
+            13
+          ],
+          "zero": 67
+        },
+        "feedback": {
+          "accept_true": 97,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            4,
+            11
+          ],
+          "fixed": 71,
+          "gate": 43,
+          "no_answer": 0,
+          "paired": 97,
+          "reject_foil": 114,
+          "slope_good": [
+            36,
+            36,
+            24,
+            13
+          ],
+          "zero": 62
+        },
+        "guided": {
+          "accept_true": 73,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            1,
+            0
+          ],
+          "fixed": 57,
+          "gate": 43,
+          "no_answer": 3,
+          "paired": 73,
+          "reject_foil": 115,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 62
+        },
+        "receipts": {
+          "accept_true": 106,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            0,
+            8
+          ],
+          "fixed": 64,
+          "gate": 43,
+          "no_answer": 0,
+          "paired": 106,
+          "reject_foil": 121,
+          "slope_good": [
+            36,
+            36,
+            13,
+            20
+          ],
+          "zero": 70
+        },
+        "shuffled": {
+          "accept_true": 40,
+          "broken": 0,
+          "correct": [
+            20,
+            0,
+            0,
+            1
+          ],
+          "fixed": 21,
+          "gate": 8,
+          "no_answer": 23,
+          "paired": 40,
+          "reject_foil": 118,
+          "slope_good": [
+            36,
+            0,
+            0,
+            2
+          ],
+          "zero": 26
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 82,
+        "both": 37,
+        "rank_true_first": 55,
+        "raw_correct": 0,
+        "reject_foil": 50,
+        "reject_own_wrong": 30
+      },
+      "single": {
+        "affine": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 43,
+          "no_answer": 1,
+          "paired": 72,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 72
+        },
+        "demos": {
+          "accept_true": 95,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            0,
+            11
+          ],
+          "fixed": 67,
+          "gate": 43,
+          "no_answer": 0,
+          "paired": 95,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            13,
+            16
+          ],
+          "zero": 72
+        },
+        "feedback": {
+          "accept_true": 109,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            4,
+            11
+          ],
+          "fixed": 71,
+          "gate": 43,
+          "no_answer": 0,
+          "paired": 109,
+          "reject_foil": 119,
+          "slope_good": [
+            36,
+            36,
+            24,
+            23
+          ],
+          "zero": 72
+        },
+        "guided": {
+          "accept_true": 89,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            3,
+            0
+          ],
+          "fixed": 59,
+          "gate": 43,
+          "no_answer": 0,
+          "paired": 89,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            25,
+            0
+          ],
+          "zero": 72
+        },
+        "receipts": {
+          "accept_true": 90,
+          "broken": 0,
+          "correct": [
+            20,
+            36,
+            0,
+            0
+          ],
+          "fixed": 56,
+          "gate": 43,
+          "no_answer": 6,
+          "paired": 90,
+          "reject_foil": 120,
+          "slope_good": [
+            36,
+            36,
+            13,
+            2
+          ],
+          "zero": 72
+        },
+        "shuffled": {
+          "accept_true": 37,
+          "broken": 0,
+          "correct": [
+            20,
+            0,
+            0,
+            1
+          ],
+          "fixed": 21,
+          "gate": 8,
+          "no_answer": 59,
+          "paired": 37,
+          "reject_foil": 118,
+          "slope_good": [
+            36,
+            0,
+            0,
+            2
+          ],
+          "zero": 36
+        }
+      }
+    },
+    "37": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 75,
+        "both": 23,
+        "rank_true_first": 58,
+        "raw_correct": 0,
+        "reject_foil": 48,
+        "reject_own_wrong": 69
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 45,
+          "no_answer": 1,
+          "paired": 72,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 72
+        },
+        "demos": {
+          "accept_true": 94,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            7
+          ],
+          "fixed": 79,
+          "gate": 48,
+          "no_answer": 1,
+          "paired": 94,
+          "reject_foil": 118,
+          "slope_good": [
+            36,
+            36,
+            0,
+            14
+          ],
+          "zero": 72
+        },
+        "feedback": {
+          "accept_true": 104,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            1,
+            18
+          ],
+          "fixed": 91,
+          "gate": 53,
+          "no_answer": 7,
+          "paired": 104,
+          "reject_foil": 119,
+          "slope_good": [
+            36,
+            36,
+            17,
+            12
+          ],
+          "zero": 72
+        },
+        "guided": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 45,
+          "no_answer": 19,
+          "paired": 72,
+          "reject_foil": 117,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 74
+        },
+        "receipts": {
+          "accept_true": 85,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            1,
+            5
+          ],
+          "fixed": 78,
+          "gate": 48,
+          "no_answer": 18,
+          "paired": 85,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            0,
+            12
+          ],
+          "zero": 73
+        },
+        "shuffled": {
+          "accept_true": 50,
+          "broken": 0,
+          "correct": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "fixed": 1,
+          "gate": 1,
+          "no_answer": 7,
+          "paired": 50,
+          "reject_foil": 119,
+          "slope_good": [
+            9,
+            15,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 33,
+        "both": 15,
+        "rank_true_first": 58,
+        "raw_correct": 0,
+        "reject_foil": 82,
+        "reject_own_wrong": 72
+      },
+      "single": {
+        "affine": {
+          "accept_true": 72,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "fixed": 72,
+          "gate": 45,
+          "no_answer": 1,
+          "paired": 72,
+          "reject_foil": 116,
+          "slope_good": [
+            36,
+            36,
+            0,
+            0
+          ],
+          "zero": 72
+        },
+        "demos": {
+          "accept_true": 86,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            13
+          ],
+          "fixed": 85,
+          "gate": 50,
+          "no_answer": 24,
+          "paired": 86,
+          "reject_foil": 113,
+          "slope_good": [
+            36,
+            36,
+            0,
+            13
+          ],
+          "zero": 85
+        },
+        "feedback": {
+          "accept_true": 94,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            0,
+            18
+          ],
+          "fixed": 90,
+          "gate": 52,
+          "no_answer": 21,
+          "paired": 94,
+          "reject_foil": 122,
+          "slope_good": [
+            36,
+            36,
+            13,
+            12
+          ],
+          "zero": 72
+        },
+        "guided": {
+          "accept_true": 92,
+          "broken": 0,
+          "correct": [
+            36,
+            36,
+            1,
+            17
+          ],
+          "fixed": 90,
+          "gate": 51,
+          "no_answer": 8,
+          "paired": 92,
+          "reject_foil": 117,
+          "slope_good": [
+            36,
+            36,
+            0,
+            16
+          ],
+          "zero": 96
+        },
+        "receipts": {
+          "accept_true": 95,
+          "broken": 0,
+          "correct": [
+            36,
+            1,
+            0,
+            14
+          ],
+          "fixed": 51,
+          "gate": 23,
+          "no_answer": 27,
+          "paired": 95,
+          "reject_foil": 113,
+          "slope_good": [
+            36,
+            36,
+            13,
+            14
+          ],
+          "zero": 49
+        },
+        "shuffled": {
+          "accept_true": 43,
+          "broken": 0,
+          "correct": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "fixed": 3,
+          "gate": 2,
+          "no_answer": 8,
+          "paired": 43,
+          "reject_foil": 112,
+          "slope_good": [
+            2,
+            15,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      }
+    },
+    "legacy": 122,
+    "n": 122,
+    "total": [
+      36,
+      36,
+      25,
+      25
+    ]
+  },
+  "test": {
+    "11": {
+      "native": {
+        "accept_own_correct": 13,
+        "accept_true": 38,
+        "both": 17,
+        "rank_true_first": 23,
+        "raw_correct": 13,
+        "reject_foil": 22,
+        "reject_own_wrong": 12
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 27,
+          "broken": 3,
+          "correct": [
+            10,
+            10,
+            0,
+            7
+          ],
+          "fixed": 17,
+          "gate": 18,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            10,
+            0,
+            1
+          ],
+          "zero": 27
+        },
+        "demos": {
+          "accept_true": 37,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            3,
+            13
+          ],
+          "fixed": 23,
+          "gate": 18,
+          "no_answer": 2,
+          "paired": 37,
+          "reject_foil": 45,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 32
+        },
+        "feedback": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 34,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 39
+        },
+        "guided": {
+          "accept_true": 36,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            2,
+            13
+          ],
+          "fixed": 22,
+          "gate": 18,
+          "no_answer": 0,
+          "paired": 36,
+          "reject_foil": 45,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 35
+        },
+        "receipts": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 34,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 36
+        },
+        "shuffled": {
+          "accept_true": 27,
+          "broken": 4,
+          "correct": [
+            4,
+            7,
+            4,
+            6
+          ],
+          "fixed": 12,
+          "gate": 16,
+          "no_answer": 0,
+          "paired": 23,
+          "reject_foil": 38,
+          "slope_good": [
+            5,
+            4,
+            1,
+            3
+          ],
+          "zero": 8
+        }
+      },
+      "sham": {
+        "accept_own_correct": 6,
+        "accept_true": 28,
+        "both": 13,
+        "rank_true_first": 26,
+        "raw_correct": 12,
+        "reject_foil": 28,
+        "reject_own_wrong": 20
+      },
+      "single": {
+        "affine": {
+          "accept_true": 27,
+          "broken": 3,
+          "correct": [
+            10,
+            10,
+            0,
+            7
+          ],
+          "fixed": 17,
+          "gate": 18,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            10,
+            0,
+            1
+          ],
+          "zero": 27
+        },
+        "demos": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 34,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 43
+        },
+        "feedback": {
+          "accept_true": 36,
+          "broken": 1,
+          "correct": [
+            10,
+            10,
+            1,
+            13
+          ],
+          "fixed": 22,
+          "gate": 18,
+          "no_answer": 1,
+          "paired": 36,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 30
+        },
+        "guided": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 34,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 36
+        },
+        "receipts": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 34,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 34
+        },
+        "shuffled": {
+          "accept_true": 26,
+          "broken": 2,
+          "correct": [
+            6,
+            6,
+            4,
+            7
+          ],
+          "fixed": 12,
+          "gate": 16,
+          "no_answer": 0,
+          "paired": 23,
+          "reject_foil": 39,
+          "slope_good": [
+            8,
+            6,
+            1,
+            1
+          ],
+          "zero": 6
+        }
+      }
+    },
+    "23": {
+      "native": {
+        "accept_own_correct": 8,
+        "accept_true": 18,
+        "both": 14,
+        "rank_true_first": 28,
+        "raw_correct": 17,
+        "reject_foil": 34,
+        "reject_own_wrong": 19
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 27,
+          "broken": 4,
+          "correct": [
+            10,
+            10,
+            0,
+            7
+          ],
+          "fixed": 14,
+          "gate": 26,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            10,
+            0,
+            1
+          ],
+          "zero": 27
+        },
+        "demos": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 30,
+          "gate": 36,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            12,
+            13
+          ],
+          "zero": 35
+        },
+        "feedback": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 30,
+          "gate": 36,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 35
+        },
+        "guided": {
+          "accept_true": 36,
+          "broken": 1,
+          "correct": [
+            10,
+            10,
+            2,
+            11
+          ],
+          "fixed": 17,
+          "gate": 29,
+          "no_answer": 0,
+          "paired": 35,
+          "reject_foil": 43,
+          "slope_good": [
+            10,
+            10,
+            1,
+            4
+          ],
+          "zero": 27
+        },
+        "receipts": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 30,
+          "gate": 36,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 40
+        },
+        "shuffled": {
+          "accept_true": 22,
+          "broken": 5,
+          "correct": [
+            10,
+            5,
+            4,
+            3
+          ],
+          "fixed": 10,
+          "gate": 20,
+          "no_answer": 6,
+          "paired": 21,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            5,
+            0,
+            0
+          ],
+          "zero": 18
+        }
+      },
+      "sham": {
+        "accept_own_correct": 11,
+        "accept_true": 35,
+        "both": 10,
+        "rank_true_first": 26,
+        "raw_correct": 16,
+        "reject_foil": 10,
+        "reject_own_wrong": 15
+      },
+      "single": {
+        "affine": {
+          "accept_true": 27,
+          "broken": 4,
+          "correct": [
+            10,
+            10,
+            0,
+            7
+          ],
+          "fixed": 14,
+          "gate": 26,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            10,
+            0,
+            1
+          ],
+          "zero": 27
+        },
+        "demos": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 30,
+          "gate": 36,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 34
+        },
+        "feedback": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "fixed": 30,
+          "gate": 36,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 34
+        },
+        "guided": {
+          "accept_true": 46,
+          "broken": 1,
+          "correct": [
+            10,
+            10,
+            14,
+            11
+          ],
+          "fixed": 29,
+          "gate": 36,
+          "no_answer": 0,
+          "paired": 45,
+          "reject_foil": 46,
+          "slope_good": [
+            10,
+            10,
+            14,
+            4
+          ],
+          "zero": 31
+        },
+        "receipts": {
+          "accept_true": 45,
+          "broken": 1,
+          "correct": [
+            10,
+            10,
+            14,
+            10
+          ],
+          "fixed": 28,
+          "gate": 34,
+          "no_answer": 0,
+          "paired": 45,
+          "reject_foil": 46,
+          "slope_good": [
+            10,
+            10,
+            14,
+            4
+          ],
+          "zero": 29
+        },
+        "shuffled": {
+          "accept_true": 25,
+          "broken": 5,
+          "correct": [
+            10,
+            6,
+            4,
+            3
+          ],
+          "fixed": 11,
+          "gate": 22,
+          "no_answer": 7,
+          "paired": 24,
+          "reject_foil": 43,
+          "slope_good": [
+            10,
+            4,
+            0,
+            0
+          ],
+          "zero": 17
+        }
+      }
+    },
+    "37": {
+      "native": {
+        "accept_own_correct": 5,
+        "accept_true": 25,
+        "both": 14,
+        "rank_true_first": 29,
+        "raw_correct": 9,
+        "reject_foil": 27,
+        "reject_own_wrong": 16
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 27,
+          "broken": 4,
+          "correct": [
+            10,
+            10,
+            0,
+            7
+          ],
+          "fixed": 22,
+          "gate": 19,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            10,
+            0,
+            1
+          ],
+          "zero": 27
+        },
+        "demos": {
+          "accept_true": 39,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            2,
+            11
+          ],
+          "fixed": 24,
+          "gate": 21,
+          "no_answer": 1,
+          "paired": 39,
+          "reject_foil": 46,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 27
+        },
+        "feedback": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            11
+          ],
+          "fixed": 36,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            14,
+            13
+          ],
+          "zero": 29
+        },
+        "guided": {
+          "accept_true": 33,
+          "broken": 1,
+          "correct": [
+            10,
+            10,
+            4,
+            10
+          ],
+          "fixed": 26,
+          "gate": 21,
+          "no_answer": 0,
+          "paired": 33,
+          "reject_foil": 46,
+          "slope_good": [
+            10,
+            10,
+            0,
+            3
+          ],
+          "zero": 30
+        },
+        "receipts": {
+          "accept_true": 36,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            3,
+            13
+          ],
+          "fixed": 27,
+          "gate": 22,
+          "no_answer": 4,
+          "paired": 36,
+          "reject_foil": 46,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 29
+        },
+        "shuffled": {
+          "accept_true": 28,
+          "broken": 1,
+          "correct": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "fixed": 5,
+          "gate": 8,
+          "no_answer": 3,
+          "paired": 23,
+          "reject_foil": 37,
+          "slope_good": [
+            5,
+            7,
+            0,
+            6
+          ],
+          "zero": 6
+        }
+      },
+      "sham": {
+        "accept_own_correct": 4,
+        "accept_true": 27,
+        "both": 6,
+        "rank_true_first": 22,
+        "raw_correct": 8,
+        "reject_foil": 18,
+        "reject_own_wrong": 16
+      },
+      "single": {
+        "affine": {
+          "accept_true": 27,
+          "broken": 4,
+          "correct": [
+            10,
+            10,
+            0,
+            7
+          ],
+          "fixed": 22,
+          "gate": 19,
+          "no_answer": 0,
+          "paired": 27,
+          "reject_foil": 40,
+          "slope_good": [
+            10,
+            10,
+            0,
+            1
+          ],
+          "zero": 27
+        },
+        "demos": {
+          "accept_true": 37,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            4,
+            13
+          ],
+          "fixed": 28,
+          "gate": 21,
+          "no_answer": 1,
+          "paired": 35,
+          "reject_foil": 45,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 35
+        },
+        "feedback": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            14,
+            11
+          ],
+          "fixed": 36,
+          "gate": 25,
+          "no_answer": 0,
+          "paired": 47,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            12,
+            13
+          ],
+          "zero": 27
+        },
+        "guided": {
+          "accept_true": 35,
+          "broken": 0,
+          "correct": [
+            10,
+            10,
+            2,
+            13
+          ],
+          "fixed": 26,
+          "gate": 21,
+          "no_answer": 0,
+          "paired": 35,
+          "reject_foil": 47,
+          "slope_good": [
+            10,
+            10,
+            0,
+            13
+          ],
+          "zero": 35
+        },
+        "receipts": {
+          "accept_true": 47,
+          "broken": 0,
+          "correct": [
+            10,
+            6,
+            14,
+            13
+          ],
+          "fixed": 34,
+          "gate": 21,
+          "no_answer": 0,
+          "paired": 45,
+          "reject_foil": 45,
+          "slope_good": [
+            10,
+            10,
+            12,
+            13
+          ],
+          "zero": 30
+        },
+        "shuffled": {
+          "accept_true": 32,
+          "broken": 1,
+          "correct": [
+            5,
+            1,
+            3,
+            5
+          ],
+          "fixed": 6,
+          "gate": 9,
+          "no_answer": 5,
+          "paired": 23,
+          "reject_foil": 32,
+          "slope_good": [
+            4,
+            7,
+            0,
+            2
+          ],
+          "zero": 6
+        }
+      }
+    },
+    "legacy": 47,
+    "n": 47,
+    "total": [
+      10,
+      10,
+      14,
+      13
+    ]
+  },
+  "train": {
+    "11": {
+      "native": {
+        "accept_own_correct": 122,
+        "accept_true": 161,
+        "both": 72,
+        "rank_true_first": 136,
+        "raw_correct": 176,
+        "reject_foil": 100,
+        "reject_own_wrong": 18
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 130,
+          "broken": 89,
+          "correct": [
+            48,
+            48,
+            9,
+            25
+          ],
+          "fixed": 43,
+          "gate": 157,
+          "no_answer": 15,
+          "paired": 130,
+          "reject_foil": 220,
+          "slope_good": [
+            48,
+            48,
+            1,
+            6
+          ],
+          "zero": 130
+        },
+        "demos": {
+          "accept_true": 189,
+          "broken": 41,
+          "correct": [
+            48,
+            48,
+            27,
+            66
+          ],
+          "fixed": 54,
+          "gate": 170,
+          "no_answer": 0,
+          "paired": 184,
+          "reject_foil": 224,
+          "slope_good": [
+            48,
+            48,
+            2,
+            66
+          ],
+          "zero": 163
+        },
+        "feedback": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 60,
+          "gate": 194,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 205
+        },
+        "guided": {
+          "accept_true": 187,
+          "broken": 42,
+          "correct": [
+            48,
+            48,
+            25,
+            66
+          ],
+          "fixed": 53,
+          "gate": 169,
+          "no_answer": 0,
+          "paired": 187,
+          "reject_foil": 230,
+          "slope_good": [
+            48,
+            48,
+            3,
+            66
+          ],
+          "zero": 177
+        },
+        "receipts": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            65
+          ],
+          "fixed": 59,
+          "gate": 193,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 183
+        },
+        "shuffled": {
+          "accept_true": 145,
+          "broken": 66,
+          "correct": [
+            33,
+            24,
+            33,
+            34
+          ],
+          "fixed": 14,
+          "gate": 149,
+          "no_answer": 7,
+          "paired": 126,
+          "reject_foil": 185,
+          "slope_good": [
+            18,
+            16,
+            0,
+            16
+          ],
+          "zero": 48
+        }
+      },
+      "sham": {
+        "accept_own_correct": 83,
+        "accept_true": 114,
+        "both": 27,
+        "rank_true_first": 102,
+        "raw_correct": 180,
+        "reject_foil": 112,
+        "reject_own_wrong": 23
+      },
+      "single": {
+        "affine": {
+          "accept_true": 130,
+          "broken": 89,
+          "correct": [
+            48,
+            48,
+            9,
+            25
+          ],
+          "fixed": 43,
+          "gate": 157,
+          "no_answer": 15,
+          "paired": 130,
+          "reject_foil": 220,
+          "slope_good": [
+            48,
+            48,
+            1,
+            6
+          ],
+          "zero": 130
+        },
+        "demos": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 60,
+          "gate": 194,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 216
+        },
+        "feedback": {
+          "accept_true": 179,
+          "broken": 50,
+          "correct": [
+            48,
+            48,
+            17,
+            65
+          ],
+          "fixed": 52,
+          "gate": 167,
+          "no_answer": 9,
+          "paired": 179,
+          "reject_foil": 230,
+          "slope_good": [
+            48,
+            48,
+            0,
+            66
+          ],
+          "zero": 151
+        },
+        "guided": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 60,
+          "gate": 194,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 191
+        },
+        "receipts": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            63
+          ],
+          "fixed": 57,
+          "gate": 192,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 177
+        },
+        "shuffled": {
+          "accept_true": 155,
+          "broken": 55,
+          "correct": [
+            37,
+            25,
+            38,
+            40
+          ],
+          "fixed": 19,
+          "gate": 159,
+          "no_answer": 8,
+          "paired": 130,
+          "reject_foil": 171,
+          "slope_good": [
+            33,
+            16,
+            13,
+            3
+          ],
+          "zero": 43
+        }
+      }
+    },
+    "23": {
+      "native": {
+        "accept_own_correct": 100,
+        "accept_true": 108,
+        "both": 69,
+        "rank_true_first": 142,
+        "raw_correct": 218,
+        "reject_foil": 162,
+        "reject_own_wrong": 14
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 130,
+          "broken": 96,
+          "correct": [
+            48,
+            48,
+            9,
+            25
+          ],
+          "fixed": 8,
+          "gate": 179,
+          "no_answer": 15,
+          "paired": 130,
+          "reject_foil": 220,
+          "slope_good": [
+            48,
+            48,
+            1,
+            6
+          ],
+          "zero": 130
+        },
+        "demos": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 18,
+          "gate": 232,
+          "no_answer": 0,
+          "paired": 231,
+          "reject_foil": 231,
+          "slope_good": [
+            48,
+            48,
+            52,
+            66
+          ],
+          "zero": 177
+        },
+        "feedback": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 18,
+          "gate": 232,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 183
+        },
+        "guided": {
+          "accept_true": 185,
+          "broken": 42,
+          "correct": [
+            48,
+            48,
+            40,
+            49
+          ],
+          "fixed": 9,
+          "gate": 207,
+          "no_answer": 1,
+          "paired": 181,
+          "reject_foil": 217,
+          "slope_good": [
+            48,
+            48,
+            6,
+            34
+          ],
+          "zero": 135
+        },
+        "receipts": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 18,
+          "gate": 232,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 207
+        },
+        "shuffled": {
+          "accept_true": 153,
+          "broken": 70,
+          "correct": [
+            48,
+            40,
+            31,
+            30
+          ],
+          "fixed": 1,
+          "gate": 184,
+          "no_answer": 9,
+          "paired": 151,
+          "reject_foil": 224,
+          "slope_good": [
+            48,
+            24,
+            3,
+            0
+          ],
+          "zero": 104
+        }
+      },
+      "sham": {
+        "accept_own_correct": 157,
+        "accept_true": 174,
+        "both": 32,
+        "rank_true_first": 106,
+        "raw_correct": 217,
+        "reject_foil": 36,
+        "reject_own_wrong": 0
+      },
+      "single": {
+        "affine": {
+          "accept_true": 130,
+          "broken": 96,
+          "correct": [
+            48,
+            48,
+            9,
+            25
+          ],
+          "fixed": 8,
+          "gate": 179,
+          "no_answer": 15,
+          "paired": 130,
+          "reject_foil": 220,
+          "slope_good": [
+            48,
+            48,
+            1,
+            6
+          ],
+          "zero": 130
+        },
+        "demos": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 18,
+          "gate": 232,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 183
+        },
+        "feedback": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 18,
+          "gate": 232,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 179
+        },
+        "guided": {
+          "accept_true": 219,
+          "broken": 14,
+          "correct": [
+            48,
+            48,
+            74,
+            49
+          ],
+          "fixed": 15,
+          "gate": 223,
+          "no_answer": 1,
+          "paired": 219,
+          "reject_foil": 231,
+          "slope_good": [
+            48,
+            48,
+            74,
+            34
+          ],
+          "zero": 163
+        },
+        "receipts": {
+          "accept_true": 222,
+          "broken": 12,
+          "correct": [
+            48,
+            48,
+            74,
+            51
+          ],
+          "fixed": 15,
+          "gate": 225,
+          "no_answer": 2,
+          "paired": 220,
+          "reject_foil": 229,
+          "slope_good": [
+            48,
+            48,
+            74,
+            22
+          ],
+          "zero": 151
+        },
+        "shuffled": {
+          "accept_true": 148,
+          "broken": 72,
+          "correct": [
+            48,
+            38,
+            31,
+            30
+          ],
+          "fixed": 1,
+          "gate": 181,
+          "no_answer": 10,
+          "paired": 140,
+          "reject_foil": 215,
+          "slope_good": [
+            48,
+            16,
+            3,
+            0
+          ],
+          "zero": 100
+        }
+      }
+    },
+    "37": {
+      "native": {
+        "accept_own_correct": 106,
+        "accept_true": 149,
+        "both": 78,
+        "rank_true_first": 147,
+        "raw_correct": 165,
+        "reject_foil": 121,
+        "reject_own_wrong": 34
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 130,
+          "broken": 89,
+          "correct": [
+            48,
+            48,
+            9,
+            25
+          ],
+          "fixed": 54,
+          "gate": 166,
+          "no_answer": 15,
+          "paired": 130,
+          "reject_foil": 220,
+          "slope_good": [
+            48,
+            48,
+            1,
+            6
+          ],
+          "zero": 130
+        },
+        "demos": {
+          "accept_true": 199,
+          "broken": 37,
+          "correct": [
+            48,
+            48,
+            33,
+            65
+          ],
+          "fixed": 66,
+          "gate": 185,
+          "no_answer": 2,
+          "paired": 185,
+          "reject_foil": 210,
+          "slope_good": [
+            48,
+            48,
+            8,
+            66
+          ],
+          "zero": 146
+        },
+        "feedback": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "fixed": 71,
+          "gate": 199,
+          "no_answer": 0,
+          "paired": 236,
+          "reject_foil": 236,
+          "slope_good": [
+            48,
+            48,
+            74,
+            66
+          ],
+          "zero": 165
+        },
+        "guided": {
+          "accept_true": 179,
+          "broken": 49,
+          "correct": [
+            48,
+            48,
+            30,
+            52
+          ],
+          "fixed": 62,
+          "gate": 179,
+          "no_answer": 2,
+          "paired": 172,
+          "reject_foil": 217,
+          "slope_good": [
+            48,
+            48,
+            1,
+            14
+          ],
+          "zero": 151
+        },
+        "receipts": {
+          "accept_true": 192,
+          "broken": 42,
+          "correct": [
+            48,
+            48,
+            28,
+            66
+          ],
+          "fixed": 67,
+          "gate": 183,
+          "no_answer": 9,
+          "paired": 188,
+          "reject_foil": 229,
+          "slope_good": [
+            48,
+            48,
+            1,
+            66
+          ],
+          "zero": 150
+        },
+        "shuffled": {
+          "accept_true": 152,
+          "broken": 67,
+          "correct": [
+            38,
+            12,
+            27,
+            31
+          ],
+          "fixed": 10,
+          "gate": 146,
+          "no_answer": 16,
+          "paired": 121,
+          "reject_foil": 182,
+          "slope_good": [
+            13,
+            24,
+            3,
+            19
+          ],
+          "zero": 50
+        }
+      },
+      "sham": {
+        "accept_own_correct": 107,
+        "accept_true": 154,
+        "both": 16,
+        "rank_true_first": 89,
+        "raw_correct": 163,
+        "reject_foil": 69,
+        "reject_own_wrong": 26
+      },
+      "single": {
+        "affine": {
+          "accept_true": 130,
+          "broken": 89,
+          "correct": [
+            48,
+            48,
+            9,
+            25
+          ],
+          "fixed": 54,
+          "gate": 166,
+          "no_answer": 15,
+          "paired": 130,
+          "reject_foil": 220,
+          "slope_good": [
+            48,
+            48,
+            1,
+            6
+          ],
+          "zero": 130
+        },
+        "demos": {
+          "accept_true": 193,
+          "broken": 42,
+          "correct": [
+            48,
+            48,
+            29,
+            66
+          ],
+          "fixed": 68,
+          "gate": 182,
+          "no_answer": 10,
+          "paired": 175,
+          "reject_foil": 215,
+          "slope_good": [
+            48,
+            48,
+            2,
+            66
+          ],
+          "zero": 176
+        },
+        "feedback": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            48,
+            72,
+            66
+          ],
+          "fixed": 69,
+          "gate": 197,
+          "no_answer": 0,
+          "paired": 230,
+          "reject_foil": 230,
+          "slope_good": [
+            48,
+            48,
+            55,
+            66
+          ],
+          "zero": 146
+        },
+        "guided": {
+          "accept_true": 191,
+          "broken": 43,
+          "correct": [
+            48,
+            48,
+            31,
+            66
+          ],
+          "fixed": 71,
+          "gate": 182,
+          "no_answer": 1,
+          "paired": 188,
+          "reject_foil": 228,
+          "slope_good": [
+            48,
+            48,
+            1,
+            66
+          ],
+          "zero": 177
+        },
+        "receipts": {
+          "accept_true": 236,
+          "broken": 0,
+          "correct": [
+            48,
+            31,
+            74,
+            66
+          ],
+          "fixed": 54,
+          "gate": 187,
+          "no_answer": 2,
+          "paired": 228,
+          "reject_foil": 228,
+          "slope_good": [
+            48,
+            48,
+            57,
+            66
+          ],
+          "zero": 160
+        },
+        "shuffled": {
+          "accept_true": 164,
+          "broken": 57,
+          "correct": [
+            39,
+            12,
+            27,
+            42
+          ],
+          "fixed": 12,
+          "gate": 150,
+          "no_answer": 13,
+          "paired": 118,
+          "reject_foil": 171,
+          "slope_good": [
+            21,
+            24,
+            3,
+            7
+          ],
+          "zero": 36
+        }
+      }
+    },
+    "legacy": 236,
+    "n": 236,
+    "total": [
+      48,
+      48,
+      74,
+      66
+    ]
+  },
+  "transfer": {
+    "11": {
+      "native": {
+        "accept_own_correct": 2,
+        "accept_true": 87,
+        "both": 40,
+        "rank_true_first": 106,
+        "raw_correct": 3,
+        "reject_foil": 118,
+        "reject_own_wrong": 87
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 100,
+          "broken": 2,
+          "correct": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "fixed": 99,
+          "gate": 49,
+          "no_answer": 0,
+          "paired": 100,
+          "reject_foil": 199,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "demos": {
+          "accept_true": 136,
+          "broken": 2,
+          "correct": [
+            36,
+            50,
+            0,
+            24
+          ],
+          "fixed": 109,
+          "gate": 40,
+          "no_answer": 13,
+          "paired": 136,
+          "reject_foil": 190,
+          "slope_good": [
+            50,
+            50,
+            0,
+            23
+          ],
+          "zero": 100
+        },
+        "feedback": {
+          "accept_true": 181,
+          "broken": 0,
+          "correct": [
+            38,
+            50,
+            28,
+            42
+          ],
+          "fixed": 155,
+          "gate": 58,
+          "no_answer": 0,
+          "paired": 181,
+          "reject_foil": 198,
+          "slope_good": [
+            50,
+            50,
+            40,
+            48
+          ],
+          "zero": 125
+        },
+        "guided": {
+          "accept_true": 144,
+          "broken": 2,
+          "correct": [
+            50,
+            50,
+            0,
+            50
+          ],
+          "fixed": 149,
+          "gate": 56,
+          "no_answer": 13,
+          "paired": 144,
+          "reject_foil": 194,
+          "slope_good": [
+            50,
+            50,
+            0,
+            37
+          ],
+          "zero": 144
+        },
+        "receipts": {
+          "accept_true": 141,
+          "broken": 0,
+          "correct": [
+            36,
+            50,
+            14,
+            5
+          ],
+          "fixed": 102,
+          "gate": 45,
+          "no_answer": 0,
+          "paired": 141,
+          "reject_foil": 200,
+          "slope_good": [
+            50,
+            50,
+            16,
+            13
+          ],
+          "zero": 107
+        },
+        "shuffled": {
+          "accept_true": 26,
+          "broken": 2,
+          "correct": [
+            4,
+            1,
+            3,
+            2
+          ],
+          "fixed": 9,
+          "gate": 9,
+          "no_answer": 21,
+          "paired": 26,
+          "reject_foil": 190,
+          "slope_good": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "zero": 0
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 76,
+        "both": 18,
+        "rank_true_first": 97,
+        "raw_correct": 0,
+        "reject_foil": 116,
+        "reject_own_wrong": 110
+      },
+      "single": {
+        "affine": {
+          "accept_true": 100,
+          "broken": 2,
+          "correct": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "fixed": 99,
+          "gate": 49,
+          "no_answer": 0,
+          "paired": 100,
+          "reject_foil": 199,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "demos": {
+          "accept_true": 172,
+          "broken": 0,
+          "correct": [
+            48,
+            50,
+            30,
+            16
+          ],
+          "fixed": 141,
+          "gate": 65,
+          "no_answer": 0,
+          "paired": 172,
+          "reject_foil": 188,
+          "slope_good": [
+            50,
+            50,
+            34,
+            33
+          ],
+          "zero": 131
+        },
+        "feedback": {
+          "accept_true": 126,
+          "broken": 2,
+          "correct": [
+            48,
+            50,
+            0,
+            8
+          ],
+          "fixed": 105,
+          "gate": 48,
+          "no_answer": 12,
+          "paired": 126,
+          "reject_foil": 200,
+          "slope_good": [
+            50,
+            50,
+            0,
+            17
+          ],
+          "zero": 100
+        },
+        "guided": {
+          "accept_true": 177,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            15,
+            47
+          ],
+          "fixed": 159,
+          "gate": 66,
+          "no_answer": 1,
+          "paired": 177,
+          "reject_foil": 191,
+          "slope_good": [
+            50,
+            50,
+            27,
+            45
+          ],
+          "zero": 110
+        },
+        "receipts": {
+          "accept_true": 132,
+          "broken": 0,
+          "correct": [
+            48,
+            50,
+            14,
+            2
+          ],
+          "fixed": 111,
+          "gate": 56,
+          "no_answer": 0,
+          "paired": 132,
+          "reject_foil": 200,
+          "slope_good": [
+            50,
+            50,
+            16,
+            6
+          ],
+          "zero": 107
+        },
+        "shuffled": {
+          "accept_true": 85,
+          "broken": 3,
+          "correct": [
+            0,
+            0,
+            2,
+            7
+          ],
+          "fixed": 9,
+          "gate": 4,
+          "no_answer": 16,
+          "paired": 64,
+          "reject_foil": 157,
+          "slope_good": [
+            13,
+            23,
+            1,
+            0
+          ],
+          "zero": 2
+        }
+      }
+    },
+    "23": {
+      "native": {
+        "accept_own_correct": 1,
+        "accept_true": 159,
+        "both": 28,
+        "rank_true_first": 101,
+        "raw_correct": 1,
+        "reject_foil": 49,
+        "reject_own_wrong": 87
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 100,
+          "broken": 1,
+          "correct": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "fixed": 100,
+          "gate": 50,
+          "no_answer": 0,
+          "paired": 100,
+          "reject_foil": 199,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "demos": {
+          "accept_true": 172,
+          "broken": 0,
+          "correct": [
+            29,
+            50,
+            35,
+            22
+          ],
+          "fixed": 135,
+          "gate": 69,
+          "no_answer": 0,
+          "paired": 172,
+          "reject_foil": 176,
+          "slope_good": [
+            50,
+            50,
+            43,
+            20
+          ],
+          "zero": 112
+        },
+        "feedback": {
+          "accept_true": 173,
+          "broken": 0,
+          "correct": [
+            30,
+            50,
+            31,
+            18
+          ],
+          "fixed": 128,
+          "gate": 66,
+          "no_answer": 0,
+          "paired": 173,
+          "reject_foil": 186,
+          "slope_good": [
+            50,
+            50,
+            46,
+            25
+          ],
+          "zero": 103
+        },
+        "guided": {
+          "accept_true": 112,
+          "broken": 1,
+          "correct": [
+            30,
+            50,
+            0,
+            2
+          ],
+          "fixed": 82,
+          "gate": 52,
+          "no_answer": 1,
+          "paired": 111,
+          "reject_foil": 189,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "receipts": {
+          "accept_true": 185,
+          "broken": 0,
+          "correct": [
+            29,
+            50,
+            24,
+            15
+          ],
+          "fixed": 117,
+          "gate": 65,
+          "no_answer": 0,
+          "paired": 185,
+          "reject_foil": 197,
+          "slope_good": [
+            50,
+            50,
+            39,
+            43
+          ],
+          "zero": 125
+        },
+        "shuffled": {
+          "accept_true": 61,
+          "broken": 1,
+          "correct": [
+            30,
+            1,
+            0,
+            7
+          ],
+          "fixed": 38,
+          "gate": 25,
+          "no_answer": 5,
+          "paired": 61,
+          "reject_foil": 181,
+          "slope_good": [
+            50,
+            0,
+            0,
+            1
+          ],
+          "zero": 51
+        }
+      },
+      "sham": {
+        "accept_own_correct": 0,
+        "accept_true": 133,
+        "both": 41,
+        "rank_true_first": 88,
+        "raw_correct": 0,
+        "reject_foil": 58,
+        "reject_own_wrong": 55
+      },
+      "single": {
+        "affine": {
+          "accept_true": 100,
+          "broken": 1,
+          "correct": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "fixed": 100,
+          "gate": 50,
+          "no_answer": 0,
+          "paired": 100,
+          "reject_foil": 199,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "demos": {
+          "accept_true": 176,
+          "broken": 0,
+          "correct": [
+            36,
+            50,
+            20,
+            29
+          ],
+          "fixed": 134,
+          "gate": 75,
+          "no_answer": 0,
+          "paired": 176,
+          "reject_foil": 200,
+          "slope_good": [
+            50,
+            50,
+            35,
+            35
+          ],
+          "zero": 103
+        },
+        "feedback": {
+          "accept_true": 184,
+          "broken": 0,
+          "correct": [
+            36,
+            50,
+            31,
+            21
+          ],
+          "fixed": 137,
+          "gate": 69,
+          "no_answer": 0,
+          "paired": 184,
+          "reject_foil": 193,
+          "slope_good": [
+            50,
+            50,
+            46,
+            44
+          ],
+          "zero": 104
+        },
+        "guided": {
+          "accept_true": 149,
+          "broken": 0,
+          "correct": [
+            36,
+            50,
+            33,
+            2
+          ],
+          "fixed": 120,
+          "gate": 54,
+          "no_answer": 1,
+          "paired": 148,
+          "reject_foil": 188,
+          "slope_good": [
+            50,
+            50,
+            49,
+            0
+          ],
+          "zero": 105
+        },
+        "receipts": {
+          "accept_true": 146,
+          "broken": 0,
+          "correct": [
+            36,
+            50,
+            24,
+            2
+          ],
+          "fixed": 111,
+          "gate": 54,
+          "no_answer": 5,
+          "paired": 145,
+          "reject_foil": 193,
+          "slope_good": [
+            50,
+            50,
+            39,
+            0
+          ],
+          "zero": 103
+        },
+        "shuffled": {
+          "accept_true": 60,
+          "broken": 1,
+          "correct": [
+            36,
+            0,
+            0,
+            7
+          ],
+          "fixed": 43,
+          "gate": 24,
+          "no_answer": 48,
+          "paired": 60,
+          "reject_foil": 187,
+          "slope_good": [
+            50,
+            0,
+            0,
+            1
+          ],
+          "zero": 51
+        }
+      }
+    },
+    "37": {
+      "native": {
+        "accept_own_correct": 0,
+        "accept_true": 120,
+        "both": 48,
+        "rank_true_first": 106,
+        "raw_correct": 0,
+        "reject_foil": 93,
+        "reject_own_wrong": 99
+      },
+      "robust": {
+        "affine": {
+          "accept_true": 100,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "fixed": 100,
+          "gate": 56,
+          "no_answer": 0,
+          "paired": 100,
+          "reject_foil": 199,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "demos": {
+          "accept_true": 147,
+          "broken": 0,
+          "correct": [
+            50,
+            49,
+            0,
+            10
+          ],
+          "fixed": 109,
+          "gate": 63,
+          "no_answer": 1,
+          "paired": 147,
+          "reject_foil": 192,
+          "slope_good": [
+            50,
+            50,
+            0,
+            35
+          ],
+          "zero": 100
+        },
+        "feedback": {
+          "accept_true": 179,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            8,
+            28
+          ],
+          "fixed": 136,
+          "gate": 71,
+          "no_answer": 0,
+          "paired": 179,
+          "reject_foil": 197,
+          "slope_good": [
+            50,
+            50,
+            44,
+            27
+          ],
+          "zero": 101
+        },
+        "guided": {
+          "accept_true": 103,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            0,
+            1
+          ],
+          "fixed": 101,
+          "gate": 57,
+          "no_answer": 41,
+          "paired": 103,
+          "reject_foil": 200,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 103
+        },
+        "receipts": {
+          "accept_true": 140,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            0,
+            5
+          ],
+          "fixed": 105,
+          "gate": 61,
+          "no_answer": 25,
+          "paired": 140,
+          "reject_foil": 200,
+          "slope_good": [
+            50,
+            50,
+            0,
+            29
+          ],
+          "zero": 101
+        },
+        "shuffled": {
+          "accept_true": 70,
+          "broken": 0,
+          "correct": [
+            9,
+            0,
+            1,
+            0
+          ],
+          "fixed": 10,
+          "gate": 6,
+          "no_answer": 18,
+          "paired": 70,
+          "reject_foil": 187,
+          "slope_good": [
+            3,
+            50,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      },
+      "sham": {
+        "accept_own_correct": 1,
+        "accept_true": 122,
+        "both": 33,
+        "rank_true_first": 92,
+        "raw_correct": 1,
+        "reject_foil": 81,
+        "reject_own_wrong": 100
+      },
+      "single": {
+        "affine": {
+          "accept_true": 100,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "fixed": 100,
+          "gate": 56,
+          "no_answer": 0,
+          "paired": 100,
+          "reject_foil": 199,
+          "slope_good": [
+            50,
+            50,
+            0,
+            0
+          ],
+          "zero": 100
+        },
+        "demos": {
+          "accept_true": 141,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            0,
+            35
+          ],
+          "fixed": 135,
+          "gate": 73,
+          "no_answer": 44,
+          "paired": 141,
+          "reject_foil": 193,
+          "slope_good": [
+            50,
+            50,
+            0,
+            32
+          ],
+          "zero": 108
+        },
+        "feedback": {
+          "accept_true": 149,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            3,
+            28
+          ],
+          "fixed": 131,
+          "gate": 70,
+          "no_answer": 16,
+          "paired": 149,
+          "reject_foil": 189,
+          "slope_good": [
+            50,
+            50,
+            15,
+            27
+          ],
+          "zero": 100
+        },
+        "guided": {
+          "accept_true": 146,
+          "broken": 0,
+          "correct": [
+            50,
+            50,
+            0,
+            47
+          ],
+          "fixed": 147,
+          "gate": 79,
+          "no_answer": 19,
+          "paired": 146,
+          "reject_foil": 194,
+          "slope_good": [
+            50,
+            50,
+            0,
+            39
+          ],
+          "zero": 148
+        },
+        "receipts": {
+          "accept_true": 166,
+          "broken": 0,
+          "correct": [
+            50,
+            0,
+            1,
+            46
+          ],
+          "fixed": 97,
+          "gate": 46,
+          "no_answer": 17,
+          "paired": 166,
+          "reject_foil": 188,
+          "slope_good": [
+            50,
+            50,
+            16,
+            40
+          ],
+          "zero": 78
+        },
+        "shuffled": {
+          "accept_true": 81,
+          "broken": 0,
+          "correct": [
+            5,
+            0,
+            1,
+            2
+          ],
+          "fixed": 8,
+          "gate": 2,
+          "no_answer": 16,
+          "paired": 79,
+          "reject_foil": 173,
+          "slope_good": [
+            1,
+            50,
+            0,
+            0
+          ],
+          "zero": 0
+        }
+      }
+    },
+    "legacy": 200,
+    "n": 200,
+    "total": [
+      50,
+      50,
+      50,
+      50
+    ]
+  }
+}

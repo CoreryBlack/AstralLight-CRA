@@ -1,0 +1,1152 @@
+{
+  "budget": 144,
+  "cases": {
+    "hidden": {
+      "failed_challenges": 3,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "fb45c242b0c908c54d4d5f026edb6ee4b9eddac62c65a4f727107a3aefc62223",
+      "nested": 0,
+      "new": 0,
+      "partition_visits": 0,
+      "proofs": 3,
+      "questions": 28,
+      "reuse": 1,
+      "sampled_fronts": 0,
+      "scored": 3541,
+      "statuses": [
+        [
+          81,
+          "Verified"
+        ],
+        [
+          238,
+          "Rejected"
+        ],
+        [
+          125,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "083a07936354ef934ceceed56d00bf6063fd151a3bfa96ab1e3358d19ed6fa27",
+      "verified": 2,
+      "views": 4830,
+      "views_truncated": false
+    },
+    "isolated_17": {
+      "after_reload": {
+        "chapter": 0,
+        "factored": {
+          "lengths": {
+            "1": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            },
+            "2": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            },
+            "3": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            },
+            "8": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            }
+          },
+          "panel_sha256": "28fecb9a5da77c87d570d1f7a23e3e5c89c25c3c6c1f198c2ad89c4f3fb4b40a"
+        },
+        "memory_sha256": "f6d49dcf250f10356be16bc3ef81a91b912c6dbdda31228877a15b11d678ea5a",
+        "reader_sha256": "62b6c6e52fffc550214b0feea26ca5cef82f32bbf2f65df64bcd5928099fb5ef",
+        "symbolic": {
+          "lengths": {
+            "1": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            },
+            "2": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            },
+            "3": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            },
+            "8": {
+              "answered": 0,
+              "correct": 0,
+              "entire_trace": 0,
+              "total": 16
+            }
+          },
+          "panel_sha256": "28fecb9a5da77c87d570d1f7a23e3e5c89c25c3c6c1f198c2ad89c4f3fb4b40a"
+        },
+        "symbols": [
+          238
+        ]
+      },
+      "detail": [
+        {
+          "challenges": 0,
+          "latent_outputs": 0,
+          "leading_views": [
+            1,
+            3,
+            1
+          ],
+          "nested_outputs": 0,
+          "new_concepts": 0,
+          "observations": 35,
+          "op": 238,
+          "reused_outputs": 0,
+          "status": "Indistinguishable",
+          "surviving_views": [
+            7,
+            3,
+            3
+          ],
+          "uncovered_cells": [
+            0,
+            0,
+            0
+          ],
+          "unresolved_private_inputs": [
+            [],
+            [
+              0,
+              7,
+              10,
+              13,
+              19,
+              22,
+              25,
+              28,
+              34,
+              37,
+              40,
+              47,
+              49,
+              52,
+              59,
+              62
+            ],
+            []
+          ]
+        }
+      ],
+      "failed_challenges": 2,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "f6d49dcf250f10356be16bc3ef81a91b912c6dbdda31228877a15b11d678ea5a",
+      "nested": 0,
+      "new": 0,
+      "partition_visits": 11864,
+      "proofs": 0,
+      "questions": 35,
+      "reuse": 0,
+      "sampled_fronts": 20,
+      "scored": 959,
+      "statuses": [
+        [
+          238,
+          "Indistinguishable"
+        ]
+      ],
+      "transcript_sha256": "466c3a24df53058e4bdeb4718ba4555344c096ed4e3563b8b748536d97075298",
+      "verified": 0,
+      "views": 1491,
+      "views_truncated": false
+    },
+    "isolated_29": {
+      "after_reload": {
+        "chapter": 0,
+        "factored": {
+          "lengths": {
+            "1": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            },
+            "2": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            },
+            "3": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            },
+            "8": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            }
+          },
+          "panel_sha256": "502ba8fc7f6844a5a893a4b20c72f652818a7d7bee4dfb5505193cf9cf97c887"
+        },
+        "memory_sha256": "c8daac0ab0dae3c28027241739020743eb7fdbc2abd2606a47d60e5dbc211e7f",
+        "reader_sha256": "62b6c6e52fffc550214b0feea26ca5cef82f32bbf2f65df64bcd5928099fb5ef",
+        "symbolic": {
+          "lengths": {
+            "1": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            },
+            "2": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            },
+            "3": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            },
+            "8": {
+              "answered": 16,
+              "correct": 16,
+              "entire_trace": 16,
+              "total": 16
+            }
+          },
+          "panel_sha256": "502ba8fc7f6844a5a893a4b20c72f652818a7d7bee4dfb5505193cf9cf97c887"
+        },
+        "symbols": [
+          207
+        ]
+      },
+      "detail": [
+        {
+          "challenges": 4,
+          "latent_outputs": 1,
+          "leading_views": [
+            1,
+            1,
+            1
+          ],
+          "nested_outputs": 0,
+          "new_concepts": 3,
+          "observations": 36,
+          "op": 207,
+          "reused_outputs": 0,
+          "status": "Verified",
+          "surviving_views": [
+            7,
+            1,
+            3
+          ],
+          "uncovered_cells": [
+            0,
+            0,
+            0
+          ],
+          "unresolved_private_inputs": [
+            [],
+            [],
+            []
+          ]
+        }
+      ],
+      "failed_challenges": 2,
+      "latent": 1,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "c8daac0ab0dae3c28027241739020743eb7fdbc2abd2606a47d60e5dbc211e7f",
+      "nested": 0,
+      "new": 3,
+      "partition_visits": 6932,
+      "proofs": 1,
+      "questions": 36,
+      "reuse": 0,
+      "sampled_fronts": 18,
+      "scored": 956,
+      "statuses": [
+        [
+          207,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "08fd32c4bbb8aedb8a9d45310e23e8eb833f36139a104071826579e3a417344b",
+      "verified": 1,
+      "views": 1554,
+      "views_truncated": false
+    },
+    "nested": {
+      "after_reload": {
+        "chapter": 1,
+        "factored": {
+          "lengths": {
+            "1": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            },
+            "2": {
+              "answered": 144,
+              "correct": 144,
+              "entire_trace": 144,
+              "total": 144
+            },
+            "3": {
+              "answered": 432,
+              "correct": 432,
+              "entire_trace": 432,
+              "total": 432
+            },
+            "8": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            }
+          },
+          "panel_sha256": "faab7bbe3a3a9d4e21b495257acc0b3c547333928e3ebdc88f922541c7672844"
+        },
+        "memory_sha256": "39c3bcf38fc6399f875c618c13dae4441fa9a6bec3c29aabd99383787a98a672",
+        "reader_sha256": "62b6c6e52fffc550214b0feea26ca5cef82f32bbf2f65df64bcd5928099fb5ef",
+        "symbolic": {
+          "lengths": {
+            "1": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            },
+            "2": {
+              "answered": 144,
+              "correct": 144,
+              "entire_trace": 144,
+              "total": 144
+            },
+            "3": {
+              "answered": 432,
+              "correct": 432,
+              "entire_trace": 432,
+              "total": 432
+            },
+            "8": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            }
+          },
+          "panel_sha256": "faab7bbe3a3a9d4e21b495257acc0b3c547333928e3ebdc88f922541c7672844"
+        },
+        "symbols": [
+          81,
+          125,
+          238
+        ]
+      },
+      "failed_challenges": 6,
+      "latent": 0,
+      "leading_reuse_conflicts": 2,
+      "memory_sha256": "39c3bcf38fc6399f875c618c13dae4441fa9a6bec3c29aabd99383787a98a672",
+      "nested": 1,
+      "new": 0,
+      "partition_visits": 0,
+      "proofs": 3,
+      "questions": 44,
+      "retention": {
+        "chapter": 0,
+        "factored": {
+          "lengths": {
+            "1": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            },
+            "2": {
+              "answered": 144,
+              "correct": 144,
+              "entire_trace": 144,
+              "total": 144
+            },
+            "3": {
+              "answered": 432,
+              "correct": 432,
+              "entire_trace": 432,
+              "total": 432
+            },
+            "8": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            }
+          },
+          "panel_sha256": "0beee92155bcbbd5a3ced399a76b05c7c9028df4fede6063814dfc64f92d52d7"
+        },
+        "memory_sha256": "39c3bcf38fc6399f875c618c13dae4441fa9a6bec3c29aabd99383787a98a672",
+        "reader_sha256": "62b6c6e52fffc550214b0feea26ca5cef82f32bbf2f65df64bcd5928099fb5ef",
+        "symbolic": {
+          "lengths": {
+            "1": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            },
+            "2": {
+              "answered": 144,
+              "correct": 144,
+              "entire_trace": 144,
+              "total": 144
+            },
+            "3": {
+              "answered": 432,
+              "correct": 432,
+              "entire_trace": 432,
+              "total": 432
+            },
+            "8": {
+              "answered": 48,
+              "correct": 48,
+              "entire_trace": 48,
+              "total": 48
+            }
+          },
+          "panel_sha256": "0beee92155bcbbd5a3ced399a76b05c7c9028df4fede6063814dfc64f92d52d7"
+        },
+        "symbols": [
+          81,
+          125,
+          238
+        ]
+      },
+      "reuse": 2,
+      "sampled_fronts": 0,
+      "scored": 4898,
+      "statuses": [
+        [
+          81,
+          "Verified"
+        ],
+        [
+          125,
+          "Verified"
+        ],
+        [
+          238,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "19e0eefebfa79aea7a33747e618a9fbfd4b36145a6d87bec548c908be82b8217",
+      "verified": 3,
+      "views": 7140,
+      "views_truncated": false
+    },
+    "raw_nested": {
+      "failed_challenges": 4,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "fb45c242b0c908c54d4d5f026edb6ee4b9eddac62c65a4f727107a3aefc62223",
+      "nested": 0,
+      "new": 0,
+      "partition_visits": 0,
+      "proofs": 2,
+      "questions": 47,
+      "reuse": 0,
+      "sampled_fronts": 0,
+      "scored": 5301,
+      "statuses": [
+        [
+          125,
+          "Verified"
+        ],
+        [
+          81,
+          "Verified"
+        ],
+        [
+          238,
+          "NoConsistentView"
+        ]
+      ],
+      "transcript_sha256": "e176b05a313d7a3beb19a99dcc4a2238e6581ab9281c342464a4c3b2db4545cc",
+      "verified": 2,
+      "views": 3990,
+      "views_truncated": false
+    },
+    "raw_transfer": {
+      "failed_challenges": 4,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "3317b99f1ce1a667ff372f208349f0afdfc013d7797c5a9bcdc8206bc8779031",
+      "nested": 0,
+      "new": 0,
+      "partition_visits": 0,
+      "proofs": 3,
+      "questions": 55,
+      "reuse": 0,
+      "sampled_fronts": 0,
+      "scored": 5958,
+      "statuses": [
+        [
+          125,
+          "Verified"
+        ],
+        [
+          81,
+          "Verified"
+        ],
+        [
+          238,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "c3d384da5fe9656ae144f3b7dd341e6c2feee68db658de104cdfb3bc2e07a5a1",
+      "verified": 3,
+      "views": 4515,
+      "views_truncated": false
+    },
+    "shift": {
+      "failed_challenges": 3,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "a9eeded646af9413a1c11e534121b293c8ca5d2752e6b4525ca878d01d7a6521",
+      "nested": 0,
+      "new": 1,
+      "partition_visits": 0,
+      "proofs": 3,
+      "questions": 41,
+      "reuse": 1,
+      "sampled_fronts": 0,
+      "scored": 4781,
+      "statuses": [
+        [
+          81,
+          "Verified"
+        ],
+        [
+          125,
+          "Verified"
+        ],
+        [
+          238,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "53b70907edb15621c0a8d98a5719826855246083f51e927585317163749dea04",
+      "verified": 3,
+      "views": 6846,
+      "views_truncated": false
+    },
+    "source": {
+      "failed_challenges": 3,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "a92830646d63b38ebc3cc8758b204e5a794522c1d4d73a2c2b057646a861e13b",
+      "nested": 0,
+      "new": 2,
+      "partition_visits": 0,
+      "proofs": 3,
+      "questions": 53,
+      "reuse": 1,
+      "sampled_fronts": 0,
+      "scored": 5949,
+      "statuses": [
+        [
+          238,
+          "Verified"
+        ],
+        [
+          125,
+          "Verified"
+        ],
+        [
+          81,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "ac88aefcdf5ac6b25f87233ec9ca75c6f83120cb6b4ec05d3ba95727c8d391b4",
+      "verified": 3,
+      "views": 4536,
+      "views_truncated": false
+    },
+    "transfer": {
+      "failed_challenges": 3,
+      "latent": 0,
+      "leading_reuse_conflicts": 0,
+      "memory_sha256": "3317b99f1ce1a667ff372f208349f0afdfc013d7797c5a9bcdc8206bc8779031",
+      "nested": 0,
+      "new": 0,
+      "partition_visits": 0,
+      "proofs": 3,
+      "questions": 28,
+      "reuse": 2,
+      "sampled_fronts": 0,
+      "scored": 3541,
+      "statuses": [
+        [
+          81,
+          "Verified"
+        ],
+        [
+          238,
+          "Verified"
+        ],
+        [
+          125,
+          "Verified"
+        ]
+      ],
+      "transcript_sha256": "083a07936354ef934ceceed56d00bf6063fd151a3bfa96ab1e3358d19ed6fa27",
+      "verified": 3,
+      "views": 4830,
+      "views_truncated": false
+    },
+    "triple": {
+      "failed_challenges": 5,
+      "latent": 0,
+      "leading_reuse_conflicts": 2,
+      "memory_sha256": "fb45c242b0c908c54d4d5f026edb6ee4b9eddac62c65a4f727107a3aefc62223",
+      "nested": 0,
+      "new": 0,
+      "partition_visits": 10736,
+      "proofs": 2,
+      "questions": 56,
+      "reuse": 1,
+      "sampled_fronts": 12,
+      "scored": 5494,
+      "statuses": [
+        [
+          81,
+          "Verified"
+        ],
+        [
+          125,
+          "Verified"
+        ],
+        [
+          238,
+          "Indistinguishable"
+        ]
+      ],
+      "transcript_sha256": "ee179bbc66ab7b1e7c504a1970dcbbfcbe7554c5656ad170b7830af6fe6c9a8b",
+      "verified": 2,
+      "views": 8652,
+      "views_truncated": false
+    }
+  },
+  "isolated_budget": 48,
+  "optimizer_steps": 0,
+  "paired": {
+    "arms": {
+      "from_isolated_active_36": {
+        "budget_exhausted": 39,
+        "complete_seeds": [
+          0,
+          3,
+          4,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          18,
+          19,
+          20,
+          22,
+          25,
+          26,
+          27,
+          29,
+          30
+        ],
+        "episodes_complete": 19,
+        "evaluated_views": 662025,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 57,
+        "questions": 1038,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 129558,
+        "verified": 57,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "from_isolated_roots_36": {
+        "budget_exhausted": 94,
+        "complete_seeds": [],
+        "episodes_complete": 0,
+        "evaluated_views": 399234,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 2,
+        "questions": 1152,
+        "rejected": 1,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 144766,
+        "verified": 1,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "hidden_active_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [],
+        "episodes_complete": 0,
+        "evaluated_views": 350355,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 96,
+        "questions": 955,
+        "rejected": 32,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 121652,
+        "verified": 64,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "isolated_active_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [
+          0,
+          3,
+          4,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          18,
+          19,
+          20,
+          22,
+          25,
+          26,
+          27,
+          29,
+          30
+        ],
+        "episodes_complete": 19,
+        "evaluated_views": 45255,
+        "indistinguishable": 13,
+        "insufficient_challenges": 0,
+        "latent_outputs": 19,
+        "no_consistent_view": 0,
+        "partition_visits": 413904,
+        "proofs": 19,
+        "questions": 1052,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 492,
+        "scored_questions": 30890,
+        "verified": 19,
+        "verified_inconsistent_with_raw_replay": 19,
+        "view_truncations": 0
+      },
+      "isolated_random_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [
+          0,
+          3,
+          4,
+          6,
+          7,
+          8,
+          11,
+          12,
+          13,
+          14,
+          18,
+          19,
+          20,
+          22,
+          25,
+          26,
+          27,
+          29,
+          30
+        ],
+        "episodes_complete": 19,
+        "evaluated_views": 48090,
+        "indistinguishable": 12,
+        "insufficient_challenges": 0,
+        "latent_outputs": 19,
+        "no_consistent_view": 0,
+        "partition_visits": 262978,
+        "proofs": 20,
+        "questions": 1119,
+        "rejected": 1,
+        "runs": 32,
+        "sampled_fronts": 862,
+        "scored_questions": 29024,
+        "verified": 19,
+        "verified_inconsistent_with_raw_replay": 19,
+        "view_truncations": 0
+      },
+      "isolated_raw_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [],
+        "episodes_complete": 0,
+        "evaluated_views": 23520,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 32,
+        "partition_visits": 0,
+        "proofs": 0,
+        "questions": 544,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 20637,
+        "verified": 0,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "nested_active_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "episodes_complete": 32,
+        "evaluated_views": 520947,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 96,
+        "questions": 1449,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 166478,
+        "verified": 96,
+        "verified_inconsistent_with_raw_replay": 32,
+        "view_truncations": 0
+      },
+      "nested_raw_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [],
+        "episodes_complete": 0,
+        "evaluated_views": 128142,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 32,
+        "partition_visits": 0,
+        "proofs": 64,
+        "questions": 1509,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 163678,
+        "verified": 64,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "shift_active_48": {
+        "budget_exhausted": 0,
+        "complete_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "episodes_complete": 32,
+        "evaluated_views": 478014,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 96,
+        "questions": 1331,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 156877,
+        "verified": 96,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "source_144": {
+        "budget_exhausted": 0,
+        "complete_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "episodes_complete": 32,
+        "evaluated_views": 147753,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 96,
+        "questions": 1660,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 186445,
+        "verified": 96,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "transfer_active_36": {
+        "budget_exhausted": 0,
+        "complete_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "episodes_complete": 32,
+        "evaluated_views": 350355,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 96,
+        "questions": 955,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 121652,
+        "verified": 96,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "transfer_cold_36": {
+        "budget_exhausted": 96,
+        "complete_seeds": [],
+        "episodes_complete": 0,
+        "evaluated_views": 98784,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 0,
+        "questions": 1152,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 144362,
+        "verified": 0,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "transfer_random_36": {
+        "budget_exhausted": 46,
+        "complete_seeds": [
+          12,
+          13,
+          18,
+          26,
+          29
+        ],
+        "episodes_complete": 5,
+        "evaluated_views": 397524,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 50,
+        "questions": 1139,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 136998,
+        "verified": 50,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      },
+      "transfer_raw_36": {
+        "budget_exhausted": 96,
+        "complete_seeds": [],
+        "episodes_complete": 0,
+        "evaluated_views": 98784,
+        "indistinguishable": 0,
+        "insufficient_challenges": 0,
+        "latent_outputs": 0,
+        "no_consistent_view": 0,
+        "partition_visits": 0,
+        "proofs": 0,
+        "questions": 1152,
+        "rejected": 0,
+        "runs": 32,
+        "sampled_fronts": 0,
+        "scored_questions": 144362,
+        "verified": 0,
+        "verified_inconsistent_with_raw_replay": 0,
+        "view_truncations": 0
+      }
+    },
+    "from_isolated_same_questions": {
+      "symbols": 96,
+      "unique_and_correct": {
+        "active": 82,
+        "roots": 44
+      }
+    },
+    "isolated_distinct_middle_functions": 18,
+    "seeds": "0..=31"
+  },
+  "seed": 17
+}

@@ -175,6 +175,15 @@ pub fn gelu_deriv(x: f64) -> f64 {
     cdf + x * pdf * INV_SQRT_2PI
 }
 
+/// Evaluate the same two formulas as `gelu` and `gelu_deriv`, sharing
+/// only their error function. Preserve the evaluation order of the products.
+#[cfg(all(feature = "accelerate", target_os = "macos"))]
+pub(crate) fn gelu_pair(x: f64) -> (f64, f64) {
+    let z = 1.0 + erf(x / SQRT_2);
+    let pdf = (-x * x / 2.0).exp();
+    (0.5 * x * z, 0.5 * z + x * pdf * INV_SQRT_2PI)
+}
+
 #[cfg(test)]
 mod tests {
     use super::{erf, gelu, gelu_deriv};

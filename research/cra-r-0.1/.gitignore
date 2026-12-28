@@ -1,0 +1,6 @@
+/.venv/
+/tmp/
+/checkpoints/
+/rust-reference/target/
+__pycache__/
+*.pyc

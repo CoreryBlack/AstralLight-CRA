@@ -1,0 +1,53 @@
+
+running 48 tests
+test internal::field::tests::synthetic_relation_follows_learned_weights ... ok
+test internal::field::tests::local_derivatives_are_consistent ... ok
+test internal::shared::residual::paths::experience::doubt::tests::streak_resets_after_a_reversal ... ok
+test internal::shared::residual::paths::experience::report::contrast::tests::chance_agreement_is_not_unique_evidence ... ok
+test internal::shared::residual::paths::experience::report::contrast::tests::percentile_boundary_is_strict_for_both_signs ... ok
+test internal::shared::residual::paths::experience::doubt::tests::later_panel_can_contradict_or_supply_no_evidence ... ok
+test internal::shared::residual::paths::experience::report::contrast::tests::single_class_or_tied_state_cannot_authorize_a_name ... ok
+test internal::shared::residual::paths::experience::doubt::tests::precommitted_contrast_is_signed_and_rejects_another_question ... ok
+test internal::shared::residual::paths::experience::tests::delayed_agreement_is_stricter_than_good_rank ... ok
+test internal::shared::residual::paths::experience::doubt::tests::current_window_does_not_supply_its_own_reference ... ok
+test internal::shared::residual::paths::experience::tests::no_change_does_not_vote_for_channel_zero ... ok
+test internal::shared::residual::paths::experience::tests::observation_is_not_an_injection_label ... ok
+test internal::shared::residual::paths::experience::tests::history_control_does_not_see_current_outcomes ... ok
+test internal::shared::residual::paths::history::blind::score::tests::names_align_to_reference_only ... ok
+test internal::shared::residual::paths::history::blind::observer::tests::zero_variance_abstains ... ok
+test internal::shared::residual::paths::history::blind::score::tests::no_extra_observation_fields ... ok
+test internal::shared::residual::paths::history::inquiry::judge::tests::tied_scores_do_not_localize ... ok
+test internal::shared::residual::paths::history::inquiry::tests::reject_private_fields_in_legal_observations ... ok
+test internal::shared::residual::paths::history::inquiry::views::tests::diagonal_matches_scalar_density ... ok
+test internal::shared::residual::paths::history::blind::world::tests::disjoint_families_and_sufficient_items ... ok
+test internal::shared::residual::paths::history::inquiry::views::tests::leave_out_excludes_the_scored_column ... ok
+test internal::shared::residual::paths::history::measure::tests::identical_scores_give_chance_and_empty_class_has_no_auc ... ok
+test internal::shared::residual::paths::history::tests::nested_and_failed_captures_release_observer ... ok
+test internal::shared::residual::paths::history::tests::quantization_is_bounded_and_handles_zero ... ok
+test internal::shared::residual::paths::history::tests::review_drift_requires_identical_inputs ... ok
+test internal::shared::residual::paths::relations::tests::no_binding_from_ambiguous_or_missing_events ... ok
+test internal::shared::residual::paths::relations::tests::unrelated_opaque_symbols_can_link_and_be_refuted ... ok
+test internal::shared::residual::paths::history::blind::observer::tests::removed_coordinates_cannot_affect_fit ... ok
+test internal::shared::residual::paths::tests::calibration_rejects_a_known_harmful_change ... ok
+test internal::shared::residual::paths::tests::duplicate_paths_do_not_pass_the_guard ... ok
+test internal::shared::residual::paths::experience::doubt::tests::all_views_abstain_on_zero_or_tied_change ... ok
+test internal::shared::residual::paths::tests::new_items_are_outside_training_families ... ok
+test internal::shared::residual::paths::history::tests::tap_is_scoped_and_cannot_invent_or_overwrite_feedback ... ok
+test internal::shared::tests::no_new_family_crosses_old_boundaries ... ok
+test internal::shared::residual::gate::tests::learning_gate_cannot_change_residual ... ok
+test internal::shared::residual::paths::history::blind::world::tests::injection_is_copy_only_and_local ... ok
+test internal::tests::no_prompt_or_inverse_family_leaks ... ok
+test internal::shared::tests::rejected_seed_leaves_trainer_unchanged ... ok
+test internal::tests::judgment_label_cannot_leak_into_prefix ... ok
+test internal::shared::tests::dense_logits_and_compact_pool_have_matching_prefixes ... ok
+test tests::answers_only_supervision ... ok
+test internal::tests::product_control_matches_prior_readout_on_demos ... ok
+test tests::disjoint_families_and_labels ... ok
+test tests::only_training_episodes_are_accepted ... ok
+test tests::ambiguous_relation_abstains_and_names_are_exchangeable ... ok
+test internal::shared::residual::tests::check_residual_gradient_and_optimizer ... ok
+test internal::shared::tests::direct_seed_suppresses_only_first_error_and_reaches_native_reads ... ok
+test internal::shared::residual::paths::tests::cached_write_loss_and_derivative_match_native_model ... ok
+
+test result: ok. 48 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+

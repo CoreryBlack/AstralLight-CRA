@@ -135,7 +135,7 @@ impl PairKernel {
             query, left, right, segments, batch, ctx, width, keep, cap, left_out, right_out,
             pair_out, count, status
         ];
-        self.module.ctx.with(|api| {
+        self.module.ctx.with_pending(|api| {
             check("cuLaunchKernel cra_pair_proposal_fp32", unsafe {
                 (api.launch)(
                     self.function.as_ptr(),

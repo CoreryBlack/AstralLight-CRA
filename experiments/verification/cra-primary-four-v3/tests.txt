@@ -1,0 +1,20 @@
+
+running 15 tests
+test internal::field::tests::synthetic_relation_follows_learned_weights ... ok
+test internal::field::tests::local_derivatives_are_consistent ... ok
+test internal::shared::tests::no_new_family_crosses_old_boundaries ... ok
+test internal::tests::judgment_label_cannot_leak_into_prefix ... ok
+test internal::tests::product_control_matches_prior_readout_on_demos ... ok
+test internal::tests::no_prompt_or_inverse_family_leaks ... ok
+test tests::ambiguous_relation_abstains_and_names_are_exchangeable ... ok
+test tests::answers_only_supervision ... ok
+test tests::disjoint_families_and_labels ... ok
+test tests::only_training_episodes_are_accepted ... ok
+test internal::shared::tests::rejected_seed_leaves_trainer_unchanged ... ok
+test internal::shared::residual::gate::tests::learning_gate_cannot_change_residual ... ok
+test internal::shared::tests::dense_logits_and_compact_pool_have_matching_prefixes ... ok
+test internal::shared::residual::tests::check_residual_gradient_and_optimizer ... ok
+test internal::shared::tests::direct_seed_suppresses_only_first_error_and_reaches_native_reads ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+

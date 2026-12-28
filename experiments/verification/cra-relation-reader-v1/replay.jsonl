@@ -1,0 +1,16 @@
+{"correct":192,"greedy":false,"hops":1,"inference_ms":0.044206999999999996,"min_margin":2.0212121832289105,"task":"fresh","total":192}
+{"correct":192,"greedy":true,"hops":1,"inference_ms":0.040833999999999995,"min_margin":2.0212121832289105,"task":"fresh","total":192}
+{"correct":576,"greedy":false,"hops":2,"inference_ms":0.22624800000000003,"min_margin":1.8573574264997343,"task":"fresh","total":576}
+{"correct":576,"greedy":true,"hops":2,"inference_ms":0.23025000000000004,"min_margin":1.8573579941473946,"task":"fresh","total":576}
+{"correct":1728,"greedy":false,"hops":3,"inference_ms":1.0415,"min_margin":1.857248500348239,"task":"fresh","total":1728}
+{"correct":1728,"greedy":true,"hops":3,"inference_ms":1.0225449999999996,"min_margin":1.8573579941473946,"task":"fresh","total":1728}
+{"correct":5184,"greedy":false,"hops":4,"inference_ms":4.774831000000003,"min_margin":1.857128871428504,"task":"fresh","total":5184}
+{"correct":5184,"greedy":true,"hops":4,"inference_ms":4.1187439999999995,"min_margin":1.8573579941473946,"task":"fresh","total":5184}
+{"correct":192,"greedy":false,"hops":1,"inference_ms":0.042416,"min_margin":1.4423520385687205,"task":"uniform_distractors","total":192}
+{"correct":192,"greedy":true,"hops":1,"inference_ms":0.042624,"min_margin":1.4423520385687205,"task":"uniform_distractors","total":192}
+{"correct":576,"greedy":false,"hops":2,"inference_ms":0.24033200000000002,"min_margin":1.1435099530486394,"task":"uniform_distractors","total":576}
+{"correct":576,"greedy":true,"hops":2,"inference_ms":0.23700000000000004,"min_margin":2.252720006476549,"task":"uniform_distractors","total":576}
+{"correct":1727,"greedy":false,"hops":3,"inference_ms":1.0934169999999999,"min_margin":-4.4209904588333435,"task":"uniform_distractors","total":1728}
+{"correct":1728,"greedy":true,"hops":3,"inference_ms":0.9789169999999998,"min_margin":2.252720006476549,"task":"uniform_distractors","total":1728}
+{"correct":5181,"greedy":false,"hops":4,"inference_ms":4.086414,"min_margin":-33.83998447605785,"task":"uniform_distractors","total":5184}
+{"correct":5184,"greedy":true,"hops":4,"inference_ms":4.221119000000001,"min_margin":2.252720006476549,"task":"uniform_distractors","total":5184}

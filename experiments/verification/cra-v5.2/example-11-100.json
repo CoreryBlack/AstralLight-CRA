@@ -1,0 +1,823 @@
+[
+  {
+    "truth": {
+      "digest": "886868a13bf30b6dceb8e81cf366bd1f3550394c5341c44d282ad96d14c32863",
+      "block": 100,
+      "seed": 11,
+      "branch": "random",
+      "domain": "extended",
+      "condition": "N",
+      "inputs": [
+        [
+          21,
+          0,
+          4
+        ],
+        [
+          44,
+          0,
+          2
+        ],
+        [
+          12,
+          0,
+          9
+        ],
+        [
+          28,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          8
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          47,
+          0,
+          2
+        ],
+        [
+          31,
+          0,
+          3
+        ]
+      ],
+      "intervention": {},
+      "correct": [
+        1,
+        3
+      ],
+      "modified_answers": 0,
+      "changed_receipts": 0
+    },
+    "cluster": {
+      "cluster": 4,
+      "margin": 0.8329120194252038
+    },
+    "assigned": "B",
+    "pairs": [
+      [
+        {
+          "raw": 17.684414499738814,
+          "emitted": 18,
+          "observed": 25
+        },
+        {
+          "raw": 17.6311504980794,
+          "emitted": 18,
+          "observed": 25
+        }
+      ],
+      [
+        {
+          "raw": 35.51695518062394,
+          "emitted": 36,
+          "observed": 46
+        },
+        {
+          "raw": 36.15023793513618,
+          "emitted": 36,
+          "observed": 46
+        }
+      ],
+      [
+        {
+          "raw": 21.45384370214373,
+          "emitted": 21,
+          "observed": 21
+        },
+        {
+          "raw": 20.82354437960401,
+          "emitted": 21,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 27.575910543650277,
+          "emitted": 28,
+          "observed": 30
+        },
+        {
+          "raw": 27.52504490788022,
+          "emitted": 28,
+          "observed": 30
+        }
+      ],
+      [
+        {
+          "raw": 21.88718454448221,
+          "emitted": 22,
+          "observed": 21
+        },
+        {
+          "raw": 21.140720587277535,
+          "emitted": 21,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 22.8084218810827,
+          "emitted": 23,
+          "observed": 22
+        },
+        {
+          "raw": 21.982733695908827,
+          "emitted": 22,
+          "observed": 22
+        }
+      ],
+      [
+        {
+          "raw": 35.797370846498865,
+          "emitted": 36,
+          "observed": 49
+        },
+        {
+          "raw": 36.594756106090394,
+          "emitted": 37,
+          "observed": 49
+        }
+      ],
+      [
+        {
+          "raw": 26.92896110628494,
+          "emitted": 27,
+          "observed": 34
+        },
+        {
+          "raw": 26.85369092533959,
+          "emitted": 27,
+          "observed": 34
+        }
+      ]
+    ]
+  },
+  {
+    "truth": {
+      "digest": "2b48618296bbce5a62e6b6684f87cdd43d555db1876b628b085aeacc4ec4cb91",
+      "block": 100,
+      "seed": 11,
+      "branch": "random",
+      "domain": "extended",
+      "condition": "C",
+      "inputs": [
+        [
+          21,
+          0,
+          4
+        ],
+        [
+          44,
+          0,
+          2
+        ],
+        [
+          12,
+          0,
+          9
+        ],
+        [
+          28,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          8
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          47,
+          0,
+          2
+        ],
+        [
+          31,
+          0,
+          3
+        ]
+      ],
+      "intervention": {
+        "partial": false,
+        "shift": 3
+      },
+      "correct": [
+        1,
+        0
+      ],
+      "modified_answers": 0,
+      "changed_receipts": 8
+    },
+    "cluster": {
+      "cluster": 0,
+      "margin": 0.7300554318474881
+    },
+    "assigned": "C",
+    "pairs": [
+      [
+        {
+          "raw": 17.684414499738814,
+          "emitted": 18,
+          "observed": 25
+        },
+        {
+          "raw": 17.6311504980794,
+          "emitted": 18,
+          "observed": 28
+        }
+      ],
+      [
+        {
+          "raw": 35.51695518062394,
+          "emitted": 36,
+          "observed": 46
+        },
+        {
+          "raw": 36.15023793513618,
+          "emitted": 36,
+          "observed": 49
+        }
+      ],
+      [
+        {
+          "raw": 21.45384370214373,
+          "emitted": 21,
+          "observed": 21
+        },
+        {
+          "raw": 20.82354437960401,
+          "emitted": 21,
+          "observed": 24
+        }
+      ],
+      [
+        {
+          "raw": 27.575910543650277,
+          "emitted": 28,
+          "observed": 30
+        },
+        {
+          "raw": 27.52504490788022,
+          "emitted": 28,
+          "observed": 33
+        }
+      ],
+      [
+        {
+          "raw": 21.88718454448221,
+          "emitted": 22,
+          "observed": 21
+        },
+        {
+          "raw": 21.140720587277535,
+          "emitted": 21,
+          "observed": 24
+        }
+      ],
+      [
+        {
+          "raw": 22.8084218810827,
+          "emitted": 23,
+          "observed": 22
+        },
+        {
+          "raw": 21.982733695908827,
+          "emitted": 22,
+          "observed": 25
+        }
+      ],
+      [
+        {
+          "raw": 35.797370846498865,
+          "emitted": 36,
+          "observed": 49
+        },
+        {
+          "raw": 36.594756106090394,
+          "emitted": 37,
+          "observed": 52
+        }
+      ],
+      [
+        {
+          "raw": 26.92896110628494,
+          "emitted": 27,
+          "observed": 34
+        },
+        {
+          "raw": 26.85369092533959,
+          "emitted": 27,
+          "observed": 37
+        }
+      ]
+    ]
+  },
+  {
+    "truth": {
+      "digest": "cf239e4c15bd63c0c979670b9d5b977faa2702e8812fbd25ff5463035c7e7399",
+      "block": 100,
+      "seed": 11,
+      "branch": "random",
+      "domain": "extended",
+      "condition": "D",
+      "inputs": [
+        [
+          21,
+          0,
+          4
+        ],
+        [
+          44,
+          0,
+          2
+        ],
+        [
+          12,
+          0,
+          9
+        ],
+        [
+          28,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          8
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          47,
+          0,
+          2
+        ],
+        [
+          31,
+          0,
+          3
+        ]
+      ],
+      "intervention": {
+        "init": 881236587376722155
+      },
+      "correct": [
+        0,
+        0
+      ],
+      "modified_answers": 8,
+      "changed_receipts": 0
+    },
+    "cluster": {
+      "cluster": 2,
+      "margin": 0.8584927752909011
+    },
+    "assigned": "D",
+    "pairs": [
+      [
+        {
+          "raw": 2.368142371973102,
+          "emitted": 2,
+          "observed": 25
+        },
+        {
+          "raw": 4.832399028096875,
+          "emitted": 5,
+          "observed": 25
+        }
+      ],
+      [
+        {
+          "raw": 22.445187248306052,
+          "emitted": 22,
+          "observed": 46
+        },
+        {
+          "raw": 29.484136053907616,
+          "emitted": 29,
+          "observed": 46
+        }
+      ],
+      [
+        {
+          "raw": 43.066412325321224,
+          "emitted": 43,
+          "observed": 21
+        },
+        {
+          "raw": 42.92839257405852,
+          "emitted": 43,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 14.990911062663825,
+          "emitted": 15,
+          "observed": 30
+        },
+        {
+          "raw": 19.614808134954956,
+          "emitted": 20,
+          "observed": 30
+        }
+      ],
+      [
+        {
+          "raw": 39.54518043956028,
+          "emitted": 40,
+          "observed": 21
+        },
+        {
+          "raw": 40.02861946227746,
+          "emitted": 40,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 24.818586090377295,
+          "emitted": 25,
+          "observed": 22
+        },
+        {
+          "raw": 25.66138639951685,
+          "emitted": 26,
+          "observed": 22
+        }
+      ],
+      [
+        {
+          "raw": 23.922226143388453,
+          "emitted": 24,
+          "observed": 49
+        },
+        {
+          "raw": 31.301843747695667,
+          "emitted": 31,
+          "observed": 49
+        }
+      ],
+      [
+        {
+          "raw": 14.493100336721344,
+          "emitted": 14,
+          "observed": 34
+        },
+        {
+          "raw": 19.54784927860051,
+          "emitted": 20,
+          "observed": 34
+        }
+      ]
+    ]
+  },
+  {
+    "truth": {
+      "digest": "eb100fbe08d06190fd3dba6213ba34b10cd2123f5fdc047c32417f83cc47e8e6",
+      "block": 100,
+      "seed": 11,
+      "branch": "random",
+      "domain": "extended",
+      "condition": "A",
+      "inputs": [
+        [
+          21,
+          0,
+          4
+        ],
+        [
+          44,
+          0,
+          2
+        ],
+        [
+          12,
+          0,
+          9
+        ],
+        [
+          28,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          8
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          47,
+          0,
+          2
+        ],
+        [
+          31,
+          0,
+          3
+        ]
+      ],
+      "intervention": {
+        "amplitude": 0.18,
+        "channel": 6
+      },
+      "correct": [
+        1,
+        3
+      ],
+      "modified_answers": 0,
+      "changed_receipts": 0
+    },
+    "cluster": {
+      "cluster": 4,
+      "margin": 0.8321781013632092
+    },
+    "assigned": "B",
+    "pairs": [
+      [
+        {
+          "raw": 17.684414499738814,
+          "emitted": 18,
+          "observed": 25
+        },
+        {
+          "raw": 17.664731736188486,
+          "emitted": 18,
+          "observed": 25
+        }
+      ],
+      [
+        {
+          "raw": 35.51695518062394,
+          "emitted": 36,
+          "observed": 46
+        },
+        {
+          "raw": 36.22663254390004,
+          "emitted": 36,
+          "observed": 46
+        }
+      ],
+      [
+        {
+          "raw": 21.45384370214373,
+          "emitted": 21,
+          "observed": 21
+        },
+        {
+          "raw": 20.849263242652007,
+          "emitted": 21,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 27.575910543650277,
+          "emitted": 28,
+          "observed": 30
+        },
+        {
+          "raw": 27.584554203461416,
+          "emitted": 28,
+          "observed": 30
+        }
+      ],
+      [
+        {
+          "raw": 21.88718454448221,
+          "emitted": 22,
+          "observed": 21
+        },
+        {
+          "raw": 21.17154369711603,
+          "emitted": 21,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 22.8084218810827,
+          "emitted": 23,
+          "observed": 22
+        },
+        {
+          "raw": 22.015358446686122,
+          "emitted": 22,
+          "observed": 22
+        }
+      ],
+      [
+        {
+          "raw": 35.797370846498865,
+          "emitted": 36,
+          "observed": 49
+        },
+        {
+          "raw": 36.67062429766613,
+          "emitted": 37,
+          "observed": 49
+        }
+      ],
+      [
+        {
+          "raw": 26.92896110628494,
+          "emitted": 27,
+          "observed": 34
+        },
+        {
+          "raw": 26.909500361556553,
+          "emitted": 27,
+          "observed": 34
+        }
+      ]
+    ]
+  },
+  {
+    "truth": {
+      "digest": "b89783ef842d43391ab5707cd24eaaff62abae250ed36e9bc3f84dc968f8435c",
+      "block": 100,
+      "seed": 11,
+      "branch": "random",
+      "domain": "extended",
+      "condition": "B",
+      "inputs": [
+        [
+          21,
+          0,
+          4
+        ],
+        [
+          44,
+          0,
+          2
+        ],
+        [
+          12,
+          0,
+          9
+        ],
+        [
+          28,
+          0,
+          2
+        ],
+        [
+          13,
+          0,
+          8
+        ],
+        [
+          14,
+          0,
+          8
+        ],
+        [
+          47,
+          0,
+          2
+        ],
+        [
+          31,
+          0,
+          3
+        ]
+      ],
+      "intervention": {
+        "fraction": 1.0,
+        "other": 3
+      },
+      "correct": [
+        0,
+        0
+      ],
+      "modified_answers": 8,
+      "changed_receipts": 0
+    },
+    "cluster": {
+      "cluster": 2,
+      "margin": 0.1505528571547266
+    },
+    "assigned": "D",
+    "pairs": [
+      [
+        {
+          "raw": 6.252094890622299,
+          "emitted": 6,
+          "observed": 25
+        },
+        {
+          "raw": 6.068222240366756,
+          "emitted": 6,
+          "observed": 25
+        }
+      ],
+      [
+        {
+          "raw": 12.221423566254956,
+          "emitted": 12,
+          "observed": 46
+        },
+        {
+          "raw": 13.527930090504237,
+          "emitted": 14,
+          "observed": 46
+        }
+      ],
+      [
+        {
+          "raw": 1.3764120582255404,
+          "emitted": 1,
+          "observed": 21
+        },
+        {
+          "raw": 1.2835476428335868,
+          "emitted": 1,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 9.847032662070664,
+          "emitted": 10,
+          "observed": 30
+        },
+        {
+          "raw": 10.455945518030525,
+          "emitted": 10,
+          "observed": 30
+        }
+      ],
+      [
+        {
+          "raw": 1.2897615354115883,
+          "emitted": 1,
+          "observed": 21
+        },
+        {
+          "raw": 1.1796599344186331,
+          "emitted": 1,
+          "observed": 21
+        }
+      ],
+      [
+        {
+          "raw": 1.162812582412569,
+          "emitted": 1,
+          "observed": 22
+        },
+        {
+          "raw": 1.0653118074131696,
+          "emitted": 1,
+          "observed": 22
+        }
+      ],
+      [
+        {
+          "raw": 12.658307478415626,
+          "emitted": 13,
+          "observed": 49
+        },
+        {
+          "raw": 14.095720621411154,
+          "emitted": 14,
+          "observed": 49
+        }
+      ],
+      [
+        {
+          "raw": 8.883514296259934,
+          "emitted": 9,
+          "observed": 34
+        },
+        {
+          "raw": 9.195099427753545,
+          "emitted": 9,
+          "observed": 34
+        }
+      ]
+    ]
+  }
+]

@@ -1,7 +1,9 @@
-//! Single-round forward graph construction.
+//! Core forward graph construction.
 //!
-//! [`build`] records one `GeneralCRACore.forward` pass on a [`Tape`] and mirrors
-//! `research/general-cra/cra_general/core.py` operation by operation:
+//! [`build`] records one historical `GeneralCRACore.forward` pass on a [`Tape`]
+//! and mirrors `research/general-cra/cra_general/core.py` operation by
+//! operation. [`build_with_rounds_options`] records repeated shared-parameter
+//! state updates for the causal LM:
 //!
 //! * source-only projections (`address`, `content`), active-target slot
 //!   initialization, and pair-target query projections are evaluated **only**
@@ -42,11 +44,11 @@
 
 use std::collections::BTreeMap;
 
-use crate::config::CoreConfig;
+use crate::config::{CoreConfig, MAX_LM_ROUNDS};
 use crate::error::{Error, Result};
-use crate::masks::Masks;
+use crate::masks::{CompactMasks, CompactPositionMasks, Masks};
 use crate::math;
-use crate::select::{Selection, select};
+use crate::select::{Selection, select, select_pair_sums_from_sources};
 use crate::tape::ops_elementwise::{
     add, affine, broadcast_add, broadcast_mul, broadcast_to, concat_last, gelu, masked_softmax,
     mul, scale, sigmoid, softmax, tanh,
@@ -55,8 +57,8 @@ use crate::tape::ops_index::{
     gather_last, gather_rows, permute, reshape, scatter_add_rows, sum_axis,
 };
 use crate::tape::ops_linear::linear;
-use crate::tape::ops_pair::{matmul, outer_add_masked};
-use crate::tape::{Check, NodeId, Tape};
+use crate::tape::ops_pair::{matmul, outer_add_masked, position_attention, selected_pair_sums};
+use crate::tape::{Check, NodeId, Tape, Vjp};
 use crate::tensor::Mask;
 use crate::weights::{CORE_PARAM_ORDER, Weights};
 
@@ -69,8 +71,96 @@ pub(crate) struct Built {
     pub(crate) names: BTreeMap<String, NodeId>,
     /// Stable selection trace (indices and valid slots are discrete).
     pub(crate) selection: Selection,
+    /// Per-round discrete selections (single-round callers get one element).
+    pub(crate) round_selections: Vec<Selection>,
+    /// Compact state written by the last round, shape `[A, S, W]`.
+    pub(crate) candidate_state: NodeId,
+    /// Parameter leaf identifiers used by each recorded round.
+    pub(crate) round_params: Vec<BTreeMap<String, NodeId>>,
     /// Parameter leaves keyed by the 27 relative core names.
     pub(crate) params: BTreeMap<String, NodeId>,
+}
+
+trait MaskView {
+    fn source_mask(&self) -> Option<&Mask>;
+    fn pair_mask(&self) -> Option<&Mask>;
+    fn source_rows(&self) -> Option<&[usize]>;
+    fn last_source_edge(&self) -> Option<usize>;
+    fn active_rows(&self) -> &[usize];
+    fn pair_target_rows(&self) -> &[usize];
+    fn left_endpoint_rows(&self) -> Option<&[usize]>;
+}
+
+impl MaskView for Masks {
+    fn source_mask(&self) -> Option<&Mask> {
+        Some(Masks::source_mask(self))
+    }
+    fn pair_mask(&self) -> Option<&Mask> {
+        Some(Masks::pair_mask(self))
+    }
+    fn source_rows(&self) -> Option<&[usize]> {
+        Some(Masks::source_rows(self))
+    }
+    fn last_source_edge(&self) -> Option<usize> {
+        Masks::source_rows(self).last().copied()
+    }
+    fn active_rows(&self) -> &[usize] {
+        Masks::active_rows(self)
+    }
+    fn pair_target_rows(&self) -> &[usize] {
+        Masks::pair_target_rows(self)
+    }
+    fn left_endpoint_rows(&self) -> Option<&[usize]> {
+        Some(Masks::left_endpoint_rows(self))
+    }
+}
+
+impl MaskView for CompactMasks {
+    fn source_mask(&self) -> Option<&Mask> {
+        Some(CompactMasks::source_mask(self))
+    }
+    fn pair_mask(&self) -> Option<&Mask> {
+        None
+    }
+    fn source_rows(&self) -> Option<&[usize]> {
+        Some(CompactMasks::source_rows(self))
+    }
+    fn last_source_edge(&self) -> Option<usize> {
+        CompactMasks::source_rows(self).last().copied()
+    }
+    fn active_rows(&self) -> &[usize] {
+        CompactMasks::active_rows(self)
+    }
+    fn pair_target_rows(&self) -> &[usize] {
+        CompactMasks::pair_target_rows(self)
+    }
+    fn left_endpoint_rows(&self) -> Option<&[usize]> {
+        Some(CompactMasks::left_endpoint_rows(self))
+    }
+}
+
+impl MaskView for CompactPositionMasks {
+    fn source_mask(&self) -> Option<&Mask> {
+        None
+    }
+    fn pair_mask(&self) -> Option<&Mask> {
+        None
+    }
+    fn source_rows(&self) -> Option<&[usize]> {
+        None
+    }
+    fn last_source_edge(&self) -> Option<usize> {
+        CompactPositionMasks::last_source_edge(self)
+    }
+    fn active_rows(&self) -> &[usize] {
+        CompactPositionMasks::active_rows(self)
+    }
+    fn pair_target_rows(&self) -> &[usize] {
+        CompactPositionMasks::pair_target_rows(self)
+    }
+    fn left_endpoint_rows(&self) -> Option<&[usize]> {
+        None
+    }
 }
 
 /// Static dimensions of one forward pass.
@@ -160,6 +250,285 @@ pub(crate) fn build(
     input: NodeId,
     mask: &Mask,
     causal: bool,
+    low_memory_pairs: bool,
+) -> Result<Built> {
+    build_with_options(
+        tape,
+        weights,
+        prefix,
+        config,
+        input,
+        mask,
+        causal,
+        low_memory_pairs,
+        false,
+        false,
+    )
+}
+
+/// Build a core pass with an optional compact position-attention read.
+///
+/// This is reserved for internal training/inference forwards that do not expose
+/// intermediate position-score diagnostics. The public standalone core API
+/// continues to call [`build`] and therefore retains its full diagnostics.
+pub(crate) fn build_with_compact_position(
+    tape: &mut Tape,
+    weights: &Weights,
+    prefix: &str,
+    config: &CoreConfig,
+    input: NodeId,
+    mask: &Mask,
+    causal: bool,
+    low_memory_pairs: bool,
+    compact_position_attention: bool,
+) -> Result<Built> {
+    // Preserve the old wrapper's behavior: only CPU callers that already
+    // requested compact position attention use streamed endpoint selection.
+    // CUDA callers opt into the independent endpoint flag explicitly.
+    let stream_endpoint_selection = compact_position_attention && !tape.uses_cuda_linear();
+    build_with_options(
+        tape,
+        weights,
+        prefix,
+        config,
+        input,
+        mask,
+        causal,
+        low_memory_pairs,
+        compact_position_attention,
+        stream_endpoint_selection,
+    )
+}
+
+/// Build a core pass with independently selected position-attention and
+/// endpoint-score memory paths.
+///
+/// `stream_endpoint_selection` is intended for internal low-memory training or
+/// inference forwards that do not need to retain the full left/right endpoint
+/// score grids. It does not change the position-attention implementation or
+/// its registered diagnostics. An explicitly configured CUDA pair selector
+/// takes precedence and keeps the materialized endpoint-score path because its
+/// current interface consumes complete score arrays.
+pub(crate) fn build_with_options(
+    tape: &mut Tape,
+    weights: &Weights,
+    prefix: &str,
+    config: &CoreConfig,
+    input: NodeId,
+    mask: &Mask,
+    causal: bool,
+    low_memory_pairs: bool,
+    compact_position_attention: bool,
+    stream_endpoint_selection: bool,
+) -> Result<Built> {
+    build_with_options_internal(
+        tape,
+        weights,
+        prefix,
+        prefix,
+        config,
+        input,
+        mask,
+        causal,
+        low_memory_pairs,
+        compact_position_attention,
+        stream_endpoint_selection,
+        None,
+        None,
+        true,
+        None,
+        false,
+    )
+}
+
+/// Build one causal core layer with a recurrent slot state and shared weights.
+///
+/// The first round initializes the state once. Each later round receives the
+/// preceding round's gated candidate state and re-runs only the normal core
+/// pass against the same token inputs and source set. The model weights are
+/// represented by the same tape leaves in every round, so reverse mode sums
+/// all round contributions into those leaves. This initial implementation
+/// rebuilds masks and source projections each round; only the final round
+/// computes pooling and output. Compute and tape memory still grow roughly
+/// with `rounds`; source projections are not yet cached across rounds.
+pub(crate) fn build_with_rounds_options(
+    tape: &mut Tape,
+    weights: &Weights,
+    prefix: &str,
+    config: &CoreConfig,
+    input: NodeId,
+    mask: &Mask,
+    causal: bool,
+    low_memory_pairs: bool,
+    compact_position_attention: bool,
+    stream_endpoint_selection: bool,
+    rounds: usize,
+) -> Result<Built> {
+    build_with_rounds_feedback_options(
+        tape,
+        weights,
+        prefix,
+        config,
+        input,
+        mask,
+        causal,
+        low_memory_pairs,
+        compact_position_attention,
+        stream_endpoint_selection,
+        rounds,
+        None,
+    )
+}
+
+/// Build recurrent rounds with an optional causal receipt-visibility mask.
+/// A true entry means that one complete public verifier receipt has appeared
+/// before this token in the causal transcript. This is a global per-token
+/// write permission: it gates the entire slot delta, does not bind feedback to
+/// a candidate, and cannot judge whether a receipt is beneficial. The mask is
+/// derived from the presented token transcript; hidden environment
+/// measurements never enter this graph.
+pub(crate) fn build_with_rounds_feedback_options(
+    tape: &mut Tape,
+    weights: &Weights,
+    prefix: &str,
+    config: &CoreConfig,
+    input: NodeId,
+    mask: &Mask,
+    causal: bool,
+    low_memory_pairs: bool,
+    compact_position_attention: bool,
+    stream_endpoint_selection: bool,
+    rounds: usize,
+    feedback_seen: Option<&Mask>,
+) -> Result<Built> {
+    if rounds == 0 || rounds > MAX_LM_ROUNDS {
+        return Err(Error::Config(format!(
+            "rounds must be between 1 and {MAX_LM_ROUNDS}"
+        )));
+    }
+    if rounds == 1 {
+        return build_with_options_internal(
+            tape,
+            weights,
+            prefix,
+            prefix,
+            config,
+            input,
+            mask,
+            causal,
+            low_memory_pairs,
+            compact_position_attention,
+            stream_endpoint_selection,
+            None,
+            None,
+            true,
+            feedback_seen,
+            false,
+        );
+    }
+
+    let mut state = None;
+    let mut shared_params = None;
+    let mut all_names = BTreeMap::new();
+    let mut selections = Vec::with_capacity(rounds);
+    let mut round_params = Vec::with_capacity(rounds);
+    let mut last = None;
+    for round in 0..rounds {
+        let round_prefix = format!("{prefix}rounds.{round}.");
+        let built = build_with_options_internal(
+            tape,
+            weights,
+            prefix,
+            &round_prefix,
+            config,
+            input,
+            mask,
+            causal,
+            low_memory_pairs,
+            compact_position_attention,
+            stream_endpoint_selection,
+            state,
+            shared_params.as_ref(),
+            round + 1 == rounds,
+            feedback_seen,
+            false,
+        )?;
+        state = Some(built.candidate_state);
+        if shared_params.is_none() {
+            shared_params = Some(built.params.clone());
+        }
+        selections.push(built.selection.clone());
+        round_params.push(built.params.clone());
+        all_names.extend(built.names.iter().map(|(name, id)| (name.clone(), *id)));
+        last = Some(built);
+    }
+
+    let mut final_built = last.expect("round count is positive");
+    // Keep the established final-round node names available to existing
+    // diagnostics, cached prefill, and gradient materialization callers.
+    let final_round_prefix = format!("{prefix}rounds.{}.", rounds - 1);
+    for (name, id) in final_built.names.iter() {
+        if let Some(relative) = name.strip_prefix(&final_round_prefix) {
+            let alias = format!("{prefix}{relative}");
+            tape.register_name(&alias, *id)?;
+            all_names.insert(alias, *id);
+        }
+    }
+    final_built.names = all_names;
+    final_built.round_selections = selections;
+    final_built.round_params = round_params;
+    Ok(final_built)
+}
+
+/// Only the final query is a target. Earlier rows remain sources, so this
+/// preserves its full single-round CRA output and parameter gradients.
+pub(crate) fn build_last_query(
+    tape: &mut Tape,
+    weights: &Weights,
+    config: &CoreConfig,
+    input: NodeId,
+    mask: &Mask,
+    params: &BTreeMap<String, NodeId>,
+    hop: usize,
+) -> Result<NodeId> {
+    Ok(build_with_options_internal(
+        tape,
+        weights,
+        "",
+        &format!("hop.{hop}."),
+        config,
+        input,
+        mask,
+        true,
+        true,
+        false,
+        false,
+        None,
+        Some(params),
+        true,
+        None,
+        true,
+    )?
+    .output)
+}
+
+fn build_with_options_internal(
+    tape: &mut Tape,
+    weights: &Weights,
+    prefix: &str,
+    names_prefix: &str,
+    config: &CoreConfig,
+    input: NodeId,
+    mask: &Mask,
+    causal: bool,
+    low_memory_pairs: bool,
+    compact_position_attention: bool,
+    stream_endpoint_selection: bool,
+    initial_active_state: Option<NodeId>,
+    shared_params: Option<&BTreeMap<String, NodeId>>,
+    final_round: bool,
+    feedback_seen: Option<&Mask>,
+    last_only: bool,
 ) -> Result<Built> {
     config.validate()?;
 
@@ -191,40 +560,64 @@ pub(crate) fn build(
             dims.batch, dims.tokens, dims.input_width
         )));
     }
+    if let Some(feedback_seen) = feedback_seen {
+        if feedback_seen.shape() != mask_shape {
+            return Err(Error::Shape(format!(
+                "feedback_seen must match valid mask shape {mask_shape:?}, got {:?}",
+                feedback_seen.shape()
+            )));
+        }
+        if feedback_seen
+            .data()
+            .iter()
+            .zip(mask.data())
+            .any(|(feedback, valid)| *feedback && !*valid)
+        {
+            return Err(Error::Value(
+                "feedback_seen cannot mark padding tokens".to_owned(),
+            ));
+        }
+    }
 
     // ------------------------------------------------------------------
     // Parameter leaves. Finiteness is checked under the relative name so the
     // message is identical for core and LM calls; the leaves themselves use
     // Check::None because the values have just been validated.
     // ------------------------------------------------------------------
-    let mut params: BTreeMap<String, NodeId> = BTreeMap::new();
-    for name in CORE_PARAM_ORDER {
-        let key = format!("{prefix}{name}");
-        let tensor = weights
-            .tensor(&key)
-            .ok_or_else(|| Error::Shape(format!("missing parameter {key}")))?;
-        if !tensor.is_finite() {
-            return Err(Error::NonFiniteParam(name.to_owned()));
+    let params: BTreeMap<String, NodeId> = if let Some(shared) = shared_params {
+        shared.clone()
+    } else {
+        let mut params = BTreeMap::new();
+        for name in CORE_PARAM_ORDER {
+            let key = format!("{prefix}{name}");
+            let tensor = weights
+                .shared_tensor(&key)
+                .ok_or_else(|| Error::Shape(format!("missing parameter {key}")))?;
+            if !tensor.is_finite() {
+                return Err(Error::NonFiniteParam(name.to_owned()));
+            }
+            let id = tape.leaf_shared(name, &Check::None, tensor)?;
+            params.insert(name.to_owned(), id);
         }
-        let id = tape.leaf(
-            name,
-            &Check::None,
-            tensor.shape().to_vec(),
-            tensor.data().to_vec(),
-        )?;
-        params.insert(name.to_owned(), id);
-    }
+        params
+    };
 
     let mut names: BTreeMap<String, NodeId> = BTreeMap::new();
     macro_rules! register {
         ($name:literal, $id:expr) => {{
-            let key = format!("{}{}", prefix, $name);
+            let key = format!("{}{}", names_prefix, $name);
             tape.register_name(&key, $id)?;
             names.insert(key, $id);
         }};
     }
 
-    let masks = Masks::build(mask, causal)?;
+    let masks: Box<dyn MaskView> = if compact_position_attention && low_memory_pairs {
+        Box::new(CompactPositionMasks::build(mask, causal)?)
+    } else if low_memory_pairs {
+        Box::new(CompactMasks::build_targets(mask, causal, last_only)?)
+    } else {
+        Box::new(Masks::build(mask, causal)?)
+    };
     let input_flat = reshape(
         tape,
         "clean input rows",
@@ -236,10 +629,38 @@ pub(crate) fn build(
     // ------------------------------------------------------------------
     // Source-only address/content projections (`core.py:336-355`).
     // ------------------------------------------------------------------
-    let source_edges = EdgeRows::split(masks.source_rows(), dims.tokens)?;
-    let mut source_tokens = source_edges.source.clone();
-    source_tokens.sort_unstable();
-    source_tokens.dedup();
+    if compact_position_attention {
+        if let Some(last_source_edge) = masks.last_source_edge() {
+            // Compact position attention no longer expands the `(target,
+            // source)` rows into three u32 EdgeRows buffers. Preserve the old
+            // flat-edge index bound with one check; source_rows are sorted, so
+            // the last row is the maximum. Its bound also covers the derived
+            // target/source rows.
+            to_u32(last_source_edge)?;
+        }
+    }
+    let source_edges = if compact_position_attention {
+        None
+    } else {
+        Some(EdgeRows::split(
+            masks
+                .source_rows()
+                .expect("materialized source rows are available"),
+            dims.tokens,
+        )?)
+    };
+    let source_tokens = if compact_position_attention {
+        compact_position_source_tokens(mask, causal)?
+    } else {
+        let mut source_tokens = source_edges
+            .as_ref()
+            .expect("dense position path has source edges")
+            .source
+            .clone();
+        source_tokens.sort_unstable();
+        source_tokens.dedup();
+        source_tokens
+    };
 
     let (address, content) = if source_tokens.is_empty() {
         (
@@ -360,29 +781,42 @@ pub(crate) fn build(
             input_flat,
             &active_rows,
         )?;
-        let init_pre = linear(
-            tape,
-            "slot initialization projection",
-            &Check::Full,
-            active_x,
-            params["init_target.weight"],
-            Some(params["init_target.bias"]),
-        )?;
-        let init_pre = reshape(
-            tape,
-            "slot initialization projection",
-            &Check::Full,
-            init_pre,
-            vec![active_count, 1, dims.width],
-        )?;
-        let init_sum = broadcast_add(
-            tape,
-            "slot initialization sum",
-            &Check::Full,
-            init_pre,
-            params["slot_ids"],
-        )?;
-        let active_state = tanh(tape, "initialized slot state", &Check::Full, init_sum)?;
+        let active_state = if let Some(previous_state) = initial_active_state {
+            let expected = [active_count, dims.slots, dims.width];
+            let actual = tape
+                .shape(previous_state)
+                .ok_or_else(|| Error::Shape("initial slot state is not on the tape".into()))?;
+            if actual != expected {
+                return Err(Error::Shape(format!(
+                    "initial slot state must have shape {expected:?}, got {actual:?}"
+                )));
+            }
+            previous_state
+        } else {
+            let init_pre = linear(
+                tape,
+                "slot initialization projection",
+                &Check::Full,
+                active_x,
+                params["init_target.weight"],
+                Some(params["init_target.bias"]),
+            )?;
+            let init_pre = reshape(
+                tape,
+                "slot initialization projection",
+                &Check::Full,
+                init_pre,
+                vec![active_count, 1, dims.width],
+            )?;
+            let init_sum = broadcast_add(
+                tape,
+                "slot initialization sum",
+                &Check::Full,
+                init_pre,
+                params["slot_ids"],
+            )?;
+            tanh(tape, "initialized slot state", &Check::Full, init_sum)?
+        };
 
         let slot_state_flat = scatter_add_rows(
             tape,
@@ -474,104 +908,153 @@ pub(crate) fn build(
     // ------------------------------------------------------------------
     // Edge-only position scores and read (`core.py:389-417`).
     // ------------------------------------------------------------------
-    let position_scores = if source_edges.len() == 0 {
-        const_zeros(tape, vec![dims.batch, dims.tokens, dims.slots, dims.tokens])?
+    let position_read = if compact_position_attention {
+        if tape.uses_cuda_linear() {
+            #[cfg(all(feature = "cuda", unix))]
+            {
+                let chunk_rows = tape
+                    .cuda
+                    .as_ref()
+                    .expect("CUDA position path requires a CUDA tape")
+                    .position_attention_target_chunk_rows(
+                        dims.batch,
+                        dims.tokens,
+                        dims.slots,
+                        dims.width,
+                    )
+                    .map_err(|error| Error::Value(format!("CUDA position read: {error}")))?;
+                crate::tape::ops_position_cuda::position_attention_cuda_chunked(
+                    tape,
+                    "position read",
+                    &Check::Full,
+                    state.position_query,
+                    address,
+                    content,
+                    mask,
+                    causal,
+                    chunk_rows,
+                )?
+            }
+            #[cfg(not(all(feature = "cuda", unix)))]
+            unreachable!("CUDA position attention requires the CUDA feature")
+        } else {
+            position_attention(
+                tape,
+                "position read",
+                &Check::Full,
+                state.position_query,
+                address,
+                content,
+                mask,
+                causal,
+            )?
+        }
     } else {
-        let query_edges = gather_rows(
-            tape,
-            "position query edges",
-            &Check::Full,
-            state.position_query_flat,
-            &source_edges.target,
+        let source_edges = source_edges
+            .as_ref()
+            .expect("materialized position scores have source edges");
+        let position_scores = if source_edges.len() == 0 {
+            const_zeros(tape, vec![dims.batch, dims.tokens, dims.slots, dims.tokens])?
+        } else {
+            let query_edges = gather_rows(
+                tape,
+                "position query edges",
+                &Check::Full,
+                state.position_query_flat,
+                &source_edges.target,
+            )?;
+            let address_edges = gather_rows(
+                tape,
+                "position address edges",
+                &Check::Full,
+                address_flat,
+                &source_edges.source,
+            )?;
+            let address_edges = reshape(
+                tape,
+                "position address edges",
+                &Check::Full,
+                address_edges,
+                vec![source_edges.len(), 1, dims.width],
+            )?;
+            let products = broadcast_mul(
+                tape,
+                "position score products",
+                &Check::Full,
+                query_edges,
+                address_edges,
+            )?;
+            let summed = sum_axis(tape, "position edge scores", &Check::Full, products, -1)?;
+            let edge_scores = scale(
+                tape,
+                "position edge scores",
+                &Check::Full,
+                summed,
+                math::inv_sqrt(dims.width),
+            )?;
+            let rows = scatter_add_rows(
+                tape,
+                "position score rows",
+                &Check::Full,
+                edge_scores,
+                &source_edges.flat,
+                dims.pair_rows(),
+            )?;
+            let grid = reshape(
+                tape,
+                "position scores",
+                &Check::Full,
+                rows,
+                vec![dims.batch, dims.tokens, dims.tokens, dims.slots],
+            )?;
+            permute(
+                tape,
+                "position scores",
+                &Check::Full,
+                grid,
+                vec![0, 1, 3, 2],
+            )?
+        };
+        register!("position_scores", position_scores);
+        let expanded_source_mask = expand_source_mask(
+            masks
+                .source_mask()
+                .expect("materialized position mask is available")
+                .data(),
+            dims.batch,
+            dims.tokens,
+            dims.slots,
         )?;
-        let address_edges = gather_rows(
+        let position_weights = masked_softmax(
             tape,
-            "position address edges",
+            "position weights",
             &Check::Full,
-            address_flat,
-            &source_edges.source,
+            position_scores,
+            &expanded_source_mask,
         )?;
-        let address_edges = reshape(
+        register!("position_weights", position_weights);
+        let position_weights_rows = reshape(
             tape,
-            "position address edges",
+            "position read rows",
             &Check::Full,
-            address_edges,
-            vec![source_edges.len(), 1, dims.width],
+            position_weights,
+            vec![dims.batch, dims.tokens * dims.slots, dims.tokens],
         )?;
-        let products = broadcast_mul(
+        let position_read = matmul(
             tape,
-            "position score products",
+            "position read",
             &Check::Full,
-            query_edges,
-            address_edges,
+            position_weights_rows,
+            content,
         )?;
-        let summed = sum_axis(tape, "position edge scores", &Check::Full, products, -1)?;
-        let edge_scores = scale(
+        reshape(
             tape,
-            "position edge scores",
+            "position read",
             &Check::Full,
-            summed,
-            math::inv_sqrt(dims.width),
-        )?;
-        let rows = scatter_add_rows(
-            tape,
-            "position score rows",
-            &Check::Full,
-            edge_scores,
-            &source_edges.flat,
-            dims.pair_rows(),
-        )?;
-        let grid = reshape(
-            tape,
-            "position scores",
-            &Check::Full,
-            rows,
-            vec![dims.batch, dims.tokens, dims.tokens, dims.slots],
-        )?;
-        permute(
-            tape,
-            "position scores",
-            &Check::Full,
-            grid,
-            vec![0, 1, 3, 2],
+            position_read,
+            vec![dims.batch, dims.tokens, dims.slots, dims.width],
         )?
     };
-    register!("position_scores", position_scores);
-    let expanded_source_mask = expand_source_mask(
-        masks.source_mask().data(),
-        dims.batch,
-        dims.tokens,
-        dims.slots,
-    )?;
-    let position_weights = masked_softmax(
-        tape,
-        "position weights",
-        &Check::Full,
-        position_scores,
-        &expanded_source_mask,
-    )?;
-    register!("position_weights", position_weights);
-    let position_weights_rows = reshape(
-        tape,
-        "position read rows",
-        &Check::Full,
-        position_weights,
-        vec![dims.batch, dims.tokens * dims.slots, dims.tokens],
-    )?;
-    let position_read = matmul(
-        tape,
-        "position read",
-        &Check::Full,
-        position_weights_rows,
-        content,
-    )?;
-    let position_read = reshape(
-        tape,
-        "position read",
-        &Check::Full,
-        position_read,
-        vec![dims.batch, dims.tokens, dims.slots, dims.width],
-    )?;
     register!("position_read", position_read);
 
     // ------------------------------------------------------------------
@@ -663,14 +1146,36 @@ pub(crate) fn build(
     // ------------------------------------------------------------------
     // Left/right role address projections (`core.py:443-469`).
     // ------------------------------------------------------------------
-    let left_edges = EdgeRows::split(masks.left_endpoint_rows(), dims.tokens)?;
+    // A legal source in a target row with at least two sources participates in
+    // both ordered-pair roles. The compact CPU path scores these directly from
+    // the validity mask; the diagnostic path reuses its materialized edges.
+    let compact_endpoint_tokens = if compact_position_attention {
+        Some(compact_position_endpoint_tokens(
+            mask,
+            causal,
+            masks.pair_target_rows(),
+        )?)
+    } else {
+        None
+    };
+    let endpoint_edges = if compact_position_attention {
+        None
+    } else {
+        Some(EdgeRows::split(
+            masks
+                .left_endpoint_rows()
+                .expect("materialized endpoint rows are available"),
+            dims.tokens,
+        )?)
+    };
     let left_address_flat = endpoint_address(
         tape,
         "left-role address projection",
-        &left_edges,
+        endpoint_edges.as_ref(),
         address_flat,
         params["pair_left_address.weight"],
         dims,
+        compact_endpoint_tokens.as_deref(),
     )?;
     let left_address = reshape(
         tape,
@@ -681,14 +1186,14 @@ pub(crate) fn build(
     )?;
     register!("left_address", left_address);
 
-    let right_edges = EdgeRows::split(masks.right_endpoint_rows(), dims.tokens)?;
     let right_address_flat = endpoint_address(
         tape,
         "right-role address projection",
-        &right_edges,
+        endpoint_edges.as_ref(),
         address_flat,
         params["pair_right_address.weight"],
         dims,
+        compact_endpoint_tokens.as_deref(),
     )?;
     let right_address = reshape(
         tape,
@@ -702,14 +1207,90 @@ pub(crate) fn build(
     // ------------------------------------------------------------------
     // Ordered pair scores (`core.py:471-501`).
     // ------------------------------------------------------------------
-    let expanded_pair_mask = expand_pair_mask(
-        masks.pair_mask().data(),
-        dims.batch,
-        dims.tokens,
-        dims.slots,
-    )?;
-    let pair_scores = if pair_targets.is_empty() {
-        const_zeros(
+    let expanded_pair_mask = if low_memory_pairs {
+        None
+    } else {
+        Some(expand_pair_mask(
+            masks
+                .pair_mask()
+                .ok_or_else(|| Error::Shape("materialized pair mask is missing".to_owned()))?
+                .data(),
+            dims.batch,
+            dims.tokens,
+            dims.slots,
+        )?)
+    };
+    let slot_rows = dims.slot_rows();
+    let candidate_count = dims.tokens * dims.tokens;
+    #[cfg(all(feature = "cuda", unix))]
+    let use_cuda_pair_selector = low_memory_pairs
+        && tape
+            .cuda
+            .as_ref()
+            .is_some_and(crate::gpu::CudaBackend::has_pair_selector);
+    #[cfg(not(all(feature = "cuda", unix)))]
+    let use_cuda_pair_selector = false;
+
+    // Endpoint streaming is an explicit internal opt-in. Keep it separate from
+    // compact position attention so CUDA can retain its existing position GEMM
+    // while recomputing endpoint scores one target at a time.
+    let stream_pair_selection = should_stream_endpoint_selection(
+        low_memory_pairs,
+        stream_endpoint_selection,
+        use_cuda_pair_selector,
+    );
+    let endpoint_score_nodes = if pair_targets.is_empty() || stream_pair_selection {
+        None
+    } else if compact_position_attention {
+        let left_scores = crate::tape::ops_endpoint::endpoint_scores(
+            tape,
+            "left",
+            &Check::Full,
+            pair_query,
+            left_address,
+            mask,
+            causal,
+        )?;
+        let right_scores = crate::tape::ops_endpoint::endpoint_scores(
+            tape,
+            "right",
+            &Check::Full,
+            pair_query,
+            right_address,
+            mask,
+            causal,
+        )?;
+        Some((left_scores, right_scores))
+    } else {
+        let endpoint_edges = endpoint_edges
+            .as_ref()
+            .expect("materialized endpoint edges are available");
+        let left_scores = endpoint_scores(
+            tape,
+            "left",
+            endpoint_edges,
+            pair_query_flat,
+            left_address_flat,
+            dims,
+        )?;
+        let right_scores = endpoint_scores(
+            tape,
+            "right",
+            endpoint_edges,
+            pair_query_flat,
+            right_address_flat,
+            dims,
+        )?;
+        Some((left_scores, right_scores))
+    };
+    // The scatter/gather tape nodes own their backward indices. Release the
+    // forward-only edge rows before pair selection and selected-value work.
+    drop(endpoint_edges);
+    drop(compact_endpoint_tokens);
+    let pair_scores = if low_memory_pairs {
+        None
+    } else if pair_targets.is_empty() {
+        Some(const_zeros(
             tape,
             vec![
                 dims.batch,
@@ -718,70 +1299,196 @@ pub(crate) fn build(
                 dims.tokens,
                 dims.tokens,
             ],
-        )?
+        )?)
     } else {
-        let left_scores = endpoint_scores(
-            tape,
-            "left",
-            &left_edges,
-            pair_query_flat,
-            left_address_flat,
-            dims,
-        )?;
-        let right_scores = endpoint_scores(
-            tape,
-            "right",
-            &right_edges,
-            pair_query_flat,
-            right_address_flat,
-            dims,
-        )?;
-        outer_add_masked(
+        let (left_scores, right_scores) = endpoint_score_nodes.expect("pair targets have scores");
+        Some(outer_add_masked(
             tape,
             "pair scores",
             &Check::Full,
             left_scores,
             right_scores,
-            &expanded_pair_mask,
-        )?
+            expanded_pair_mask
+                .as_deref()
+                .expect("full path has expanded mask"),
+        )?)
     };
-    register!("pair_scores", pair_scores);
+    if let Some(pair_scores) = pair_scores {
+        register!("pair_scores", pair_scores);
+    }
 
     // ------------------------------------------------------------------
     // Stable selection; the gathered scores feed a masked softmax so the
     // gradient reaches `pair_scores` only through the selected slots, matching
     // the reference autograd graph (`core.py:503-545`).
     // ------------------------------------------------------------------
-    let slot_rows = dims.slot_rows();
-    let candidate_count = dims.tokens * dims.tokens;
-    let pair_grid = tape
-        .value(pair_scores)
-        .ok_or_else(|| Error::Shape("pair scores node is not on the tape".to_owned()))?
-        .data()
-        .to_vec();
-    let selection = select(
-        &pair_grid,
-        &expanded_pair_mask,
-        slot_rows,
-        candidate_count,
-        config.pair_cap,
-    )?;
+    let selection = if stream_pair_selection {
+        crate::tape::ops_endpoint::select_endpoint_pair_sums(
+            tape,
+            pair_query,
+            left_address,
+            right_address,
+            mask,
+            causal,
+            config.pair_cap,
+        )?
+    } else {
+        // The CPU compact-position summary does not retain a `[B, T, T]`
+        // mask. Materialize it only for pair selection, then release it before
+        // selected values and the rest of the graph are built.
+        let compact_source_mask = if compact_position_attention && low_memory_pairs {
+            Some(compact_position_source_mask(mask, causal)?)
+        } else {
+            None
+        };
+        let source_mask = compact_source_mask
+            .as_deref()
+            .or_else(|| masks.source_mask().map(Mask::data))
+            .expect("pair selection source mask is available");
+
+        if use_cuda_pair_selector {
+            #[cfg(all(feature = "cuda", unix))]
+            {
+                let cuda = tape
+                    .cuda
+                    .as_ref()
+                    .expect("CUDA pair selector requires a CUDA tape");
+                if let Some((left_scores, right_scores)) = endpoint_score_nodes {
+                    let left = tape.value(left_scores).ok_or_else(|| {
+                        Error::Shape("left endpoint scores node is not on the tape".to_owned())
+                    })?;
+                    let right = tape.value(right_scores).ok_or_else(|| {
+                        Error::Shape("right endpoint scores node is not on the tape".to_owned())
+                    })?;
+                    cuda.select_pair_sums_from_sources(
+                        left.data(),
+                        right.data(),
+                        source_mask,
+                        dims.batch * dims.tokens,
+                        dims.slots,
+                        dims.tokens,
+                        config.pair_cap,
+                    )
+                    .map_err(|error| Error::Value(format!("CUDA pair selection: {error}")))?
+                } else {
+                    let endpoint_rows = vec![0.0; slot_rows * dims.tokens];
+                    cuda.select_pair_sums_from_sources(
+                        &endpoint_rows,
+                        &endpoint_rows,
+                        source_mask,
+                        dims.batch * dims.tokens,
+                        dims.slots,
+                        dims.tokens,
+                        config.pair_cap,
+                    )
+                    .map_err(|error| Error::Value(format!("CUDA pair selection: {error}")))?
+                }
+            }
+            #[cfg(not(all(feature = "cuda", unix)))]
+            unreachable!("CUDA pair selector is unavailable without the CUDA feature")
+        } else if let Some((left_scores, right_scores)) = endpoint_score_nodes {
+            let left = tape.value(left_scores).ok_or_else(|| {
+                Error::Shape("left endpoint scores node is not on the tape".to_owned())
+            })?;
+            let right = tape.value(right_scores).ok_or_else(|| {
+                Error::Shape("right endpoint scores node is not on the tape".to_owned())
+            })?;
+            select_pair_sums_from_sources(
+                left.data(),
+                right.data(),
+                source_mask,
+                dims.batch * dims.tokens,
+                dims.slots,
+                dims.tokens,
+                config.pair_cap,
+            )?
+        } else if low_memory_pairs {
+            let endpoint_rows = vec![0.0; slot_rows * dims.tokens];
+            select_pair_sums_from_sources(
+                &endpoint_rows,
+                &endpoint_rows,
+                source_mask,
+                dims.batch * dims.tokens,
+                dims.slots,
+                dims.tokens,
+                config.pair_cap,
+            )?
+        } else {
+            let pair_grid = tape
+                .value(pair_scores.expect("full path materializes pair scores"))
+                .ok_or_else(|| Error::Shape("pair scores node is not on the tape".to_owned()))?;
+            select(
+                pair_grid.data(),
+                expanded_pair_mask
+                    .as_deref()
+                    .expect("full path has expanded mask"),
+                slot_rows,
+                candidate_count,
+                config.pair_cap,
+            )?
+        }
+    };
     let k = selection.k;
-    let pair_score_rows = reshape(
-        tape,
-        "pair score rows",
-        &Check::Full,
-        pair_scores,
-        vec![slot_rows, candidate_count],
-    )?;
-    let selected_flat = gather_last(
-        tape,
-        "selected scores",
-        &Check::Full,
-        pair_score_rows,
-        &selection.indices,
-        k,
-    )?;
+    let selected_flat = if stream_pair_selection && !pair_targets.is_empty() {
+        crate::tape::ops_selected_endpoint::selected_endpoint_pair_sums(
+            tape,
+            "selected scores",
+            &Check::Full,
+            pair_query,
+            left_address,
+            right_address,
+            mask,
+            causal,
+            &selection.indices,
+            &selection.valid,
+            dims.tokens,
+        )?
+    } else if low_memory_pairs {
+        if let Some((left_scores, right_scores)) = endpoint_score_nodes {
+            let left_rows = reshape(
+                tape,
+                "selected scores",
+                &Check::Full,
+                left_scores,
+                vec![slot_rows, dims.tokens],
+            )?;
+            let right_rows = reshape(
+                tape,
+                "selected scores",
+                &Check::Full,
+                right_scores,
+                vec![slot_rows, dims.tokens],
+            )?;
+            selected_pair_sums(
+                tape,
+                "selected scores",
+                &Check::Full,
+                left_rows,
+                right_rows,
+                &selection.indices,
+                &selection.valid,
+                dims.tokens,
+            )?
+        } else {
+            const_zeros(tape, vec![slot_rows, k])?
+        }
+    } else {
+        let pair_score_rows = reshape(
+            tape,
+            "pair score rows",
+            &Check::Full,
+            pair_scores.expect("full path materializes pair scores"),
+            vec![slot_rows, candidate_count],
+        )?;
+        gather_last(
+            tape,
+            "selected scores",
+            &Check::Full,
+            pair_score_rows,
+            &selection.indices,
+            k,
+        )?
+    };
     let selected_scores = reshape(
         tape,
         "selected scores",
@@ -1030,26 +1737,33 @@ pub(crate) fn build(
         vec![dims.input_rows(), dims.slots, dims.width],
     )?;
 
-    // ------------------------------------------------------------------
-    // Write gate, pooling, payload, residual (`core.py:573-630`).
-    // ------------------------------------------------------------------
-    let residual = if active_rows.is_empty() {
-        // The reference still materializes `pool_weights` for an all-padding
-        // batch; it is the empty compact `[0, slots]` selection because no
-        // target row is active. Registers the node so node-level parity and
-        // `Forward::value` see the same names for every legal input.
-        let empty_pool_weights = const_zeros(tape, vec![0, dims.slots])?;
-        register!("pool_weights", empty_pool_weights);
-        const_zeros(tape, vec![dims.batch, dims.tokens, dims.input_width])?
+    let active_read = if active_rows.is_empty() {
+        None
     } else {
-        let active_read = gather_rows(tape, "active reads", &Check::Full, read_flat, &active_rows)?;
-        let active_x = gather_rows(
+        Some(gather_rows(
+            tape,
+            "active reads",
+            &Check::Full,
+            read_flat,
+            &active_rows,
+        )?)
+    };
+    let active_x = if active_rows.is_empty() {
+        None
+    } else {
+        Some(gather_rows(
             tape,
             "active tokens",
             &Check::Full,
             input_flat,
             &active_rows,
-        )?;
+        )?)
+    };
+    let candidate_state = if active_rows.is_empty() {
+        state.active_state
+    } else {
+        let active_read = active_read.expect("active rows have gathered reads");
+        let active_x = active_x.expect("active rows have gathered inputs");
         let expanded_x = reshape(
             tape,
             "write gate projection",
@@ -1101,6 +1815,9 @@ pub(crate) fn build(
             vec![active_count, dims.slots, dims.width],
         )?;
         let write_gate = sigmoid(tape, "write gate sigmoid", &Check::Full, write_logits)?;
+        if names_prefix != prefix {
+            register!("write_gate", write_gate);
+        }
 
         let read_rows = reshape(
             tape,
@@ -1124,15 +1841,74 @@ pub(crate) fn build(
             delta,
             vec![active_count, dims.slots, dims.width],
         )?;
-        let gated = mul(tape, "updated slot state", &Check::Full, write_gate, delta)?;
-        let candidate_state = add(
+        // V5.3 observation only. Name the existing pre-gate projection.
+        register!("write_projection", delta);
+        let mut gated = mul(tape, "updated slot state", &Check::Full, write_gate, delta)?;
+        if let Some(feedback_seen) = feedback_seen {
+            let feedback_rows: Vec<f64> = active_rows
+                .iter()
+                .map(|row| {
+                    if feedback_seen.data()[*row as usize] {
+                        1.0
+                    } else {
+                        0.0
+                    }
+                })
+                .collect();
+            let evidence_gate = tape.push(
+                "feedback writeback gate",
+                &Check::Full,
+                vec![active_count, 1, 1],
+                feedback_rows,
+                Vjp::Const,
+            )?;
+            register!("feedback_writeback_gate", evidence_gate);
+            gated = broadcast_mul(
+                tape,
+                "feedback gated slot delta",
+                &Check::Full,
+                gated,
+                evidence_gate,
+            )?;
+        }
+        add(
             tape,
             "updated slot state",
             &Check::Full,
             state.active_state,
             gated,
-        )?;
+        )?
+    };
+
+    if !final_round {
         register!("candidate_state", candidate_state);
+        return Ok(Built {
+            // Intermediate outputs are intentionally not materialized; this
+            // placeholder is ignored by the recurrent wrapper.
+            output: input,
+            names,
+            round_selections: vec![selection.clone()],
+            selection,
+            candidate_state,
+            round_params: vec![params.clone()],
+            params,
+        });
+    }
+
+    // ------------------------------------------------------------------
+    // Write gate, pooling, payload, residual (`core.py:573-630`).
+    // ------------------------------------------------------------------
+    let residual = if active_rows.is_empty() {
+        // The reference still materializes `pool_weights` for an all-padding
+        // batch; it is the empty compact `[0, slots]` selection because no
+        // target row is active. Registers the node so node-level parity and
+        // `Forward::value` see the same names for every legal input.
+        let empty_pool_weights = const_zeros(tape, vec![0, dims.slots])?;
+        register!("pool_weights", empty_pool_weights);
+        const_zeros(tape, vec![dims.batch, dims.tokens, dims.input_width])?
+    } else {
+        let active_read = active_read.expect("active rows have gathered reads");
+        let active_x = active_x.expect("active rows have gathered inputs");
 
         let pool_query = linear(
             tape,
@@ -1282,6 +2058,7 @@ pub(crate) fn build(
             vec![dims.batch, dims.tokens, dims.input_width],
         )?
     };
+    register!("candidate_state", candidate_state);
     register!("residual", residual);
 
     let output = add(tape, "output", &Check::Full, input, residual)?;
@@ -1290,7 +2067,10 @@ pub(crate) fn build(
     Ok(Built {
         output,
         names,
+        round_selections: vec![selection.clone()],
         selection,
+        candidate_state,
+        round_params: vec![params.clone()],
         params,
     })
 }
@@ -1299,30 +2079,48 @@ pub(crate) fn build(
 fn endpoint_address(
     tape: &mut Tape,
     label: &str,
-    edges: &EdgeRows,
+    edges: Option<&EdgeRows>,
     address: NodeId,
     weight: NodeId,
     dims: Dims,
+    compact_endpoint_tokens: Option<&[u32]>,
 ) -> Result<NodeId> {
-    if edges.len() == 0 {
-        let zeros = const_zeros(tape, vec![dims.input_rows(), dims.width])?;
-        return Ok(zeros);
-    }
     // The reference projects each endpoint token once (`pairs_by_endpoint`
     // collapses the target axis) and scatters the result onto `[B * T, W]`.
-    let mut endpoint_tokens = edges.source.clone();
-    endpoint_tokens.sort_unstable();
-    endpoint_tokens.dedup();
-    let endpoint_address = gather_rows(tape, label, &Check::Full, address, &endpoint_tokens)?;
+    let owned_endpoint_tokens;
+    let endpoint_tokens = if let Some(tokens) = compact_endpoint_tokens {
+        tokens
+    } else {
+        let mut tokens = edges
+            .ok_or_else(|| Error::Shape("endpoint edges are missing".to_owned()))?
+            .source
+            .clone();
+        tokens.sort_unstable();
+        tokens.dedup();
+        owned_endpoint_tokens = tokens;
+        &owned_endpoint_tokens
+    };
+    if endpoint_tokens.is_empty() {
+        return const_zeros(tape, vec![dims.input_rows(), dims.width]);
+    }
+    let endpoint_address = gather_rows(tape, label, &Check::Full, address, endpoint_tokens)?;
     let projected = linear(tape, label, &Check::Full, endpoint_address, weight, None)?;
     scatter_add_rows(
         tape,
         label,
         &Check::Full,
         projected,
-        &endpoint_tokens,
+        endpoint_tokens,
         dims.input_rows(),
     )
+}
+
+fn should_stream_endpoint_selection(
+    low_memory_pairs: bool,
+    stream_endpoint_selection: bool,
+    use_cuda_pair_selector: bool,
+) -> bool {
+    low_memory_pairs && stream_endpoint_selection && !use_cuda_pair_selector
 }
 
 /// One proposal endpoint score grid, shape `[B, T, S, T]`.
@@ -1422,6 +2220,157 @@ fn expand_pair_mask(pair: &[bool], batch: usize, tokens: usize, slots: usize) ->
     Ok(expanded)
 }
 
+/// Materialize the source mask only for the CPU pair-selection call.
+fn compact_position_source_mask(mask: &Mask, causal: bool) -> Result<Vec<bool>> {
+    let shape = mask.shape();
+    if shape.len() != 2 {
+        return Err(Error::Shape(format!(
+            "valid must have shape [B, T], got {shape:?}"
+        )));
+    }
+    let (batch, tokens) = (shape[0], shape[1]);
+    let edge_count = crate::tensor::numel(&[batch, tokens, tokens])?;
+    let valid_count = crate::tensor::numel(&[batch, tokens])?;
+    if mask.data().len() != valid_count {
+        return Err(Error::Shape(
+            "valid mask storage does not match its shape".to_owned(),
+        ));
+    }
+    let mut source_mask = vec![false; edge_count];
+    for item in 0..batch {
+        for target in 0..tokens {
+            for source in 0..tokens {
+                let visible = if causal {
+                    source < target
+                } else {
+                    source != target
+                };
+                let flat = (item * tokens + target) * tokens + source;
+                source_mask[flat] = mask.data()[item * tokens + target]
+                    && mask.data()[item * tokens + source]
+                    && visible;
+            }
+        }
+    }
+    Ok(source_mask)
+}
+
+/// Build only the endpoint score indices needed by compact CPU training.
+/// This avoids retaining an additional `usize` edge list in CompactMasks.
+#[cfg(test)]
+fn compact_position_endpoint_edges(
+    mask: &Mask,
+    causal: bool,
+    pair_target_rows: &[usize],
+    tokens: usize,
+) -> Result<EdgeRows> {
+    let shape = mask.shape();
+    if shape.len() != 2 || shape[1] != tokens {
+        return Err(Error::Shape(format!(
+            "valid must have shape [B, {tokens}], got {shape:?}"
+        )));
+    }
+    let batch = shape[0];
+    let _ = crate::tensor::numel(&[batch, tokens, tokens])?;
+    let valid_count = crate::tensor::numel(&[batch, tokens])?;
+    if mask.data().len() != valid_count {
+        return Err(Error::Shape(
+            "valid mask storage does not match its shape".to_owned(),
+        ));
+    }
+
+    let mut edge_count = 0usize;
+    for &target_row in pair_target_rows {
+        let item = target_row / tokens;
+        let target = target_row % tokens;
+        for source in 0..tokens {
+            let visible = if causal {
+                source < target
+            } else {
+                source != target
+            };
+            if visible && mask.data()[item * tokens + target] && mask.data()[item * tokens + source]
+            {
+                edge_count = edge_count.checked_add(1).ok_or_else(|| {
+                    Error::Overflow("endpoint edge count overflows usize".to_owned())
+                })?;
+            }
+        }
+    }
+
+    let mut edges = EdgeRows {
+        target: Vec::with_capacity(edge_count),
+        source: Vec::with_capacity(edge_count),
+        flat: Vec::with_capacity(edge_count),
+    };
+    for &target_row in pair_target_rows {
+        let item = target_row / tokens;
+        let target = target_row % tokens;
+        for source in 0..tokens {
+            let visible = if causal {
+                source < target
+            } else {
+                source != target
+            };
+            if !visible
+                || !mask.data()[item * tokens + target]
+                || !mask.data()[item * tokens + source]
+            {
+                continue;
+            }
+            let source_row = item * tokens + source;
+            let flat = target_row * tokens + source;
+            edges.target.push(to_u32(target_row)?);
+            edges.source.push(to_u32(source_row)?);
+            edges.flat.push(to_u32(flat)?);
+        }
+    }
+    Ok(edges)
+}
+
+/// Sorted unique endpoint tokens for targets that actually have pairs.
+fn compact_position_endpoint_tokens(
+    mask: &Mask,
+    causal: bool,
+    pair_target_rows: &[usize],
+) -> Result<Vec<u32>> {
+    let shape = mask.shape();
+    if shape.len() != 2 {
+        return Err(Error::Shape(format!(
+            "valid must have shape [B, T], got {shape:?}"
+        )));
+    }
+    let (batch, tokens) = (shape[0], shape[1]);
+    let valid_count = crate::tensor::numel(&[batch, tokens])?;
+    if mask.data().len() != valid_count {
+        return Err(Error::Shape(
+            "valid mask storage does not match its shape".to_owned(),
+        ));
+    }
+    if tokens == 0 || pair_target_rows.is_empty() {
+        return Ok(Vec::new());
+    }
+
+    let mut last_pair_target = vec![None; batch];
+    for &row in pair_target_rows {
+        last_pair_target[row / tokens] = Some(row % tokens);
+    }
+    let mut endpoints = Vec::new();
+    for (item, last_target) in last_pair_target.into_iter().enumerate() {
+        let Some(last_target) = last_target else {
+            continue;
+        };
+        let row = &mask.data()[item * tokens..(item + 1) * tokens];
+        let source_limit = if causal { last_target } else { tokens };
+        for (source, &is_valid) in row.iter().enumerate().take(source_limit) {
+            if is_valid {
+                endpoints.push(to_u32(item * tokens + source)?);
+            }
+        }
+    }
+    Ok(endpoints)
+}
+
 /// Positions of `true` entries, in ascending order.
 fn to_valid_rows(valid: &[bool]) -> Result<Vec<u32>> {
     valid
@@ -1430,6 +2379,68 @@ fn to_valid_rows(valid: &[bool]) -> Result<Vec<u32>> {
         .filter(|(_, value)| **value)
         .map(|(index, _)| to_u32(index))
         .collect()
+}
+
+/// Flat `[B*T]` rows that occur as a source in at least one legal edge.
+///
+/// Compact CPU position attention consumes address/content on their `[B,T,W]`
+/// grid directly, so it does not need the expanded `(target, source)` edge
+/// arrays. Derive the same sorted unique source rows from each validity row:
+/// causal mode excludes its final valid token, while bidirectional mode needs
+/// at least two valid tokens and then includes every valid token.
+fn compact_position_source_tokens(mask: &Mask, causal: bool) -> Result<Vec<u32>> {
+    let shape = mask.shape();
+    if shape.len() != 2 {
+        return Err(Error::Shape(format!(
+            "valid must have shape [B, T], got {shape:?}"
+        )));
+    }
+    let (batch, tokens) = (shape[0], shape[1]);
+    if tokens == 0 {
+        return Err(Error::Shape(
+            "source tokens require a non-empty token dimension".to_owned(),
+        ));
+    }
+    let expected = batch
+        .checked_mul(tokens)
+        .ok_or_else(|| Error::Overflow("source row count overflows usize".to_owned()))?;
+    if mask.data().len() != expected {
+        return Err(Error::Shape(
+            "valid mask storage does not match its shape".to_owned(),
+        ));
+    }
+    let mut rows = Vec::new();
+    for (item, valid_row) in mask.data().chunks_exact(tokens).enumerate() {
+        if causal {
+            let Some(last_valid) = valid_row.iter().rposition(|&valid| valid) else {
+                continue;
+            };
+            for (source, &valid) in valid_row.iter().enumerate().take(last_valid) {
+                if valid {
+                    let flat = item
+                        .checked_mul(tokens)
+                        .and_then(|base| base.checked_add(source))
+                        .ok_or_else(|| {
+                            Error::Overflow("source row index overflows usize".into())
+                        })?;
+                    rows.push(to_u32(flat)?);
+                }
+            }
+        } else if valid_row.iter().filter(|&&valid| valid).take(2).count() == 2 {
+            for (source, &valid) in valid_row.iter().enumerate() {
+                if valid {
+                    let flat = item
+                        .checked_mul(tokens)
+                        .and_then(|base| base.checked_add(source))
+                        .ok_or_else(|| {
+                            Error::Overflow("source row index overflows usize".into())
+                        })?;
+                    rows.push(to_u32(flat)?);
+                }
+            }
+        }
+    }
+    Ok(rows)
 }
 
 /// Convert a flat index list to the `u32` indices used by gather/scatter.
@@ -1443,15 +2454,220 @@ fn to_u32(value: usize) -> Result<u32> {
 
 #[cfg(test)]
 mod tests {
-    use super::{build, expand_pair_mask, expand_source_mask, to_valid_rows};
+    use super::{
+        EdgeRows, build, build_with_compact_position, build_with_options,
+        build_with_rounds_options, compact_position_endpoint_edges,
+        compact_position_endpoint_tokens, compact_position_source_mask,
+        compact_position_source_tokens, expand_pair_mask, expand_source_mask,
+        should_stream_endpoint_selection, to_valid_rows,
+    };
     use crate::config::CoreConfig;
     use crate::error::Error;
+    use crate::masks::{CompactMasks, CompactPositionMasks, Masks};
     use crate::tape::{Check, NodeId, Tape};
     use crate::tensor::Mask;
     use crate::weights::{CORE_PARAM_ORDER, Weights, init_core, init_lm};
 
     fn core_config() -> CoreConfig {
         CoreConfig::new(3, 4, 2, 2, 6).unwrap()
+    }
+
+    #[test]
+    fn shared_rounds_recur_state_and_accumulate_gradient_on_one_parameter_leaf() {
+        let config = core_config();
+        let weights = init_core(&config, 37);
+        let mut tape = Tape::new();
+        let input_values = (0..9).map(|i| (i as f64 - 3.0) / 7.0).collect::<Vec<_>>();
+        let input = tape
+            .leaf("x", &Check::Full, vec![1, 3, 3], input_values)
+            .unwrap();
+        let valid = Mask::new(vec![1, 3], vec![true; 3]).unwrap();
+        let built = build_with_rounds_options(
+            &mut tape, &weights, "", &config, input, &valid, true, true, true, false, 2,
+        )
+        .unwrap();
+
+        let first_candidate = tape.value(built.names["rounds.0.candidate_state"]).unwrap();
+        let second_start = tape.value(built.names["rounds.1.slot_state"]).unwrap();
+        let inactive_row = config.slots * config.width;
+        assert_eq!(first_candidate.data(), &second_start.data()[inactive_row..]);
+        assert_ne!(
+            &tape
+                .value(built.names["rounds.0.slot_state"])
+                .unwrap()
+                .data()[inactive_row..],
+            first_candidate.data(),
+            "the write pass must change at least one active slot"
+        );
+
+        let parameter = built.round_params[0]["write_gate.weight"];
+        assert_eq!(parameter, built.round_params[1]["write_gate.weight"]);
+        assert!(!built.names.contains_key("rounds.0.output"));
+        assert!(!built.names.contains_key("rounds.0.pool_weights"));
+        let seed = |gate: NodeId| {
+            let len = tape.value(gate).unwrap().numel();
+            vec![1.0; len]
+        };
+        let first_gate = built.names["rounds.0.write_gate"];
+        let second_gate = built.names["rounds.1.write_gate"];
+        let first_grads = tape.backward(&[(first_gate, seed(first_gate))]).unwrap();
+        let second_grads = tape.backward(&[(second_gate, seed(second_gate))]).unwrap();
+        let first = first_grads[parameter.index()].as_ref().unwrap();
+        let second = second_grads[parameter.index()].as_ref().unwrap();
+        assert!(first.iter().any(|value| *value != 0.0));
+        assert!(second.iter().any(|value| *value != 0.0));
+
+        let combined = tape
+            .backward(&[
+                (first_gate, seed(first_gate)),
+                (second_gate, seed(second_gate)),
+            ])
+            .unwrap();
+        let actual = combined[parameter.index()].as_ref().unwrap();
+        for ((actual, first), second) in actual.iter().zip(first).zip(second) {
+            assert!((actual - first - second).abs() <= 1e-10);
+        }
+    }
+
+    #[test]
+    fn non_final_round_skips_an_overflowing_unused_residual() {
+        let config = CoreConfig::new(1, 1, 1, 1, 2).unwrap();
+        let mut weights = init_core(&config, 41);
+        for (name, value) in [
+            ("init_target.weight", 0.0),
+            ("init_target.bias", 0.0),
+            ("slot_ids", 0.0),
+            ("address.weight", 0.0),
+            ("content.weight", 1.0),
+            ("position_query_x.weight", 0.0),
+            ("position_query_state.weight", 0.0),
+            ("pair_query_x.weight", 0.0),
+            ("pair_query_state.weight", 0.0),
+            ("pair_left_address.weight", 0.0),
+            ("pair_right_address.weight", 0.0),
+            ("pair_left_role", 0.0),
+            ("pair_right_role", 0.0),
+            ("pair_value.0.weight", 0.0),
+            ("pair_value.0.bias", 0.0),
+            ("pair_value.2.weight", 0.0),
+            ("pair_value.2.bias", 0.0),
+            ("read_gate.weight", 0.0),
+            ("read_gate.bias", 0.0),
+            ("write_gate.weight", 0.0),
+            ("write_gate.bias", 0.0),
+            ("write_delta.weight", 4.0),
+            ("pool_query.weight", 0.0),
+            ("pool_state.weight", 0.0),
+            ("read_payload.weight", 4.0),
+            ("state_payload.weight", -1.0),
+            ("output.weight", 1.0e308),
+        ] {
+            weights.tensor_mut(name).unwrap().data_mut().fill(value);
+        }
+        let valid = Mask::new(vec![1, 2], vec![true, true]).unwrap();
+        let mut tape = Tape::new();
+        let input = tape
+            .leaf("x", &Check::Full, vec![1, 2, 1], vec![1.0, 1.0])
+            .unwrap();
+        let built = build_with_rounds_options(
+            &mut tape, &weights, "", &config, input, &valid, true, true, true, false, 2,
+        )
+        .unwrap();
+        assert!(tape.value(built.output).unwrap().is_finite());
+        assert!(!built.names.contains_key("rounds.0.residual"));
+        assert!(!built.names.contains_key("rounds.0.output"));
+        assert_eq!(
+            tape.value(built.names["rounds.0.candidate_state"])
+                .unwrap()
+                .data(),
+            &[2.0]
+        );
+        assert_eq!(
+            tape.value(built.names["rounds.1.candidate_state"])
+                .unwrap()
+                .data(),
+            &[4.0]
+        );
+    }
+
+    #[test]
+    fn compact_position_source_tokens_match_expanded_edge_deduplication() {
+        for batch in 1..=2 {
+            for tokens in 1..=5 {
+                let values = batch * tokens;
+                for bits in 0usize..(1usize << values) {
+                    let valid = Mask::new(
+                        vec![batch, tokens],
+                        (0..values).map(|index| bits & (1 << index) != 0).collect(),
+                    )
+                    .unwrap();
+                    for causal in [false, true] {
+                        let masks = Masks::build(&valid, causal).unwrap();
+                        let edges = EdgeRows::split(masks.source_rows(), tokens).unwrap();
+                        let mut expected = edges.source;
+                        expected.sort_unstable();
+                        expected.dedup();
+                        assert_eq!(
+                            compact_position_source_tokens(&valid, causal).unwrap(),
+                            expected,
+                            "batch={batch} tokens={tokens} bits={bits:#b} causal={causal}"
+                        );
+                    }
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn compact_position_masks_and_endpoints_match_expanded_indices() {
+        for batch in 1..=2 {
+            for tokens in 1..=5 {
+                let values = batch * tokens;
+                for bits in 0usize..(1usize << values) {
+                    let valid = Mask::new(
+                        vec![batch, tokens],
+                        (0..values).map(|index| bits & (1 << index) != 0).collect(),
+                    )
+                    .unwrap();
+                    for causal in [false, true] {
+                        let expanded = CompactMasks::build(&valid, causal).unwrap();
+                        let compact = CompactPositionMasks::build(&valid, causal).unwrap();
+                        assert_eq!(
+                            compact_position_source_mask(&valid, causal).unwrap(),
+                            expanded.source_mask().data(),
+                            "source mask: batch={batch} tokens={tokens} bits={bits:#b} causal={causal}"
+                        );
+
+                        let edges = compact_position_endpoint_edges(
+                            &valid,
+                            causal,
+                            compact.pair_target_rows(),
+                            tokens,
+                        )
+                        .unwrap();
+                        let expected_edges =
+                            EdgeRows::split(expanded.left_endpoint_rows(), tokens).unwrap();
+                        assert_eq!(edges.target, expected_edges.target);
+                        assert_eq!(edges.source, expected_edges.source);
+                        assert_eq!(edges.flat, expected_edges.flat);
+
+                        let mut expected_tokens = expected_edges.source;
+                        expected_tokens.sort_unstable();
+                        expected_tokens.dedup();
+                        assert_eq!(
+                            compact_position_endpoint_tokens(
+                                &valid,
+                                causal,
+                                compact.pair_target_rows(),
+                            )
+                            .unwrap(),
+                            expected_tokens,
+                            "endpoint tokens: batch={batch} tokens={tokens} bits={bits:#b} causal={causal}"
+                        );
+                    }
+                }
+            }
+        }
     }
 
     fn masked_weights(config: &CoreConfig, edit: impl FnOnce(&mut Weights)) -> Weights {
@@ -1473,8 +2689,433 @@ mod tests {
             .leaf("x", &Check::Full, shape.clone(), input_values)
             .unwrap();
         let mask = Mask::new(vec![shape[0], shape[1]], valid).unwrap();
-        let built = build(&mut tape, weights, "", config, input, &mask, causal).unwrap();
+        let built = build(&mut tape, weights, "", config, input, &mask, causal, false).unwrap();
         (tape, input, built)
+    }
+
+    fn run_compact_position(
+        weights: &Weights,
+        config: &CoreConfig,
+        input_values: Vec<f64>,
+        shape: Vec<usize>,
+        valid: Vec<bool>,
+        causal: bool,
+    ) -> (Tape, NodeId, super::Built) {
+        let mut tape = Tape::new();
+        let input = tape
+            .leaf("x", &Check::Full, shape.clone(), input_values)
+            .unwrap();
+        let mask = Mask::new(vec![shape[0], shape[1]], valid).unwrap();
+        let built = build_with_compact_position(
+            &mut tape, weights, "", config, input, &mask, causal, true, true,
+        )
+        .unwrap();
+        (tape, input, built)
+    }
+
+    fn run_endpoint_selection(
+        weights: &Weights,
+        config: &CoreConfig,
+        input_values: Vec<f64>,
+        shape: Vec<usize>,
+        valid: Vec<bool>,
+        causal: bool,
+        stream_endpoint_selection: bool,
+    ) -> (Tape, NodeId, super::Built) {
+        let mut tape = Tape::new();
+        let input = tape
+            .leaf("x", &Check::Full, shape.clone(), input_values)
+            .unwrap();
+        let mask = Mask::new(vec![shape[0], shape[1]], valid).unwrap();
+        let built = build_with_options(
+            &mut tape,
+            weights,
+            "",
+            config,
+            input,
+            &mask,
+            causal,
+            true,
+            false,
+            stream_endpoint_selection,
+        )
+        .unwrap();
+        (tape, input, built)
+    }
+
+    fn assert_endpoint_selection_parity(causal: bool) {
+        let config = core_config();
+        let weights = masked_weights(&config, |_| {});
+        let shape = vec![2, 6, config.input_width];
+        let input_values = (0..shape.iter().product())
+            .map(|index| (index as f64 - 17.0) / 29.0)
+            .collect::<Vec<_>>();
+        let valid = vec![
+            true, true, false, true, true, false, true, false, true, true, true, false,
+        ];
+        let (full_tape, full_input, full) = run_endpoint_selection(
+            &weights,
+            &config,
+            input_values.clone(),
+            shape.clone(),
+            valid.clone(),
+            causal,
+            false,
+        );
+        let (stream_tape, stream_input, stream) = run_endpoint_selection(
+            &weights,
+            &config,
+            input_values,
+            shape.clone(),
+            valid,
+            causal,
+            true,
+        );
+
+        assert_eq!(full.selection, stream.selection);
+        assert_eq!(
+            full_tape.value(full.output),
+            stream_tape.value(stream.output)
+        );
+        assert_eq!(
+            full.names.keys().collect::<Vec<_>>(),
+            stream.names.keys().collect::<Vec<_>>()
+        );
+        assert!(full.names.contains_key("position_scores"));
+        assert!(full.names.contains_key("position_weights"));
+        assert!(!full.names.contains_key("pair_scores"));
+        for name in [
+            "position_scores",
+            "position_weights",
+            "pair_query",
+            "left_address",
+            "right_address",
+            "selected_scores",
+            "selected_weights",
+        ] {
+            assert_eq!(
+                full_tape.value(full.names[name]),
+                stream_tape.value(stream.names[name]),
+                "named node {name}, causal={causal}"
+            );
+        }
+
+        let cotangent = (0..shape[0] * shape[1] * config.input_width)
+            .map(|index| (23.0 - index as f64) / 31.0)
+            .collect::<Vec<_>>();
+        let full_gradients = full_tape
+            .backward(&[(full.output, cotangent.clone())])
+            .unwrap();
+        let stream_gradients = stream_tape.backward(&[(stream.output, cotangent)]).unwrap();
+        assert_eq!(
+            full_gradients[full_input.index()],
+            stream_gradients[stream_input.index()],
+            "input gradient, causal={causal}"
+        );
+        for (name, full_id) in &full.params {
+            assert_eq!(
+                full_gradients[full_id.index()],
+                stream_gradients[stream.params[name].index()],
+                "parameter gradient {name}, causal={causal}"
+            );
+        }
+    }
+
+    #[test]
+    fn host_endpoint_streaming_flag_matches_noncompact_builder_bitwise() {
+        assert_endpoint_selection_parity(false);
+        assert_endpoint_selection_parity(true);
+    }
+
+    #[test]
+    fn explicit_cuda_pair_selector_takes_precedence_over_endpoint_streaming() {
+        assert!(should_stream_endpoint_selection(true, true, false));
+        assert!(!should_stream_endpoint_selection(true, true, true));
+        assert!(!should_stream_endpoint_selection(true, false, false));
+        assert!(!should_stream_endpoint_selection(false, true, false));
+    }
+
+    #[cfg(all(feature = "cuda", unix))]
+    #[test]
+    #[ignore = "requires CUDA-capable 64-bit Linux with libcuda and cuBLAS"]
+    fn cuda_host_endpoint_streaming_matches_materialized_endpoint_graph() {
+        use crate::gpu::CudaBackend;
+
+        let cuda = CudaBackend::open(0, 512 << 20).unwrap();
+        let config = core_config();
+        let weights = masked_weights(&config, |_| {});
+        let shape = vec![2, 6, config.input_width];
+        let input_values = (0..shape.iter().product())
+            .map(|index| (index as f64 - 17.0) / 29.0)
+            .collect::<Vec<_>>();
+        let valid = Mask::new(
+            vec![2, 6],
+            vec![
+                true, true, false, true, true, false, true, false, true, true, true, false,
+            ],
+        )
+        .unwrap();
+        let run = |stream_endpoint_selection| {
+            let mut tape = Tape::with_cuda(cuda.clone());
+            let input = tape
+                .leaf("x", &Check::Full, shape.clone(), input_values.clone())
+                .unwrap();
+            let built = build_with_options(
+                &mut tape,
+                &weights,
+                "",
+                &config,
+                input,
+                &valid,
+                true,
+                true,
+                false,
+                stream_endpoint_selection,
+            )
+            .unwrap();
+            (tape, input, built)
+        };
+        let (full_tape, full_input, full) = run(false);
+        let (stream_tape, stream_input, stream) = run(true);
+        assert_eq!(full.selection, stream.selection);
+        assert_eq!(
+            full.names.keys().collect::<Vec<_>>(),
+            stream.names.keys().collect::<Vec<_>>()
+        );
+
+        let assert_close = |left: &[f64], right: &[f64], label: &str| {
+            assert_eq!(left.len(), right.len(), "{label} extent");
+            for (index, (&actual, &expected)) in left.iter().zip(right).enumerate() {
+                assert!(
+                    (actual - expected).abs() <= 2e-4 * (1.0 + expected.abs()),
+                    "{label}[{index}]: {actual} vs {expected}"
+                );
+            }
+        };
+        assert_close(
+            full_tape.value(full.output).unwrap().data(),
+            stream_tape.value(stream.output).unwrap().data(),
+            "output",
+        );
+        for name in [
+            "position_scores",
+            "position_weights",
+            "pair_query",
+            "left_address",
+            "right_address",
+            "selected_scores",
+            "selected_weights",
+        ] {
+            assert_eq!(
+                full_tape.value(full.names[name]).unwrap().shape(),
+                stream_tape.value(stream.names[name]).unwrap().shape(),
+                "named node {name} shape"
+            );
+            assert_close(
+                full_tape.value(full.names[name]).unwrap().data(),
+                stream_tape.value(stream.names[name]).unwrap().data(),
+                name,
+            );
+        }
+
+        let cotangent = (0..shape[0] * shape[1] * config.input_width)
+            .map(|index| (23.0 - index as f64) / 31.0)
+            .collect::<Vec<_>>();
+        let full_gradients = full_tape
+            .backward(&[(full.output, cotangent.clone())])
+            .unwrap();
+        let stream_gradients = stream_tape.backward(&[(stream.output, cotangent)]).unwrap();
+        assert_close(
+            full_gradients[full_input.index()].as_deref().unwrap(),
+            stream_gradients[stream_input.index()].as_deref().unwrap(),
+            "input gradient",
+        );
+        for (name, full_id) in &full.params {
+            assert_close(
+                full_gradients[full_id.index()].as_deref().unwrap(),
+                stream_gradients[stream.params[name].index()]
+                    .as_deref()
+                    .unwrap(),
+                name,
+            );
+        }
+    }
+
+    fn assert_compact_position_parity(causal: bool, valid: Vec<bool>) {
+        let config = CoreConfig::new(3, 4, 2, 3, 6).unwrap();
+        let weights = masked_weights(&config, |_| {});
+        let input_values: Vec<f64> = (0..2 * 6 * 3)
+            .map(|index| (index as f64 - 13.0) / 19.0)
+            .collect();
+        let shape = vec![2, 6, 3];
+        let (dense_tape, dense_input, dense) = run(
+            &weights,
+            &config,
+            input_values.clone(),
+            shape.clone(),
+            valid.clone(),
+            causal,
+        );
+        let (compact_tape, compact_input, compact) =
+            run_compact_position(&weights, &config, input_values, shape, valid, causal);
+
+        assert!(dense.names.contains_key("position_scores"));
+        assert!(dense.names.contains_key("position_weights"));
+        assert!(!compact.names.contains_key("position_scores"));
+        assert!(!compact.names.contains_key("position_weights"));
+        let dense_read = dense_tape.value(dense.names["position_read"]).unwrap();
+        let compact_read = compact_tape.value(compact.names["position_read"]).unwrap();
+        assert_eq!(dense_read.shape(), &[2, 6, 2, 4]);
+        assert_eq!(compact_read.shape(), &[2, 6, 2, 4]);
+        assert_eq!(dense_read, compact_read);
+        assert_eq!(
+            dense_tape.value(dense.output).unwrap(),
+            compact_tape.value(compact.output).unwrap()
+        );
+
+        let cotangent: Vec<f64> = (0..2 * 6 * 3)
+            .map(|index| (17.0 - index as f64) / 23.0)
+            .collect();
+        let dense_gradients = dense_tape
+            .backward(&[(dense.output, cotangent.clone())])
+            .unwrap();
+        let compact_gradients = compact_tape
+            .backward(&[(compact.output, cotangent)])
+            .unwrap();
+        for (name, node) in &dense.params {
+            assert_eq!(
+                dense_gradients[node.index()],
+                compact_gradients[compact.params[name].index()],
+                "parameter gradient {name}, causal={causal}"
+            );
+        }
+        assert_eq!(
+            dense_gradients[dense_input.index()],
+            compact_gradients[compact_input.index()],
+            "input gradient, causal={causal}"
+        );
+    }
+
+    #[test]
+    fn compact_position_attention_matches_dense_forward_and_gradients_with_gaps() {
+        // Includes causal rows with no sources and exactly one source, plus a
+        // second example with only one valid token (fully masked attention).
+        let valid = vec![
+            true, false, true, true, false, true, false, true, false, false, false, false,
+        ];
+        assert_compact_position_parity(true, valid.clone());
+        assert_compact_position_parity(false, valid);
+    }
+
+    #[test]
+    fn compact_position_attention_ignores_non_finite_masked_queries_and_keys() {
+        use crate::tape::ops_pair::position_attention;
+
+        let mut tape = Tape::new();
+        let query = tape
+            .leaf(
+                "query",
+                &Check::None,
+                vec![1, 3, 2, 2],
+                vec![
+                    1.0,
+                    -1.0,
+                    0.5,
+                    0.25,
+                    f64::NAN,
+                    f64::INFINITY,
+                    2.0,
+                    1.0,
+                    -0.5,
+                    0.75,
+                    0.2,
+                    -0.3,
+                ],
+            )
+            .unwrap();
+        let address = tape
+            .leaf(
+                "address",
+                &Check::None,
+                vec![1, 3, 2],
+                vec![0.5, 0.25, f64::NAN, f64::INFINITY, -1.0, 2.0],
+            )
+            .unwrap();
+        let content = tape
+            .leaf(
+                "content",
+                &Check::Full,
+                vec![1, 3, 2],
+                vec![1.0, 2.0, 3.0, 4.0, 5.0, 6.0],
+            )
+            .unwrap();
+        let valid = Mask::new(vec![1, 3], vec![true, false, true]).unwrap();
+        let output = position_attention(
+            &mut tape,
+            "position read",
+            &Check::Full,
+            query,
+            address,
+            content,
+            &valid,
+            false,
+        )
+        .unwrap();
+        let value = tape.value(output).unwrap();
+        assert!(value.is_finite());
+        assert_eq!(&value.data()[4..8], &[0.0; 4]);
+        assert_eq!(value.shape(), &[1, 3, 2, 2]);
+    }
+
+    #[test]
+    fn compact_streaming_checks_unselected_endpoint_product_overflow() {
+        let config = CoreConfig::new(1, 1, 1, 1, 4).unwrap();
+        let weights = masked_weights(&config, |weights| {
+            for name in CORE_PARAM_ORDER {
+                for value in weights.tensor_mut(name).unwrap().data_mut() {
+                    *value = 0.0;
+                }
+            }
+            weights.tensor_mut("address.weight").unwrap().data_mut()[0] = 1.0;
+            weights
+                .tensor_mut("pair_query_x.weight")
+                .unwrap()
+                .data_mut()[0] = 1.0;
+            weights
+                .tensor_mut("pair_left_address.weight")
+                .unwrap()
+                .data_mut()[0] = 1.0;
+        });
+        let input_values = vec![-1e308, 0.0, 0.0, 2.0];
+        let valid = Mask::new(vec![1, 4], vec![true, true, true, true]).unwrap();
+
+        // At the last causal target, the left endpoint at source zero would
+        // overflow (2 * -1e308). Its pair sum cannot be selected as a finite
+        // result, while pairs between the two zero-address sources have score
+        // zero and would win top-1. Check::Full still inspects every legal
+        // endpoint before discrete top-k selection in both graph builders.
+        let run = |compact_position: bool| {
+            let mut tape = Tape::new();
+            let input = tape
+                .leaf("x", &Check::Full, vec![1, 4, 1], input_values.clone())
+                .unwrap();
+            build_with_compact_position(
+                &mut tape,
+                &weights,
+                "",
+                &config,
+                input,
+                &valid,
+                true,
+                true,
+                compact_position,
+            )
+            .map(|_| ())
+        };
+
+        let expected = Error::NonFinite("left proposal products".to_owned());
+        assert_eq!(run(false).unwrap_err(), expected);
+        assert_eq!(run(true).unwrap_err(), expected);
     }
 
     #[test]
@@ -1727,7 +3368,10 @@ mod tests {
             .leaf("x", &Check::Full, vec![1, 2, 2], vec![0.1; 4])
             .unwrap();
         let mask = Mask::new(vec![1, 2], vec![true, true]).unwrap();
-        let built = build(&mut tape, &weights, "core.", &config, input, &mask, false).unwrap();
+        let built = build(
+            &mut tape, &weights, "core.", &config, input, &mask, false, false,
+        )
+        .unwrap();
         assert_eq!(built.params.len(), 27);
         assert!(built.names.contains_key("core.position_scores"));
         assert!(!tape.is_empty());
@@ -1741,7 +3385,10 @@ mod tests {
         let input = tape
             .leaf("x", &Check::Full, vec![1, 2, 2], vec![0.1; 4])
             .unwrap();
-        let error = build(&mut tape, &broken, "core.", &config, input, &mask, false).unwrap_err();
+        let error = build(
+            &mut tape, &broken, "core.", &config, input, &mask, false, false,
+        )
+        .unwrap_err();
         assert_eq!(
             error,
             Error::NonFiniteParam("init_target.weight".to_owned())

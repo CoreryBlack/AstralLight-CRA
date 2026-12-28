@@ -1,0 +1,24 @@
+Mon Dec 28 16:53:53 CST 2026
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+-r--r--r--@ 1 coreryblack  staff  uchg   20M Dec 28 16:25 experiments/runs/cra-v5/baseline/v4.tar.gz
+CRA-V5.1.zip: OK
+experiments/runs/cra-v5/baseline/v4.tar.gz: OK
+experiments/verification/cra-v5/v4-files.sha256: OK
+experiments/verification/cra-v5/v4-code.sha256: OK
+v4-files verified count
+     502
+snapshots verified count
+      54
+seed 11 reversed holdouts produce identical assignments, margins and centers
+seed 23 reversed holdouts produce identical assignments, margins and centers
+seed 37 reversed holdouts produce identical assignments, margins and centers
+Error: Error("unknown field `condition`, expected `pairs`", line: 1, column: 9917)
+unrecognized input metadata rejected
+rustfmt clean after module ordering
+Frozen V4 archive recapture. All four sets of observations and hidden records, both reference protocols, 24 prediction files and 8 reports reproduced.
+V4 freeze and V5.1 verification after run
+experiments/runs/cra-v5/baseline/v4.tar.gz: OK
+experiments/verification/cra-v5/v4-files.sha256: OK
+experiments/verification/cra-v5/v4-code.sha256: OK
+     556

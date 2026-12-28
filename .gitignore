@@ -11,3 +11,23 @@
 /experiments/runs/
 /experiments/profiling/
 .DS_Store
+
+# 本地 Python 缓存、虚拟环境和嵌套构建目录
+__pycache__/
+.venv/
+/research/cra-r-0.1/tmp/cargo-target/
+
+# 研究用权重、训练状态和二进制观测值，保留同目录的清单与报告
+/research/**/checkpoints/**/*.pt
+/research/arithmetic-paper-reproduction-v1/evidence-*/**/*.f32le
+/research/arithmetic-paper-reproduction-v1/evidence-*/**/g[0-9]*.bin
+
+# 本地配置与训练产物
+.env
+.env.*
+!.env.example
+*.pt
+*.ckpt
+*.safetensors
+/research/cra-primary-four-v1/archive/
+/experiments/data-specialist/**/tokenized/

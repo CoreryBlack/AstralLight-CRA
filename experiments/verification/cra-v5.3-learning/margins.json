@@ -1,0 +1,644 @@
+{
+  "damage": {
+    "pooled": {
+      "higher": 5423,
+      "learned": {
+        "first": 10980,
+        "gained_top1": 2615,
+        "improved": 8550,
+        "lost_top1": 435,
+        "mrr": 0.6103708715932049,
+        "net_passed": 0.966796875,
+        "observations": 23040,
+        "top1": 0.4765625,
+        "worsened": 1795
+      },
+      "learned_only_first": 1552,
+      "lower": 3066,
+      "prefixes": 4608,
+      "random": {
+        "first": 10293,
+        "gained_top1": 1920,
+        "improved": 6790,
+        "lost_top1": 427,
+        "mrr": 0.5825453331362507,
+        "net_passed": 0.6551649305555556,
+        "observations": 23040,
+        "top1": 0.44674479166666664,
+        "worsened": 2044
+      },
+      "random_only_first": 865,
+      "same_question": 858
+    },
+    "steps": [
+      {
+        "higher": 1133,
+        "learned": {
+          "first": 860,
+          "gained_top1": 350,
+          "improved": 1815,
+          "lost_top1": 105,
+          "mrr": 0.3692625065183661,
+          "net_passed": 1.171875,
+          "observations": 3840,
+          "top1": 0.22395833333333334,
+          "worsened": 680
+        },
+        "learned_only_first": 176,
+        "lower": 788,
+        "prefixes": 768,
+        "random": {
+          "first": 832,
+          "gained_top1": 312,
+          "improved": 1477,
+          "lost_top1": 95,
+          "mrr": 0.3564663744649968,
+          "net_passed": 0.77734375,
+          "observations": 3840,
+          "top1": 0.21666666666666667,
+          "worsened": 740
+        },
+        "random_only_first": 148,
+        "same_question": 126
+      },
+      {
+        "higher": 1252,
+        "learned": {
+          "first": 1180,
+          "gained_top1": 410,
+          "improved": 1890,
+          "lost_top1": 90,
+          "mrr": 0.46359709445647196,
+          "net_passed": 1.5169270833333333,
+          "observations": 3840,
+          "top1": 0.3072916666666667,
+          "worsened": 420
+        },
+        "learned_only_first": 253,
+        "lower": 677,
+        "prefixes": 768,
+        "random": {
+          "first": 1073,
+          "gained_top1": 308,
+          "improved": 1511,
+          "lost_top1": 95,
+          "mrr": 0.4318193658916328,
+          "net_passed": 1.02890625,
+          "observations": 3840,
+          "top1": 0.2794270833333333,
+          "worsened": 427
+        },
+        "random_only_first": 146,
+        "same_question": 128
+      },
+      {
+        "higher": 1048,
+        "learned": {
+          "first": 1570,
+          "gained_top1": 500,
+          "improved": 1655,
+          "lost_top1": 110,
+          "mrr": 0.5604591046973861,
+          "net_passed": 1.1770833333333333,
+          "observations": 3840,
+          "top1": 0.4088541666666667,
+          "worsened": 300
+        },
+        "learned_only_first": 307,
+        "lower": 579,
+        "prefixes": 768,
+        "random": {
+          "first": 1437,
+          "gained_top1": 350,
+          "improved": 1296,
+          "lost_top1": 93,
+          "mrr": 0.5281603924865669,
+          "net_passed": 0.7924479166666667,
+          "observations": 3840,
+          "top1": 0.37421875,
+          "worsened": 375
+        },
+        "random_only_first": 174,
+        "same_question": 128
+      },
+      {
+        "higher": 917,
+        "learned": {
+          "first": 2065,
+          "gained_top1": 545,
+          "improved": 1435,
+          "lost_top1": 50,
+          "mrr": 0.6757237662511102,
+          "net_passed": 0.9830729166666666,
+          "observations": 3840,
+          "top1": 0.5377604166666666,
+          "worsened": 150
+        },
+        "learned_only_first": 325,
+        "lower": 415,
+        "prefixes": 768,
+        "random": {
+          "first": 1893,
+          "gained_top1": 387,
+          "improved": 1137,
+          "lost_top1": 64,
+          "mrr": 0.6355160804184227,
+          "net_passed": 0.67578125,
+          "observations": 3840,
+          "top1": 0.49296875,
+          "worsened": 243
+        },
+        "random_only_first": 153,
+        "same_question": 166
+      },
+      {
+        "higher": 677,
+        "learned": {
+          "first": 2510,
+          "gained_top1": 490,
+          "improved": 1080,
+          "lost_top1": 45,
+          "mrr": 0.7675042839105335,
+          "net_passed": 0.62109375,
+          "observations": 3840,
+          "top1": 0.6536458333333334,
+          "worsened": 150
+        },
+        "learned_only_first": 290,
+        "lower": 322,
+        "prefixes": 768,
+        "random": {
+          "first": 2341,
+          "gained_top1": 325,
+          "improved": 803,
+          "lost_top1": 49,
+          "mrr": 0.732488204792892,
+          "net_passed": 0.4002604166666667,
+          "observations": 3840,
+          "top1": 0.6096354166666667,
+          "worsened": 172
+        },
+        "random_only_first": 121,
+        "same_question": 156
+      },
+      {
+        "higher": 396,
+        "learned": {
+          "first": 2795,
+          "gained_top1": 320,
+          "improved": 675,
+          "lost_top1": 35,
+          "mrr": 0.8256784737253511,
+          "net_passed": 0.3307291666666667,
+          "observations": 3840,
+          "top1": 0.7278645833333334,
+          "worsened": 95
+        },
+        "learned_only_first": 201,
+        "lower": 285,
+        "prefixes": 768,
+        "random": {
+          "first": 2717,
+          "gained_top1": 238,
+          "improved": 566,
+          "lost_top1": 31,
+          "mrr": 0.8108215807629888,
+          "net_passed": 0.25625,
+          "observations": 3840,
+          "top1": 0.7075520833333333,
+          "worsened": 87
+        },
+        "random_only_first": 123,
+        "same_question": 154
+      }
+    ]
+  },
+  "strong": {
+    "pooled": {
+      "higher": 1858,
+      "learned": {
+        "first": 8295,
+        "gained_top1": 1615,
+        "improved": 3165,
+        "lost_top1": 275,
+        "mrr": 0.8031114887234665,
+        "net_passed": 0.7309027777777778,
+        "observations": 11520,
+        "top1": 0.7200520833333334,
+        "worsened": 725
+      },
+      "learned_only_first": 857,
+      "lower": 1070,
+      "prefixes": 2304,
+      "random": {
+        "first": 7915,
+        "gained_top1": 1203,
+        "improved": 2582,
+        "lost_top1": 243,
+        "mrr": 0.7758041699089846,
+        "net_passed": 0.5151041666666667,
+        "observations": 11520,
+        "top1": 0.6870659722222222,
+        "worsened": 856
+      },
+      "random_only_first": 477,
+      "same_question": 422
+    },
+    "steps": [
+      {
+        "higher": 563,
+        "learned": {
+          "first": 740,
+          "gained_top1": 305,
+          "improved": 890,
+          "lost_top1": 65,
+          "mrr": 0.5297128797128808,
+          "net_passed": 1.2864583333333333,
+          "observations": 1920,
+          "top1": 0.3854166666666667,
+          "worsened": 350
+        },
+        "learned_only_first": 139,
+        "lower": 388,
+        "prefixes": 384,
+        "random": {
+          "first": 716,
+          "gained_top1": 265,
+          "improved": 738,
+          "lost_top1": 49,
+          "mrr": 0.507600580120112,
+          "net_passed": 0.8536458333333333,
+          "observations": 1920,
+          "top1": 0.3729166666666667,
+          "worsened": 371
+        },
+        "random_only_first": 115,
+        "same_question": 63
+      },
+      {
+        "higher": 545,
+        "learned": {
+          "first": 1010,
+          "gained_top1": 340,
+          "improved": 865,
+          "lost_top1": 70,
+          "mrr": 0.6661715671481299,
+          "net_passed": 1.546875,
+          "observations": 1920,
+          "top1": 0.5260416666666666,
+          "worsened": 155
+        },
+        "learned_only_first": 199,
+        "lower": 283,
+        "prefixes": 384,
+        "random": {
+          "first": 920,
+          "gained_top1": 241,
+          "improved": 703,
+          "lost_top1": 61,
+          "mrr": 0.6181145344817219,
+          "net_passed": 1.0739583333333333,
+          "observations": 1920,
+          "top1": 0.4791666666666667,
+          "worsened": 200
+        },
+        "random_only_first": 109,
+        "same_question": 63
+      },
+      {
+        "higher": 371,
+        "learned": {
+          "first": 1320,
+          "gained_top1": 385,
+          "improved": 630,
+          "lost_top1": 75,
+          "mrr": 0.7894005155723905,
+          "net_passed": 0.7578125,
+          "observations": 1920,
+          "top1": 0.6875,
+          "worsened": 135
+        },
+        "learned_only_first": 231,
+        "lower": 219,
+        "prefixes": 384,
+        "random": {
+          "first": 1205,
+          "gained_top1": 259,
+          "improved": 514,
+          "lost_top1": 64,
+          "mrr": 0.7488424234908609,
+          "net_passed": 0.5661458333333333,
+          "observations": 1920,
+          "top1": 0.6276041666666666,
+          "worsened": 170
+        },
+        "random_only_first": 116,
+        "same_question": 65
+      },
+      {
+        "higher": 231,
+        "learned": {
+          "first": 1620,
+          "gained_top1": 325,
+          "improved": 455,
+          "lost_top1": 25,
+          "mrr": 0.9042607060185184,
+          "net_passed": 0.5390625,
+          "observations": 1920,
+          "top1": 0.84375,
+          "worsened": 40
+        },
+        "learned_only_first": 166,
+        "lower": 91,
+        "prefixes": 384,
+        "random": {
+          "first": 1519,
+          "gained_top1": 230,
+          "improved": 353,
+          "lost_top1": 31,
+          "mrr": 0.8670947383056756,
+          "net_passed": 0.3927083333333333,
+          "observations": 1920,
+          "top1": 0.7911458333333333,
+          "worsened": 70
+        },
+        "random_only_first": 65,
+        "same_question": 90
+      },
+      {
+        "higher": 102,
+        "learned": {
+          "first": 1765,
+          "gained_top1": 175,
+          "improved": 215,
+          "lost_top1": 30,
+          "mrr": 0.9519097222222221,
+          "net_passed": 0.171875,
+          "observations": 1920,
+          "top1": 0.9192708333333334,
+          "worsened": 35
+        },
+        "learned_only_first": 87,
+        "lower": 66,
+        "prefixes": 384,
+        "random": {
+          "first": 1730,
+          "gained_top1": 136,
+          "improved": 179,
+          "lost_top1": 26,
+          "mrr": 0.9412890624999998,
+          "net_passed": 0.14010416666666667,
+          "observations": 1920,
+          "top1": 0.9010416666666666,
+          "worsened": 31
+        },
+        "random_only_first": 52,
+        "same_question": 71
+      },
+      {
+        "higher": 46,
+        "learned": {
+          "first": 1840,
+          "gained_top1": 85,
+          "improved": 110,
+          "lost_top1": 10,
+          "mrr": 0.9772135416666666,
+          "net_passed": 0.08333333333333333,
+          "observations": 1920,
+          "top1": 0.9583333333333334,
+          "worsened": 10
+        },
+        "learned_only_first": 35,
+        "lower": 23,
+        "prefixes": 384,
+        "random": {
+          "first": 1825,
+          "gained_top1": 72,
+          "improved": 95,
+          "lost_top1": 12,
+          "mrr": 0.9718836805555555,
+          "net_passed": 0.0640625,
+          "observations": 1920,
+          "top1": 0.9505208333333334,
+          "worsened": 14
+        },
+        "random_only_first": 20,
+        "same_question": 70
+      }
+    ]
+  },
+  "weak": {
+    "pooled": {
+      "higher": 3565,
+      "learned": {
+        "first": 2685,
+        "gained_top1": 1000,
+        "improved": 5385,
+        "lost_top1": 160,
+        "mrr": 0.4176302544629297,
+        "net_passed": 1.2026909722222223,
+        "observations": 11520,
+        "top1": 0.23307291666666666,
+        "worsened": 1070
+      },
+      "learned_only_first": 695,
+      "lower": 1996,
+      "prefixes": 2304,
+      "random": {
+        "first": 2378,
+        "gained_top1": 717,
+        "improved": 4208,
+        "lost_top1": 184,
+        "mrr": 0.389286496363505,
+        "net_passed": 0.7952256944444445,
+        "observations": 11520,
+        "top1": 0.2064236111111111,
+        "worsened": 1188
+      },
+      "random_only_first": 388,
+      "same_question": 436
+    },
+    "steps": [
+      {
+        "higher": 570,
+        "learned": {
+          "first": 120,
+          "gained_top1": 45,
+          "improved": 925,
+          "lost_top1": 40,
+          "mrr": 0.20881213332385196,
+          "net_passed": 1.0572916666666667,
+          "observations": 1920,
+          "top1": 0.0625,
+          "worsened": 330
+        },
+        "learned_only_first": 37,
+        "lower": 400,
+        "prefixes": 384,
+        "random": {
+          "first": 116,
+          "gained_top1": 47,
+          "improved": 739,
+          "lost_top1": 46,
+          "mrr": 0.2053321688098798,
+          "net_passed": 0.7010416666666667,
+          "observations": 1920,
+          "top1": 0.06041666666666667,
+          "worsened": 369
+        },
+        "random_only_first": 33,
+        "same_question": 63
+      },
+      {
+        "higher": 707,
+        "learned": {
+          "first": 170,
+          "gained_top1": 70,
+          "improved": 1025,
+          "lost_top1": 20,
+          "mrr": 0.2610226217648097,
+          "net_passed": 1.4869791666666667,
+          "observations": 1920,
+          "top1": 0.08854166666666667,
+          "worsened": 265
+        },
+        "learned_only_first": 54,
+        "lower": 394,
+        "prefixes": 384,
+        "random": {
+          "first": 153,
+          "gained_top1": 67,
+          "improved": 808,
+          "lost_top1": 34,
+          "mrr": 0.24552419730154126,
+          "net_passed": 0.9838541666666667,
+          "observations": 1920,
+          "top1": 0.0796875,
+          "worsened": 227
+        },
+        "random_only_first": 37,
+        "same_question": 65
+      },
+      {
+        "higher": 677,
+        "learned": {
+          "first": 250,
+          "gained_top1": 115,
+          "improved": 1025,
+          "lost_top1": 35,
+          "mrr": 0.3315176938223806,
+          "net_passed": 1.5963541666666667,
+          "observations": 1920,
+          "top1": 0.13020833333333334,
+          "worsened": 165
+        },
+        "learned_only_first": 76,
+        "lower": 360,
+        "prefixes": 384,
+        "random": {
+          "first": 232,
+          "gained_top1": 91,
+          "improved": 782,
+          "lost_top1": 29,
+          "mrr": 0.30747836148226776,
+          "net_passed": 1.01875,
+          "observations": 1920,
+          "top1": 0.12083333333333333,
+          "worsened": 205
+        },
+        "random_only_first": 58,
+        "same_question": 63
+      },
+      {
+        "higher": 686,
+        "learned": {
+          "first": 445,
+          "gained_top1": 220,
+          "improved": 980,
+          "lost_top1": 25,
+          "mrr": 0.4471868264837027,
+          "net_passed": 1.4270833333333333,
+          "observations": 1920,
+          "top1": 0.23177083333333334,
+          "worsened": 110
+        },
+        "learned_only_first": 159,
+        "lower": 324,
+        "prefixes": 384,
+        "random": {
+          "first": 374,
+          "gained_top1": 157,
+          "improved": 784,
+          "lost_top1": 33,
+          "mrr": 0.40393742253117293,
+          "net_passed": 0.9588541666666667,
+          "observations": 1920,
+          "top1": 0.19479166666666667,
+          "worsened": 173
+        },
+        "random_only_first": 88,
+        "same_question": 76
+      },
+      {
+        "higher": 575,
+        "learned": {
+          "first": 745,
+          "gained_top1": 315,
+          "improved": 865,
+          "lost_top1": 15,
+          "mrr": 0.5830988455988474,
+          "net_passed": 1.0703125,
+          "observations": 1920,
+          "top1": 0.3880208333333333,
+          "worsened": 115
+        },
+        "learned_only_first": 203,
+        "lower": 256,
+        "prefixes": 384,
+        "random": {
+          "first": 611,
+          "gained_top1": 189,
+          "improved": 624,
+          "lost_top1": 23,
+          "mrr": 0.5236873470857868,
+          "net_passed": 0.6604166666666667,
+          "observations": 1920,
+          "top1": 0.3182291666666667,
+          "worsened": 141
+        },
+        "random_only_first": 69,
+        "same_question": 85
+      },
+      {
+        "higher": 350,
+        "learned": {
+          "first": 955,
+          "gained_top1": 235,
+          "improved": 565,
+          "lost_top1": 25,
+          "mrr": 0.6741434057840313,
+          "net_passed": 0.578125,
+          "observations": 1920,
+          "top1": 0.4973958333333333,
+          "worsened": 85
+        },
+        "learned_only_first": 166,
+        "lower": 262,
+        "prefixes": 384,
+        "random": {
+          "first": 892,
+          "gained_top1": 166,
+          "improved": 471,
+          "lost_top1": 19,
+          "mrr": 0.6497594809704198,
+          "net_passed": 0.4484375,
+          "observations": 1920,
+          "top1": 0.46458333333333335,
+          "worsened": 73
+        },
+        "random_only_first": 103,
+        "same_question": 84
+      }
+    ]
+  }
+}

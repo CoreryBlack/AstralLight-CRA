@@ -1,0 +1,43 @@
+Mon Dec 28 16:18:43 CST 2026
+cargo 1.99.0 (5f94df478 2026-08-27)
+rustc 1.99.0 (b940084d7 2026-09-28)
+      Chipset Model: Apple M5
+      Total Number of Cores: 10
+      Metal Support: Metal 4
+./cpu.ckpt: OK
+./focus.ckpt: OK
+./located.ckpt: OK
+./random.ckpt: OK
+./uniform.ckpt: OK
+./cpu.policy.json: OK
+./focus.policy.json: OK
+./located.policy.json: OK
+./parent.policy.json: OK
+./random.policy.json: OK
+./uniform.policy.json: OK
+02769ad8d71e02db584275f6e2f6b0ea1eca38735fb09ce52e478887bf820208  experiments/runs/cra-primary-four-v3/11/judges/gate.ckpt
+./cpu.ckpt: OK
+./focus.ckpt: OK
+./located.ckpt: OK
+./random.ckpt: OK
+./uniform.ckpt: OK
+./cpu.policy.json: OK
+./focus.policy.json: OK
+./located.policy.json: OK
+./parent.policy.json: OK
+./random.policy.json: OK
+./uniform.policy.json: OK
+928a2b08c4a29c33c3742ed6e0736d10e5f3d6d7c0dfa2f42cacb58c3a0be238  experiments/runs/cra-primary-four-v3/23/judges/gate.ckpt
+./cpu.ckpt: OK
+./focus.ckpt: OK
+./located.ckpt: OK
+./random.ckpt: OK
+./uniform.ckpt: OK
+./cpu.policy.json: OK
+./focus.policy.json: OK
+./located.policy.json: OK
+./parent.policy.json: OK
+./random.policy.json: OK
+./uniform.policy.json: OK
+7af80fd9f09e129a85f243b69763a21edadf94386e6b71d6c2d54e3c48ae61bb  experiments/runs/cra-primary-four-v3/37/judges/gate.ckpt
+All reports matched after reload.

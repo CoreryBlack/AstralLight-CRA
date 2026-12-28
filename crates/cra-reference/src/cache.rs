@@ -38,6 +38,19 @@ impl FixedStream<'_> {
     }
 
     pub fn push(&mut self, token: Option<(u32, &[f64])>) -> Result<TokenTrace, Error> {
+        self.push_row(token, true)
+    }
+
+    /// Compute the same increment without retaining diagnostic head traces.
+    pub fn push_increment(&mut self, token: Option<(u32, &[f64])>) -> Result<Vec<f64>, Error> {
+        self.push_row(token, false).map(|row| row.increment)
+    }
+
+    fn push_row(
+        &mut self,
+        token: Option<(u32, &[f64])>,
+        traced: bool,
+    ) -> Result<TokenTrace, Error> {
         if self.failed || self.rows == self.limit {
             return Err(Error::Config("stream failed or exceeded its row limit"));
         }
@@ -46,7 +59,7 @@ impl FixedStream<'_> {
                 return Err(Error::Shape("normalized activation"));
             }
             finite(activation, "normalized activation")?;
-            match self.append(segment, activation) {
+            match self.append(segment, activation, traced) {
                 Ok(trace) => trace,
                 Err(error) => {
                     self.failed = true;
@@ -63,19 +76,25 @@ impl FixedStream<'_> {
         Ok(output)
     }
 
-    fn append(&mut self, segment: u32, activation: &[f64]) -> Result<TokenTrace, Error> {
+    fn append(
+        &mut self,
+        segment: u32,
+        activation: &[f64],
+        traced: bool,
+    ) -> Result<TokenTrace, Error> {
         let config = self.layer.config;
-        let mut heads = Vec::with_capacity(self.per_head.len());
+        let mut heads = Vec::new();
+        let mut concat = Vec::new();
         for (head, cache) in self.layer.heads.iter().zip(&mut self.per_head) {
             let prefix = cache.entry(segment).or_default();
             let projected = head.project(activation, self.rows, prefix.len(), config.rope_base)?;
             prefix.push(projected);
-            heads.push(head.forward_position(activation, prefix, config)?);
+            let trace = head.forward_position(activation, prefix, config)?;
+            concat.extend_from_slice(&trace.pooled);
+            if traced {
+                heads.push(trace);
+            }
         }
-        let concat = heads
-            .iter()
-            .flat_map(|head| head.pooled.iter().copied())
-            .collect::<Vec<_>>();
         let increment = self.layer.output.apply(&concat);
         finite(&increment, "attention increment")?;
         Ok(TokenTrace { increment, heads })

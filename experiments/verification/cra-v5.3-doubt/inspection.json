@@ -1,0 +1,357 @@
+{
+  "lost_correct": {
+    "confirmed": false,
+    "initial_new": 10,
+    "initial_questions": [
+      [
+        33,
+        2,
+        2
+      ],
+      [
+        22,
+        2,
+        3
+      ],
+      [
+        22,
+        1,
+        8
+      ],
+      [
+        36,
+        3,
+        4
+      ]
+    ],
+    "injected": 18,
+    "line": 275,
+    "old_leaders": [
+      18,
+      18,
+      18
+    ],
+    "seed": "23",
+    "steps": [
+      {
+        "claims": [
+          18,
+          10
+        ],
+        "correct": 19,
+        "input": [
+          26,
+          1,
+          7
+        ],
+        "observed": 15,
+        "rival_minus_incumbent": -9.18711344209207,
+        "rule": 2,
+        "slot": 3,
+        "updated_new": 24,
+        "updated_old": 18
+      },
+      {
+        "claims": [
+          18,
+          24
+        ],
+        "correct": 2,
+        "input": [
+          8,
+          1,
+          6
+        ],
+        "observed": 2,
+        "rival_minus_incumbent": -12.366685734387936,
+        "rule": 3,
+        "slot": 3,
+        "updated_new": 24,
+        "updated_old": 18
+      },
+      {
+        "claims": [
+          18,
+          24
+        ],
+        "correct": 11,
+        "input": [
+          18,
+          1,
+          7
+        ],
+        "observed": 9,
+        "rival_minus_incumbent": -9.159864665868167,
+        "rule": 2,
+        "slot": 1,
+        "updated_new": 24,
+        "updated_old": 18
+      },
+      {
+        "claims": [
+          18,
+          24
+        ],
+        "correct": 99,
+        "input": [
+          33,
+          2,
+          3
+        ],
+        "observed": null,
+        "rival_minus_incumbent": 39.856220518036494,
+        "rule": 2,
+        "slot": 1,
+        "updated_new": 24,
+        "updated_old": 18
+      }
+    ]
+  },
+  "mask_check": {
+    "identical_arm": 1920,
+    "same_order": 1920,
+    "windows": 1920
+  },
+  "missed": {
+    "confirmed": false,
+    "initial_new": 20,
+    "initial_questions": [
+      [
+        70,
+        3,
+        7
+      ],
+      [
+        72,
+        3,
+        2
+      ],
+      [
+        19,
+        1,
+        9
+      ],
+      [
+        23,
+        1,
+        2
+      ]
+    ],
+    "injected": 20,
+    "line": 199,
+    "old_leaders": [
+      18,
+      18,
+      18
+    ],
+    "seed": "23",
+    "steps": [
+      {
+        "claims": [
+          18,
+          20
+        ],
+        "correct": 19,
+        "input": [
+          26,
+          1,
+          7
+        ],
+        "observed": 14,
+        "rival_minus_incumbent": -149.04219919628704,
+        "rule": 2,
+        "slot": 3,
+        "updated_new": 24,
+        "updated_old": 24
+      },
+      {
+        "claims": [
+          24,
+          10
+        ],
+        "correct": 4,
+        "input": [
+          4,
+          1,
+          0
+        ],
+        "observed": 4,
+        "rival_minus_incumbent": 6.438579105792311,
+        "rule": 3,
+        "slot": 3,
+        "updated_new": 24,
+        "updated_old": 18
+      },
+      {
+        "claims": [
+          18,
+          24
+        ],
+        "correct": 41,
+        "input": [
+          43,
+          1,
+          2
+        ],
+        "observed": 25,
+        "rival_minus_incumbent": -2.484410552316277,
+        "rule": 2,
+        "slot": 3,
+        "updated_new": 24,
+        "updated_old": 18
+      },
+      {
+        "claims": [
+          18,
+          24
+        ],
+        "correct": 28,
+        "input": [
+          31,
+          1,
+          3
+        ],
+        "observed": 17,
+        "rival_minus_incumbent": -17.936857520175458,
+        "rule": 2,
+        "slot": 1,
+        "updated_new": 24,
+        "updated_old": 18
+      }
+    ]
+  },
+  "persistent_wrong": {
+    "both_wrong_recovered": 58,
+    "new_correct_lost": 1,
+    "original_vs_true": 70,
+    "original_vs_true_and_supported": 57
+  },
+  "recovered": {
+    "confirmed": true,
+    "initial_new": 21,
+    "initial_questions": [
+      [
+        42,
+        3,
+        6
+      ],
+      [
+        36,
+        3,
+        4
+      ],
+      [
+        6,
+        3,
+        1
+      ],
+      [
+        25,
+        1,
+        4
+      ]
+    ],
+    "injected": 17,
+    "line": 18,
+    "old_leaders": [
+      8,
+      8,
+      8
+    ],
+    "seed": "11",
+    "steps": [
+      {
+        "claims": [
+          8,
+          21
+        ],
+        "correct": 15,
+        "input": [
+          21,
+          1,
+          6
+        ],
+        "observed": 22,
+        "rival_minus_incumbent": -656.4593411203327,
+        "rule": 2,
+        "slot": 0,
+        "updated_new": 21,
+        "updated_old": 8
+      },
+      {
+        "claims": [
+          8,
+          21
+        ],
+        "correct": 19,
+        "input": [
+          25,
+          1,
+          6
+        ],
+        "observed": 24,
+        "rival_minus_incumbent": -532.3577746312417,
+        "rule": 2,
+        "slot": 0,
+        "updated_new": 17,
+        "updated_old": 8
+      },
+      {
+        "claims": [
+          8,
+          17
+        ],
+        "correct": 24,
+        "input": [
+          26,
+          1,
+          2
+        ],
+        "observed": 24,
+        "rival_minus_incumbent": -228.8023662028493,
+        "rule": 2,
+        "slot": 0,
+        "updated_new": 17,
+        "updated_old": 8
+      },
+      {
+        "claims": [
+          8,
+          17
+        ],
+        "correct": 10,
+        "input": [
+          16,
+          1,
+          6
+        ],
+        "observed": 8,
+        "rival_minus_incumbent": 45.58615210032859,
+        "rule": 2,
+        "slot": 0,
+        "updated_new": 17,
+        "updated_old": 8
+      }
+    ]
+  },
+  "routes": {
+    "11": [
+      0,
+      294,
+      2266,
+      0
+    ],
+    "23": [
+      0,
+      0,
+      870,
+      1690
+    ],
+    "37": [
+      1280,
+      1280,
+      0,
+      0
+    ]
+  }
+}

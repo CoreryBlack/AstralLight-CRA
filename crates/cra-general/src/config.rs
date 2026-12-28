@@ -12,6 +12,10 @@
 
 use crate::error::{Error, Result};
 
+/// Maximum number of shared-parameter state-refinement rounds in one core.
+/// This also bounds work when loading an untrusted checkpoint.
+pub const MAX_LM_ROUNDS: usize = 16;
+
 /// Configuration for one `GeneralCra` core.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub struct CoreConfig {
@@ -60,6 +64,7 @@ impl CoreConfig {
                 return Err(Error::Config(format!("{field} must be a positive integer")));
             }
         }
+        validate_core_parameter_dimensions(self.input_width, self.width, self.slots)?;
         Ok(())
     }
 }
@@ -112,6 +117,13 @@ impl LmConfig {
                 return Err(Error::Config(format!("{field} must be a positive integer")));
             }
         }
+        validate_core_parameter_dimensions(self.width, self.width, self.slots)?;
+        self.vocab_size
+            .checked_mul(self.width)
+            .and_then(|_| self.max_tokens.checked_mul(self.width))
+            .ok_or_else(|| {
+                Error::Overflow("language-model parameter dimensions overflow".into())
+            })?;
         Ok(())
     }
 
@@ -130,6 +142,33 @@ impl LmConfig {
             max_tokens: self.max_tokens,
         }
     }
+}
+
+/// Check every derived extent used by the core parameter shapes before those
+/// shapes are built or used to allocate tensors.
+fn validate_core_parameter_dimensions(
+    input_width: usize,
+    width: usize,
+    slots: usize,
+) -> Result<()> {
+    let twice_width = width
+        .checked_mul(2)
+        .ok_or_else(|| Error::Overflow("core parameter dimensions overflow".into()))?;
+    let read_gate_width = input_width
+        .checked_add(width)
+        .ok_or_else(|| Error::Overflow("core parameter dimensions overflow".into()))?;
+    let write_gate_width = input_width
+        .checked_add(twice_width)
+        .ok_or_else(|| Error::Overflow("core parameter dimensions overflow".into()))?;
+    width
+        .checked_mul(input_width)
+        .and_then(|_| slots.checked_mul(width))
+        .and_then(|_| width.checked_mul(width))
+        .and_then(|_| width.checked_mul(twice_width))
+        .and_then(|_| width.checked_mul(read_gate_width))
+        .and_then(|_| width.checked_mul(write_gate_width))
+        .ok_or_else(|| Error::Overflow("core parameter tensor dimensions overflow".into()))?;
+    Ok(())
 }
 
 #[cfg(test)]
@@ -201,5 +240,21 @@ mod tests {
             config.validate(),
             Err(Error::Config("width must be a positive integer".into()))
         );
+    }
+
+    #[test]
+    fn configs_reject_derived_shape_overflow() {
+        assert!(matches!(
+            CoreConfig::new(usize::MAX, 1, 1, 1, 1),
+            Err(Error::Overflow(_))
+        ));
+        assert!(matches!(
+            CoreConfig::new(1, usize::MAX, 1, 1, 1),
+            Err(Error::Overflow(_))
+        ));
+        assert!(matches!(
+            LmConfig::new(8, usize::MAX, 1, 1, 1),
+            Err(Error::Overflow(_))
+        ));
     }
 }

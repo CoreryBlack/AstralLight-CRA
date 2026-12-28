@@ -66,6 +66,7 @@ use crate::weights::{CORE_PARAM_ORDER, Weights};
 
 pub(crate) mod backward;
 pub(crate) mod build;
+pub(crate) mod incremental;
 
 pub use backward::Gradients;
 
@@ -259,6 +260,17 @@ impl GeneralCra {
     ///
     /// See the module docs for the exact validation order and messages.
     pub fn forward(&self, batch: &Batch, causal: bool) -> Result<Forward> {
+        self.forward_impl(batch, causal, false)
+    }
+
+    /// Apply the same core using a source-mask and selected-pair tape path.
+    /// This omits the `[B,T,S,T,T]` pair-score node and its slot-expanded mask;
+    /// `Forward::value("pair_scores")` is therefore unavailable in this mode.
+    pub fn forward_low_memory(&self, batch: &Batch, causal: bool) -> Result<Forward> {
+        self.forward_impl(batch, causal, true)
+    }
+
+    fn forward_impl(&self, batch: &Batch, causal: bool, low_memory_pairs: bool) -> Result<Forward> {
         let input_width = self.config.input_width;
         let shape = batch.x.shape();
 
@@ -354,6 +366,7 @@ impl GeneralCra {
             input,
             &valid,
             causal,
+            low_memory_pairs,
         )?;
 
         // `Built.selection` is either the raw `Selection` or an already-shaped

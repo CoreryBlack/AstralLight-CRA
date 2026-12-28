@@ -5,10 +5,18 @@ edition.workspace = true
 rust-version.workspace = true
 publish = false
 
-[dev-dependencies]
+[features]
+default = []
+accelerate = ["dep:cra-accelerate"]
+cuda = ["dep:cra-gpu"]
+
+[dependencies]
+cra-gpu = { path = "../cra-gpu", optional = true }
+jpeg-decoder = { version = "=0.3.1", default-features = false }
 serde = { version = "1.0", features = ["derive"] }
-# `float_roundtrip` is required by the bitwise initialization fixture: the
-# default fast float parser may be one ulp off, which is invisible to the
-# tolerance-based parity tests but not to `lm_init.json`.
+# Also used by bitwise float fixtures; retain round-trip parsing precision.
 serde_json = { version = "1.0", features = ["float_roundtrip"] }
 sha2 = "0.10"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+cra-accelerate = { path = "../cra-accelerate", optional = true }

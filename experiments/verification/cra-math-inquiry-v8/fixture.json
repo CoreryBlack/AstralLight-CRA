@@ -1,0 +1,3594 @@
+{
+  "optimizer_steps": 0,
+  "worlds": {
+    "A": {
+      "addition": {
+        "answer": "10",
+        "example_graphs": [
+          {
+            "edges": {
+              "4": [
+                1,
+                2
+              ],
+              "5": [
+                4,
+                3
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "4": [
+                1,
+                5
+              ],
+              "5": [
+                2,
+                3
+              ]
+            },
+            "root": 4
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "holdout": {
+        "abstentions": 0,
+        "ambiguous_graphs": 79,
+        "correct": 128,
+        "total": 128,
+        "true_graph_retained": 128
+      },
+      "literal_only": {
+        "ambiguous_graphs": 79,
+        "calls": 90,
+        "correct": 115,
+        "remaining": 256
+      },
+      "mixed": {
+        "answer": "4",
+        "example_graphs": [
+          {
+            "edges": {
+              "5": [
+                1,
+                2
+              ],
+              "6": [
+                5,
+                3
+              ],
+              "7": [
+                6,
+                4
+              ]
+            },
+            "root": 7
+          },
+          {
+            "edges": {
+              "5": [
+                1,
+                2
+              ],
+              "6": [
+                5,
+                7
+              ],
+              "7": [
+                3,
+                4
+              ]
+            },
+            "root": 6
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "study": {
+        "calls": 90,
+        "findings": [
+          {
+            "after": 224,
+            "before": 256,
+            "check_question": "17*19*23/29*31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "**/*",
+              "word": "*/*"
+            },
+            "possible_checks": [
+              "230299/29",
+              "7429/899"
+            ],
+            "reused": false
+          },
+          {
+            "after": 196,
+            "before": 224,
+            "check_question": "17*19+23-29+31",
+            "first_call": 88,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*+-+",
+              "word": "+-+"
+            },
+            "possible_checks": [
+              "286",
+              "348"
+            ],
+            "reused": false
+          }
+        ],
+        "initial": 256,
+        "initial_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "inspected": 448,
+        "local_calls": 84,
+        "remaining": 196,
+        "remaining_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "transcript": [
+          {
+            "answer": "30",
+            "expression": "2*3*5"
+          },
+          {
+            "answer": "30",
+            "expression": "2*(3*5)"
+          },
+          {
+            "answer": "30",
+            "expression": "(2*3)*5"
+          },
+          {
+            "answer": "11",
+            "expression": "2*3+5"
+          },
+          {
+            "answer": "22",
+            "expression": "3*5+7"
+          },
+          {
+            "answer": "16",
+            "expression": "2*(3+5)"
+          },
+          {
+            "answer": "36",
+            "expression": "3*(5+7)"
+          },
+          {
+            "answer": "11",
+            "expression": "(2*3)+5"
+          },
+          {
+            "answer": "22",
+            "expression": "(3*5)+7"
+          },
+          {
+            "answer": "1",
+            "expression": "2*3-5"
+          },
+          {
+            "answer": "8",
+            "expression": "3*5-7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*(3-5)"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*(5-7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2*3)-5"
+          },
+          {
+            "answer": "8",
+            "expression": "(3*5)-7"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*3/5"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*(3/5)"
+          },
+          {
+            "answer": "6/5",
+            "expression": "(2*3)/5"
+          },
+          {
+            "answer": "17",
+            "expression": "2+3*5"
+          },
+          {
+            "answer": "38",
+            "expression": "3+5*7"
+          },
+          {
+            "answer": "17",
+            "expression": "2+(3*5)"
+          },
+          {
+            "answer": "38",
+            "expression": "3+(5*7)"
+          },
+          {
+            "answer": "25",
+            "expression": "(2+3)*5"
+          },
+          {
+            "answer": "56",
+            "expression": "(3+5)*7"
+          },
+          {
+            "answer": "10",
+            "expression": "2+3+5"
+          },
+          {
+            "answer": "10",
+            "expression": "2+(3+5)"
+          },
+          {
+            "answer": "10",
+            "expression": "(2+3)+5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+(3-5)"
+          },
+          {
+            "answer": "0",
+            "expression": "(2+3)-5"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+3/5"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+5/7"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+(3/5)"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+(5/7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2+3)/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "(3+5)/7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-3*5"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-5*7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-(3*5)"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-(5*7)"
+          },
+          {
+            "answer": "-5",
+            "expression": "(2-3)*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "(3-5)*7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-3+5"
+          },
+          {
+            "answer": "5",
+            "expression": "3-5+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-(3+5)"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-(5+7)"
+          },
+          {
+            "answer": "4",
+            "expression": "(2-3)+5"
+          },
+          {
+            "answer": "5",
+            "expression": "(3-5)+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5-7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-(3-5)"
+          },
+          {
+            "answer": "5",
+            "expression": "3-(5-7)"
+          },
+          {
+            "answer": "-6",
+            "expression": "(2-3)-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "(3-5)-7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-3/5"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-5/7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-(3/5)"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-(5/7)"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "(2-3)/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "(3-5)/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/3*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/5*7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/(3*5)"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/(5*7)"
+          },
+          {
+            "answer": "10/3",
+            "expression": "(2/3)*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "(3/5)*7"
+          },
+          {
+            "answer": "17/3",
+            "expression": "2/3+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "3/5+7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/(3+5)"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/(5+7)"
+          },
+          {
+            "answer": "17/3",
+            "expression": "(2/3)+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "(3/5)+7"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "2/3-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "3/5-7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/(3-5)"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/(5-7)"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "(2/3)-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "(3/5)-7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/(3/5)"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/(5/7)"
+          },
+          {
+            "answer": "2/15",
+            "expression": "(2/3)/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "(3/5)/7"
+          },
+          {
+            "answer": "42/5",
+            "expression": "2*3/5*7"
+          },
+          {
+            "answer": "715/7",
+            "expression": "13*11/7*5"
+          },
+          {
+            "answer": "230299/29",
+            "expression": "17*19*23/29*31"
+          },
+          {
+            "answer": "7",
+            "expression": "2+3-5+7"
+          },
+          {
+            "answer": "22",
+            "expression": "13+11-7+5"
+          },
+          {
+            "answer": "348",
+            "expression": "17*19+23-29+31"
+          }
+        ],
+        "verifier_search": 3
+      }
+    },
+    "B": {
+      "addition": {
+        "answer": "10",
+        "example_graphs": [
+          {
+            "edges": {
+              "4": [
+                1,
+                2
+              ],
+              "5": [
+                4,
+                3
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "4": [
+                1,
+                5
+              ],
+              "5": [
+                2,
+                3
+              ]
+            },
+            "root": 4
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "holdout": {
+        "abstentions": 0,
+        "ambiguous_graphs": 84,
+        "correct": 128,
+        "total": 128,
+        "true_graph_retained": 128
+      },
+      "literal_only": {
+        "ambiguous_graphs": 85,
+        "calls": 90,
+        "correct": 108,
+        "remaining": 256
+      },
+      "mixed": {
+        "answer": "2",
+        "example_graphs": [
+          {
+            "edges": {
+              "5": [
+                1,
+                7
+              ],
+              "6": [
+                2,
+                3
+              ],
+              "7": [
+                6,
+                4
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "5": [
+                1,
+                6
+              ],
+              "6": [
+                2,
+                7
+              ],
+              "7": [
+                3,
+                4
+              ]
+            },
+            "root": 5
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "study": {
+        "calls": 90,
+        "findings": [
+          {
+            "after": 224,
+            "before": 256,
+            "check_question": "17*19*23/29*31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "**/*",
+              "word": "*/*"
+            },
+            "possible_checks": [
+              "230299/29",
+              "7429/899"
+            ],
+            "reused": false
+          },
+          {
+            "after": 196,
+            "before": 224,
+            "check_question": "17*19+23-29+31",
+            "first_call": 88,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*+-+",
+              "word": "+-+"
+            },
+            "possible_checks": [
+              "-306",
+              "748"
+            ],
+            "reused": false
+          }
+        ],
+        "initial": 256,
+        "initial_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "inspected": 448,
+        "local_calls": 84,
+        "remaining": 196,
+        "remaining_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "transcript": [
+          {
+            "answer": "30",
+            "expression": "2*3*5"
+          },
+          {
+            "answer": "30",
+            "expression": "2*(3*5)"
+          },
+          {
+            "answer": "30",
+            "expression": "(2*3)*5"
+          },
+          {
+            "answer": "16",
+            "expression": "2*3+5"
+          },
+          {
+            "answer": "36",
+            "expression": "3*5+7"
+          },
+          {
+            "answer": "16",
+            "expression": "2*(3+5)"
+          },
+          {
+            "answer": "36",
+            "expression": "3*(5+7)"
+          },
+          {
+            "answer": "11",
+            "expression": "(2*3)+5"
+          },
+          {
+            "answer": "22",
+            "expression": "(3*5)+7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*3-5"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*5-7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*(3-5)"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*(5-7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2*3)-5"
+          },
+          {
+            "answer": "8",
+            "expression": "(3*5)-7"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*3/5"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*(3/5)"
+          },
+          {
+            "answer": "6/5",
+            "expression": "(2*3)/5"
+          },
+          {
+            "answer": "25",
+            "expression": "2+3*5"
+          },
+          {
+            "answer": "56",
+            "expression": "3+5*7"
+          },
+          {
+            "answer": "17",
+            "expression": "2+(3*5)"
+          },
+          {
+            "answer": "38",
+            "expression": "3+(5*7)"
+          },
+          {
+            "answer": "25",
+            "expression": "(2+3)*5"
+          },
+          {
+            "answer": "56",
+            "expression": "(3+5)*7"
+          },
+          {
+            "answer": "10",
+            "expression": "2+3+5"
+          },
+          {
+            "answer": "10",
+            "expression": "2+(3+5)"
+          },
+          {
+            "answer": "10",
+            "expression": "(2+3)+5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+(3-5)"
+          },
+          {
+            "answer": "0",
+            "expression": "(2+3)-5"
+          },
+          {
+            "answer": "1",
+            "expression": "2+3/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "3+5/7"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+(3/5)"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+(5/7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2+3)/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "(3+5)/7"
+          },
+          {
+            "answer": "-5",
+            "expression": "2-3*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "3-5*7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-(3*5)"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-(5*7)"
+          },
+          {
+            "answer": "-5",
+            "expression": "(2-3)*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "(3-5)*7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-3+5"
+          },
+          {
+            "answer": "5",
+            "expression": "3-5+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-(3+5)"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-(5+7)"
+          },
+          {
+            "answer": "4",
+            "expression": "(2-3)+5"
+          },
+          {
+            "answer": "5",
+            "expression": "(3-5)+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5-7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-(3-5)"
+          },
+          {
+            "answer": "5",
+            "expression": "3-(5-7)"
+          },
+          {
+            "answer": "-6",
+            "expression": "(2-3)-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "(3-5)-7"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "2-3/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "3-5/7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-(3/5)"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-(5/7)"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "(2-3)/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "(3-5)/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/3*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/5*7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/(3*5)"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/(5*7)"
+          },
+          {
+            "answer": "10/3",
+            "expression": "(2/3)*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "(3/5)*7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/3+5"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/5+7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/(3+5)"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/(5+7)"
+          },
+          {
+            "answer": "17/3",
+            "expression": "(2/3)+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "(3/5)+7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/3-5"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/5-7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/(3-5)"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/(5-7)"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "(2/3)-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "(3/5)-7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/(3/5)"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/(5/7)"
+          },
+          {
+            "answer": "2/15",
+            "expression": "(2/3)/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "(3/5)/7"
+          },
+          {
+            "answer": "42/5",
+            "expression": "2*3/5*7"
+          },
+          {
+            "answer": "715/7",
+            "expression": "13*11/7*5"
+          },
+          {
+            "answer": "230299/29",
+            "expression": "17*19*23/29*31"
+          },
+          {
+            "answer": "7",
+            "expression": "2+3-5+7"
+          },
+          {
+            "answer": "22",
+            "expression": "13+11-7+5"
+          },
+          {
+            "answer": "748",
+            "expression": "17*19+23-29+31"
+          }
+        ],
+        "verifier_search": 3
+      }
+    },
+    "C": {
+      "addition": {
+        "answer": "10",
+        "example_graphs": [
+          {
+            "edges": {
+              "4": [
+                1,
+                2
+              ],
+              "5": [
+                4,
+                3
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "4": [
+                1,
+                5
+              ],
+              "5": [
+                2,
+                3
+              ]
+            },
+            "root": 4
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "holdout": {
+        "abstentions": 0,
+        "ambiguous_graphs": 65,
+        "correct": 128,
+        "total": 128,
+        "true_graph_retained": 128
+      },
+      "literal_only": {
+        "ambiguous_graphs": 65,
+        "calls": 84,
+        "correct": 128,
+        "remaining": 256
+      },
+      "mixed": {
+        "answer": "2",
+        "example_graphs": [
+          {
+            "edges": {
+              "5": [
+                1,
+                7
+              ],
+              "6": [
+                2,
+                3
+              ],
+              "7": [
+                6,
+                4
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "5": [
+                1,
+                6
+              ],
+              "6": [
+                2,
+                7
+              ],
+              "7": [
+                3,
+                4
+              ]
+            },
+            "root": 5
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "study": {
+        "calls": 84,
+        "findings": [],
+        "initial": 256,
+        "initial_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "inspected": 320,
+        "local_calls": 84,
+        "remaining": 256,
+        "remaining_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "transcript": [
+          {
+            "answer": "30",
+            "expression": "2*3*5"
+          },
+          {
+            "answer": "30",
+            "expression": "2*(3*5)"
+          },
+          {
+            "answer": "30",
+            "expression": "(2*3)*5"
+          },
+          {
+            "answer": "16",
+            "expression": "2*3+5"
+          },
+          {
+            "answer": "36",
+            "expression": "3*5+7"
+          },
+          {
+            "answer": "16",
+            "expression": "2*(3+5)"
+          },
+          {
+            "answer": "36",
+            "expression": "3*(5+7)"
+          },
+          {
+            "answer": "11",
+            "expression": "(2*3)+5"
+          },
+          {
+            "answer": "22",
+            "expression": "(3*5)+7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*3-5"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*5-7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*(3-5)"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*(5-7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2*3)-5"
+          },
+          {
+            "answer": "8",
+            "expression": "(3*5)-7"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*3/5"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*(3/5)"
+          },
+          {
+            "answer": "6/5",
+            "expression": "(2*3)/5"
+          },
+          {
+            "answer": "17",
+            "expression": "2+3*5"
+          },
+          {
+            "answer": "38",
+            "expression": "3+5*7"
+          },
+          {
+            "answer": "17",
+            "expression": "2+(3*5)"
+          },
+          {
+            "answer": "38",
+            "expression": "3+(5*7)"
+          },
+          {
+            "answer": "25",
+            "expression": "(2+3)*5"
+          },
+          {
+            "answer": "56",
+            "expression": "(3+5)*7"
+          },
+          {
+            "answer": "10",
+            "expression": "2+3+5"
+          },
+          {
+            "answer": "10",
+            "expression": "2+(3+5)"
+          },
+          {
+            "answer": "10",
+            "expression": "(2+3)+5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+(3-5)"
+          },
+          {
+            "answer": "0",
+            "expression": "(2+3)-5"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+3/5"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+5/7"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+(3/5)"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+(5/7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2+3)/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "(3+5)/7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-3*5"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-5*7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-(3*5)"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-(5*7)"
+          },
+          {
+            "answer": "-5",
+            "expression": "(2-3)*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "(3-5)*7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3+5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-(3+5)"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-(5+7)"
+          },
+          {
+            "answer": "4",
+            "expression": "(2-3)+5"
+          },
+          {
+            "answer": "5",
+            "expression": "(3-5)+7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-3-5"
+          },
+          {
+            "answer": "5",
+            "expression": "3-5-7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-(3-5)"
+          },
+          {
+            "answer": "5",
+            "expression": "3-(5-7)"
+          },
+          {
+            "answer": "-6",
+            "expression": "(2-3)-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "(3-5)-7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-3/5"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-5/7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-(3/5)"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-(5/7)"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "(2-3)/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "(3-5)/7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3*5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5*7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/(3*5)"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/(5*7)"
+          },
+          {
+            "answer": "10/3",
+            "expression": "(2/3)*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "(3/5)*7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/3+5"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/5+7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/(3+5)"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/(5+7)"
+          },
+          {
+            "answer": "17/3",
+            "expression": "(2/3)+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "(3/5)+7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/3-5"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/5-7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/(3-5)"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/(5-7)"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "(2/3)-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "(3/5)-7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/3/5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/5/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/(3/5)"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/(5/7)"
+          },
+          {
+            "answer": "2/15",
+            "expression": "(2/3)/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "(3/5)/7"
+          }
+        ],
+        "verifier_search": 0
+      }
+    },
+    "D": {
+      "addition": {
+        "answer": "10",
+        "example_graphs": [
+          {
+            "edges": {
+              "4": [
+                1,
+                2
+              ],
+              "5": [
+                4,
+                3
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "4": [
+                1,
+                5
+              ],
+              "5": [
+                2,
+                3
+              ]
+            },
+            "root": 4
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "holdout": {
+        "abstentions": 0,
+        "ambiguous_graphs": 45,
+        "correct": 128,
+        "total": 128,
+        "true_graph_retained": 128
+      },
+      "literal_only": {
+        "ambiguous_graphs": 79,
+        "calls": 96,
+        "correct": 111,
+        "remaining": 256
+      },
+      "mixed": {
+        "answer": "4",
+        "example_graphs": [
+          {
+            "edges": {
+              "5": [
+                1,
+                2
+              ],
+              "6": [
+                5,
+                3
+              ],
+              "7": [
+                6,
+                4
+              ]
+            },
+            "root": 7
+          }
+        ],
+        "graphs": 1,
+        "numeric_alternatives": 1
+      },
+      "study": {
+        "calls": 96,
+        "findings": [
+          {
+            "after": 128,
+            "before": 256,
+            "check_question": "17*19+23*29/31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "verifier": "*+*/",
+              "word": "+*/"
+            },
+            "possible_checks": [
+              "10680/31",
+              "990/31"
+            ],
+            "reused": false
+          },
+          {
+            "after": 32,
+            "before": 128,
+            "check_question": "17+19+23-29*31",
+            "first_call": 88,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "++-*",
+              "word": "+-*"
+            },
+            "possible_checks": [
+              "-150",
+              "-840",
+              "930"
+            ],
+            "reused": false
+          },
+          {
+            "after": 16,
+            "before": 32,
+            "check_question": "17*19-23*29+31",
+            "first_call": 91,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*-*+",
+              "word": "-*+"
+            },
+            "possible_checks": [
+              "-1941",
+              "-4080"
+            ],
+            "reused": false
+          },
+          {
+            "after": 8,
+            "before": 16,
+            "check_question": "17*19*23+29-31*17",
+            "first_call": 94,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  4
+                ],
+                [
+                  8,
+                  5
+                ]
+              ],
+              "verifier": "**+-*",
+              "word": "*+-*"
+            },
+            "possible_checks": [
+              "126259",
+              "7395"
+            ],
+            "reused": false
+          }
+        ],
+        "initial": 256,
+        "initial_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "inspected": 832,
+        "local_calls": 84,
+        "remaining": 8,
+        "remaining_local_disputes": [
+          "++",
+          "**"
+        ],
+        "transcript": [
+          {
+            "answer": "30",
+            "expression": "2*3*5"
+          },
+          {
+            "answer": "30",
+            "expression": "2*(3*5)"
+          },
+          {
+            "answer": "30",
+            "expression": "(2*3)*5"
+          },
+          {
+            "answer": "11",
+            "expression": "2*3+5"
+          },
+          {
+            "answer": "22",
+            "expression": "3*5+7"
+          },
+          {
+            "answer": "16",
+            "expression": "2*(3+5)"
+          },
+          {
+            "answer": "36",
+            "expression": "3*(5+7)"
+          },
+          {
+            "answer": "11",
+            "expression": "(2*3)+5"
+          },
+          {
+            "answer": "22",
+            "expression": "(3*5)+7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*3-5"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*5-7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*(3-5)"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*(5-7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2*3)-5"
+          },
+          {
+            "answer": "8",
+            "expression": "(3*5)-7"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*3/5"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*(3/5)"
+          },
+          {
+            "answer": "6/5",
+            "expression": "(2*3)/5"
+          },
+          {
+            "answer": "17",
+            "expression": "2+3*5"
+          },
+          {
+            "answer": "38",
+            "expression": "3+5*7"
+          },
+          {
+            "answer": "17",
+            "expression": "2+(3*5)"
+          },
+          {
+            "answer": "38",
+            "expression": "3+(5*7)"
+          },
+          {
+            "answer": "25",
+            "expression": "(2+3)*5"
+          },
+          {
+            "answer": "56",
+            "expression": "(3+5)*7"
+          },
+          {
+            "answer": "10",
+            "expression": "2+3+5"
+          },
+          {
+            "answer": "10",
+            "expression": "2+(3+5)"
+          },
+          {
+            "answer": "10",
+            "expression": "(2+3)+5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+(3-5)"
+          },
+          {
+            "answer": "0",
+            "expression": "(2+3)-5"
+          },
+          {
+            "answer": "1",
+            "expression": "2+3/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "3+5/7"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+(3/5)"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+(5/7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2+3)/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "(3+5)/7"
+          },
+          {
+            "answer": "-5",
+            "expression": "2-3*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "3-5*7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-(3*5)"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-(5*7)"
+          },
+          {
+            "answer": "-5",
+            "expression": "(2-3)*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "(3-5)*7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3+5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-(3+5)"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-(5+7)"
+          },
+          {
+            "answer": "4",
+            "expression": "(2-3)+5"
+          },
+          {
+            "answer": "5",
+            "expression": "(3-5)+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5-7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-(3-5)"
+          },
+          {
+            "answer": "5",
+            "expression": "3-(5-7)"
+          },
+          {
+            "answer": "-6",
+            "expression": "(2-3)-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "(3-5)-7"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "2-3/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "3-5/7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-(3/5)"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-(5/7)"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "(2-3)/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "(3-5)/7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3*5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5*7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/(3*5)"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/(5*7)"
+          },
+          {
+            "answer": "10/3",
+            "expression": "(2/3)*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "(3/5)*7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/3+5"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/5+7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/(3+5)"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/(5+7)"
+          },
+          {
+            "answer": "17/3",
+            "expression": "(2/3)+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "(3/5)+7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/3-5"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/5-7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/(3-5)"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/(5-7)"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "(2/3)-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "(3/5)-7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/(3/5)"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/(5/7)"
+          },
+          {
+            "answer": "2/15",
+            "expression": "(2/3)/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "(3/5)/7"
+          },
+          {
+            "answer": "17/7",
+            "expression": "2+3*5/7"
+          },
+          {
+            "answer": "18",
+            "expression": "13+11*7/5"
+          },
+          {
+            "answer": "990/31",
+            "expression": "17*19+23*29/31"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5*7"
+          },
+          {
+            "answer": "85",
+            "expression": "13+11-7*5"
+          },
+          {
+            "answer": "930",
+            "expression": "17+19+23-29*31"
+          },
+          {
+            "answer": "2",
+            "expression": "2-3*5+7"
+          },
+          {
+            "answer": "19",
+            "expression": "13-11*7+5"
+          },
+          {
+            "answer": "-1941",
+            "expression": "17*19-23*29+31"
+          },
+          {
+            "answer": "44",
+            "expression": "2*3+5-7*11"
+          },
+          {
+            "answer": "435",
+            "expression": "13*11+7-5*3"
+          },
+          {
+            "answer": "126259",
+            "expression": "17*19*23+29-31*17"
+          }
+        ],
+        "verifier_search": 11
+      }
+    },
+    "E": {
+      "addition": {
+        "answer": "10",
+        "example_graphs": [
+          {
+            "edges": {
+              "4": [
+                1,
+                2
+              ],
+              "5": [
+                4,
+                3
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "4": [
+                1,
+                5
+              ],
+              "5": [
+                2,
+                3
+              ]
+            },
+            "root": 4
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "holdout": {
+        "abstentions": 0,
+        "ambiguous_graphs": 45,
+        "correct": 128,
+        "total": 128,
+        "true_graph_retained": 128
+      },
+      "literal_only": {
+        "ambiguous_graphs": 79,
+        "calls": 96,
+        "correct": 111,
+        "remaining": 256
+      },
+      "mixed": {
+        "answer": "4",
+        "example_graphs": [
+          {
+            "edges": {
+              "5": [
+                1,
+                2
+              ],
+              "6": [
+                5,
+                7
+              ],
+              "7": [
+                3,
+                4
+              ]
+            },
+            "root": 6
+          }
+        ],
+        "graphs": 1,
+        "numeric_alternatives": 1
+      },
+      "reuse": {
+        "calls": 96,
+        "findings": [
+          {
+            "after": 128,
+            "before": 256,
+            "check_question": "17*19+23*29/31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "verifier": "*+*/",
+              "word": "+*/"
+            },
+            "possible_checks": [
+              "10680/31",
+              "990/31"
+            ],
+            "reused": true
+          },
+          {
+            "after": 32,
+            "before": 128,
+            "check_question": "17+19+23-29*31",
+            "first_call": 88,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "++-*",
+              "word": "+-*"
+            },
+            "possible_checks": [
+              "-150",
+              "-840",
+              "930"
+            ],
+            "reused": true
+          },
+          {
+            "after": 16,
+            "before": 32,
+            "check_question": "17*19-23*29+31",
+            "first_call": 91,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*-*+",
+              "word": "-*+"
+            },
+            "possible_checks": [
+              "-1941",
+              "-4080"
+            ],
+            "reused": true
+          },
+          {
+            "after": 8,
+            "before": 16,
+            "check_question": "17*19*23+29-31*17",
+            "first_call": 94,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "verifier": "**+-*",
+              "word": "*+-*"
+            },
+            "possible_checks": [
+              "6931",
+              "7395"
+            ],
+            "reused": false
+          }
+        ],
+        "inspected": 654,
+        "remaining": 8,
+        "verifier_search": 4
+      },
+      "study": {
+        "calls": 96,
+        "findings": [
+          {
+            "after": 128,
+            "before": 256,
+            "check_question": "17*19+23*29/31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "verifier": "*+*/",
+              "word": "+*/"
+            },
+            "possible_checks": [
+              "10680/31",
+              "990/31"
+            ],
+            "reused": false
+          },
+          {
+            "after": 32,
+            "before": 128,
+            "check_question": "17+19+23-29*31",
+            "first_call": 88,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "++-*",
+              "word": "+-*"
+            },
+            "possible_checks": [
+              "-150",
+              "-840",
+              "930"
+            ],
+            "reused": false
+          },
+          {
+            "after": 16,
+            "before": 32,
+            "check_question": "17*19-23*29+31",
+            "first_call": 91,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*-*+",
+              "word": "-*+"
+            },
+            "possible_checks": [
+              "-1941",
+              "-4080"
+            ],
+            "reused": false
+          },
+          {
+            "after": 8,
+            "before": 16,
+            "check_question": "17*19*23+29-31*17",
+            "first_call": 94,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "verifier": "**+-*",
+              "word": "*+-*"
+            },
+            "possible_checks": [
+              "6931",
+              "7395"
+            ],
+            "reused": false
+          }
+        ],
+        "initial": 256,
+        "initial_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "inspected": 832,
+        "local_calls": 84,
+        "remaining": 8,
+        "remaining_local_disputes": [
+          "++",
+          "**"
+        ],
+        "transcript": [
+          {
+            "answer": "30",
+            "expression": "2*3*5"
+          },
+          {
+            "answer": "30",
+            "expression": "2*(3*5)"
+          },
+          {
+            "answer": "30",
+            "expression": "(2*3)*5"
+          },
+          {
+            "answer": "11",
+            "expression": "2*3+5"
+          },
+          {
+            "answer": "22",
+            "expression": "3*5+7"
+          },
+          {
+            "answer": "16",
+            "expression": "2*(3+5)"
+          },
+          {
+            "answer": "36",
+            "expression": "3*(5+7)"
+          },
+          {
+            "answer": "11",
+            "expression": "(2*3)+5"
+          },
+          {
+            "answer": "22",
+            "expression": "(3*5)+7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*3-5"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*5-7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*(3-5)"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*(5-7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2*3)-5"
+          },
+          {
+            "answer": "8",
+            "expression": "(3*5)-7"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*3/5"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*(3/5)"
+          },
+          {
+            "answer": "6/5",
+            "expression": "(2*3)/5"
+          },
+          {
+            "answer": "17",
+            "expression": "2+3*5"
+          },
+          {
+            "answer": "38",
+            "expression": "3+5*7"
+          },
+          {
+            "answer": "17",
+            "expression": "2+(3*5)"
+          },
+          {
+            "answer": "38",
+            "expression": "3+(5*7)"
+          },
+          {
+            "answer": "25",
+            "expression": "(2+3)*5"
+          },
+          {
+            "answer": "56",
+            "expression": "(3+5)*7"
+          },
+          {
+            "answer": "10",
+            "expression": "2+3+5"
+          },
+          {
+            "answer": "10",
+            "expression": "2+(3+5)"
+          },
+          {
+            "answer": "10",
+            "expression": "(2+3)+5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+(3-5)"
+          },
+          {
+            "answer": "0",
+            "expression": "(2+3)-5"
+          },
+          {
+            "answer": "1",
+            "expression": "2+3/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "3+5/7"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+(3/5)"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+(5/7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2+3)/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "(3+5)/7"
+          },
+          {
+            "answer": "-5",
+            "expression": "2-3*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "3-5*7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-(3*5)"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-(5*7)"
+          },
+          {
+            "answer": "-5",
+            "expression": "(2-3)*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "(3-5)*7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3+5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-(3+5)"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-(5+7)"
+          },
+          {
+            "answer": "4",
+            "expression": "(2-3)+5"
+          },
+          {
+            "answer": "5",
+            "expression": "(3-5)+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5-7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-(3-5)"
+          },
+          {
+            "answer": "5",
+            "expression": "3-(5-7)"
+          },
+          {
+            "answer": "-6",
+            "expression": "(2-3)-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "(3-5)-7"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "2-3/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "3-5/7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-(3/5)"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-(5/7)"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "(2-3)/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "(3-5)/7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3*5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5*7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/(3*5)"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/(5*7)"
+          },
+          {
+            "answer": "10/3",
+            "expression": "(2/3)*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "(3/5)*7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/3+5"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/5+7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/(3+5)"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/(5+7)"
+          },
+          {
+            "answer": "17/3",
+            "expression": "(2/3)+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "(3/5)+7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/3-5"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/5-7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/(3-5)"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/(5-7)"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "(2/3)-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "(3/5)-7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/(3/5)"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/(5/7)"
+          },
+          {
+            "answer": "2/15",
+            "expression": "(2/3)/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "(3/5)/7"
+          },
+          {
+            "answer": "17/7",
+            "expression": "2+3*5/7"
+          },
+          {
+            "answer": "18",
+            "expression": "13+11*7/5"
+          },
+          {
+            "answer": "990/31",
+            "expression": "17*19+23*29/31"
+          },
+          {
+            "answer": "-30",
+            "expression": "2+3-5*7"
+          },
+          {
+            "answer": "-11",
+            "expression": "13+11-7*5"
+          },
+          {
+            "answer": "-840",
+            "expression": "17+19+23-29*31"
+          },
+          {
+            "answer": "-12",
+            "expression": "2-3*5+7"
+          },
+          {
+            "answer": "24",
+            "expression": "13-11*7+5"
+          },
+          {
+            "answer": "-4080",
+            "expression": "17*19-23*29+31"
+          },
+          {
+            "answer": "-16",
+            "expression": "2*3+5-7*11"
+          },
+          {
+            "answer": "149",
+            "expression": "13*11+7-5*3"
+          },
+          {
+            "answer": "7395",
+            "expression": "17*19*23+29-31*17"
+          }
+        ],
+        "verifier_search": 11
+      }
+    },
+    "F": {
+      "addition": {
+        "answer": "10",
+        "example_graphs": [
+          {
+            "edges": {
+              "4": [
+                1,
+                2
+              ],
+              "5": [
+                4,
+                3
+              ]
+            },
+            "root": 5
+          },
+          {
+            "edges": {
+              "4": [
+                1,
+                5
+              ],
+              "5": [
+                2,
+                3
+              ]
+            },
+            "root": 4
+          }
+        ],
+        "graphs": 2,
+        "numeric_alternatives": 1
+      },
+      "holdout": {
+        "abstentions": 0,
+        "ambiguous_graphs": 45,
+        "correct": 128,
+        "total": 128,
+        "true_graph_retained": 128
+      },
+      "literal_only": {
+        "ambiguous_graphs": 79,
+        "calls": 96,
+        "correct": 111,
+        "remaining": 256
+      },
+      "mixed": {
+        "answer": "4",
+        "example_graphs": [
+          {
+            "edges": {
+              "5": [
+                1,
+                2
+              ],
+              "6": [
+                5,
+                3
+              ],
+              "7": [
+                6,
+                4
+              ]
+            },
+            "root": 7
+          }
+        ],
+        "graphs": 1,
+        "numeric_alternatives": 1
+      },
+      "reuse": {
+        "calls": 96,
+        "findings": [
+          {
+            "after": 128,
+            "before": 256,
+            "check_question": "17*19+23*29/31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "verifier": "*+*/",
+              "word": "+*/"
+            },
+            "possible_checks": [
+              "10680/31",
+              "990/31"
+            ],
+            "reused": true
+          },
+          {
+            "after": 32,
+            "before": 128,
+            "check_question": "17+19+23-29*31",
+            "first_call": 88,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "++-*",
+              "word": "+-*"
+            },
+            "possible_checks": [
+              "-150",
+              "-840",
+              "930"
+            ],
+            "reused": true
+          },
+          {
+            "after": 16,
+            "before": 32,
+            "check_question": "17*19-23*29+31",
+            "first_call": 91,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*-*+",
+              "word": "-*+"
+            },
+            "possible_checks": [
+              "-1941",
+              "-4080"
+            ],
+            "reused": true
+          },
+          {
+            "after": 8,
+            "before": 16,
+            "check_question": "17*19*23+29-31*17",
+            "first_call": 94,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "verifier": "**+-*",
+              "word": "*+-*"
+            },
+            "possible_checks": [
+              "6931",
+              "7395"
+            ],
+            "reused": false
+          }
+        ],
+        "inspected": 654,
+        "remaining": 8,
+        "verifier_search": 4
+      },
+      "study": {
+        "calls": 96,
+        "findings": [
+          {
+            "after": 128,
+            "before": 256,
+            "check_question": "17*19+23*29/31",
+            "first_call": 85,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  6
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ]
+              ],
+              "verifier": "*+*/",
+              "word": "+*/"
+            },
+            "possible_checks": [
+              "10680/31",
+              "990/31"
+            ],
+            "reused": false
+          },
+          {
+            "after": 32,
+            "before": 128,
+            "check_question": "17+19+23-29*31",
+            "first_call": 88,
+            "matched_reference": false,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  7
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "++-*",
+              "word": "+-*"
+            },
+            "possible_checks": [
+              "-150",
+              "-840",
+              "930"
+            ],
+            "reused": false
+          },
+          {
+            "after": 16,
+            "before": 32,
+            "check_question": "17*19-23*29+31",
+            "first_call": 91,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ]
+              ],
+              "verifier": "*-*+",
+              "word": "-*+"
+            },
+            "possible_checks": [
+              "-1941",
+              "-4080"
+            ],
+            "reused": false
+          },
+          {
+            "after": 8,
+            "before": 16,
+            "check_question": "17*19*23+29-31*17",
+            "first_call": 94,
+            "matched_reference": true,
+            "method": {
+              "sources": [
+                [
+                  1,
+                  2
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  7,
+                  9
+                ],
+                [
+                  4,
+                  5
+                ]
+              ],
+              "verifier": "**+-*",
+              "word": "*+-*"
+            },
+            "possible_checks": [
+              "6931",
+              "7395"
+            ],
+            "reused": false
+          }
+        ],
+        "initial": 256,
+        "initial_local_disputes": [
+          "++",
+          "+-",
+          "**",
+          "*/"
+        ],
+        "inspected": 832,
+        "local_calls": 84,
+        "remaining": 8,
+        "remaining_local_disputes": [
+          "++",
+          "**"
+        ],
+        "transcript": [
+          {
+            "answer": "30",
+            "expression": "2*3*5"
+          },
+          {
+            "answer": "30",
+            "expression": "2*(3*5)"
+          },
+          {
+            "answer": "30",
+            "expression": "(2*3)*5"
+          },
+          {
+            "answer": "11",
+            "expression": "2*3+5"
+          },
+          {
+            "answer": "22",
+            "expression": "3*5+7"
+          },
+          {
+            "answer": "16",
+            "expression": "2*(3+5)"
+          },
+          {
+            "answer": "36",
+            "expression": "3*(5+7)"
+          },
+          {
+            "answer": "11",
+            "expression": "(2*3)+5"
+          },
+          {
+            "answer": "22",
+            "expression": "(3*5)+7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*3-5"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*5-7"
+          },
+          {
+            "answer": "-4",
+            "expression": "2*(3-5)"
+          },
+          {
+            "answer": "-6",
+            "expression": "3*(5-7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2*3)-5"
+          },
+          {
+            "answer": "8",
+            "expression": "(3*5)-7"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*3/5"
+          },
+          {
+            "answer": "6/5",
+            "expression": "2*(3/5)"
+          },
+          {
+            "answer": "6/5",
+            "expression": "(2*3)/5"
+          },
+          {
+            "answer": "17",
+            "expression": "2+3*5"
+          },
+          {
+            "answer": "38",
+            "expression": "3+5*7"
+          },
+          {
+            "answer": "17",
+            "expression": "2+(3*5)"
+          },
+          {
+            "answer": "38",
+            "expression": "3+(5*7)"
+          },
+          {
+            "answer": "25",
+            "expression": "(2+3)*5"
+          },
+          {
+            "answer": "56",
+            "expression": "(3+5)*7"
+          },
+          {
+            "answer": "10",
+            "expression": "2+3+5"
+          },
+          {
+            "answer": "10",
+            "expression": "2+(3+5)"
+          },
+          {
+            "answer": "10",
+            "expression": "(2+3)+5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+3-5"
+          },
+          {
+            "answer": "0",
+            "expression": "2+(3-5)"
+          },
+          {
+            "answer": "0",
+            "expression": "(2+3)-5"
+          },
+          {
+            "answer": "1",
+            "expression": "2+3/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "3+5/7"
+          },
+          {
+            "answer": "13/5",
+            "expression": "2+(3/5)"
+          },
+          {
+            "answer": "26/7",
+            "expression": "3+(5/7)"
+          },
+          {
+            "answer": "1",
+            "expression": "(2+3)/5"
+          },
+          {
+            "answer": "8/7",
+            "expression": "(3+5)/7"
+          },
+          {
+            "answer": "-5",
+            "expression": "2-3*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "3-5*7"
+          },
+          {
+            "answer": "-13",
+            "expression": "2-(3*5)"
+          },
+          {
+            "answer": "-32",
+            "expression": "3-(5*7)"
+          },
+          {
+            "answer": "-5",
+            "expression": "(2-3)*5"
+          },
+          {
+            "answer": "-14",
+            "expression": "(3-5)*7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3+5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-(3+5)"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-(5+7)"
+          },
+          {
+            "answer": "4",
+            "expression": "(2-3)+5"
+          },
+          {
+            "answer": "5",
+            "expression": "(3-5)+7"
+          },
+          {
+            "answer": "-6",
+            "expression": "2-3-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "3-5-7"
+          },
+          {
+            "answer": "4",
+            "expression": "2-(3-5)"
+          },
+          {
+            "answer": "5",
+            "expression": "3-(5-7)"
+          },
+          {
+            "answer": "-6",
+            "expression": "(2-3)-5"
+          },
+          {
+            "answer": "-9",
+            "expression": "(3-5)-7"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "2-3/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "3-5/7"
+          },
+          {
+            "answer": "7/5",
+            "expression": "2-(3/5)"
+          },
+          {
+            "answer": "16/7",
+            "expression": "3-(5/7)"
+          },
+          {
+            "answer": "-1/5",
+            "expression": "(2-3)/5"
+          },
+          {
+            "answer": "-2/7",
+            "expression": "(3-5)/7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3*5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5*7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/(3*5)"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/(5*7)"
+          },
+          {
+            "answer": "10/3",
+            "expression": "(2/3)*5"
+          },
+          {
+            "answer": "21/5",
+            "expression": "(3/5)*7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/3+5"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/5+7"
+          },
+          {
+            "answer": "1/4",
+            "expression": "2/(3+5)"
+          },
+          {
+            "answer": "1/4",
+            "expression": "3/(5+7)"
+          },
+          {
+            "answer": "17/3",
+            "expression": "(2/3)+5"
+          },
+          {
+            "answer": "38/5",
+            "expression": "(3/5)+7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/3-5"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/5-7"
+          },
+          {
+            "answer": "-1",
+            "expression": "2/(3-5)"
+          },
+          {
+            "answer": "-3/2",
+            "expression": "3/(5-7)"
+          },
+          {
+            "answer": "-13/3",
+            "expression": "(2/3)-5"
+          },
+          {
+            "answer": "-32/5",
+            "expression": "(3/5)-7"
+          },
+          {
+            "answer": "2/15",
+            "expression": "2/3/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "3/5/7"
+          },
+          {
+            "answer": "10/3",
+            "expression": "2/(3/5)"
+          },
+          {
+            "answer": "21/5",
+            "expression": "3/(5/7)"
+          },
+          {
+            "answer": "2/15",
+            "expression": "(2/3)/5"
+          },
+          {
+            "answer": "3/35",
+            "expression": "(3/5)/7"
+          },
+          {
+            "answer": "17/7",
+            "expression": "2+3*5/7"
+          },
+          {
+            "answer": "18",
+            "expression": "13+11*7/5"
+          },
+          {
+            "answer": "990/31",
+            "expression": "17*19+23*29/31"
+          },
+          {
+            "answer": "-30",
+            "expression": "2+3-5*7"
+          },
+          {
+            "answer": "-11",
+            "expression": "13+11-7*5"
+          },
+          {
+            "answer": "-840",
+            "expression": "17+19+23-29*31"
+          },
+          {
+            "answer": "2",
+            "expression": "2-3*5+7"
+          },
+          {
+            "answer": "19",
+            "expression": "13-11*7+5"
+          },
+          {
+            "answer": "-1941",
+            "expression": "17*19-23*29+31"
+          },
+          {
+            "answer": "-66",
+            "expression": "2*3+5-7*11"
+          },
+          {
+            "answer": "135",
+            "expression": "13*11+7-5*3"
+          },
+          {
+            "answer": "6931",
+            "expression": "17*19*23+29-31*17"
+          }
+        ],
+        "verifier_search": 11
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cra-math-v1-score-result.schema.json",
+  "title": "CRA deterministic math scorer result",
+  "oneOf": [
+    { "$ref": "#/$defs/taskResult" },
+    { "$ref": "#/$defs/stepResult" },
+    { "$ref": "#/$defs/errorResult" }
+  ],
+  "$defs": {
+    "statusFields": {
+      "type": "object",
+      "properties": {
+        "schema_version": { "const": "cra-math-v1-score/1" },
+        "task": { "type": ["string", "null"] },
+        "format_status": { "enum": ["valid", "invalid"] },
+        "parse_status": { "enum": ["valid", "invalid", "truncated", "unsupported", "limit", "not_attempted"] },
+        "truncation_status": { "enum": ["detected", "not_detected"] },
+        "outcome": { "enum": ["correct", "incorrect", "unsupported", "unscorable"] },
+        "reason": { "type": "string" },
+        "limitations": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["schema_version", "task", "format_status", "parse_status", "truncation_status", "outcome", "reason", "limitations"]
+    },
+    "taskResult": {
+      "allOf": [
+        { "$ref": "#/$defs/statusFields" },
+        { "type": "object", "properties": { "task": { "type": "string" } }, "required": ["task"] }
+      ],
+      "unevaluatedProperties": false
+    },
+    "subscore": {
+      "type": "object",
+      "properties": {
+        "index": { "type": "integer", "minimum": 0 },
+        "format_status": { "enum": ["valid", "invalid"] },
+        "parse_status": { "enum": ["valid", "invalid", "truncated", "unsupported", "limit", "not_attempted"] },
+        "truncation_status": { "enum": ["detected", "not_detected"] },
+        "outcome": { "enum": ["correct", "incorrect", "unsupported", "unscorable"] },
+        "reason": { "type": "string" }
+      },
+      "required": ["format_status", "parse_status", "truncation_status", "outcome", "reason"],
+      "additionalProperties": false
+    },
+    "stepResult": {
+      "type": "object",
+      "properties": {
+        "schema_version": { "const": "cra-math-v1-score/1" },
+        "task": { "const": "step_check" },
+        "format_status": { "const": "valid" },
+        "parse_status": { "const": "valid" },
+        "truncation_status": { "const": "not_detected" },
+        "step_outcome": { "enum": ["correct", "incorrect", "unsupported", "unscorable"] },
+        "steps": { "type": "array", "items": { "$ref": "#/$defs/subscore" } },
+        "final_answer": { "$ref": "#/$defs/subscore" },
+        "limitations": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["schema_version", "task", "format_status", "parse_status", "truncation_status", "step_outcome", "steps", "final_answer", "limitations"],
+      "additionalProperties": false
+    },
+    "errorResult": {
+      "allOf": [
+        { "$ref": "#/$defs/statusFields" },
+        { "type": "object", "properties": { "task": { "type": "null" }, "format_status": { "const": "invalid" }, "outcome": { "const": "unscorable" } }, "required": ["task", "format_status", "outcome"] }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

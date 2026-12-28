@@ -11,6 +11,8 @@ use serde::Deserialize;
 
 #[path = "cuda_decoder/diagnostics.rs"]
 mod diagnostics;
+#[path = "cuda_decoder/local_overfit.rs"]
+mod local_overfit;
 #[path = "cuda_decoder/mixed.rs"]
 mod mixed;
 #[path = "cuda_decoder/multi_step.rs"]

@@ -1,0 +1,118 @@
+{
+  "agreement_counts": [
+    6,
+    7,
+    5,
+    8,
+    5,
+    6,
+    8,
+    6,
+    7,
+    7,
+    8,
+    8,
+    6,
+    8,
+    6,
+    6,
+    6,
+    8,
+    7,
+    7,
+    7,
+    6,
+    143,
+    8,
+    5,
+    5,
+    7,
+    6,
+    6,
+    6,
+    8,
+    7
+  ],
+  "rules": [
+    [
+      {
+        "cautious": 3.2930522177220163,
+        "cut": 1.7579184930576162,
+        "feature": 0,
+        "fit_balanced": 0.7954545454545454,
+        "name": "leader_ratio",
+        "positives": 88,
+        "sign": 1.0
+      },
+      {
+        "cautious": 78.54787213031142,
+        "cut": 54.09201844097251,
+        "feature": 2,
+        "fit_balanced": 0.8544973544973545,
+        "name": "leader_over_median",
+        "positives": 54,
+        "sign": 1.0
+      }
+    ],
+    [
+      {
+        "cautious": 0.02198502744992426,
+        "cut": -0.07351720647836707,
+        "feature": 8,
+        "fit_balanced": 0.7613636363636364,
+        "name": "error_change",
+        "positives": 176,
+        "sign": -1.0
+      },
+      {
+        "cautious": -1.9908666103139758,
+        "cut": -2.1685843829978966,
+        "feature": 5,
+        "fit_balanced": 0.8533347959631418,
+        "name": "entropy",
+        "positives": 106,
+        "sign": -1.0
+      }
+    ],
+    [
+      {
+        "cautious": 4.043817026589801,
+        "cut": 2.4216451174817557,
+        "feature": 0,
+        "fit_balanced": 0.7577519379844961,
+        "name": "leader_ratio",
+        "positives": 258,
+        "sign": 1.0
+      },
+      {
+        "cautious": -1.9774375976485028,
+        "cut": -2.126541763770632,
+        "feature": 5,
+        "fit_balanced": 0.8670665634674922,
+        "name": "entropy",
+        "positives": 152,
+        "sign": -1.0
+      }
+    ],
+    [
+      {
+        "cautious": 5.106930136109552,
+        "cut": 2.4216451174817557,
+        "feature": 0,
+        "fit_balanced": 0.7638559148587802,
+        "name": "leader_ratio",
+        "positives": 349,
+        "sign": 1.0
+      },
+      {
+        "cautious": -1.94201541844748,
+        "cut": -2.12530673930247,
+        "feature": 5,
+        "fit_balanced": 0.865632158830588,
+        "name": "entropy",
+        "positives": 206,
+        "sign": -1.0
+      }
+    ]
+  ]
+}

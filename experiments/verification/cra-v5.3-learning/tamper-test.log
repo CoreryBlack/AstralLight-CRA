@@ -1,0 +1,4 @@
+No truth key or verdict file present. Seed 11, audit batch.
+4 policy states and 512 windows reproduced in order
+Error: "noncausal decision"
+Altered decision rejected as expected.

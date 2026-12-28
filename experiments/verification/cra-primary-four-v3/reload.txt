@@ -1,0 +1,43 @@
+Mon Dec 28 16:00:12 CST 2026
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+seed 11
+./guided-20.ckpt: OK
+./guided-40.ckpt: OK
+./guided.ckpt: OK
+./indirect.ckpt: OK
+./solo.ckpt: OK
+./continued/model.ckpt: OK
+./judges/gate.ckpt: OK
+./judges/shuffled.ckpt: OK
+./live/model.ckpt: OK
+./near/model.ckpt: OK
+355f5f2ff0b7c3bd732c8bb2b377775cbe7459891995dbb9c4da5003b3d7587f  experiments/runs/cra-primary-four-v2/confirmed/11/joint.ckpt
+fab2a71a31d677745de5c93e443c934d051ecd613389c9c5ee0529972ea9e991  experiments/runs/cra-primary-four-v2/confirmed/11/robust/feedback.json
+seed 23
+./guided-20.ckpt: OK
+./guided-40.ckpt: OK
+./guided.ckpt: OK
+./indirect.ckpt: OK
+./solo.ckpt: OK
+./continued/model.ckpt: OK
+./judges/gate.ckpt: OK
+./judges/shuffled.ckpt: OK
+./live/model.ckpt: OK
+./near/model.ckpt: OK
+7bc5e678b4a9c779a76d5ba4d7af854667dd91a096c4d8bc40ee2b0d8c3a0877  experiments/runs/cra-primary-four-v2/confirmed/23/joint.ckpt
+fb1fe87db20566ace1a3f8fdcfc6dcbae900f95ce427bf6003822a89e6890f73  experiments/runs/cra-primary-four-v2/confirmed/23/robust/feedback.json
+seed 37
+./guided-20.ckpt: OK
+./guided-40.ckpt: OK
+./guided.ckpt: OK
+./indirect.ckpt: OK
+./solo.ckpt: OK
+./continued/model.ckpt: OK
+./judges/gate.ckpt: OK
+./judges/shuffled.ckpt: OK
+./live/model.ckpt: OK
+./near/model.ckpt: OK
+d03bad54323b04e8750f4ed8ee828aa58d21f22f35cec1ccac3efa6e0f5ea17a  experiments/runs/cra-primary-four-v2/confirmed/37/joint.ckpt
+6188392f1dae4466d47433f3f5d71fec718685869dadb85dd701a9cd549e2f22  experiments/runs/cra-primary-four-v2/confirmed/37/robust/feedback.json
+All checkpoints verified. Reloaded evaluations match byte for byte.

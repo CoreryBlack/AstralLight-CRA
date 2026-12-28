@@ -1,0 +1,742 @@
+{
+  "after": "70",
+  "before": "26",
+  "cycle": {
+    "hypotheses": 1460,
+    "optimizer_steps": 0,
+    "reviews": {
+      "A": {
+        "approved": true,
+        "checks": [
+          {
+            "answer": "4",
+            "question": "8-3-1",
+            "remaining": 9
+          },
+          {
+            "answer": "4",
+            "question": "48/6/2",
+            "remaining": 9
+          },
+          {
+            "answer": "19",
+            "question": "7+4*3",
+            "remaining": 9
+          },
+          {
+            "answer": "33",
+            "question": "(7+4)*3",
+            "remaining": 9
+          },
+          {
+            "answer": "32",
+            "question": "8*(9-(2+3))",
+            "remaining": 9
+          },
+          {
+            "answer": "6",
+            "question": "72/(2*(5+1))",
+            "remaining": 9
+          },
+          {
+            "answer": "40",
+            "question": "40-6/3+2",
+            "remaining": 9
+          },
+          {
+            "answer": "12",
+            "question": "18/(7-4)*2",
+            "remaining": 9
+          }
+        ],
+        "discovery": [
+          {
+            "answer": "14",
+            "question": "2+3*4",
+            "remaining": 730
+          },
+          {
+            "answer": "20",
+            "question": "(2+3)*4",
+            "remaining": 365
+          },
+          {
+            "answer": "10",
+            "question": "2*3+4",
+            "remaining": 328
+          },
+          {
+            "answer": "14",
+            "question": "2*(3+4)",
+            "remaining": 328
+          },
+          {
+            "answer": "93/11",
+            "question": "23/11*5-2",
+            "remaining": 56
+          },
+          {
+            "answer": "9",
+            "question": "23-11-5+2",
+            "remaining": 21
+          },
+          {
+            "answer": "219/10",
+            "question": "23-11/5/2",
+            "remaining": 11
+          },
+          {
+            "answer": "24",
+            "question": "23+11-5*2",
+            "remaining": 9
+          }
+        ],
+        "exhausted": false
+      },
+      "B": {
+        "approved": true,
+        "checks": [
+          {
+            "answer": "4",
+            "question": "8-3-1",
+            "remaining": 9
+          },
+          {
+            "answer": "4",
+            "question": "48/6/2",
+            "remaining": 9
+          },
+          {
+            "answer": "33",
+            "question": "7+4*3",
+            "remaining": 9
+          },
+          {
+            "answer": "33",
+            "question": "(7+4)*3",
+            "remaining": 9
+          },
+          {
+            "answer": "32",
+            "question": "8*(9-(2+3))",
+            "remaining": 9
+          },
+          {
+            "answer": "6",
+            "question": "72/(2*(5+1))",
+            "remaining": 9
+          },
+          {
+            "answer": "34/5",
+            "question": "40-6/3+2",
+            "remaining": 9
+          },
+          {
+            "answer": "12",
+            "question": "18/(7-4)*2",
+            "remaining": 9
+          }
+        ],
+        "discovery": [
+          {
+            "answer": "20",
+            "question": "2+3*4",
+            "remaining": 730
+          },
+          {
+            "answer": "20",
+            "question": "(2+3)*4",
+            "remaining": 730
+          },
+          {
+            "answer": "14",
+            "question": "2*3+4",
+            "remaining": 656
+          },
+          {
+            "answer": "14",
+            "question": "2*(3+4)",
+            "remaining": 656
+          },
+          {
+            "answer": "17/2",
+            "question": "23-11+5/2",
+            "remaining": 112
+          },
+          {
+            "answer": "46/55",
+            "question": "23/11/5*2",
+            "remaining": 42
+          },
+          {
+            "answer": "23/4",
+            "question": "23/11-5-2",
+            "remaining": 22
+          },
+          {
+            "answer": "78",
+            "question": "23+(11*5)",
+            "remaining": 11
+          },
+          {
+            "answer": "34/7",
+            "question": "23+11/5+2",
+            "remaining": 9
+          }
+        ],
+        "exhausted": false
+      },
+      "C": {
+        "approved": true,
+        "checks": [
+          {
+            "answer": "6",
+            "question": "8-3-1",
+            "remaining": 1
+          },
+          {
+            "answer": "16",
+            "question": "48/6/2",
+            "remaining": 1
+          },
+          {
+            "answer": "19",
+            "question": "7+4*3",
+            "remaining": 1
+          },
+          {
+            "answer": "33",
+            "question": "(7+4)*3",
+            "remaining": 1
+          },
+          {
+            "answer": "32",
+            "question": "8*(9-(2+3))",
+            "remaining": 1
+          },
+          {
+            "answer": "6",
+            "question": "72/(2*(5+1))",
+            "remaining": 1
+          },
+          {
+            "answer": "194/5",
+            "question": "40-6/3+2",
+            "remaining": 1
+          },
+          {
+            "answer": "3",
+            "question": "18/(7-4)*2",
+            "remaining": 1
+          }
+        ],
+        "discovery": [
+          {
+            "answer": "14",
+            "question": "2+3*4",
+            "remaining": 730
+          },
+          {
+            "answer": "20",
+            "question": "(2+3)*4",
+            "remaining": 365
+          },
+          {
+            "answer": "14",
+            "question": "2*3+4",
+            "remaining": 37
+          },
+          {
+            "answer": "14",
+            "question": "2*(3+4)",
+            "remaining": 37
+          },
+          {
+            "answer": "19/2",
+            "question": "23-11+5/2",
+            "remaining": 9
+          },
+          {
+            "answer": "23/33",
+            "question": "23/11*5-2",
+            "remaining": 1
+          }
+        ],
+        "exhausted": false
+      }
+    }
+  },
+  "revision": {
+    "changed": true,
+    "first_contradiction": {
+      "new": "20",
+      "old": "14",
+      "question": "2+3*4"
+    },
+    "review": {
+      "approved": true,
+      "checks": [
+        {
+          "answer": "4",
+          "question": "8-3-1",
+          "remaining": 9
+        },
+        {
+          "answer": "4",
+          "question": "48/6/2",
+          "remaining": 9
+        },
+        {
+          "answer": "33",
+          "question": "7+4*3",
+          "remaining": 9
+        },
+        {
+          "answer": "33",
+          "question": "(7+4)*3",
+          "remaining": 9
+        },
+        {
+          "answer": "32",
+          "question": "8*(9-(2+3))",
+          "remaining": 9
+        },
+        {
+          "answer": "6",
+          "question": "72/(2*(5+1))",
+          "remaining": 9
+        },
+        {
+          "answer": "34/5",
+          "question": "40-6/3+2",
+          "remaining": 9
+        },
+        {
+          "answer": "12",
+          "question": "18/(7-4)*2",
+          "remaining": 9
+        }
+      ],
+      "discovery": [
+        {
+          "answer": "20",
+          "question": "2+3*4",
+          "remaining": 730
+        },
+        {
+          "answer": "20",
+          "question": "(2+3)*4",
+          "remaining": 730
+        },
+        {
+          "answer": "14",
+          "question": "2*3+4",
+          "remaining": 656
+        },
+        {
+          "answer": "14",
+          "question": "2*(3+4)",
+          "remaining": 656
+        },
+        {
+          "answer": "17/2",
+          "question": "23-11+5/2",
+          "remaining": 112
+        },
+        {
+          "answer": "46/55",
+          "question": "23/11/5*2",
+          "remaining": 42
+        },
+        {
+          "answer": "23/4",
+          "question": "23/11-5-2",
+          "remaining": 22
+        },
+        {
+          "answer": "78",
+          "question": "23+(11*5)",
+          "remaining": 11
+        },
+        {
+          "answer": "34/7",
+          "question": "23+11/5+2",
+          "remaining": 9
+        }
+      ],
+      "exhausted": false
+    }
+  },
+  "rollback_exact": true,
+  "unseen": {
+    "A": {
+      "diagnostic": {
+        "candidate_count": 9,
+        "execution": {
+          "answer": "26",
+          "inputs": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "plan": [
+            {
+              "dest": 5,
+              "left": 1,
+              "op": "*",
+              "position": 1,
+              "right": 2
+            },
+            {
+              "dest": 6,
+              "left": 3,
+              "op": "*",
+              "position": 3,
+              "right": 4
+            },
+            {
+              "dest": 7,
+              "left": 5,
+              "op": "+",
+              "position": 2,
+              "right": 6
+            }
+          ],
+          "writes": [
+            "6",
+            "20",
+            "26"
+          ]
+        },
+        "expression": "2*3+4*5",
+        "representative": {
+          "rank": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "respect_groups": true,
+          "right_associative": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "same_dependencies": true
+      },
+      "example": {
+        "candidate_count": 9,
+        "execution": {
+          "answer": "17",
+          "inputs": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "plan": [
+            {
+              "dest": 5,
+              "left": 3,
+              "op": "+",
+              "position": 3,
+              "right": 4
+            },
+            {
+              "dest": 6,
+              "left": 2,
+              "op": "*",
+              "position": 2,
+              "right": 5
+            },
+            {
+              "dest": 7,
+              "left": 1,
+              "op": "+",
+              "position": 1,
+              "right": 6
+            }
+          ],
+          "writes": [
+            "5",
+            "15",
+            "17"
+          ]
+        },
+        "expression": "2+3×(4+1)",
+        "representative": {
+          "rank": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "respect_groups": true,
+          "right_associative": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "same_dependencies": true
+      },
+      "fixed_left": 80,
+      "fixed_right": 64,
+      "matched_plan": 128,
+      "remaining": 9,
+      "same_dependencies": 128,
+      "tasks": 128,
+      "verified": 128
+    },
+    "B": {
+      "diagnostic": {
+        "candidate_count": 9,
+        "execution": {
+          "answer": "70",
+          "inputs": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "plan": [
+            {
+              "dest": 5,
+              "left": 2,
+              "op": "+",
+              "position": 2,
+              "right": 3
+            },
+            {
+              "dest": 6,
+              "left": 1,
+              "op": "*",
+              "position": 1,
+              "right": 5
+            },
+            {
+              "dest": 7,
+              "left": 6,
+              "op": "*",
+              "position": 3,
+              "right": 4
+            }
+          ],
+          "writes": [
+            "7",
+            "14",
+            "70"
+          ]
+        },
+        "expression": "2*3+4*5",
+        "representative": {
+          "rank": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "respect_groups": true,
+          "right_associative": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "same_dependencies": false
+      },
+      "example": {
+        "candidate_count": 9,
+        "execution": {
+          "answer": "25",
+          "inputs": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "plan": [
+            {
+              "dest": 5,
+              "left": 1,
+              "op": "+",
+              "position": 1,
+              "right": 2
+            },
+            {
+              "dest": 6,
+              "left": 3,
+              "op": "+",
+              "position": 3,
+              "right": 4
+            },
+            {
+              "dest": 7,
+              "left": 5,
+              "op": "*",
+              "position": 2,
+              "right": 6
+            }
+          ],
+          "writes": [
+            "5",
+            "5",
+            "25"
+          ]
+        },
+        "expression": "2+3×(4+1)",
+        "representative": {
+          "rank": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "respect_groups": true,
+          "right_associative": [
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "same_dependencies": true
+      },
+      "fixed_left": 96,
+      "fixed_right": 48,
+      "matched_plan": 128,
+      "remaining": 9,
+      "same_dependencies": 112,
+      "tasks": 128,
+      "verified": 128
+    },
+    "C": {
+      "diagnostic": {
+        "candidate_count": 1,
+        "execution": {
+          "answer": "46",
+          "inputs": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "plan": [
+            {
+              "dest": 5,
+              "left": 3,
+              "op": "*",
+              "position": 3,
+              "right": 4
+            },
+            {
+              "dest": 6,
+              "left": 2,
+              "op": "+",
+              "position": 2,
+              "right": 5
+            },
+            {
+              "dest": 7,
+              "left": 1,
+              "op": "*",
+              "position": 1,
+              "right": 6
+            }
+          ],
+          "writes": [
+            "20",
+            "23",
+            "46"
+          ]
+        },
+        "expression": "2*3+4*5",
+        "representative": {
+          "rank": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "respect_groups": true,
+          "right_associative": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "same_dependencies": true
+      },
+      "example": {
+        "candidate_count": 1,
+        "execution": {
+          "answer": "17",
+          "inputs": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "plan": [
+            {
+              "dest": 5,
+              "left": 3,
+              "op": "+",
+              "position": 3,
+              "right": 4
+            },
+            {
+              "dest": 6,
+              "left": 2,
+              "op": "*",
+              "position": 2,
+              "right": 5
+            },
+            {
+              "dest": 7,
+              "left": 1,
+              "op": "+",
+              "position": 1,
+              "right": 6
+            }
+          ],
+          "writes": [
+            "5",
+            "15",
+            "17"
+          ]
+        },
+        "expression": "2+3×(4+1)",
+        "representative": {
+          "rank": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "respect_groups": true,
+          "right_associative": [
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "same_dependencies": true
+      },
+      "fixed_left": 48,
+      "fixed_right": 128,
+      "matched_plan": 128,
+      "remaining": 1,
+      "same_dependencies": 128,
+      "tasks": 128,
+      "verified": 128
+    }
+  }
+}

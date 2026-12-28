@@ -1,0 +1,3575 @@
+{
+  "cycles": [
+    {
+      "active": {
+        "focus": [
+          [
+            {
+              "at_least": true,
+              "cut": 4,
+              "signal": "Observations"
+            },
+            {
+              "at_least": false,
+              "cut": 1,
+              "signal": "OpenOutputs"
+            }
+          ],
+          [
+            {
+              "at_least": false,
+              "cut": 24,
+              "signal": "Observations"
+            },
+            {
+              "at_least": true,
+              "cut": 1,
+              "signal": "Checks"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 13,
+              "signal": "Observations"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 2,
+              "signal": "Checks"
+            }
+          ]
+        ],
+        "probe": []
+      },
+      "diagnosis": {
+        "edits": [
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "beaa17b2ba425539aa3b628b2053caec0a4efa6d10eff649ac98ee9437f10f75",
+            "verified": 2
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "a79b65bc64601ff6bf1459a85c7106f7ee2fa680b4f000d5cd74234694c04b2b",
+            "verified": 2
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "fcba63cc9adb7af0f818e1ab3a31167e6396d28217098046f3be38a3910d5f9e",
+            "verified": 0
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "9e33eca223bc42c538c94468707adc51acedf59c504074ea2b197a1fdc0953ef",
+            "verified": 2
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "bcb6d017d37fca1be8670b32e08b64e359157b10dbb7001f80dbef30d4fa12d5",
+            "verified": 0
+          },
+          {
+            "questions": 324,
+            "regressions": 3,
+            "sha256": "0cd6bea44de17540bc3676f82412ad1c96c4d52604d8fdc0ddfc153e55bb8ab2",
+            "verified": 9
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "dd096d139ff474825063519c181ed6e7a6d43e05b7b603f31b613a52381a7442",
+            "verified": 2
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "527d6f31e7b4f32534a7f1707c31abca042c935c10b2a7dce43da410978785cf",
+            "verified": 2
+          },
+          {
+            "questions": 328,
+            "regressions": 3,
+            "sha256": "383b5516a2801e50340df17097724414a43b1809fd32aa917d9756e92546bfcd",
+            "verified": 2
+          },
+          {
+            "questions": 322,
+            "regressions": 0,
+            "sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+            "verified": 11
+          }
+        ],
+        "spent": {
+          "available": 320,
+          "overrides": 2305,
+          "partitions": 61510,
+          "questions": 3270,
+          "rejected": 0,
+          "scored": 374599,
+          "submissions": 32,
+          "tasks": 120,
+          "verified": 32,
+          "views": 302796
+        }
+      },
+      "discovery": {
+        "available": 32,
+        "overrides": 0,
+        "partitions": 6201,
+        "questions": 578,
+        "rejected": 0,
+        "scored": 65507,
+        "submissions": 32,
+        "tasks": 12,
+        "verified": 32,
+        "views": 60573
+      },
+      "discovery_start": 0,
+      "initial": {
+        "comparisons": [
+          453,
+          319
+        ],
+        "experience_sha256": "1ecd3b8820e78a4b5cfb2339a5e04328993f9dfb30ffa59db42104c026e6147b",
+        "method_sha256": "4864aab28e6e72beb7dad8fe01fee4d49894d3373a5e55039a91fa23d0e3bacf",
+        "origin": "experience",
+        "parent": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+        "proposal": {
+          "focus": [
+            {
+              "applicable": 197,
+              "episodes": 8,
+              "favored": 197,
+              "opposed": 0
+            },
+            {
+              "applicable": 78,
+              "episodes": 8,
+              "favored": 78,
+              "opposed": 0
+            },
+            {
+              "applicable": 35,
+              "episodes": 6,
+              "favored": 34,
+              "opposed": 1
+            },
+            {
+              "applicable": 7,
+              "episodes": 7,
+              "favored": 7,
+              "opposed": 0
+            }
+          ],
+          "method": {
+            "focus": [
+              [
+                {
+                  "at_least": true,
+                  "cut": 4,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": false,
+                  "cut": 1,
+                  "signal": "OpenOutputs"
+                }
+              ],
+              [
+                {
+                  "at_least": false,
+                  "cut": 24,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "Checks"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 13,
+                  "signal": "Observations"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 2,
+                  "signal": "Checks"
+                }
+              ]
+            ],
+            "probe": [
+              [
+                {
+                  "at_least": false,
+                  "cut": 11,
+                  "signal": "Contrast"
+                },
+                {
+                  "at_least": false,
+                  "cut": 1,
+                  "signal": "Unknown"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 684,
+                  "signal": "Dissent"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 11250,
+                  "signal": "Uncertainty"
+                },
+                {
+                  "at_least": true,
+                  "cut": 144,
+                  "signal": "Dissent"
+                }
+              ],
+              [
+                {
+                  "at_least": false,
+                  "cut": 2,
+                  "signal": "Unknown"
+                },
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "UnseenPairs"
+                }
+              ]
+            ]
+          },
+          "probe": [
+            {
+              "applicable": 213,
+              "episodes": 12,
+              "favored": 208,
+              "opposed": 5
+            },
+            {
+              "applicable": 31,
+              "episodes": 12,
+              "favored": 30,
+              "opposed": 1
+            },
+            {
+              "applicable": 25,
+              "episodes": 11,
+              "favored": 23,
+              "opposed": 2
+            },
+            {
+              "applicable": 18,
+              "episodes": 7,
+              "favored": 15,
+              "opposed": 3
+            }
+          ]
+        },
+        "validation": {
+          "accepted": false,
+          "after": {
+            "available": 32,
+            "overrides": 258,
+            "partitions": 8114,
+            "questions": 328,
+            "rejected": 0,
+            "scored": 37728,
+            "submissions": 2,
+            "tasks": 12,
+            "verified": 2,
+            "views": 26460
+          },
+          "before": {
+            "available": 32,
+            "overrides": 0,
+            "partitions": 1414,
+            "questions": 322,
+            "rejected": 0,
+            "scored": 38298,
+            "submissions": 3,
+            "tasks": 12,
+            "verified": 3,
+            "views": 26355
+          },
+          "regressions": 3
+        }
+      },
+      "method_sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+      "optimizer_steps": 0,
+      "revision": {
+        "comparisons": [
+          453,
+          319
+        ],
+        "experience_sha256": "1ecd3b8820e78a4b5cfb2339a5e04328993f9dfb30ffa59db42104c026e6147b",
+        "method_sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+        "origin": "4864aab28e6e72beb7dad8fe01fee4d49894d3373a5e55039a91fa23d0e3bacf",
+        "parent": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+        "proposal": {
+          "focus": [
+            {
+              "applicable": 197,
+              "episodes": 8,
+              "favored": 197,
+              "opposed": 0
+            },
+            {
+              "applicable": 78,
+              "episodes": 8,
+              "favored": 78,
+              "opposed": 0
+            },
+            {
+              "applicable": 35,
+              "episodes": 6,
+              "favored": 34,
+              "opposed": 1
+            },
+            {
+              "applicable": 7,
+              "episodes": 7,
+              "favored": 7,
+              "opposed": 0
+            }
+          ],
+          "method": {
+            "focus": [
+              [
+                {
+                  "at_least": true,
+                  "cut": 4,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": false,
+                  "cut": 1,
+                  "signal": "OpenOutputs"
+                }
+              ],
+              [
+                {
+                  "at_least": false,
+                  "cut": 24,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "Checks"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 13,
+                  "signal": "Observations"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 2,
+                  "signal": "Checks"
+                }
+              ]
+            ],
+            "probe": []
+          },
+          "probe": []
+        },
+        "validation": {
+          "accepted": true,
+          "after": {
+            "available": 32,
+            "overrides": 43,
+            "partitions": 0,
+            "questions": 321,
+            "rejected": 0,
+            "scored": 35164,
+            "submissions": 13,
+            "tasks": 12,
+            "verified": 13,
+            "views": 34113
+          },
+          "before": {
+            "available": 32,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 321,
+            "rejected": 0,
+            "scored": 38587,
+            "submissions": 4,
+            "tasks": 12,
+            "verified": 4,
+            "views": 26334
+          },
+          "regressions": 0
+        }
+      }
+    },
+    {
+      "active": {
+        "focus": [
+          [
+            {
+              "at_least": true,
+              "cut": 4,
+              "signal": "Observations"
+            },
+            {
+              "at_least": false,
+              "cut": 5,
+              "signal": "Holes"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 1,
+              "signal": "Checks"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 18,
+              "signal": "Observations"
+            },
+            {
+              "at_least": false,
+              "cut": 1,
+              "signal": "OpenOutputs"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 1,
+              "signal": "Holes"
+            },
+            {
+              "at_least": true,
+              "cut": 7,
+              "signal": "Rivals"
+            }
+          ]
+        ],
+        "probe": [
+          [
+            {
+              "at_least": true,
+              "cut": 652,
+              "signal": "Dissent"
+            },
+            {
+              "at_least": true,
+              "cut": 3,
+              "signal": "UnseenPairs"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 13750,
+              "signal": "Uncertainty"
+            },
+            {
+              "at_least": false,
+              "cut": 2,
+              "signal": "Unknown"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 6388,
+              "signal": "Uncertainty"
+            },
+            {
+              "at_least": false,
+              "cut": 2,
+              "signal": "UnseenPairs"
+            }
+          ]
+        ]
+      },
+      "diagnosis": {
+        "edits": [
+          {
+            "questions": 328,
+            "regressions": 9,
+            "sha256": "4cff321619e3fe069ec5b1036b56e15fbb1fc04531defcbf8db2c3da778c21b3",
+            "verified": 0
+          },
+          {
+            "questions": 328,
+            "regressions": 8,
+            "sha256": "37538e4bcaa73c40b9fdc419cd28143b76a94d2d92b4cc14859ff22a2892510a",
+            "verified": 1
+          },
+          {
+            "questions": 328,
+            "regressions": 8,
+            "sha256": "bfea6e11505a9c0b7d81669e1d680cd68e99026eeace7d34521186c32299de57",
+            "verified": 1
+          },
+          {
+            "questions": 328,
+            "regressions": 8,
+            "sha256": "e43272a381355be57af6f4402274cf00abf4f75c9c128f89449ccf2b4b74f2b5",
+            "verified": 1
+          },
+          {
+            "questions": 328,
+            "regressions": 9,
+            "sha256": "582b361e05644f3300009780254b4ab456362778a0bae7a69c97d1f2c40e2fc6",
+            "verified": 0
+          },
+          {
+            "questions": 322,
+            "regressions": 0,
+            "sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+            "verified": 15
+          },
+          {
+            "questions": 328,
+            "regressions": 8,
+            "sha256": "6730c12c33396f8f35bdc148fdb942f0485d62d27da16897ebedbdefbbd472c0",
+            "verified": 1
+          },
+          {
+            "questions": 328,
+            "regressions": 8,
+            "sha256": "f5f76869dbe112033b4fdaf6ae5ed7a8327f27623274bbf1170f0122b4b1bc94",
+            "verified": 1
+          },
+          {
+            "questions": 328,
+            "regressions": 8,
+            "sha256": "54113b39ba6779ae26b4972a855795a38ad3a687bd419937a63af840b22021cf",
+            "verified": 1
+          },
+          {
+            "questions": 324,
+            "regressions": 0,
+            "sha256": "51cd2d043688295b8843d383e10ed8149bc3cbb10b0ede59ba3392ae828b316e",
+            "verified": 9
+          }
+        ],
+        "spent": {
+          "available": 320,
+          "overrides": 2467,
+          "partitions": 39444,
+          "questions": 3270,
+          "rejected": 0,
+          "scored": 376195,
+          "submissions": 30,
+          "tasks": 120,
+          "verified": 30,
+          "views": 272742
+        }
+      },
+      "discovery": {
+        "available": 32,
+        "overrides": 90,
+        "partitions": 3272,
+        "questions": 565,
+        "rejected": 0,
+        "scored": 52154,
+        "submissions": 32,
+        "tasks": 12,
+        "verified": 32,
+        "views": 279375
+      },
+      "discovery_start": 12,
+      "initial": {
+        "comparisons": [
+          801,
+          606
+        ],
+        "experience_sha256": "0608d80a54d0c0e6b697384902dee8e65c9a810124aa762e4f2ae78a6fe52bc7",
+        "method_sha256": "778ee9ac2cfa2fba133fd4270e4c3501973abceab6435faf15af7fabcf09417d",
+        "origin": "experience",
+        "parent": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+        "proposal": {
+          "focus": [
+            {
+              "applicable": 314,
+              "episodes": 16,
+              "favored": 302,
+              "opposed": 12
+            },
+            {
+              "applicable": 92,
+              "episodes": 8,
+              "favored": 92,
+              "opposed": 0
+            },
+            {
+              "applicable": 43,
+              "episodes": 4,
+              "favored": 42,
+              "opposed": 1
+            },
+            {
+              "applicable": 62,
+              "episodes": 13,
+              "favored": 43,
+              "opposed": 19
+            }
+          ],
+          "method": {
+            "focus": [
+              [
+                {
+                  "at_least": true,
+                  "cut": 4,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": false,
+                  "cut": 5,
+                  "signal": "Holes"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "Checks"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 18,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": false,
+                  "cut": 1,
+                  "signal": "OpenOutputs"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "Holes"
+                },
+                {
+                  "at_least": true,
+                  "cut": 7,
+                  "signal": "Rivals"
+                }
+              ]
+            ],
+            "probe": [
+              [
+                {
+                  "at_least": false,
+                  "cut": 11,
+                  "signal": "Contrast"
+                },
+                {
+                  "at_least": false,
+                  "cut": 1,
+                  "signal": "Unknown"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 652,
+                  "signal": "Dissent"
+                },
+                {
+                  "at_least": true,
+                  "cut": 3,
+                  "signal": "UnseenPairs"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 13750,
+                  "signal": "Uncertainty"
+                },
+                {
+                  "at_least": false,
+                  "cut": 2,
+                  "signal": "Unknown"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 6388,
+                  "signal": "Uncertainty"
+                },
+                {
+                  "at_least": false,
+                  "cut": 2,
+                  "signal": "UnseenPairs"
+                }
+              ]
+            ]
+          },
+          "probe": [
+            {
+              "applicable": 374,
+              "episodes": 24,
+              "favored": 364,
+              "opposed": 10
+            },
+            {
+              "applicable": 66,
+              "episodes": 24,
+              "favored": 62,
+              "opposed": 4
+            },
+            {
+              "applicable": 43,
+              "episodes": 22,
+              "favored": 41,
+              "opposed": 2
+            },
+            {
+              "applicable": 18,
+              "episodes": 6,
+              "favored": 17,
+              "opposed": 1
+            }
+          ]
+        },
+        "validation": {
+          "accepted": false,
+          "after": {
+            "available": 32,
+            "overrides": 284,
+            "partitions": 5030,
+            "questions": 328,
+            "rejected": 0,
+            "scored": 38166,
+            "submissions": 1,
+            "tasks": 12,
+            "verified": 1,
+            "views": 26439
+          },
+          "before": {
+            "available": 32,
+            "overrides": 38,
+            "partitions": 3634,
+            "questions": 324,
+            "rejected": 0,
+            "scored": 37215,
+            "submissions": 9,
+            "tasks": 12,
+            "verified": 9,
+            "views": 36534
+          },
+          "regressions": 8
+        }
+      },
+      "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+      "optimizer_steps": 0,
+      "revision": {
+        "comparisons": [
+          801,
+          606
+        ],
+        "experience_sha256": "0608d80a54d0c0e6b697384902dee8e65c9a810124aa762e4f2ae78a6fe52bc7",
+        "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+        "origin": "778ee9ac2cfa2fba133fd4270e4c3501973abceab6435faf15af7fabcf09417d",
+        "parent": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+        "proposal": {
+          "focus": [
+            {
+              "applicable": 314,
+              "episodes": 16,
+              "favored": 302,
+              "opposed": 12
+            },
+            {
+              "applicable": 92,
+              "episodes": 8,
+              "favored": 92,
+              "opposed": 0
+            },
+            {
+              "applicable": 43,
+              "episodes": 4,
+              "favored": 42,
+              "opposed": 1
+            },
+            {
+              "applicable": 62,
+              "episodes": 13,
+              "favored": 43,
+              "opposed": 19
+            }
+          ],
+          "method": {
+            "focus": [
+              [
+                {
+                  "at_least": true,
+                  "cut": 4,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": false,
+                  "cut": 5,
+                  "signal": "Holes"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "Checks"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 18,
+                  "signal": "Observations"
+                },
+                {
+                  "at_least": false,
+                  "cut": 1,
+                  "signal": "OpenOutputs"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 1,
+                  "signal": "Holes"
+                },
+                {
+                  "at_least": true,
+                  "cut": 7,
+                  "signal": "Rivals"
+                }
+              ]
+            ],
+            "probe": [
+              [
+                {
+                  "at_least": true,
+                  "cut": 652,
+                  "signal": "Dissent"
+                },
+                {
+                  "at_least": true,
+                  "cut": 3,
+                  "signal": "UnseenPairs"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 13750,
+                  "signal": "Uncertainty"
+                },
+                {
+                  "at_least": false,
+                  "cut": 2,
+                  "signal": "Unknown"
+                }
+              ],
+              [
+                {
+                  "at_least": true,
+                  "cut": 6388,
+                  "signal": "Uncertainty"
+                },
+                {
+                  "at_least": false,
+                  "cut": 2,
+                  "signal": "UnseenPairs"
+                }
+              ]
+            ]
+          },
+          "probe": [
+            {
+              "applicable": 83,
+              "episodes": 24,
+              "favored": 67,
+              "opposed": 16
+            },
+            {
+              "applicable": 178,
+              "episodes": 22,
+              "favored": 176,
+              "opposed": 2
+            },
+            {
+              "applicable": 104,
+              "episodes": 15,
+              "favored": 91,
+              "opposed": 13
+            }
+          ]
+        },
+        "validation": {
+          "accepted": true,
+          "after": {
+            "available": 32,
+            "overrides": 191,
+            "partitions": 0,
+            "questions": 326,
+            "rejected": 0,
+            "scored": 33369,
+            "submissions": 15,
+            "tasks": 12,
+            "verified": 15,
+            "views": 24528
+          },
+          "before": {
+            "available": 32,
+            "overrides": 36,
+            "partitions": 1065,
+            "questions": 324,
+            "rejected": 0,
+            "scored": 34691,
+            "submissions": 10,
+            "tasks": 12,
+            "verified": 10,
+            "views": 34941
+          },
+          "regressions": 0
+        }
+      }
+    },
+    {
+      "active": {
+        "focus": [
+          [
+            {
+              "at_least": true,
+              "cut": 4,
+              "signal": "Observations"
+            },
+            {
+              "at_least": false,
+              "cut": 5,
+              "signal": "Holes"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 1,
+              "signal": "Checks"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 18,
+              "signal": "Observations"
+            },
+            {
+              "at_least": false,
+              "cut": 1,
+              "signal": "OpenOutputs"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 1,
+              "signal": "Holes"
+            },
+            {
+              "at_least": true,
+              "cut": 7,
+              "signal": "Rivals"
+            }
+          ]
+        ],
+        "probe": [
+          [
+            {
+              "at_least": true,
+              "cut": 652,
+              "signal": "Dissent"
+            },
+            {
+              "at_least": true,
+              "cut": 3,
+              "signal": "UnseenPairs"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 13750,
+              "signal": "Uncertainty"
+            },
+            {
+              "at_least": false,
+              "cut": 2,
+              "signal": "Unknown"
+            }
+          ],
+          [
+            {
+              "at_least": true,
+              "cut": 6388,
+              "signal": "Uncertainty"
+            },
+            {
+              "at_least": false,
+              "cut": 2,
+              "signal": "UnseenPairs"
+            }
+          ]
+        ],
+        "scope": {
+          "at_least": false,
+          "cut": 72,
+          "per_symbol": false
+        }
+      },
+      "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+      "optimizer_steps": 0,
+      "scope_review": {
+        "calibration": {
+          "accepted": false,
+          "after": {
+            "available": 96,
+            "overrides": 887,
+            "partitions": 3560,
+            "questions": 1411,
+            "rejected": 0,
+            "scored": 128354,
+            "submissions": 60,
+            "tasks": 36,
+            "verified": 60,
+            "views": 244635
+          },
+          "before": {
+            "available": 96,
+            "overrides": 0,
+            "partitions": 6698,
+            "questions": 1334,
+            "rejected": 0,
+            "scored": 163641,
+            "submissions": 46,
+            "tasks": 36,
+            "verified": 46,
+            "views": 134421
+          },
+          "regressions": 2
+        },
+        "discovery_start": 24,
+        "optimizer_steps": 0,
+        "scope": {
+          "at_least": false,
+          "cut": 72,
+          "per_symbol": false
+        },
+        "validation": {
+          "accepted": true,
+          "after": {
+            "available": 96,
+            "overrides": 487,
+            "partitions": 9228,
+            "questions": 1321,
+            "rejected": 0,
+            "scored": 144016,
+            "submissions": 61,
+            "tasks": 36,
+            "verified": 61,
+            "views": 136590
+          },
+          "before": {
+            "available": 96,
+            "overrides": 874,
+            "partitions": 5397,
+            "questions": 1404,
+            "rejected": 0,
+            "scored": 127098,
+            "submissions": 59,
+            "tasks": 36,
+            "verified": 59,
+            "views": 238887
+          },
+          "regressions": 0
+        }
+      }
+    }
+  ],
+  "final_panel": {
+    "cases": {
+      "mixed_28": {
+        "before_scope": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 226,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 0,
+              "scored": 54197,
+              "submissions": 20,
+              "tasks": 12,
+              "verified": 20,
+              "views": 33516
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 48,
+            "overrides": 226,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 54197,
+            "submissions": 20,
+            "tasks": 12,
+            "verified": 20,
+            "views": 33516
+          },
+          "transcripts_sha256": "5e3f34173042fc8379a4d243bc5573d90ee07bf0d2987f49da01e88459a6235c",
+          "verified_by_case": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 226,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 0,
+              "scored": 54197,
+              "submissions": 20,
+              "tasks": 12,
+              "verified": 20,
+              "views": 33516
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 48,
+            "overrides": 226,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 54197,
+            "submissions": 20,
+            "tasks": 12,
+            "verified": 20,
+            "views": 33516
+          },
+          "transcripts_sha256": "5e3f34173042fc8379a4d243bc5573d90ee07bf0d2987f49da01e88459a6235c",
+          "verified_by_case": [
+            2,
+            1,
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 130,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 0,
+              "scored": 56113,
+              "submissions": 16,
+              "tasks": 12,
+              "verified": 16,
+              "views": 34587
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 48,
+            "overrides": 130,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 56113,
+            "submissions": 16,
+            "tasks": 12,
+            "verified": 16,
+            "views": 34587
+          },
+          "transcripts_sha256": "53ff9c754b2da461dc832cec75f3dea5edd8bfa84e85453d64640a9626b4ef73",
+          "verified_by_case": [
+            2,
+            1,
+            1,
+            0,
+            2,
+            2,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 0,
+              "scored": 59542,
+              "submissions": 0,
+              "tasks": 12,
+              "verified": 0,
+              "views": 36288
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 59542,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 36288
+          },
+          "transcripts_sha256": "1f9528a7ca49af46fc6d25b5b084dddd0420c1b011e40da65b0bafc7b9272c08",
+          "verified_by_case": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "mixed_68": {
+        "before_scope": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 655,
+              "partitions": 0,
+              "questions": 816,
+              "rejected": 0,
+              "scored": 85322,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 36,
+              "views": 91185
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 48,
+            "overrides": 655,
+            "partitions": 0,
+            "questions": 816,
+            "rejected": 0,
+            "scored": 85322,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 36,
+            "views": 91185
+          },
+          "transcripts_sha256": "a900fccf12fd48fb8bb4f818c2fe80a8e49794ee0ae3a7977449a23383387f08",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 655,
+              "partitions": 0,
+              "questions": 816,
+              "rejected": 0,
+              "scored": 85322,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 36,
+              "views": 91185
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 48,
+            "overrides": 655,
+            "partitions": 0,
+            "questions": 816,
+            "rejected": 0,
+            "scored": 85322,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 36,
+            "views": 91185
+          },
+          "transcripts_sha256": "a900fccf12fd48fb8bb4f818c2fe80a8e49794ee0ae3a7977449a23383387f08",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 202,
+              "partitions": 0,
+              "questions": 748,
+              "rejected": 0,
+              "scored": 82005,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 149049
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 48,
+            "overrides": 202,
+            "partitions": 0,
+            "questions": 748,
+            "rejected": 0,
+            "scored": 82005,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 149049
+          },
+          "transcripts_sha256": "d0e8a2ffb89d3b46d3b0300d5f80f274617225647fb880d056b7be0b01c175aa",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 750,
+              "rejected": 0,
+              "scored": 112384,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 96213
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 750,
+            "rejected": 0,
+            "scored": 112384,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 96213
+          },
+          "transcripts_sha256": "8218eab76f6f7f46ea1f921486f12af7d6f80c2ef6a58eb6677d19cb74d5e4c4",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      },
+      "mixed_72": {
+        "before_scope": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 666,
+              "partitions": 0,
+              "questions": 864,
+              "rejected": 0,
+              "scored": 87104,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 36,
+              "views": 129561
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 48,
+            "overrides": 666,
+            "partitions": 0,
+            "questions": 864,
+            "rejected": 0,
+            "scored": 87104,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 36,
+            "views": 129561
+          },
+          "transcripts_sha256": "3b14558f9618d9323ba0b4b096efcb3a6c747a86877eed29a921a8e19a7be688",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 750,
+              "rejected": 0,
+              "scored": 112384,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 96213
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 750,
+            "rejected": 0,
+            "scored": 112384,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 96213
+          },
+          "transcripts_sha256": "8218eab76f6f7f46ea1f921486f12af7d6f80c2ef6a58eb6677d19cb74d5e4c4",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 202,
+              "partitions": 0,
+              "questions": 748,
+              "rejected": 0,
+              "scored": 82005,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 149049
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 48,
+            "overrides": 202,
+            "partitions": 0,
+            "questions": 748,
+            "rejected": 0,
+            "scored": 82005,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 149049
+          },
+          "transcripts_sha256": "d0e8a2ffb89d3b46d3b0300d5f80f274617225647fb880d056b7be0b01c175aa",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 750,
+              "rejected": 0,
+              "scored": 112384,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 96213
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 750,
+            "rejected": 0,
+            "scored": 112384,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 96213
+          },
+          "transcripts_sha256": "8218eab76f6f7f46ea1f921486f12af7d6f80c2ef6a58eb6677d19cb74d5e4c4",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      },
+      "mixed_84": {
+        "before_scope": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 672,
+              "partitions": 0,
+              "questions": 963,
+              "rejected": 0,
+              "scored": 89970,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 213684
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 48,
+            "overrides": 672,
+            "partitions": 0,
+            "questions": 963,
+            "rejected": 0,
+            "scored": 89970,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 213684
+          },
+          "transcripts_sha256": "83e6dded5e4fbb379895f086e7837ad0b4d7b1f5ad06bd7882de871644d78712",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 750,
+              "rejected": 0,
+              "scored": 112384,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 96213
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 750,
+            "rejected": 0,
+            "scored": 112384,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 96213
+          },
+          "transcripts_sha256": "8218eab76f6f7f46ea1f921486f12af7d6f80c2ef6a58eb6677d19cb74d5e4c4",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 202,
+              "partitions": 0,
+              "questions": 748,
+              "rejected": 0,
+              "scored": 82005,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 149049
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 48,
+            "overrides": 202,
+            "partitions": 0,
+            "questions": 748,
+            "rejected": 0,
+            "scored": 82005,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 149049
+          },
+          "transcripts_sha256": "d0e8a2ffb89d3b46d3b0300d5f80f274617225647fb880d056b7be0b01c175aa",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 750,
+              "rejected": 0,
+              "scored": 112384,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 96213
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 750,
+            "rejected": 0,
+            "scored": 112384,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 96213
+          },
+          "transcripts_sha256": "8218eab76f6f7f46ea1f921486f12af7d6f80c2ef6a58eb6677d19cb74d5e4c4",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      },
+      "shift_30": {
+        "before_scope": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 234,
+              "partitions": 1799,
+              "questions": 360,
+              "rejected": 0,
+              "scored": 40543,
+              "submissions": 12,
+              "tasks": 12,
+              "verified": 12,
+              "views": 28308
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 36,
+            "overrides": 234,
+            "partitions": 1799,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 40543,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 28308
+          },
+          "transcripts_sha256": "17dfbdcbd338a9453c92a2b33eaf0e567b82f3d21fdcac5b8cde68aa0a382fe7",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 234,
+              "partitions": 1799,
+              "questions": 360,
+              "rejected": 0,
+              "scored": 40543,
+              "submissions": 12,
+              "tasks": 12,
+              "verified": 12,
+              "views": 28308
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 36,
+            "overrides": 234,
+            "partitions": 1799,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 40543,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 28308
+          },
+          "transcripts_sha256": "17dfbdcbd338a9453c92a2b33eaf0e567b82f3d21fdcac5b8cde68aa0a382fe7",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 95,
+              "partitions": 0,
+              "questions": 360,
+              "rejected": 0,
+              "scored": 40017,
+              "submissions": 12,
+              "tasks": 12,
+              "verified": 12,
+              "views": 27657
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 36,
+            "overrides": 95,
+            "partitions": 0,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 40017,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 27657
+          },
+          "transcripts_sha256": "e6835a764c8380b58cb1729ccbbc34e9ff3e3d14e038c098c4bfdf025d095b50",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 0,
+              "partitions": 634,
+              "questions": 360,
+              "rejected": 0,
+              "scored": 46031,
+              "submissions": 0,
+              "tasks": 12,
+              "verified": 0,
+              "views": 30996
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 36,
+            "overrides": 0,
+            "partitions": 634,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 46031,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 30996
+          },
+          "transcripts_sha256": "7468eeea9a3b799abf2a89fc2b707c64b62288e54a16d9f1da8e0d134de62334",
+          "verified_by_case": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "shift_64": {
+        "before_scope": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 410,
+              "partitions": 13280,
+              "questions": 682,
+              "rejected": 0,
+              "scored": 53856,
+              "submissions": 35,
+              "tasks": 12,
+              "verified": 35,
+              "views": 187605
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 36,
+            "overrides": 410,
+            "partitions": 13280,
+            "questions": 682,
+            "rejected": 0,
+            "scored": 53856,
+            "submissions": 35,
+            "tasks": 12,
+            "verified": 35,
+            "views": 187605
+          },
+          "transcripts_sha256": "26376b494f69bc19fc688911d38ea1266e03ce5c2cbefabbdffd148268f4fc00",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 410,
+              "partitions": 13280,
+              "questions": 682,
+              "rejected": 0,
+              "scored": 53856,
+              "submissions": 35,
+              "tasks": 12,
+              "verified": 35,
+              "views": 187605
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 36,
+            "overrides": 410,
+            "partitions": 13280,
+            "questions": 682,
+            "rejected": 0,
+            "scored": 53856,
+            "submissions": 35,
+            "tasks": 12,
+            "verified": 35,
+            "views": 187605
+          },
+          "transcripts_sha256": "26376b494f69bc19fc688911d38ea1266e03ce5c2cbefabbdffd148268f4fc00",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 144,
+              "partitions": 9777,
+              "questions": 686,
+              "rejected": 0,
+              "scored": 54450,
+              "submissions": 34,
+              "tasks": 12,
+              "verified": 34,
+              "views": 112971
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 36,
+            "overrides": 144,
+            "partitions": 9777,
+            "questions": 686,
+            "rejected": 0,
+            "scored": 54450,
+            "submissions": 34,
+            "tasks": 12,
+            "verified": 34,
+            "views": 112971
+          },
+          "transcripts_sha256": "8a8bfcce70c610447487445011a9dfe3c12c77a137cc6e30cbdc250c99cd63fa",
+          "verified_by_case": [
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 0,
+              "partitions": 14056,
+              "questions": 687,
+              "rejected": 0,
+              "scored": 73778,
+              "submissions": 35,
+              "tasks": 12,
+              "verified": 35,
+              "views": 73203
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 36,
+            "overrides": 0,
+            "partitions": 14056,
+            "questions": 687,
+            "rejected": 0,
+            "scored": 73778,
+            "submissions": 35,
+            "tasks": 12,
+            "verified": 35,
+            "views": 73203
+          },
+          "transcripts_sha256": "121b0b04f7f99d0de923aedb3e7c31cba94e019d9a818c29e244e2e305affd68",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        }
+      },
+      "single_24": {
+        "before_scope": {
+          "by_symbol_count": {
+            "1": {
+              "available": 12,
+              "overrides": 140,
+              "partitions": 0,
+              "questions": 283,
+              "rejected": 0,
+              "scored": 8457,
+              "submissions": 11,
+              "tasks": 12,
+              "verified": 11,
+              "views": 12369
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 12,
+            "overrides": 140,
+            "partitions": 0,
+            "questions": 283,
+            "rejected": 0,
+            "scored": 8457,
+            "submissions": 11,
+            "tasks": 12,
+            "verified": 11,
+            "views": 12369
+          },
+          "transcripts_sha256": "fd14fb59e095b0b7b0c50325eee47a8373d28b3436eca32aac0a7501d73d70bb",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "final": {
+          "by_symbol_count": {
+            "1": {
+              "available": 12,
+              "overrides": 140,
+              "partitions": 0,
+              "questions": 283,
+              "rejected": 0,
+              "scored": 8457,
+              "submissions": 11,
+              "tasks": 12,
+              "verified": 11,
+              "views": 12369
+            }
+          },
+          "method_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+          "totals": {
+            "available": 12,
+            "overrides": 140,
+            "partitions": 0,
+            "questions": 283,
+            "rejected": 0,
+            "scored": 8457,
+            "submissions": 11,
+            "tasks": 12,
+            "verified": 11,
+            "views": 12369
+          },
+          "transcripts_sha256": "fd14fb59e095b0b7b0c50325eee47a8373d28b3436eca32aac0a7501d73d70bb",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "1": {
+              "available": 12,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 276,
+              "rejected": 0,
+              "scored": 9577,
+              "submissions": 6,
+              "tasks": 12,
+              "verified": 6,
+              "views": 11970
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 12,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 276,
+            "rejected": 0,
+            "scored": 9577,
+            "submissions": 6,
+            "tasks": 12,
+            "verified": 6,
+            "views": 11970
+          },
+          "transcripts_sha256": "a42d89a669fcea9b414ece8a1af0b94f3de61070a761241dbd4cdd989598929e",
+          "verified_by_case": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "1": {
+              "available": 12,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 276,
+              "rejected": 0,
+              "scored": 9577,
+              "submissions": 6,
+              "tasks": 12,
+              "verified": 6,
+              "views": 11970
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 12,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 276,
+            "rejected": 0,
+            "scored": 9577,
+            "submissions": 6,
+            "tasks": 12,
+            "verified": 6,
+            "views": 11970
+          },
+          "transcripts_sha256": "a42d89a669fcea9b414ece8a1af0b94f3de61070a761241dbd4cdd989598929e",
+          "verified_by_case": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    },
+    "seeds": "60..=71"
+  },
+  "final_sha256": "d6114b58d086e8d8da59c1c04e183b205945759a1a4ac00c8f263c1235633622",
+  "frozen_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+  "holdout": {
+    "methods": {
+      "focus_only": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 277,
+            "rejected": 0,
+            "scored": 9622,
+            "submissions": 10,
+            "tasks": 12,
+            "verified": 10,
+            "views": 12096
+          },
+          "3": {
+            "available": 36,
+            "overrides": 59,
+            "partitions": 7900,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 41174,
+            "submissions": 11,
+            "tasks": 12,
+            "verified": 11,
+            "views": 47625
+          },
+          "4": {
+            "available": 48,
+            "overrides": 62,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 54352,
+            "submissions": 14,
+            "tasks": 12,
+            "verified": 14,
+            "views": 42288
+          }
+        },
+        "method_sha256": "51cd2d043688295b8843d383e10ed8149bc3cbb10b0ede59ba3392ae828b316e",
+        "totals": {
+          "available": 96,
+          "overrides": 121,
+          "partitions": 7900,
+          "questions": 973,
+          "rejected": 0,
+          "scored": 105148,
+          "submissions": 35,
+          "tasks": 36,
+          "verified": 35,
+          "views": 102009
+        },
+        "transcripts_sha256": "b655889af1605d0cec8f8d36fed3b9262e4e26f37656102f189d9e4fa640c9cf",
+        "verified_by_case": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "frozen": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 115,
+            "partitions": 0,
+            "questions": 268,
+            "rejected": 0,
+            "scored": 8064,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 11760
+          },
+          "3": {
+            "available": 36,
+            "overrides": 230,
+            "partitions": 3194,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 38657,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 27342
+          },
+          "4": {
+            "available": 48,
+            "overrides": 226,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 54323,
+            "submissions": 16,
+            "tasks": 12,
+            "verified": 16,
+            "views": 33600
+          }
+        },
+        "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+        "totals": {
+          "available": 96,
+          "overrides": 571,
+          "partitions": 3194,
+          "questions": 964,
+          "rejected": 0,
+          "scored": 101044,
+          "submissions": 40,
+          "tasks": 36,
+          "verified": 40,
+          "views": 72702
+        },
+        "transcripts_sha256": "f48ccc42f3983deb23b5c2cc97d47f3d7c629a7e5f60f65f4428704fe054e10c",
+        "verified_by_case": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "previous": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 277,
+            "rejected": 0,
+            "scored": 9622,
+            "submissions": 10,
+            "tasks": 12,
+            "verified": 10,
+            "views": 12096
+          },
+          "3": {
+            "available": 36,
+            "overrides": 59,
+            "partitions": 7900,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 41174,
+            "submissions": 11,
+            "tasks": 12,
+            "verified": 11,
+            "views": 47625
+          },
+          "4": {
+            "available": 48,
+            "overrides": 62,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 54352,
+            "submissions": 14,
+            "tasks": 12,
+            "verified": 14,
+            "views": 42288
+          }
+        },
+        "method_sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+        "totals": {
+          "available": 96,
+          "overrides": 121,
+          "partitions": 7900,
+          "questions": 973,
+          "rejected": 0,
+          "scored": 105148,
+          "submissions": 35,
+          "tasks": 36,
+          "verified": 35,
+          "views": 102009
+        },
+        "transcripts_sha256": "b655889af1605d0cec8f8d36fed3b9262e4e26f37656102f189d9e4fa640c9cf",
+        "verified_by_case": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "probe_only": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 115,
+            "partitions": 0,
+            "questions": 268,
+            "rejected": 0,
+            "scored": 8064,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 11760
+          },
+          "3": {
+            "available": 36,
+            "overrides": 173,
+            "partitions": 7090,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 45307,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 30996
+          },
+          "4": {
+            "available": 48,
+            "overrides": 166,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 59859,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 36288
+          }
+        },
+        "method_sha256": "4e1ff7196108aac9cc638dc37e8239c41dde15b2a4a17371ebfeb23e5ae8588c",
+        "totals": {
+          "available": 96,
+          "overrides": 454,
+          "partitions": 7090,
+          "questions": 964,
+          "rejected": 0,
+          "scored": 113230,
+          "submissions": 12,
+          "tasks": 36,
+          "verified": 12,
+          "views": 79044
+        },
+        "transcripts_sha256": "4ceaecdaec930c6dba87e382bd7dfa9b62f6ee3c21bb5079d7efb1d18f7f1bb9",
+        "verified_by_case": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "ready_first": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 277,
+            "rejected": 0,
+            "scored": 9622,
+            "submissions": 10,
+            "tasks": 12,
+            "verified": 10,
+            "views": 12096
+          },
+          "3": {
+            "available": 36,
+            "overrides": 95,
+            "partitions": 0,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 39622,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 27447
+          },
+          "4": {
+            "available": 48,
+            "overrides": 119,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 56529,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 12,
+            "views": 34692
+          }
+        },
+        "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+        "totals": {
+          "available": 96,
+          "overrides": 214,
+          "partitions": 0,
+          "questions": 973,
+          "rejected": 0,
+          "scored": 105773,
+          "submissions": 34,
+          "tasks": 36,
+          "verified": 34,
+          "views": 74235
+        },
+        "transcripts_sha256": "3897a1034f6a9f2b25ed698e2b782a9256ecc4d2a5a523802b0bc744254509ca",
+        "verified_by_case": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "reversed_history": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 105,
+            "partitions": 0,
+            "questions": 273,
+            "rejected": 0,
+            "scored": 8366,
+            "submissions": 7,
+            "tasks": 12,
+            "verified": 7,
+            "views": 11865
+          },
+          "3": {
+            "available": 36,
+            "overrides": 257,
+            "partitions": 20317,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 46334,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 30996
+          },
+          "4": {
+            "available": 48,
+            "overrides": 263,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 59674,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 36288
+          }
+        },
+        "method_sha256": "fbbc255fab3218ca1e013aa28cafbe4350c7ac2bdbfafcfe047271c21e85fcc4",
+        "totals": {
+          "available": 96,
+          "overrides": 625,
+          "partitions": 20317,
+          "questions": 969,
+          "rejected": 0,
+          "scored": 114374,
+          "submissions": 7,
+          "tasks": 36,
+          "verified": 7,
+          "views": 79149
+        },
+        "transcripts_sha256": "5a12332281ace3e08dbed5d60881612b1c71592bca886596183f267cf0c01869",
+        "verified_by_case": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      "v2": {
+        "by_symbol_count": {
+          "1": {
+            "available": 12,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 277,
+            "rejected": 0,
+            "scored": 9622,
+            "submissions": 10,
+            "tasks": 12,
+            "verified": 10,
+            "views": 12096
+          },
+          "3": {
+            "available": 36,
+            "overrides": 0,
+            "partitions": 3032,
+            "questions": 360,
+            "rejected": 0,
+            "scored": 46112,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 30996
+          },
+          "4": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 59670,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 36288
+          }
+        },
+        "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+        "totals": {
+          "available": 96,
+          "overrides": 0,
+          "partitions": 3032,
+          "questions": 973,
+          "rejected": 0,
+          "scored": 115404,
+          "submissions": 10,
+          "tasks": 36,
+          "verified": 10,
+          "views": 79380
+        },
+        "transcripts_sha256": "a1dea49fa2ed161b4315b996ab318bd060d7c9a74571674da87cb7e4db2d9f2c",
+        "verified_by_case": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "seeds": "36..=47"
+  },
+  "optimizer_steps": 0,
+  "rollback_reproduced": true,
+  "stress": {
+    "exception": {
+      "budget": 28,
+      "methods": {
+        "frozen": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 226,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 6,
+              "scored": 54323,
+              "submissions": 16,
+              "tasks": 12,
+              "verified": 10,
+              "views": 33600
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 48,
+            "overrides": 226,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 6,
+            "scored": 54323,
+            "submissions": 16,
+            "tasks": 12,
+            "verified": 10,
+            "views": 33600
+          },
+          "transcripts_sha256": "bad89b8ad121112ff6a9baca413cc21de17fc82f82505294da5fae629d94ca0f",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        "previous": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 62,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 6,
+              "scored": 54352,
+              "submissions": 14,
+              "tasks": 12,
+              "verified": 8,
+              "views": 42288
+            }
+          },
+          "method_sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+          "totals": {
+            "available": 48,
+            "overrides": 62,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 6,
+            "scored": 54352,
+            "submissions": 14,
+            "tasks": 12,
+            "verified": 8,
+            "views": 42288
+          },
+          "transcripts_sha256": "f9f36e270ac9e760b2d62d2fab08cab6069f389cb23b56daa33780cc5de92c7c",
+          "verified_by_case": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 119,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 11,
+              "scored": 56529,
+              "submissions": 12,
+              "tasks": 12,
+              "verified": 1,
+              "views": 34692
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 48,
+            "overrides": 119,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 11,
+            "scored": 56529,
+            "submissions": 12,
+            "tasks": 12,
+            "verified": 1,
+            "views": 34692
+          },
+          "transcripts_sha256": "d22b8c361c7f657777c3a21121448d85bd38cb364e408b1372e7b3b2846974b9",
+          "verified_by_case": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 336,
+              "rejected": 0,
+              "scored": 59670,
+              "submissions": 0,
+              "tasks": 12,
+              "verified": 0,
+              "views": 36288
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 336,
+            "rejected": 0,
+            "scored": 59670,
+            "submissions": 0,
+            "tasks": 12,
+            "verified": 0,
+            "views": 36288
+          },
+          "transcripts_sha256": "dd4884f11feb4c97ace1b970119051f75a1476286a290ba259a0972e85cf786f",
+          "verified_by_case": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "mixed": {
+      "budget": 72,
+      "methods": {
+        "frozen": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 679,
+              "partitions": 0,
+              "questions": 864,
+              "rejected": 0,
+              "scored": 87410,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 36,
+              "views": 127044
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 48,
+            "overrides": 679,
+            "partitions": 0,
+            "questions": 864,
+            "rejected": 0,
+            "scored": 87410,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 36,
+            "views": 127044
+          },
+          "transcripts_sha256": "32bd979eb17ae57e95c9c6322ba9383865530a1da84bb1de1c627baf225750f8",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "previous": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 157,
+              "partitions": 0,
+              "questions": 762,
+              "rejected": 0,
+              "scored": 85247,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 365883
+            }
+          },
+          "method_sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+          "totals": {
+            "available": 48,
+            "overrides": 157,
+            "partitions": 0,
+            "questions": 762,
+            "rejected": 0,
+            "scored": 85247,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 365883
+          },
+          "transcripts_sha256": "dd55ef5e02a72415b57f5633379596e09cb84892b81e44ac2336f64b094df313",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 208,
+              "partitions": 0,
+              "questions": 756,
+              "rejected": 0,
+              "scored": 85075,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 145098
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 48,
+            "overrides": 208,
+            "partitions": 0,
+            "questions": 756,
+            "rejected": 0,
+            "scored": 85075,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 145098
+          },
+          "transcripts_sha256": "79ed48adf6d0a9d82586319dff0d5e2f9282a3dc4a200894c76b4675121a2636",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "4": {
+              "available": 48,
+              "overrides": 0,
+              "partitions": 0,
+              "questions": 755,
+              "rejected": 0,
+              "scored": 113269,
+              "submissions": 48,
+              "tasks": 12,
+              "verified": 48,
+              "views": 97299
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 48,
+            "overrides": 0,
+            "partitions": 0,
+            "questions": 755,
+            "rejected": 0,
+            "scored": 113269,
+            "submissions": 48,
+            "tasks": 12,
+            "verified": 48,
+            "views": 97299
+          },
+          "transcripts_sha256": "9e2e2c8c3ef8f17546be5e17e5c70d3381e58be8db679a75a591086c51eb31cd",
+          "verified_by_case": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "shift": {
+      "budget": 64,
+      "methods": {
+        "frozen": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 387,
+              "partitions": 9712,
+              "questions": 686,
+              "rejected": 1,
+              "scored": 51311,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 35,
+              "views": 141357
+            }
+          },
+          "method_sha256": "02112151282f8e0ad4545e619ca55a0549b527ec5581d3f68d3022a2d8a40a9a",
+          "totals": {
+            "available": 36,
+            "overrides": 387,
+            "partitions": 9712,
+            "questions": 686,
+            "rejected": 1,
+            "scored": 51311,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 35,
+            "views": 141357
+          },
+          "transcripts_sha256": "d4b988863d073e4f5cfd198a6838308a6275cf0318b21319c2d37448e7674638",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3
+          ]
+        },
+        "previous": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 108,
+              "partitions": 11910,
+              "questions": 692,
+              "rejected": 1,
+              "scored": 57435,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 35,
+              "views": 421227
+            }
+          },
+          "method_sha256": "af3528890d375edd6c38b6a95701ef1b41f2033a05608585fd443993cdb5453d",
+          "totals": {
+            "available": 36,
+            "overrides": 108,
+            "partitions": 11910,
+            "questions": 692,
+            "rejected": 1,
+            "scored": 57435,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 35,
+            "views": 421227
+          },
+          "transcripts_sha256": "3ed27a51bb52ddebdca627ad371d97eaa8ed460825d91399017289e22f73ed6f",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "ready_first": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 142,
+              "partitions": 13713,
+              "questions": 693,
+              "rejected": 0,
+              "scored": 54246,
+              "submissions": 36,
+              "tasks": 12,
+              "verified": 36,
+              "views": 114846
+            }
+          },
+          "method_sha256": "4788dc2c6de812f2e46548363721c3b0478bfac1b35085eafb67f494f9066a53",
+          "totals": {
+            "available": 36,
+            "overrides": 142,
+            "partitions": 13713,
+            "questions": 693,
+            "rejected": 0,
+            "scored": 54246,
+            "submissions": 36,
+            "tasks": 12,
+            "verified": 36,
+            "views": 114846
+          },
+          "transcripts_sha256": "3009426f7ef32cde7d5cfa5719b0e9d3d7beab8e2b9083a953a95b7656b15aec",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "v2": {
+          "by_symbol_count": {
+            "3": {
+              "available": 36,
+              "overrides": 0,
+              "partitions": 30101,
+              "questions": 713,
+              "rejected": 0,
+              "scored": 74862,
+              "submissions": 35,
+              "tasks": 12,
+              "verified": 35,
+              "views": 75933
+            }
+          },
+          "method_sha256": "c9e147ceb118522862c31be36e9b8965a23009be5a72e3725bea88aaf28ddd8f",
+          "totals": {
+            "available": 36,
+            "overrides": 0,
+            "partitions": 30101,
+            "questions": 713,
+            "rejected": 0,
+            "scored": 74862,
+            "submissions": 35,
+            "tasks": 12,
+            "verified": 35,
+            "views": 75933
+          },
+          "transcripts_sha256": "26934900296757b39ef710c0e740f87133205be3ee91ea942fcbdd879e865e68",
+          "verified_by_case": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        }
+      }
+    }
+  }
+}

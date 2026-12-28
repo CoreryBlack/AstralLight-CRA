@@ -1,0 +1,6296 @@
+{
+  "controlled_transfer": {
+    "arms": {
+      "enumerate": {
+        "adaptive": {
+          "contact_count": 12,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 30,
+                "distinct_functions": 174,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": {
+                      "Pair": [
+                        2,
+                        3
+                      ]
+                    },
+                    "sources": [
+                      2,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 0
+              },
+              {
+                "after_example": 42,
+                "distinct_functions": 174,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 54,
+                "distinct_functions": 174,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 1,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    0,
+                    1
+                  ]
+                },
+                "symbol": 3
+              },
+              {
+                "after_example": 2,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    3,
+                    0
+                  ]
+                },
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "partitions": 6338,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 2,
+                "before": 30,
+                "initial_guess": 35,
+                "question": {
+                  "input": 13,
+                  "op": 0,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 43,
+                "question": {
+                  "input": 1,
+                  "op": 0,
+                  "output": 10,
+                  "world": 1
+                }
+              },
+              {
+                "after": 2,
+                "before": 42,
+                "initial_guess": 14,
+                "question": {
+                  "input": 30,
+                  "op": 1,
+                  "output": 44,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 5,
+                "question": {
+                  "input": 1,
+                  "op": 1,
+                  "output": 5,
+                  "world": 1
+                }
+              },
+              {
+                "after": 3,
+                "before": 54,
+                "initial_guess": 30,
+                "question": {
+                  "input": 30,
+                  "op": 2,
+                  "output": 27,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 3,
+                "initial_guess": 0,
+                "question": {
+                  "input": 0,
+                  "op": 2,
+                  "output": 0,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 5,
+                "question": {
+                  "input": 1,
+                  "op": 4,
+                  "output": 5,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 5,
+            "rule_evaluations": 65280,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 6338,
+          "prior_audits": 0,
+          "proof_calls": 5,
+          "questions": 7,
+          "resolved": 5,
+          "rule_evaluations": 65280,
+          "tentative_refuted": 4,
+          "transcript_sha256": "957babf3c2747521433b344e93708ed09fe54c4df526ca94fe6aacd5bbb369d5"
+        },
+        "exam": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "exhaustive_transcript_without_verifier": {
+          "attempted": 320,
+          "cases": 320,
+          "correct": 320,
+          "proof_calls": 0,
+          "rule_evaluations": 65280,
+          "transcript_sha256": "957babf3c2747521433b344e93708ed09fe54c4df526ca94fe6aacd5bbb369d5",
+          "wrong": 0
+        },
+        "extra_programs": 49,
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33",
+        "same_transcript_without_verifier": {
+          "attempted": 0,
+          "cases": 320,
+          "correct": 0,
+          "proof_calls": 0,
+          "rule_evaluations": 64512,
+          "transcript_sha256": "a799ca12a0d61afe9977a9acf8a09a07ce9347337dc9643f29cf55102132b20f",
+          "wrong": 0
+        }
+      },
+      "none": {
+        "adaptive": {
+          "contact_count": 7,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 0,
+                "distinct_functions": 42,
+                "outcome": "Contradicted",
+                "retained": 0,
+                "revoked": [],
+                "rule": null,
+                "symbol": 0
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 0,
+                "distinct_functions": 0,
+                "outcome": "MissingParents",
+                "retained": 0,
+                "revoked": [],
+                "rule": null,
+                "symbol": 3
+              },
+              {
+                "after_example": 0,
+                "distinct_functions": 0,
+                "outcome": "MissingParents",
+                "retained": 0,
+                "revoked": [],
+                "rule": null,
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "partitions": 1128,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 30,
+                "question": {
+                  "input": 14,
+                  "op": 1,
+                  "output": 45,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 14,
+                "question": {
+                  "input": 14,
+                  "op": 2,
+                  "output": 11,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 2,
+            "rule_evaluations": 8064,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 1128,
+          "prior_audits": 0,
+          "proof_calls": 2,
+          "questions": 2,
+          "resolved": 2,
+          "rule_evaluations": 8064,
+          "tentative_refuted": 2,
+          "transcript_sha256": "db51af6b145aa6d58f7c2febce1134f53104d51e56b54f14328fa88761f630a8"
+        },
+        "exam": {
+          "attempted": 32,
+          "cases": 320,
+          "clean_accepted": 32,
+          "correct": 32,
+          "exact_prefixes": 32,
+          "factored_attempted": 32,
+          "factored_correct": 32,
+          "factored_exact_prefixes": 32,
+          "wrong_last_detected": 32,
+          "wrong_last_repaired": 32
+        },
+        "exhaustive_transcript_without_verifier": {
+          "attempted": 32,
+          "cases": 320,
+          "correct": 32,
+          "proof_calls": 0,
+          "rule_evaluations": 8064,
+          "transcript_sha256": "957babf3c2747521433b344e93708ed09fe54c4df526ca94fe6aacd5bbb369d5",
+          "wrong": 0
+        },
+        "extra_programs": 0,
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33",
+        "same_transcript_without_verifier": {
+          "attempted": 32,
+          "cases": 320,
+          "correct": 32,
+          "proof_calls": 0,
+          "rule_evaluations": 8064,
+          "transcript_sha256": "a799ca12a0d61afe9977a9acf8a09a07ce9347337dc9643f29cf55102132b20f",
+          "wrong": 0
+        }
+      },
+      "reuse": {
+        "adaptive": {
+          "contact_count": 9,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 6,
+                "distinct_functions": 48,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": {
+                      "Pair": [
+                        2,
+                        3
+                      ]
+                    },
+                    "sources": [
+                      2,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 0
+              },
+              {
+                "after_example": 18,
+                "distinct_functions": 48,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 48,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 1,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    0,
+                    1
+                  ]
+                },
+                "symbol": 3
+              },
+              {
+                "after_example": 2,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    3,
+                    0
+                  ]
+                },
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "partitions": 1786,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 1,
+                "before": 6,
+                "initial_guess": 33,
+                "question": {
+                  "input": 6,
+                  "op": 0,
+                  "output": 24,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 18,
+                "initial_guess": 14,
+                "question": {
+                  "input": 30,
+                  "op": 1,
+                  "output": 44,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 14,
+                "question": {
+                  "input": 14,
+                  "op": 2,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 5,
+                "question": {
+                  "input": 1,
+                  "op": 4,
+                  "output": 5,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 5,
+            "rule_evaluations": 9984,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 1786,
+          "prior_audits": 0,
+          "proof_calls": 5,
+          "questions": 4,
+          "resolved": 5,
+          "rule_evaluations": 9984,
+          "tentative_refuted": 3,
+          "transcript_sha256": "a799ca12a0d61afe9977a9acf8a09a07ce9347337dc9643f29cf55102132b20f"
+        },
+        "exam": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "exhaustive_transcript_without_verifier": {
+          "attempted": 320,
+          "cases": 320,
+          "correct": 320,
+          "proof_calls": 0,
+          "rule_evaluations": 9984,
+          "transcript_sha256": "957babf3c2747521433b344e93708ed09fe54c4df526ca94fe6aacd5bbb369d5",
+          "wrong": 0
+        },
+        "extra_programs": 1,
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33",
+        "same_transcript_without_verifier": {
+          "attempted": 320,
+          "cases": 320,
+          "correct": 320,
+          "proof_calls": 0,
+          "rule_evaluations": 9984,
+          "transcript_sha256": "a799ca12a0d61afe9977a9acf8a09a07ce9347337dc9643f29cf55102132b20f",
+          "wrong": 0
+        }
+      },
+      "reversed": {
+        "adaptive": {
+          "contact_count": 7,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 0,
+                "distinct_functions": 48,
+                "outcome": "Contradicted",
+                "retained": 0,
+                "revoked": [],
+                "rule": null,
+                "symbol": 0
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 48,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 48,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 0,
+                "distinct_functions": 0,
+                "outcome": "MissingParents",
+                "retained": 0,
+                "revoked": [],
+                "rule": null,
+                "symbol": 3
+              },
+              {
+                "after_example": 0,
+                "distinct_functions": 0,
+                "outcome": "MissingParents",
+                "retained": 0,
+                "revoked": [],
+                "rule": null,
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "partitions": 1128,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 30,
+                "question": {
+                  "input": 14,
+                  "op": 1,
+                  "output": 45,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 14,
+                "question": {
+                  "input": 14,
+                  "op": 2,
+                  "output": 11,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 2,
+            "rule_evaluations": 9216,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 1128,
+          "prior_audits": 0,
+          "proof_calls": 2,
+          "questions": 2,
+          "resolved": 2,
+          "rule_evaluations": 9216,
+          "tentative_refuted": 2,
+          "transcript_sha256": "db51af6b145aa6d58f7c2febce1134f53104d51e56b54f14328fa88761f630a8"
+        },
+        "exam": {
+          "attempted": 32,
+          "cases": 320,
+          "clean_accepted": 32,
+          "correct": 32,
+          "exact_prefixes": 32,
+          "factored_attempted": 32,
+          "factored_correct": 32,
+          "factored_exact_prefixes": 32,
+          "wrong_last_detected": 32,
+          "wrong_last_repaired": 32
+        },
+        "exhaustive_transcript_without_verifier": {
+          "attempted": 32,
+          "cases": 320,
+          "correct": 32,
+          "proof_calls": 0,
+          "rule_evaluations": 9216,
+          "transcript_sha256": "957babf3c2747521433b344e93708ed09fe54c4df526ca94fe6aacd5bbb369d5",
+          "wrong": 0
+        },
+        "extra_programs": 1,
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33",
+        "same_transcript_without_verifier": {
+          "attempted": 32,
+          "cases": 320,
+          "correct": 32,
+          "proof_calls": 0,
+          "rule_evaluations": 9216,
+          "transcript_sha256": "a799ca12a0d61afe9977a9acf8a09a07ce9347337dc9643f29cf55102132b20f",
+          "wrong": 0
+        }
+      }
+    },
+    "optimizer_steps": 0,
+    "reconstruction": {
+      "absent": {
+        "exam": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "journal": {
+          "contact_count": 10,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 0,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": {
+                      "Pair": [
+                        2,
+                        3
+                      ]
+                    },
+                    "sources": [
+                      2,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 0
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 1,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    0,
+                    1
+                  ]
+                },
+                "symbol": 3
+              },
+              {
+                "after_example": 2,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    3,
+                    0
+                  ]
+                },
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "expansions": [
+              {
+                "observations_reused": 1,
+                "origin": "all_pairs",
+                "programs": 49,
+                "surviving": 30,
+                "symbol": 0
+              }
+            ],
+            "partitions": 2724,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 2,
+                "before": 30,
+                "initial_guess": 35,
+                "question": {
+                  "input": 13,
+                  "op": 0,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 43,
+                "question": {
+                  "input": 1,
+                  "op": 0,
+                  "output": 10,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 30,
+                "question": {
+                  "input": 14,
+                  "op": 1,
+                  "output": 45,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 14,
+                "question": {
+                  "input": 14,
+                  "op": 2,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 5,
+                "question": {
+                  "input": 1,
+                  "op": 4,
+                  "output": 5,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 5,
+            "rule_evaluations": 30336,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 2724,
+          "prior_audits": 0,
+          "proof_calls": 5,
+          "questions": 5,
+          "resolved": 5,
+          "rule_evaluations": 30336,
+          "tentative_refuted": 4,
+          "transcript_sha256": "7fa4fafe074d521c128d6ece2082f8b71027733122980c4ab68188f0be7cbcaa"
+        },
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33"
+      },
+      "available": {
+        "exam": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "journal": {
+          "contact_count": 9,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 0,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": {
+                      "Pair": [
+                        2,
+                        3
+                      ]
+                    },
+                    "sources": [
+                      2,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 0
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 1,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    0,
+                    1
+                  ]
+                },
+                "symbol": 3
+              },
+              {
+                "after_example": 2,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    3,
+                    0
+                  ]
+                },
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "expansions": [
+              {
+                "observations_reused": 1,
+                "origin": "verified_source",
+                "programs": 1,
+                "surviving": 6,
+                "symbol": 0
+              }
+            ],
+            "partitions": 1504,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 1,
+                "before": 6,
+                "initial_guess": 33,
+                "question": {
+                  "input": 6,
+                  "op": 0,
+                  "output": 24,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 30,
+                "question": {
+                  "input": 14,
+                  "op": 1,
+                  "output": 45,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 14,
+                "question": {
+                  "input": 14,
+                  "op": 2,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 5,
+                "question": {
+                  "input": 1,
+                  "op": 4,
+                  "output": 5,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 5,
+            "rule_evaluations": 11904,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 1504,
+          "prior_audits": 0,
+          "proof_calls": 5,
+          "questions": 4,
+          "resolved": 5,
+          "rule_evaluations": 11904,
+          "tentative_refuted": 3,
+          "transcript_sha256": "b893f983a3ff283be509246f1665373ec9b9fe09981f962d4044d16cb7385c01"
+        },
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33"
+      },
+      "reversed": {
+        "exam": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "journal": {
+          "contact_count": 10,
+          "events": {
+            "budget": 16,
+            "decisions": [
+              {
+                "after_example": 0,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": {
+                      "Pair": [
+                        2,
+                        3
+                      ]
+                    },
+                    "sources": [
+                      2,
+                      0,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 0
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "ExchangeLow",
+                    "sources": [
+                      2,
+                      1,
+                      0
+                    ]
+                  }
+                },
+                "symbol": 1
+              },
+              {
+                "after_example": 12,
+                "distinct_functions": 42,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "primitive": {
+                    "level": "Keep",
+                    "sources": [
+                      0,
+                      2,
+                      1
+                    ]
+                  }
+                },
+                "symbol": 2
+              },
+              {
+                "after_example": 1,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    0,
+                    1
+                  ]
+                },
+                "symbol": 3
+              },
+              {
+                "after_example": 2,
+                "distinct_functions": 6,
+                "outcome": "Verified",
+                "retained": 1,
+                "revoked": [],
+                "rule": {
+                  "compose": [
+                    3,
+                    0
+                  ]
+                },
+                "symbol": 4
+              }
+            ],
+            "examples": [
+              {
+                "input": 0,
+                "op": 0,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 1,
+                "output": 0,
+                "world": 1
+              },
+              {
+                "input": 42,
+                "op": 2,
+                "output": 42,
+                "world": 1
+              },
+              {
+                "input": 21,
+                "op": 3,
+                "output": 21,
+                "world": 1
+              },
+              {
+                "input": 0,
+                "op": 4,
+                "output": 21,
+                "world": 1
+              }
+            ],
+            "expansions": [
+              {
+                "observations_reused": 1,
+                "origin": "verified_source",
+                "programs": 1,
+                "surviving": 0,
+                "symbol": 0
+              },
+              {
+                "observations_reused": 1,
+                "origin": "all_pairs",
+                "programs": 49,
+                "surviving": 30,
+                "symbol": 0
+              }
+            ],
+            "partitions": 2724,
+            "prior_audits": 0,
+            "probes": [
+              {
+                "after": 2,
+                "before": 30,
+                "initial_guess": 35,
+                "question": {
+                  "input": 13,
+                  "op": 0,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 43,
+                "question": {
+                  "input": 1,
+                  "op": 0,
+                  "output": 10,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 30,
+                "question": {
+                  "input": 14,
+                  "op": 1,
+                  "output": 45,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 12,
+                "initial_guess": 14,
+                "question": {
+                  "input": 14,
+                  "op": 2,
+                  "output": 11,
+                  "world": 1
+                }
+              },
+              {
+                "after": 1,
+                "before": 2,
+                "initial_guess": 5,
+                "question": {
+                  "input": 1,
+                  "op": 4,
+                  "output": 5,
+                  "world": 1
+                }
+              }
+            ],
+            "proof_calls": 5,
+            "rule_evaluations": 33408,
+            "strategy": "Disagreement"
+          },
+          "partition_evaluations": 2724,
+          "prior_audits": 0,
+          "proof_calls": 5,
+          "questions": 5,
+          "resolved": 5,
+          "rule_evaluations": 33408,
+          "tentative_refuted": 4,
+          "transcript_sha256": "7fa4fafe074d521c128d6ece2082f8b71027733122980c4ab68188f0be7cbcaa"
+        },
+        "panel_sha256": "a91d283f1f80bba30cd7d4ade0b1a02422810b74ff114ccb64a6d28ca38c2d33"
+      }
+    },
+    "schema": "cra-reuse-positive-control-v1",
+    "source": {
+      "contact_count": 10,
+      "events": {
+        "budget": 16,
+        "decisions": [
+          {
+            "after_example": 12,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeLow",
+                "sources": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            },
+            "symbol": 0
+          },
+          {
+            "after_example": 18,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeMiddle",
+                "sources": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            },
+            "symbol": 1
+          },
+          {
+            "after_example": 12,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "Keep",
+                "sources": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            },
+            "symbol": 2
+          },
+          {
+            "after_example": 2,
+            "distinct_functions": 4,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                0,
+                1
+              ]
+            },
+            "symbol": 3
+          },
+          {
+            "after_example": 2,
+            "distinct_functions": 4,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                3,
+                2
+              ]
+            },
+            "symbol": 4
+          }
+        ],
+        "examples": [
+          {
+            "input": 0,
+            "op": 0,
+            "output": 21,
+            "world": 0
+          },
+          {
+            "input": 21,
+            "op": 1,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 42,
+            "op": 2,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 21,
+            "op": 3,
+            "output": 0,
+            "world": 0
+          },
+          {
+            "input": 0,
+            "op": 4,
+            "output": 42,
+            "world": 0
+          }
+        ],
+        "partitions": 2162,
+        "prior_audits": 0,
+        "probes": [
+          {
+            "after": 1,
+            "before": 12,
+            "initial_guess": 18,
+            "question": {
+              "input": 6,
+              "op": 0,
+              "output": 18,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 18,
+            "initial_guess": 33,
+            "question": {
+              "input": 30,
+              "op": 1,
+              "output": 45,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 12,
+            "initial_guess": 14,
+            "question": {
+              "input": 14,
+              "op": 2,
+              "output": 44,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 2,
+            "initial_guess": 42,
+            "question": {
+              "input": 0,
+              "op": 3,
+              "output": 42,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 2,
+            "initial_guess": 41,
+            "question": {
+              "input": 1,
+              "op": 4,
+              "output": 10,
+              "world": 0
+            }
+          }
+        ],
+        "proof_calls": 5,
+        "rule_evaluations": 8832,
+        "strategy": "Disagreement"
+      },
+      "partition_evaluations": 2162,
+      "prior_audits": 0,
+      "proof_calls": 5,
+      "questions": 5,
+      "resolved": 5,
+      "rule_evaluations": 8832,
+      "tentative_refuted": 3,
+      "transcript_sha256": "74f28d9fe6157eb8bb050eb8e6856e8d24f5178c4b12005e299759a72682fdf0"
+    }
+  },
+  "example_review": {
+    "first_bad_line": 4,
+    "trace": [
+      27,
+      54,
+      45,
+      30
+    ]
+  },
+  "hidden_exception": {
+    "journal": {
+      "contact_count": 10,
+      "events": {
+        "budget": 16,
+        "decisions": [
+          {
+            "after_example": 24,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeMiddle",
+                "sources": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            },
+            "symbol": 0
+          },
+          {
+            "after_example": 18,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeMiddle",
+                "sources": [
+                  1,
+                  0,
+                  2
+                ]
+              }
+            },
+            "symbol": 1
+          },
+          {
+            "after_example": 12,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "Keep",
+                "sources": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            },
+            "symbol": 2
+          },
+          {
+            "after_example": 3,
+            "distinct_functions": 4,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                0,
+                2
+              ]
+            },
+            "symbol": 3
+          },
+          {
+            "after_example": 4,
+            "distinct_functions": 4,
+            "outcome": "Rejected",
+            "retained": 1,
+            "revoked": [],
+            "rule": null,
+            "symbol": 4
+          }
+        ],
+        "examples": [
+          {
+            "input": 0,
+            "op": 0,
+            "output": 0,
+            "world": 0
+          },
+          {
+            "input": 21,
+            "op": 1,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 42,
+            "op": 2,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 21,
+            "op": 3,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 0,
+            "op": 4,
+            "output": 0,
+            "world": 0
+          }
+        ],
+        "partitions": 2867,
+        "prior_audits": 0,
+        "probes": [
+          {
+            "after": 1,
+            "before": 24,
+            "initial_guess": 13,
+            "question": {
+              "input": 13,
+              "op": 0,
+              "output": 14,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 18,
+            "initial_guess": 33,
+            "question": {
+              "input": 30,
+              "op": 1,
+              "output": 57,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 12,
+            "initial_guess": 14,
+            "question": {
+              "input": 14,
+              "op": 2,
+              "output": 44,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 3,
+            "initial_guess": 8,
+            "question": {
+              "input": 4,
+              "op": 3,
+              "output": 8,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 4,
+            "initial_guess": 4,
+            "question": {
+              "input": 4,
+              "op": 4,
+              "output": 8,
+              "world": 0
+            }
+          }
+        ],
+        "proof_calls": 5,
+        "rule_evaluations": 8832,
+        "strategy": "Disagreement"
+      },
+      "partition_evaluations": 2867,
+      "prior_audits": 0,
+      "proof_calls": 5,
+      "questions": 5,
+      "resolved": 4,
+      "rule_evaluations": 8832,
+      "tentative_refuted": 4,
+      "transcript_sha256": "43ec36d0d3fa40aaa3757736db83ab81710e03c870162426bcab30e7fa59344a"
+    },
+    "same_public_transcript": true,
+    "unchecked_control": {
+      "attempted": 320,
+      "cases": 320,
+      "correct": 192,
+      "proof_calls": 0,
+      "rule_evaluations": 8832,
+      "transcript_sha256": "43ec36d0d3fa40aaa3757736db83ab81710e03c870162426bcab30e7fa59344a",
+      "wrong": 128
+    },
+    "verified": {
+      "attempted": 192,
+      "cases": 320,
+      "clean_accepted": 192,
+      "correct": 192,
+      "exact_prefixes": 192,
+      "factored_attempted": 192,
+      "factored_correct": 192,
+      "factored_exact_prefixes": 192,
+      "wrong_last_detected": 192,
+      "wrong_last_repaired": 192
+    }
+  },
+  "known_rules_discovery": {
+    "identities": [
+      {
+        "left": [
+          0,
+          0
+        ],
+        "right": []
+      },
+      {
+        "left": [
+          1,
+          0
+        ],
+        "right": [
+          0,
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          1
+        ],
+        "right": []
+      },
+      {
+        "left": [
+          2,
+          0
+        ],
+        "right": [
+          0,
+          2
+        ]
+      },
+      {
+        "left": [
+          2,
+          2
+        ],
+        "right": []
+      },
+      {
+        "left": [
+          0,
+          0,
+          0
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          1
+        ]
+      },
+      {
+        "left": [
+          0,
+          0,
+          2
+        ],
+        "right": [
+          2
+        ]
+      },
+      {
+        "left": [
+          0,
+          1,
+          0
+        ],
+        "right": [
+          1
+        ]
+      },
+      {
+        "left": [
+          0,
+          1,
+          1
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          0,
+          2,
+          0
+        ],
+        "right": [
+          2
+        ]
+      },
+      {
+        "left": [
+          0,
+          2,
+          2
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          0,
+          0
+        ],
+        "right": [
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          0,
+          1
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          0,
+          2
+        ],
+        "right": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "left": [
+          1,
+          1,
+          0
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          1,
+          1,
+          1
+        ],
+        "right": [
+          1
+        ]
+      },
+      {
+        "left": [
+          1,
+          1,
+          2
+        ],
+        "right": [
+          2
+        ]
+      },
+      {
+        "left": [
+          1,
+          2,
+          0
+        ],
+        "right": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "left": [
+          1,
+          2,
+          2
+        ],
+        "right": [
+          1
+        ]
+      },
+      {
+        "left": [
+          2,
+          0,
+          0
+        ],
+        "right": [
+          2
+        ]
+      },
+      {
+        "left": [
+          2,
+          0,
+          1
+        ],
+        "right": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "left": [
+          2,
+          0,
+          2
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          2,
+          1,
+          0
+        ],
+        "right": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "left": [
+          2,
+          1,
+          1
+        ],
+        "right": [
+          2
+        ]
+      },
+      {
+        "left": [
+          2,
+          2,
+          0
+        ],
+        "right": [
+          0
+        ]
+      },
+      {
+        "left": [
+          2,
+          2,
+          1
+        ],
+        "right": [
+          1
+        ]
+      },
+      {
+        "left": [
+          2,
+          2,
+          2
+        ],
+        "right": [
+          2
+        ]
+      }
+    ],
+    "refutations": [
+      [
+        {
+          "left": [
+            1
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            2
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            1
+          ],
+          "right": []
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            0,
+            1
+          ],
+          "right": [
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2
+          ],
+          "right": [
+            0
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2
+          ],
+          "right": [
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            0
+          ],
+          "right": []
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            1,
+            0
+          ],
+          "right": [
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2
+          ],
+          "right": [
+            0
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2
+          ],
+          "right": [
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2
+          ],
+          "right": [
+            0,
+            2
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            2,
+            0
+          ],
+          "right": [
+            0
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            0
+          ],
+          "right": [
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            0
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            0,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1
+          ],
+          "right": [
+            1,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            0,
+            1
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            0,
+            0,
+            2
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            1,
+            0
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            0,
+            1,
+            2
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            1,
+            2
+          ],
+          "right": [
+            2
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            0,
+            1,
+            2
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2,
+            0
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2,
+            1
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2,
+            1
+          ],
+          "right": [
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            0,
+            2,
+            1
+          ],
+          "right": [
+            0,
+            1,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            0,
+            0
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            1,
+            0,
+            2
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            0,
+            2
+          ],
+          "right": [
+            2
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            1,
+            0,
+            2
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            1,
+            1
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            1,
+            1,
+            2
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            0
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            0
+          ],
+          "right": [
+            2
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            0
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            1
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            1
+          ],
+          "right": [
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            1
+          ],
+          "right": [
+            0,
+            1,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            1
+          ],
+          "right": [
+            0,
+            2,
+            1
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            1,
+            2,
+            2
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            2,
+            0,
+            0
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            0,
+            1
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            0,
+            1
+          ],
+          "right": [
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            0,
+            1
+          ],
+          "right": [
+            0,
+            1,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            0
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            0
+          ],
+          "right": [
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            0
+          ],
+          "right": [
+            0,
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            0
+          ],
+          "right": [
+            0,
+            1,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            1
+          ],
+          "right": []
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            2
+          ],
+          "right": [
+            0
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            2
+          ],
+          "right": [
+            1
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            2
+          ],
+          "right": [
+            0,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            2
+          ],
+          "right": [
+            1,
+            2
+          ]
+        },
+        1
+      ],
+      [
+        {
+          "left": [
+            2,
+            1,
+            2
+          ],
+          "right": [
+            2,
+            1
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            2,
+            2,
+            1
+          ],
+          "right": [
+            0
+          ]
+        },
+        4
+      ],
+      [
+        {
+          "left": [
+            2,
+            2,
+            2
+          ],
+          "right": []
+        },
+        1
+      ]
+    ]
+  },
+  "optimizer_steps": 0,
+  "out_of_language": {
+    "contact_count": 6,
+    "events": {
+      "budget": 16,
+      "decisions": [
+        {
+          "after_example": 24,
+          "distinct_functions": 42,
+          "outcome": "Contradicted",
+          "retained": 0,
+          "revoked": [
+            0,
+            3,
+            4
+          ],
+          "rule": null,
+          "symbol": 0
+        },
+        {
+          "after_example": 1,
+          "distinct_functions": 1,
+          "outcome": "Reconfirmed",
+          "retained": 1,
+          "revoked": [],
+          "rule": {
+            "primitive": {
+              "level": "ExchangeMiddle",
+              "sources": [
+                1,
+                0,
+                2
+              ]
+            }
+          },
+          "symbol": 1
+        },
+        {
+          "after_example": 1,
+          "distinct_functions": 1,
+          "outcome": "Reconfirmed",
+          "retained": 1,
+          "revoked": [],
+          "rule": {
+            "primitive": {
+              "level": "Keep",
+              "sources": [
+                2,
+                1,
+                0
+              ]
+            }
+          },
+          "symbol": 2
+        },
+        {
+          "after_example": 0,
+          "distinct_functions": 0,
+          "outcome": "MissingParents",
+          "retained": 0,
+          "revoked": [],
+          "rule": null,
+          "symbol": 3
+        },
+        {
+          "after_example": 0,
+          "distinct_functions": 0,
+          "outcome": "MissingParents",
+          "retained": 0,
+          "revoked": [],
+          "rule": null,
+          "symbol": 4
+        }
+      ],
+      "examples": [
+        {
+          "input": 0,
+          "op": 0,
+          "output": 0,
+          "world": 0
+        },
+        {
+          "input": 21,
+          "op": 1,
+          "output": 42,
+          "world": 0
+        },
+        {
+          "input": 42,
+          "op": 2,
+          "output": 42,
+          "world": 0
+        },
+        {
+          "input": 21,
+          "op": 3,
+          "output": 21,
+          "world": 0
+        },
+        {
+          "input": 0,
+          "op": 4,
+          "output": 0,
+          "world": 0
+        }
+      ],
+      "partitions": 1128,
+      "prior_audits": 3,
+      "probes": [
+        {
+          "after": 0,
+          "before": 24,
+          "initial_guess": 13,
+          "question": {
+            "input": 13,
+            "op": 0,
+            "output": 12,
+            "world": 0
+          }
+        }
+      ],
+      "proof_calls": 0,
+      "rule_evaluations": 2880,
+      "strategy": "Disagreement"
+    },
+    "partition_evaluations": 1128,
+    "prior_audits": 3,
+    "proof_calls": 0,
+    "questions": 1,
+    "resolved": 2,
+    "rule_evaluations": 2880,
+    "tentative_refuted": 1,
+    "transcript_sha256": "32dd3af883e339cb157616412186fb887979126f582cb0fe5556d0bae8005537"
+  },
+  "pair": {
+    "a_after_b": {
+      "factored_forward_calls": 1200,
+      "factored_hops": 17760,
+      "factored_requests": 1200,
+      "factored_rows": [
+        3,
+        3,
+        48,
+        48,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        48,
+        12,
+        3,
+        3,
+        3,
+        48,
+        48,
+        12,
+        12,
+        12,
+        11,
+        35,
+        52,
+        56,
+        11,
+        19,
+        19,
+        11,
+        11,
+        7,
+        50,
+        14,
+        11,
+        11,
+        35,
+        52,
+        52,
+        13,
+        13,
+        13,
+        7,
+        19,
+        56,
+        52,
+        7,
+        35,
+        35,
+        7,
+        7,
+        11,
+        49,
+        13,
+        7,
+        7,
+        19,
+        56,
+        56,
+        14,
+        14,
+        14,
+        15,
+        51,
+        60,
+        60,
+        15,
+        51,
+        51,
+        15,
+        15,
+        15,
+        51,
+        15,
+        15,
+        15,
+        51,
+        60,
+        60,
+        15,
+        15,
+        15,
+        35,
+        11,
+        49,
+        50,
+        35,
+        7,
+        7,
+        35,
+        35,
+        19,
+        56,
+        44,
+        35,
+        35,
+        11,
+        49,
+        49,
+        28,
+        28,
+        28,
+        43,
+        43,
+        53,
+        58,
+        43,
+        23,
+        23,
+        43,
+        43,
+        23,
+        58,
+        46,
+        43,
+        43,
+        43,
+        53,
+        53,
+        29,
+        29,
+        29,
+        39,
+        27,
+        57,
+        54,
+        39,
+        39,
+        39,
+        39,
+        39,
+        27,
+        57,
+        45,
+        39,
+        39,
+        27,
+        57,
+        57,
+        30,
+        30,
+        30,
+        47,
+        59,
+        61,
+        62,
+        47,
+        55,
+        55,
+        47,
+        47,
+        31,
+        59,
+        47,
+        47,
+        47,
+        59,
+        61,
+        61,
+        31,
+        31,
+        31,
+        19,
+        7,
+        50,
+        49,
+        19,
+        11,
+        11,
+        19,
+        19,
+        35,
+        52,
+        28,
+        19,
+        19,
+        7,
+        50,
+        50,
+        44,
+        44,
+        44,
+        27,
+        39,
+        54,
+        57,
+        27,
+        27,
+        27,
+        27,
+        27,
+        39,
+        54,
+        30,
+        27,
+        27,
+        39,
+        54,
+        54,
+        45,
+        45,
+        45,
+        23,
+        23,
+        58,
+        53,
+        23,
+        43,
+        43,
+        23,
+        23,
+        43,
+        53,
+        29,
+        23,
+        23,
+        23,
+        58,
+        58,
+        46,
+        46,
+        46,
+        31,
+        55,
+        62,
+        61,
+        31,
+        59,
+        59,
+        31,
+        31,
+        47,
+        55,
+        31,
+        31,
+        31,
+        55,
+        62,
+        62,
+        47,
+        47,
+        47,
+        51,
+        15,
+        51,
+        51,
+        51,
+        15,
+        15,
+        51,
+        51,
+        51,
+        60,
+        60,
+        51,
+        51,
+        15,
+        51,
+        51,
+        60,
+        60,
+        60,
+        59,
+        47,
+        55,
+        59,
+        59,
+        31,
+        31,
+        59,
+        59,
+        55,
+        62,
+        62,
+        59,
+        59,
+        47,
+        55,
+        55,
+        61,
+        61,
+        61,
+        55,
+        31,
+        59,
+        55,
+        55,
+        47,
+        47,
+        55,
+        55,
+        59,
+        61,
+        61,
+        55,
+        55,
+        31,
+        59,
+        59,
+        62,
+        62,
+        62,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63
+      ],
+      "groups": {
+        "all": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "depth_1": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_2": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_4": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_8": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "new_function": {
+          "attempted": 128,
+          "cases": 128,
+          "clean_accepted": 128,
+          "correct": 128,
+          "exact_prefixes": 128,
+          "factored_attempted": 128,
+          "factored_correct": 128,
+          "factored_exact_prefixes": 128,
+          "wrong_last_detected": 128,
+          "wrong_last_repaired": 128
+        },
+        "one_step_equivalent": {
+          "attempted": 192,
+          "cases": 192,
+          "clean_accepted": 192,
+          "correct": 192,
+          "exact_prefixes": 192,
+          "factored_attempted": 192,
+          "factored_correct": 192,
+          "factored_exact_prefixes": 192,
+          "wrong_last_detected": 192,
+          "wrong_last_repaired": 192
+        }
+      },
+      "hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "memory_sha256": "7d48e0c4fdeb17fd1b8e39912dbc34436a7727d6d2edb76af9cff89d11ccdc50",
+      "panel_sha256": "abc9d7ed239df3459b7d48b51717904eff698e94e67ff912495e9e3de6dc05d7",
+      "world": 0
+    },
+    "after_a": {
+      "factored_forward_calls": 1200,
+      "factored_hops": 17760,
+      "factored_requests": 1200,
+      "factored_rows": [
+        3,
+        3,
+        48,
+        48,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        48,
+        12,
+        3,
+        3,
+        3,
+        48,
+        48,
+        12,
+        12,
+        12,
+        11,
+        35,
+        52,
+        56,
+        11,
+        19,
+        19,
+        11,
+        11,
+        7,
+        50,
+        14,
+        11,
+        11,
+        35,
+        52,
+        52,
+        13,
+        13,
+        13,
+        7,
+        19,
+        56,
+        52,
+        7,
+        35,
+        35,
+        7,
+        7,
+        11,
+        49,
+        13,
+        7,
+        7,
+        19,
+        56,
+        56,
+        14,
+        14,
+        14,
+        15,
+        51,
+        60,
+        60,
+        15,
+        51,
+        51,
+        15,
+        15,
+        15,
+        51,
+        15,
+        15,
+        15,
+        51,
+        60,
+        60,
+        15,
+        15,
+        15,
+        35,
+        11,
+        49,
+        50,
+        35,
+        7,
+        7,
+        35,
+        35,
+        19,
+        56,
+        44,
+        35,
+        35,
+        11,
+        49,
+        49,
+        28,
+        28,
+        28,
+        43,
+        43,
+        53,
+        58,
+        43,
+        23,
+        23,
+        43,
+        43,
+        23,
+        58,
+        46,
+        43,
+        43,
+        43,
+        53,
+        53,
+        29,
+        29,
+        29,
+        39,
+        27,
+        57,
+        54,
+        39,
+        39,
+        39,
+        39,
+        39,
+        27,
+        57,
+        45,
+        39,
+        39,
+        27,
+        57,
+        57,
+        30,
+        30,
+        30,
+        47,
+        59,
+        61,
+        62,
+        47,
+        55,
+        55,
+        47,
+        47,
+        31,
+        59,
+        47,
+        47,
+        47,
+        59,
+        61,
+        61,
+        31,
+        31,
+        31,
+        19,
+        7,
+        50,
+        49,
+        19,
+        11,
+        11,
+        19,
+        19,
+        35,
+        52,
+        28,
+        19,
+        19,
+        7,
+        50,
+        50,
+        44,
+        44,
+        44,
+        27,
+        39,
+        54,
+        57,
+        27,
+        27,
+        27,
+        27,
+        27,
+        39,
+        54,
+        30,
+        27,
+        27,
+        39,
+        54,
+        54,
+        45,
+        45,
+        45,
+        23,
+        23,
+        58,
+        53,
+        23,
+        43,
+        43,
+        23,
+        23,
+        43,
+        53,
+        29,
+        23,
+        23,
+        23,
+        58,
+        58,
+        46,
+        46,
+        46,
+        31,
+        55,
+        62,
+        61,
+        31,
+        59,
+        59,
+        31,
+        31,
+        47,
+        55,
+        31,
+        31,
+        31,
+        55,
+        62,
+        62,
+        47,
+        47,
+        47,
+        51,
+        15,
+        51,
+        51,
+        51,
+        15,
+        15,
+        51,
+        51,
+        51,
+        60,
+        60,
+        51,
+        51,
+        15,
+        51,
+        51,
+        60,
+        60,
+        60,
+        59,
+        47,
+        55,
+        59,
+        59,
+        31,
+        31,
+        59,
+        59,
+        55,
+        62,
+        62,
+        59,
+        59,
+        47,
+        55,
+        55,
+        61,
+        61,
+        61,
+        55,
+        31,
+        59,
+        55,
+        55,
+        47,
+        47,
+        55,
+        55,
+        59,
+        61,
+        61,
+        55,
+        55,
+        31,
+        59,
+        59,
+        62,
+        62,
+        62,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63
+      ],
+      "groups": {
+        "all": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "depth_1": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_2": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_4": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_8": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "new_function": {
+          "attempted": 128,
+          "cases": 128,
+          "clean_accepted": 128,
+          "correct": 128,
+          "exact_prefixes": 128,
+          "factored_attempted": 128,
+          "factored_correct": 128,
+          "factored_exact_prefixes": 128,
+          "wrong_last_detected": 128,
+          "wrong_last_repaired": 128
+        },
+        "one_step_equivalent": {
+          "attempted": 192,
+          "cases": 192,
+          "clean_accepted": 192,
+          "correct": 192,
+          "exact_prefixes": 192,
+          "factored_attempted": 192,
+          "factored_correct": 192,
+          "factored_exact_prefixes": 192,
+          "wrong_last_detected": 192,
+          "wrong_last_repaired": 192
+        }
+      },
+      "hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "memory_sha256": "bff62664abb1af6d19f5ca98f54063ea067fc88af778189f8873d13ce0b3e3b6",
+      "panel_sha256": "abc9d7ed239df3459b7d48b51717904eff698e94e67ff912495e9e3de6dc05d7",
+      "world": 0
+    },
+    "after_b": {
+      "factored_forward_calls": 1200,
+      "factored_hops": 17760,
+      "factored_requests": 1200,
+      "factored_rows": [
+        48,
+        53,
+        12,
+        23,
+        53,
+        23,
+        29,
+        53,
+        29,
+        29,
+        23,
+        12,
+        3,
+        48,
+        29,
+        53,
+        23,
+        23,
+        53,
+        29,
+        49,
+        49,
+        13,
+        7,
+        49,
+        7,
+        28,
+        52,
+        13,
+        28,
+        19,
+        13,
+        19,
+        52,
+        13,
+        49,
+        7,
+        7,
+        49,
+        28,
+        50,
+        57,
+        14,
+        39,
+        57,
+        39,
+        30,
+        54,
+        45,
+        30,
+        27,
+        14,
+        35,
+        56,
+        45,
+        57,
+        39,
+        39,
+        57,
+        30,
+        51,
+        61,
+        15,
+        55,
+        61,
+        55,
+        31,
+        55,
+        61,
+        31,
+        31,
+        15,
+        51,
+        60,
+        61,
+        61,
+        55,
+        55,
+        61,
+        31,
+        52,
+        52,
+        28,
+        19,
+        52,
+        19,
+        13,
+        49,
+        28,
+        13,
+        7,
+        28,
+        7,
+        49,
+        28,
+        52,
+        19,
+        19,
+        52,
+        13,
+        53,
+        48,
+        29,
+        3,
+        48,
+        3,
+        12,
+        48,
+        12,
+        12,
+        3,
+        29,
+        23,
+        53,
+        12,
+        48,
+        3,
+        3,
+        48,
+        12,
+        54,
+        56,
+        30,
+        35,
+        56,
+        35,
+        14,
+        50,
+        44,
+        14,
+        11,
+        30,
+        39,
+        57,
+        44,
+        56,
+        35,
+        35,
+        56,
+        14,
+        55,
+        60,
+        31,
+        51,
+        60,
+        51,
+        15,
+        51,
+        60,
+        15,
+        15,
+        31,
+        55,
+        61,
+        60,
+        60,
+        51,
+        51,
+        60,
+        15,
+        56,
+        54,
+        44,
+        27,
+        54,
+        27,
+        45,
+        57,
+        30,
+        45,
+        39,
+        44,
+        11,
+        50,
+        30,
+        54,
+        27,
+        27,
+        54,
+        45,
+        57,
+        50,
+        45,
+        11,
+        50,
+        11,
+        44,
+        56,
+        14,
+        44,
+        35,
+        45,
+        27,
+        54,
+        14,
+        50,
+        11,
+        11,
+        50,
+        44,
+        58,
+        58,
+        46,
+        43,
+        58,
+        43,
+        46,
+        58,
+        46,
+        46,
+        43,
+        46,
+        43,
+        58,
+        46,
+        58,
+        43,
+        43,
+        58,
+        46,
+        59,
+        62,
+        47,
+        59,
+        62,
+        59,
+        47,
+        59,
+        62,
+        47,
+        47,
+        47,
+        59,
+        62,
+        62,
+        62,
+        59,
+        59,
+        62,
+        47,
+        60,
+        55,
+        60,
+        31,
+        55,
+        31,
+        61,
+        61,
+        31,
+        61,
+        55,
+        60,
+        15,
+        51,
+        31,
+        55,
+        31,
+        31,
+        55,
+        61,
+        61,
+        51,
+        61,
+        15,
+        51,
+        15,
+        60,
+        60,
+        15,
+        60,
+        51,
+        61,
+        31,
+        55,
+        15,
+        51,
+        15,
+        15,
+        51,
+        60,
+        62,
+        59,
+        62,
+        47,
+        59,
+        47,
+        62,
+        62,
+        47,
+        62,
+        59,
+        62,
+        47,
+        59,
+        47,
+        59,
+        47,
+        47,
+        59,
+        62,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63,
+        63
+      ],
+      "groups": {
+        "all": {
+          "attempted": 320,
+          "cases": 320,
+          "clean_accepted": 320,
+          "correct": 320,
+          "exact_prefixes": 320,
+          "factored_attempted": 320,
+          "factored_correct": 320,
+          "factored_exact_prefixes": 320,
+          "wrong_last_detected": 320,
+          "wrong_last_repaired": 320
+        },
+        "depth_1": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_2": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_4": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "depth_8": {
+          "attempted": 80,
+          "cases": 80,
+          "clean_accepted": 80,
+          "correct": 80,
+          "exact_prefixes": 80,
+          "factored_attempted": 80,
+          "factored_correct": 80,
+          "factored_exact_prefixes": 80,
+          "wrong_last_detected": 80,
+          "wrong_last_repaired": 80
+        },
+        "new_function": {
+          "attempted": 144,
+          "cases": 144,
+          "clean_accepted": 144,
+          "correct": 144,
+          "exact_prefixes": 144,
+          "factored_attempted": 144,
+          "factored_correct": 144,
+          "factored_exact_prefixes": 144,
+          "wrong_last_detected": 144,
+          "wrong_last_repaired": 144
+        },
+        "one_step_equivalent": {
+          "attempted": 176,
+          "cases": 176,
+          "clean_accepted": 176,
+          "correct": 176,
+          "exact_prefixes": 176,
+          "factored_attempted": 176,
+          "factored_correct": 176,
+          "factored_exact_prefixes": 176,
+          "wrong_last_detected": 176,
+          "wrong_last_repaired": 176
+        }
+      },
+      "hits": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "memory_sha256": "7d48e0c4fdeb17fd1b8e39912dbc34436a7727d6d2edb76af9cff89d11ccdc50",
+      "panel_sha256": "479e29f99b5add5f8af8959763e955135f14fcb5978bdbf758f5bd13f14bb574",
+      "world": 1
+    },
+    "conflicts": {
+      "a_as_b": 0,
+      "b_as_a": 0,
+      "both_right": 283,
+      "different_answers": 283
+    },
+    "initial": {
+      "all": {
+        "attempted": 0,
+        "cases": 320,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      },
+      "depth_1": {
+        "attempted": 0,
+        "cases": 80,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      },
+      "depth_2": {
+        "attempted": 0,
+        "cases": 80,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      },
+      "depth_4": {
+        "attempted": 0,
+        "cases": 80,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      },
+      "depth_8": {
+        "attempted": 0,
+        "cases": 80,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      },
+      "new_function": {
+        "attempted": 0,
+        "cases": 128,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      },
+      "one_step_equivalent": {
+        "attempted": 0,
+        "cases": 192,
+        "clean_accepted": 0,
+        "correct": 0,
+        "exact_prefixes": 0,
+        "factored_attempted": 0,
+        "factored_correct": 0,
+        "factored_exact_prefixes": 0,
+        "wrong_last_detected": 0,
+        "wrong_last_repaired": 0
+      }
+    },
+    "journal_a": {
+      "contact_count": 10,
+      "events": {
+        "budget": 16,
+        "decisions": [
+          {
+            "after_example": 24,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeMiddle",
+                "sources": [
+                  0,
+                  1,
+                  2
+                ]
+              }
+            },
+            "symbol": 0
+          },
+          {
+            "after_example": 18,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeMiddle",
+                "sources": [
+                  1,
+                  0,
+                  2
+                ]
+              }
+            },
+            "symbol": 1
+          },
+          {
+            "after_example": 12,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "Keep",
+                "sources": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            },
+            "symbol": 2
+          },
+          {
+            "after_example": 3,
+            "distinct_functions": 4,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                0,
+                2
+              ]
+            },
+            "symbol": 3
+          },
+          {
+            "after_example": 4,
+            "distinct_functions": 4,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                3,
+                2
+              ]
+            },
+            "symbol": 4
+          }
+        ],
+        "examples": [
+          {
+            "input": 0,
+            "op": 0,
+            "output": 0,
+            "world": 0
+          },
+          {
+            "input": 21,
+            "op": 1,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 42,
+            "op": 2,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 21,
+            "op": 3,
+            "output": 42,
+            "world": 0
+          },
+          {
+            "input": 0,
+            "op": 4,
+            "output": 0,
+            "world": 0
+          }
+        ],
+        "partitions": 2867,
+        "prior_audits": 0,
+        "probes": [
+          {
+            "after": 1,
+            "before": 24,
+            "initial_guess": 13,
+            "question": {
+              "input": 13,
+              "op": 0,
+              "output": 14,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 18,
+            "initial_guess": 33,
+            "question": {
+              "input": 30,
+              "op": 1,
+              "output": 57,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 12,
+            "initial_guess": 14,
+            "question": {
+              "input": 14,
+              "op": 2,
+              "output": 44,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 3,
+            "initial_guess": 8,
+            "question": {
+              "input": 4,
+              "op": 3,
+              "output": 8,
+              "world": 0
+            }
+          },
+          {
+            "after": 1,
+            "before": 4,
+            "initial_guess": 4,
+            "question": {
+              "input": 4,
+              "op": 4,
+              "output": 8,
+              "world": 0
+            }
+          }
+        ],
+        "proof_calls": 5,
+        "rule_evaluations": 8832,
+        "strategy": "Disagreement"
+      },
+      "partition_evaluations": 2867,
+      "prior_audits": 0,
+      "proof_calls": 5,
+      "questions": 5,
+      "resolved": 5,
+      "rule_evaluations": 8832,
+      "tentative_refuted": 4,
+      "transcript_sha256": "43ec36d0d3fa40aaa3757736db83ab81710e03c870162426bcab30e7fa59344a"
+    },
+    "journal_b": {
+      "contact_count": 10,
+      "events": {
+        "budget": 16,
+        "decisions": [
+          {
+            "after_example": 24,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "Keep",
+                "sources": [
+                  2,
+                  0,
+                  1
+                ]
+              }
+            },
+            "symbol": 0
+          },
+          {
+            "after_example": 12,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "ExchangeLow",
+                "sources": [
+                  2,
+                  1,
+                  0
+                ]
+              }
+            },
+            "symbol": 1
+          },
+          {
+            "after_example": 12,
+            "distinct_functions": 42,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "primitive": {
+                "level": "Keep",
+                "sources": [
+                  0,
+                  2,
+                  1
+                ]
+              }
+            },
+            "symbol": 2
+          },
+          {
+            "after_example": 4,
+            "distinct_functions": 6,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                0,
+                1
+              ]
+            },
+            "symbol": 3
+          },
+          {
+            "after_example": 4,
+            "distinct_functions": 6,
+            "outcome": "Verified",
+            "retained": 1,
+            "revoked": [],
+            "rule": {
+              "compose": [
+                3,
+                0
+              ]
+            },
+            "symbol": 4
+          }
+        ],
+        "examples": [
+          {
+            "input": 0,
+            "op": 0,
+            "output": 0,
+            "world": 1
+          },
+          {
+            "input": 21,
+            "op": 1,
+            "output": 0,
+            "world": 1
+          },
+          {
+            "input": 42,
+            "op": 2,
+            "output": 42,
+            "world": 1
+          },
+          {
+            "input": 21,
+            "op": 3,
+            "output": 0,
+            "world": 1
+          },
+          {
+            "input": 0,
+            "op": 4,
+            "output": 21,
+            "world": 1
+          }
+        ],
+        "partitions": 2632,
+        "prior_audits": 0,
+        "probes": [
+          {
+            "after": 1,
+            "before": 24,
+            "initial_guess": 13,
+            "question": {
+              "input": 13,
+              "op": 0,
+              "output": 19,
+              "world": 1
+            }
+          },
+          {
+            "after": 1,
+            "before": 12,
+            "initial_guess": 30,
+            "question": {
+              "input": 14,
+              "op": 1,
+              "output": 45,
+              "world": 1
+            }
+          },
+          {
+            "after": 1,
+            "before": 12,
+            "initial_guess": 14,
+            "question": {
+              "input": 14,
+              "op": 2,
+              "output": 11,
+              "world": 1
+            }
+          },
+          {
+            "after": 1,
+            "before": 4,
+            "initial_guess": 6,
+            "question": {
+              "input": 6,
+              "op": 3,
+              "output": 6,
+              "world": 1
+            }
+          },
+          {
+            "after": 1,
+            "before": 4,
+            "initial_guess": 33,
+            "question": {
+              "input": 6,
+              "op": 4,
+              "output": 33,
+              "world": 1
+            }
+          }
+        ],
+        "proof_calls": 5,
+        "rule_evaluations": 8832,
+        "strategy": "Disagreement"
+      },
+      "partition_evaluations": 2632,
+      "prior_audits": 0,
+      "proof_calls": 5,
+      "questions": 5,
+      "resolved": 5,
+      "rule_evaluations": 8832,
+      "tentative_refuted": 3,
+      "transcript_sha256": "4bd771b5a716ba45d1b84eb425d2918cec49ee551e575f692b98c6230c963241"
+    },
+    "optimizer_steps": 0,
+    "protocol": {
+      "questions": 16,
+      "seed_a": 17,
+      "seed_b": 29,
+      "strategy": "Disagreement"
+    },
+    "reload_equal": true,
+    "retention": {
+      "cases": 320,
+      "forgotten": 0,
+      "net_correct": 0,
+      "prediction_changed": 0,
+      "recovered": 0
+    },
+    "schema": "cra-finite-knowledge-v1",
+    "snapshot": "62b6c6e52fffc550214b0feea26ca5cef82f32bbf2f65df64bcd5928099fb5ef",
+    "stored_bytes": [
+      360,
+      525
+    ],
+    "without_proof": [
+      {
+        "attempted": 320,
+        "cases": 320,
+        "correct": 320,
+        "proof_calls": 0,
+        "rule_evaluations": 8832,
+        "transcript_sha256": "43ec36d0d3fa40aaa3757736db83ab81710e03c870162426bcab30e7fa59344a",
+        "wrong": 0
+      },
+      {
+        "attempted": 320,
+        "cases": 320,
+        "correct": 320,
+        "proof_calls": 0,
+        "rule_evaluations": 8832,
+        "transcript_sha256": "4bd771b5a716ba45d1b84eb425d2918cec49ee551e575f692b98c6230c963241",
+        "wrong": 0
+      }
+    ]
+  },
+  "query_curves": [
+    {
+      "asked": 0,
+      "attempted": 0,
+      "budget": 0,
+      "cases": 320,
+      "certified": 0,
+      "correct": 0,
+      "factored_correct": 0,
+      "partitions": 0,
+      "proofs": 0,
+      "rule_evaluations": 8064,
+      "strategy": "Disagreement",
+      "world": 0
+    },
+    {
+      "asked": 0,
+      "attempted": 0,
+      "budget": 0,
+      "cases": 320,
+      "certified": 0,
+      "correct": 0,
+      "factored_correct": 0,
+      "partitions": 0,
+      "proofs": 0,
+      "rule_evaluations": 8064,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 0
+    },
+    {
+      "asked": 2,
+      "attempted": 64,
+      "budget": 2,
+      "cases": 320,
+      "certified": 2,
+      "correct": 64,
+      "factored_correct": 64,
+      "partitions": 1974,
+      "proofs": 2,
+      "rule_evaluations": 8064,
+      "strategy": "Disagreement",
+      "world": 0
+    },
+    {
+      "asked": 2,
+      "attempted": 16,
+      "budget": 2,
+      "cases": 320,
+      "certified": 1,
+      "correct": 16,
+      "factored_correct": 16,
+      "partitions": 0,
+      "proofs": 1,
+      "rule_evaluations": 8064,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 0
+    },
+    {
+      "asked": 4,
+      "attempted": 192,
+      "budget": 4,
+      "cases": 320,
+      "certified": 4,
+      "correct": 192,
+      "factored_correct": 192,
+      "partitions": 2679,
+      "proofs": 4,
+      "rule_evaluations": 8832,
+      "strategy": "Disagreement",
+      "world": 0
+    },
+    {
+      "asked": 4,
+      "attempted": 64,
+      "budget": 4,
+      "cases": 320,
+      "certified": 2,
+      "correct": 64,
+      "factored_correct": 64,
+      "partitions": 0,
+      "proofs": 2,
+      "rule_evaluations": 8064,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 0
+    },
+    {
+      "asked": 5,
+      "attempted": 320,
+      "budget": 8,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 2867,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": "Disagreement",
+      "world": 0
+    },
+    {
+      "asked": 8,
+      "attempted": 320,
+      "budget": 8,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 0,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 0
+    },
+    {
+      "asked": 5,
+      "attempted": 320,
+      "budget": 16,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 2867,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": "Disagreement",
+      "world": 0
+    },
+    {
+      "asked": 8,
+      "attempted": 320,
+      "budget": 16,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 0,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 0
+    },
+    {
+      "asked": 0,
+      "attempted": 0,
+      "budget": 0,
+      "cases": 320,
+      "certified": 0,
+      "correct": 0,
+      "factored_correct": 0,
+      "partitions": 0,
+      "proofs": 0,
+      "rule_evaluations": 8064,
+      "strategy": "Disagreement",
+      "world": 1
+    },
+    {
+      "asked": 0,
+      "attempted": 0,
+      "budget": 0,
+      "cases": 320,
+      "certified": 0,
+      "correct": 0,
+      "factored_correct": 0,
+      "partitions": 0,
+      "proofs": 0,
+      "rule_evaluations": 8064,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 1
+    },
+    {
+      "asked": 2,
+      "attempted": 64,
+      "budget": 2,
+      "cases": 320,
+      "certified": 2,
+      "correct": 64,
+      "factored_correct": 64,
+      "partitions": 1692,
+      "proofs": 2,
+      "rule_evaluations": 8064,
+      "strategy": "Disagreement",
+      "world": 1
+    },
+    {
+      "asked": 2,
+      "attempted": 16,
+      "budget": 2,
+      "cases": 320,
+      "certified": 1,
+      "correct": 16,
+      "factored_correct": 16,
+      "partitions": 0,
+      "proofs": 1,
+      "rule_evaluations": 8064,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 1
+    },
+    {
+      "asked": 4,
+      "attempted": 192,
+      "budget": 4,
+      "cases": 320,
+      "certified": 4,
+      "correct": 192,
+      "factored_correct": 192,
+      "partitions": 2444,
+      "proofs": 4,
+      "rule_evaluations": 8832,
+      "strategy": "Disagreement",
+      "world": 1
+    },
+    {
+      "asked": 4,
+      "attempted": 64,
+      "budget": 4,
+      "cases": 320,
+      "certified": 2,
+      "correct": 64,
+      "factored_correct": 64,
+      "partitions": 0,
+      "proofs": 2,
+      "rule_evaluations": 8064,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 1
+    },
+    {
+      "asked": 5,
+      "attempted": 320,
+      "budget": 8,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 2632,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": "Disagreement",
+      "world": 1
+    },
+    {
+      "asked": 7,
+      "attempted": 320,
+      "budget": 8,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 0,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 1
+    },
+    {
+      "asked": 5,
+      "attempted": 320,
+      "budget": 16,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 2632,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": "Disagreement",
+      "world": 1
+    },
+    {
+      "asked": 7,
+      "attempted": 320,
+      "budget": 16,
+      "cases": 320,
+      "certified": 5,
+      "correct": 320,
+      "factored_correct": 320,
+      "partitions": 0,
+      "proofs": 5,
+      "rule_evaluations": 8832,
+      "strategy": {
+        "Random": 101
+      },
+      "world": 1
+    }
+  ],
+  "replace_a_with_b": {
+    "attempted": 320,
+    "cases": 320,
+    "clean_accepted": 20,
+    "correct": 37,
+    "exact_prefixes": 20,
+    "factored_attempted": 320,
+    "factored_correct": 37,
+    "factored_exact_prefixes": 20,
+    "wrong_last_detected": 94,
+    "wrong_last_repaired": 20
+  },
+  "revision": {
+    "contact_count": 8,
+    "events": {
+      "budget": 16,
+      "decisions": [
+        {
+          "after_example": 1,
+          "distinct_functions": 1,
+          "outcome": "Reconfirmed",
+          "retained": 1,
+          "revoked": [],
+          "rule": {
+            "primitive": {
+              "level": "ExchangeMiddle",
+              "sources": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "symbol": 0
+        },
+        {
+          "after_example": 1,
+          "distinct_functions": 1,
+          "outcome": "Reconfirmed",
+          "retained": 1,
+          "revoked": [],
+          "rule": {
+            "primitive": {
+              "level": "ExchangeMiddle",
+              "sources": [
+                1,
+                0,
+                2
+              ]
+            }
+          },
+          "symbol": 1
+        },
+        {
+          "after_example": 12,
+          "distinct_functions": 42,
+          "outcome": "Verified",
+          "retained": 1,
+          "revoked": [
+            2,
+            3,
+            4
+          ],
+          "rule": {
+            "primitive": {
+              "level": "Keep",
+              "sources": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "symbol": 2
+        },
+        {
+          "after_example": 2,
+          "distinct_functions": 3,
+          "outcome": "Verified",
+          "retained": 1,
+          "revoked": [],
+          "rule": {
+            "compose": [
+              0,
+              2
+            ]
+          },
+          "symbol": 3
+        },
+        {
+          "after_example": 3,
+          "distinct_functions": 3,
+          "outcome": "Verified",
+          "retained": 1,
+          "revoked": [],
+          "rule": {
+            "compose": [
+              3,
+              2
+            ]
+          },
+          "symbol": 4
+        }
+      ],
+      "examples": [
+        {
+          "input": 0,
+          "op": 0,
+          "output": 0,
+          "world": 0
+        },
+        {
+          "input": 21,
+          "op": 1,
+          "output": 42,
+          "world": 0
+        },
+        {
+          "input": 42,
+          "op": 2,
+          "output": 42,
+          "world": 0
+        },
+        {
+          "input": 21,
+          "op": 3,
+          "output": 42,
+          "world": 0
+        },
+        {
+          "input": 0,
+          "op": 4,
+          "output": 0,
+          "world": 0
+        }
+      ],
+      "partitions": 799,
+      "prior_audits": 3,
+      "probes": [
+        {
+          "after": 1,
+          "before": 12,
+          "initial_guess": 14,
+          "question": {
+            "input": 14,
+            "op": 2,
+            "output": 14,
+            "world": 0
+          }
+        },
+        {
+          "after": 1,
+          "before": 2,
+          "initial_guess": 8,
+          "question": {
+            "input": 4,
+            "op": 3,
+            "output": 8,
+            "world": 0
+          }
+        },
+        {
+          "after": 1,
+          "before": 3,
+          "initial_guess": 4,
+          "question": {
+            "input": 4,
+            "op": 4,
+            "output": 8,
+            "world": 0
+          }
+        }
+      ],
+      "proof_calls": 3,
+      "rule_evaluations": 3648,
+      "strategy": "Disagreement"
+    },
+    "partition_evaluations": 799,
+    "prior_audits": 3,
+    "proof_calls": 3,
+    "questions": 3,
+    "resolved": 5,
+    "rule_evaluations": 3648,
+    "tentative_refuted": 1,
+    "transcript_sha256": "bd6fcf92da9334e759cacd66a36746cf12c280e85d42960a55c0b3af71fee890"
+  },
+  "schema": "cra-math-acquisition-fixture-v1",
+  "status": "public_logic_fixtures_only"
+}

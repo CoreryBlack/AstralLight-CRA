@@ -1,0 +1,40 @@
+{
+  "schema_version": "cra-composition/0.1",
+  "sample_id": "fixture-branch-chain-reuse-cf1",
+  "task_family": "synthetic_branch_merge",
+  "text": "甲+乙=丙;乙+丁=戊;丙+戊=?",
+  "entities": [
+    {"entity_id":"a"}, {"entity_id":"b"}, {"entity_id":"c"}, {"entity_id":"d"}, {"entity_id":"e"}
+  ],
+  "entity_spans": [
+    {"occurrence_id":"a0", "entity_id":"a", "char_span":[0,1]},
+    {"occurrence_id":"b0", "entity_id":"b", "char_span":[2,3], "binding_id":"b-shared"},
+    {"occurrence_id":"c0", "entity_id":"c", "char_span":[4,5]},
+    {"occurrence_id":"b1", "entity_id":"b", "char_span":[6,7], "binding_id":"b-shared"},
+    {"occurrence_id":"d0", "entity_id":"d", "char_span":[8,9]},
+    {"occurrence_id":"e0", "entity_id":"e", "char_span":[10,11]},
+    {"occurrence_id":"c1", "entity_id":"c", "char_span":[12,13]},
+    {"occurrence_id":"e1", "entity_id":"e", "char_span":[14,15]}
+  ],
+  "relations": [
+    {"relation_id":"r1", "left":{"entity_id":"a"}, "right":{"entity_id":"b", "binding_id":"b-shared"}, "relation_type":"add"},
+    {"relation_id":"r2", "left":{"entity_id":"b", "binding_id":"b-shared"}, "right":{"entity_id":"d"}, "relation_type":"add"},
+    {"relation_id":"r3", "left":{"entity_id":"c"}, "right":{"entity_id":"e"}, "relation_type":"add"}
+  ],
+  "relation_types":["add"],
+  "dependency_graph":{"r3":["r1","r2"]},
+  "constraints":["all_summands_known_in_symbolic_form"],
+  "state_transitions":[{"write":"c", "op":"r1"}, {"write":"e", "op":"r2"}],
+  "solution_paths":[["r1","r2","r3"],["r2","r1","r3"]],
+  "target":"c+e",
+  "answer":"a+2b+d",
+  "complexity":{"entities":5,"relations":3,"depth":2,"branch_width":2,"reused_bindings":1,"distractors":0},
+  "counterfactual_group":"fixture-branch-chain-reuse",
+  "structure_signature":"fixture/plus(plus(a,b),plus(b,d))",
+  "causal_visibility":[
+    {"query_token":1,"relation_alternatives":[["r1"],["r2"]]},
+    {"query_token":3,"relation_alternatives":[["r1"],["r2"]]},
+    {"query_token":9,"relation_alternatives":[["r1"],["r2"]]},
+    {"query_token":15,"available_from":12,"relation_alternatives":[["r3"]]}
+  ]
+}

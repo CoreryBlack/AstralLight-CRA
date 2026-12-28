@@ -1,0 +1,7 @@
+{
+  "status": "parameter_formula_checked_not_trained",
+  "common": {"vocab": 8192, "context": 1024, "blocks": 12, "selected_blocks_one_based": [4, 8, 12], "head_width": 64, "state_width": 64, "relation_width": 32, "slots": 3, "rounds": 2, "shortlist": 8, "pair_cap": 16},
+  "exploration": {"width": 256, "heads": 4, "ffn_dense": 768, "ffn_cra": 645, "T0": 12327168, "L0": 12327168, "CRA_Base": 12331020, "CRA_R": 12331020},
+  "transfer": {"width": 512, "heads": 8, "ffn_dense": 1536, "ffn_cra": 1344, "T0": 45101568, "L0": 45101568, "CRA_Base": 45219864, "CRA_R": 45219864},
+  "match_rule": "Equal vocabulary, tied weights, shared width and selected blocks within scale. Exploration CRA FFN is the nearest integer match at fixed dense settings; transfer preserves the verified hardware-aligned FFN rather than silently altering the comparator. Different mechanisms or budgets require a new ledger. Relative residual 0.03125% and 0.2623% respectively."
+}

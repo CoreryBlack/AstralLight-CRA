@@ -1,0 +1,28 @@
+Mon Dec 28 17:15:34 CST 2026
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+-r--r--r--@ 1 coreryblack  staff  uchg 21371062 Dec 28 16:25 experiments/runs/cra-v5/baseline/v4.tar.gz
+CRA-V5.1.zip: OK
+CRA-V5.2.zip: OK
+experiments/runs/cra-v5/baseline/v4.tar.gz: OK
+experiments/verification/cra-v5/v4-files.sha256: OK
+experiments/verification/cra-v5/v4-code.sha256: OK
+V4 original files and snapshots checked
+     556
+    1047 ./target/v53-check.k2l7Dd/replay/check-v4.log
+Primary decisions identical after measurement. Calibration cases and scores identical between fresh and confirmation.
+confirm recaptured files match
+fresh recaptured files match
+paired recaptured files match
+results reports match
+views reports match
+fresh-base reports match
+fresh-views reports match
+risk reports match
+confirm-base reports match
+confirm-views reports match
+confirm-risk reports match
+rustfmt checked
+experiments/verification/cra-v5.3/tests.txt:test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+experiments/verification/cra-v5.3/lib-tests.txt:test result: ok. 544 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 1.68s
+test result: ok. 36 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s

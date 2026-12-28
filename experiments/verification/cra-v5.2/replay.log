@@ -1,0 +1,30 @@
+experiments/runs/cra-v5/baseline/v4.tar.gz: OK
+experiments/verification/cra-v5/v4-files.sha256: OK
+experiments/verification/cra-v5/v4-code.sha256: OK
+learn-11.jsonl  640 blind windows  128 matched blocks
+hold-11.jsonl  640 blind windows  128 matched blocks
+learn-23.jsonl  640 blind windows  128 matched blocks
+hold-23.jsonl  640 blind windows  128 matched blocks
+learn-37.jsonl  640 blind windows  128 matched blocks
+hold-37.jsonl  640 blind windows  128 matched blocks
+learn-11.jsonl  640 blind windows  128 matched blocks
+hold-11.jsonl  640 blind windows  128 matched blocks
+learn-23.jsonl  640 blind windows  128 matched blocks
+hold-23.jsonl  640 blind windows  128 matched blocks
+learn-37.jsonl  640 blind windows  128 matched blocks
+hold-37.jsonl  640 blind windows  128 matched blocks
+learn-11.jsonl  640 blind windows  128 matched blocks
+hold-11.jsonl  640 blind windows  128 matched blocks
+learn-23.jsonl  640 blind windows  128 matched blocks
+hold-23.jsonl  640 blind windows  128 matched blocks
+learn-37.jsonl  640 blind windows  128 matched blocks
+hold-37.jsonl  640 blind windows  128 matched blocks
+learn-11.jsonl  640 blind windows  128 matched blocks
+hold-11.jsonl  640 blind windows  128 matched blocks
+learn-23.jsonl  640 blind windows  128 matched blocks
+hold-23.jsonl  640 blind windows  128 matched blocks
+learn-37.jsonl  640 blind windows  128 matched blocks
+hold-37.jsonl  640 blind windows  128 matched blocks
+All observations and keys match
+cross predictions and reports match
+personal predictions and reports match

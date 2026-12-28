@@ -118,6 +118,24 @@ impl FixedLayer {
             .collect()
     }
 
+    /// Compute one sample without retaining per-position diagnostics.
+    pub fn forward_increments(&self, sample: &[Token]) -> Result<Vec<Vec<f64>>, Error> {
+        let mut stream = self.stream(sample.len().max(1))?;
+        sample
+            .iter()
+            .map(|token| {
+                let packed = match token {
+                    Token::Valid {
+                        segment,
+                        activation,
+                    } => Some((*segment, activation.as_slice())),
+                    Token::Padding => None,
+                };
+                stream.push_increment(packed)
+            })
+            .collect()
+    }
+
     fn forward_sample(&self, sample: &[Token]) -> Result<SampleTrace, Error> {
         let mut tokens = Vec::with_capacity(sample.len());
         for token in sample {

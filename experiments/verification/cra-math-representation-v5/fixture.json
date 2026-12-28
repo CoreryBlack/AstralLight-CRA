@@ -1,0 +1,8262 @@
+{
+  "controls": {
+    "unaligned_loom": {
+      "proposed": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 0,
+        "distinct_histories": 141,
+        "factorizations": 0,
+        "inconsistent_cycles": 0,
+        "partial_cells": 0,
+        "sheets": 13,
+        "unsupported_cells": 0,
+        "usable_routes": 0,
+        "variables": 117
+      }
+    },
+    "unaligned_turn": {
+      "proposed": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 0,
+        "distinct_histories": 140,
+        "factorizations": 0,
+        "inconsistent_cycles": 0,
+        "partial_cells": 0,
+        "sheets": 27,
+        "unsupported_cells": 0,
+        "usable_routes": 0,
+        "variables": 99
+      }
+    },
+    "unaligned_veil": {
+      "proposed": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 0,
+        "distinct_histories": 141,
+        "factorizations": 0,
+        "inconsistent_cycles": 0,
+        "partial_cells": 33,
+        "sheets": 14,
+        "unsupported_cells": 15,
+        "usable_routes": 0,
+        "variables": 71
+      }
+    }
+  },
+  "frozen": [
+    {
+      "budget": 8,
+      "family": "loom",
+      "first_seed": 56,
+      "rows": [
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            6
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            28,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            22,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            29,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            29,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        }
+      ],
+      "totals": {
+        "guess_first": {
+          "challenges": 64,
+          "changed": 172,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "learned": {
+          "challenges": 64,
+          "changed": 172,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "no_translation": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "other_representation": {
+          "challenges": 0,
+          "changed": 142,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential": {
+          "challenges": 64,
+          "changed": 173,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "sequential_plus_one": {
+          "challenges": 64,
+          "changed": 173,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "short": {
+          "challenges": 48,
+          "changed": 172,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 112,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "v4": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        },
+        "v4_full": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 418,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "budget": 8,
+      "family": "turn",
+      "first_seed": 56,
+      "rows": [
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            2
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            2
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            28,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            22,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            false,
+            3
+          ],
+          "sequential_plus_one": [
+            false,
+            9,
+            false,
+            false,
+            3
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            21,
+            false,
+            false,
+            0
+          ]
+        }
+      ],
+      "totals": {
+        "guess_first": {
+          "challenges": 64,
+          "changed": 140,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "learned": {
+          "challenges": 64,
+          "changed": 140,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "no_translation": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "other_representation": {
+          "challenges": 0,
+          "changed": 173,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential": {
+          "challenges": 0,
+          "changed": 47,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 48
+        },
+        "sequential_plus_one": {
+          "challenges": 0,
+          "changed": 47,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 144,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 48
+        },
+        "short": {
+          "challenges": 48,
+          "changed": 140,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 112,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "v4": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        },
+        "v4_full": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 396,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "budget": 12,
+      "family": "veil",
+      "first_seed": 56,
+      "rows": [
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            7
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            7
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            7
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            31,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            28,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            7
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            7
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            7,
+            true,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            7
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            7
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            7,
+            true,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            7,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            7
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            7
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            8
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            22,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            12,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            false,
+            12,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            13,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            11,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            12,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        }
+      ],
+      "totals": {
+        "guess_first": {
+          "challenges": 26,
+          "changed": 141,
+          "conflicts": 11,
+          "partial": 0,
+          "questions": 101,
+          "rejected": 4,
+          "submissions": 5,
+          "tasks": 16,
+          "verified": 1,
+          "writes": 192
+        },
+        "learned": {
+          "challenges": 64,
+          "changed": 164,
+          "conflicts": 0,
+          "partial": 64,
+          "questions": 192,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "no_translation": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "other_representation": {
+          "challenges": 0,
+          "changed": 174,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential": {
+          "challenges": 48,
+          "changed": 136,
+          "conflicts": 0,
+          "partial": 64,
+          "questions": 192,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential_plus_one": {
+          "challenges": 64,
+          "changed": 136,
+          "conflicts": 0,
+          "partial": 64,
+          "questions": 208,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "short": {
+          "challenges": 48,
+          "changed": 164,
+          "conflicts": 0,
+          "partial": 64,
+          "questions": 176,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "v4": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 192,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        },
+        "v4_full": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 416,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "budget": 8,
+      "family": "drift",
+      "first_seed": 136,
+      "rows": [
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            6
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            6
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            7
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            7
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            6
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            30,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            6
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            6
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            6
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            6
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            6
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            7
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            7
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            30,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            31,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            8
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            7
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            7
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            5
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            5
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            7
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            29,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "learned": [
+            true,
+            8,
+            false,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "sequential_plus_one": [
+            true,
+            8,
+            false,
+            false,
+            8
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            30,
+            false,
+            false,
+            0
+          ]
+        }
+      ],
+      "totals": {
+        "guess_first": {
+          "challenges": 64,
+          "changed": 140,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "learned": {
+          "challenges": 64,
+          "changed": 140,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "no_translation": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "other_representation": {
+          "challenges": 0,
+          "changed": 169,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential": {
+          "challenges": 64,
+          "changed": 131,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "sequential_plus_one": {
+          "challenges": 64,
+          "changed": 131,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 16,
+          "writes": 192
+        },
+        "short": {
+          "challenges": 48,
+          "changed": 140,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 112,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "v4": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        },
+        "v4_full": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 437,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "budget": 8,
+      "family": "trap",
+      "first_seed": 56,
+      "rows": [
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            9
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            6
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            28,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            22,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            29,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            9
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            9
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            9
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            29,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "learned": [
+            false,
+            8,
+            false,
+            true,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            8,
+            false,
+            true,
+            12
+          ],
+          "short": [
+            false,
+            7,
+            false,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        }
+      ],
+      "totals": {
+        "guess_first": {
+          "challenges": 64,
+          "changed": 172,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 16,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "learned": {
+          "challenges": 64,
+          "changed": 172,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 16,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "no_translation": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "other_representation": {
+          "challenges": 0,
+          "changed": 142,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential": {
+          "challenges": 64,
+          "changed": 173,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 16,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential_plus_one": {
+          "challenges": 64,
+          "changed": 173,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 16,
+          "submissions": 16,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "short": {
+          "challenges": 48,
+          "changed": 172,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 112,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "v4": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        },
+        "v4_full": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 418,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        }
+      }
+    },
+    {
+      "budget": 8,
+      "family": "noise",
+      "first_seed": 56,
+      "rows": [
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            28,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            23,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            22,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            21,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            27,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            12
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            28,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            25,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            8
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            26,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            7
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            10
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            24,
+            false,
+            false,
+            0
+          ]
+        },
+        {
+          "guess_first": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "learned": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "no_translation": [
+            false,
+            5,
+            true,
+            false,
+            0
+          ],
+          "other_representation": [
+            false,
+            5,
+            true,
+            false,
+            9
+          ],
+          "sequential": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "sequential_plus_one": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "short": [
+            false,
+            5,
+            true,
+            false,
+            11
+          ],
+          "v4": [
+            false,
+            8,
+            false,
+            false,
+            0
+          ],
+          "v4_full": [
+            false,
+            21,
+            false,
+            false,
+            0
+          ]
+        }
+      ],
+      "totals": {
+        "guess_first": {
+          "challenges": 0,
+          "changed": 170,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "learned": {
+          "challenges": 0,
+          "changed": 170,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "no_translation": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "other_representation": {
+          "challenges": 0,
+          "changed": 136,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential": {
+          "challenges": 0,
+          "changed": 175,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "sequential_plus_one": {
+          "challenges": 0,
+          "changed": 175,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "short": {
+          "challenges": 0,
+          "changed": 170,
+          "conflicts": 16,
+          "partial": 0,
+          "questions": 80,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 192
+        },
+        "v4": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 128,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        },
+        "v4_full": {
+          "challenges": 0,
+          "changed": 0,
+          "conflicts": 0,
+          "partial": 0,
+          "questions": 394,
+          "rejected": 0,
+          "submissions": 0,
+          "tasks": 16,
+          "verified": 0,
+          "writes": 0
+        }
+      }
+    }
+  ],
+  "optimizer_steps": 0,
+  "partial_example": {
+    "budget": 12,
+    "challenges": 4,
+    "commitment": "5f19970c6fd0c1efcb939e8641e8a69b7859706bdcbd05dc76b80e342d589af2",
+    "initialized": 12,
+    "nonidentity_writes": 11,
+    "partial_writes": 4,
+    "probes": [
+      {
+        "before": [
+          null,
+          null,
+          null
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 13,
+        "proposed": [
+          {
+            "after_mask": 9,
+            "allowed": 9,
+            "before_mask": 15,
+            "observed": 0,
+            "slot": 8
+          },
+          {
+            "after_mask": 4,
+            "allowed": 4,
+            "before_mask": 15,
+            "observed": 3,
+            "slot": 0
+          },
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 15,
+            "observed": 1,
+            "slot": 1
+          }
+        ],
+        "x": 1
+      },
+      {
+        "before": [
+          null,
+          null,
+          null
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 19,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 15,
+            "observed": 1,
+            "slot": 6
+          },
+          {
+            "after_mask": 3,
+            "allowed": 3,
+            "before_mask": 15,
+            "observed": 0,
+            "slot": 10
+          },
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 15,
+            "observed": 3,
+            "slot": 7
+          }
+        ],
+        "x": 4
+      },
+      {
+        "before": [
+          null,
+          null,
+          null
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 40,
+        "proposed": [
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 15,
+            "observed": 2,
+            "slot": 11
+          },
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 15,
+            "observed": 2,
+            "slot": 4
+          },
+          {
+            "after_mask": 6,
+            "allowed": 6,
+            "before_mask": 15,
+            "observed": 0,
+            "slot": 5
+          }
+        ],
+        "x": 11
+      },
+      {
+        "before": [
+          null,
+          null,
+          null
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 23,
+        "proposed": [
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 15,
+            "observed": 1,
+            "slot": 9
+          },
+          {
+            "after_mask": 5,
+            "allowed": 5,
+            "before_mask": 15,
+            "observed": 1,
+            "slot": 2
+          },
+          {
+            "after_mask": 4,
+            "allowed": 4,
+            "before_mask": 15,
+            "observed": 3,
+            "slot": 3
+          }
+        ],
+        "x": 18
+      },
+      {
+        "before": [
+          2,
+          null,
+          0
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 32,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 8,
+            "observed": 2,
+            "slot": 6
+          },
+          {
+            "after_mask": 2,
+            "allowed": 2,
+            "before_mask": 3,
+            "observed": 0,
+            "slot": 10
+          },
+          {
+            "after_mask": 8,
+            "allowed": 12,
+            "before_mask": 8,
+            "observed": 0,
+            "slot": 7
+          }
+        ],
+        "x": 32
+      },
+      {
+        "before": [
+          1,
+          null,
+          1
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 29,
+        "proposed": [
+          {
+            "after_mask": 1,
+            "allowed": 3,
+            "before_mask": 1,
+            "observed": 1,
+            "slot": 9
+          },
+          {
+            "after_mask": 4,
+            "allowed": 4,
+            "before_mask": 5,
+            "observed": 3,
+            "slot": 2
+          },
+          {
+            "after_mask": 4,
+            "allowed": 4,
+            "before_mask": 4,
+            "observed": 1,
+            "slot": 3
+          }
+        ],
+        "x": 38
+      },
+      {
+        "before": [
+          null,
+          0,
+          2
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 18,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 9,
+            "observed": 1,
+            "slot": 8
+          },
+          {
+            "after_mask": 4,
+            "allowed": 5,
+            "before_mask": 4,
+            "observed": 0,
+            "slot": 0
+          },
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 1,
+            "observed": 2,
+            "slot": 1
+          }
+        ],
+        "x": 41
+      },
+      {
+        "before": [
+          0,
+          2,
+          null
+        ],
+        "challenge": false,
+        "committed": true,
+        "observed": 9,
+        "proposed": [
+          {
+            "after_mask": 1,
+            "allowed": 5,
+            "before_mask": 1,
+            "observed": 0,
+            "slot": 11
+          },
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 1,
+            "observed": 2,
+            "slot": 4
+          },
+          {
+            "after_mask": 4,
+            "allowed": 4,
+            "before_mask": 6,
+            "observed": 1,
+            "slot": 5
+          }
+        ],
+        "x": 63
+      },
+      {
+        "before": [
+          3,
+          3,
+          0
+        ],
+        "challenge": true,
+        "committed": true,
+        "observed": 60,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 8,
+            "observed": 3,
+            "slot": 6
+          },
+          {
+            "after_mask": 2,
+            "allowed": 2,
+            "before_mask": 2,
+            "observed": 3,
+            "slot": 10
+          },
+          {
+            "after_mask": 8,
+            "allowed": 9,
+            "before_mask": 8,
+            "observed": 0,
+            "slot": 7
+          }
+        ],
+        "x": 44
+      },
+      {
+        "before": [
+          1,
+          3,
+          2
+        ],
+        "challenge": true,
+        "committed": true,
+        "observed": 30,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 9,
+            "before_mask": 8,
+            "observed": 1,
+            "slot": 6
+          },
+          {
+            "after_mask": 2,
+            "allowed": 2,
+            "before_mask": 2,
+            "observed": 3,
+            "slot": 10
+          },
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 8,
+            "observed": 2,
+            "slot": 7
+          }
+        ],
+        "x": 12
+      },
+      {
+        "before": [
+          0,
+          0,
+          1
+        ],
+        "challenge": true,
+        "committed": true,
+        "observed": 1,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 9,
+            "before_mask": 8,
+            "observed": 0,
+            "slot": 6
+          },
+          {
+            "after_mask": 2,
+            "allowed": 2,
+            "before_mask": 2,
+            "observed": 0,
+            "slot": 10
+          },
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 8,
+            "observed": 1,
+            "slot": 7
+          }
+        ],
+        "x": 24
+      },
+      {
+        "before": [
+          0,
+          1,
+          1
+        ],
+        "challenge": true,
+        "committed": true,
+        "observed": 5,
+        "proposed": [
+          {
+            "after_mask": 8,
+            "allowed": 8,
+            "before_mask": 8,
+            "observed": 0,
+            "slot": 8
+          },
+          {
+            "after_mask": 4,
+            "allowed": 12,
+            "before_mask": 4,
+            "observed": 1,
+            "slot": 0
+          },
+          {
+            "after_mask": 1,
+            "allowed": 1,
+            "before_mask": 1,
+            "observed": 1,
+            "slot": 1
+          }
+        ],
+        "x": 29
+      }
+    ],
+    "status": "Verified",
+    "submissions": 1,
+    "symbol": 210
+  },
+  "retention": {
+    "addresses_checked": 128,
+    "chapters": 2,
+    "lessons": [
+      {
+        "budget": 8,
+        "challenges": 4,
+        "commitment": "8b945bc88ff592e049033bceb2053b4e2be6102a2cb55021512c3f64cc0d48c3",
+        "initialized": 12,
+        "nonidentity_writes": 11,
+        "partial_writes": 0,
+        "probes": [
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 19,
+            "proposed": [
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 0
+              },
+              {
+                "after_mask": 1,
+                "allowed": 1,
+                "before_mask": 15,
+                "observed": 0,
+                "slot": 1
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 15,
+                "observed": 3,
+                "slot": 2
+              }
+            ],
+            "x": 1
+          },
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 20,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 9
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 15,
+                "observed": 0,
+                "slot": 11
+              }
+            ],
+            "x": 4
+          },
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 30,
+            "proposed": [
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 3
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 3,
+                "slot": 4
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 15,
+                "observed": 2,
+                "slot": 5
+              }
+            ],
+            "x": 14
+          },
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 4,
+            "proposed": [
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 0,
+                "slot": 6
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 7
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 15,
+                "observed": 0,
+                "slot": 8
+              }
+            ],
+            "x": 23
+          },
+          {
+            "before": [
+              2,
+              2,
+              1
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 41,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 2,
+                "slot": 9
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 2,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 2,
+                "observed": 1,
+                "slot": 11
+              }
+            ],
+            "x": 24
+          },
+          {
+            "before": [
+              0,
+              0,
+              3
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 3,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 0,
+                "slot": 9
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 0,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 2,
+                "observed": 3,
+                "slot": 11
+              }
+            ],
+            "x": 32
+          },
+          {
+            "before": [
+              1,
+              3,
+              2
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 30,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 1,
+                "slot": 9
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 3,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 2,
+                "observed": 2,
+                "slot": 11
+              }
+            ],
+            "x": 36
+          },
+          {
+            "before": [
+              2,
+              3,
+              1
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 45,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 2,
+                "slot": 9
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 3,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 2,
+                "observed": 1,
+                "slot": 11
+              }
+            ],
+            "x": 44
+          }
+        ],
+        "status": "Verified",
+        "submissions": 1,
+        "symbol": 210
+      },
+      {
+        "budget": 8,
+        "challenges": 4,
+        "commitment": "c8138e735a02abef8be98d8bbbd844ad94f4dbd954947b44221c5491340cabad",
+        "initialized": 12,
+        "nonidentity_writes": 10,
+        "partial_writes": 0,
+        "probes": [
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 25,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 0
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 2,
+                "slot": 1
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 2
+              }
+            ],
+            "x": 1
+          },
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 20,
+            "proposed": [
+              {
+                "after_mask": 1,
+                "allowed": 1,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 9
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 15,
+                "observed": 0,
+                "slot": 11
+              }
+            ],
+            "x": 4
+          },
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 43,
+            "proposed": [
+              {
+                "after_mask": 1,
+                "allowed": 1,
+                "before_mask": 15,
+                "observed": 2,
+                "slot": 3
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 2,
+                "slot": 4
+              },
+              {
+                "after_mask": 1,
+                "allowed": 1,
+                "before_mask": 15,
+                "observed": 3,
+                "slot": 5
+              }
+            ],
+            "x": 18
+          },
+          {
+            "before": [
+              null,
+              null,
+              null
+            ],
+            "challenge": false,
+            "committed": true,
+            "observed": 25,
+            "proposed": [
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 6
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 15,
+                "observed": 2,
+                "slot": 7
+              },
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 15,
+                "observed": 1,
+                "slot": 8
+              }
+            ],
+            "x": 27
+          },
+          {
+            "before": [
+              2,
+              0,
+              2
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 34,
+            "proposed": [
+              {
+                "after_mask": 1,
+                "allowed": 1,
+                "before_mask": 1,
+                "observed": 2,
+                "slot": 9
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 4,
+                "observed": 0,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 2,
+                "observed": 2,
+                "slot": 11
+              }
+            ],
+            "x": 36
+          },
+          {
+            "before": [
+              2,
+              0,
+              0
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 32,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 2,
+                "slot": 0
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 4,
+                "observed": 0,
+                "slot": 1
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 4,
+                "observed": 0,
+                "slot": 2
+              }
+            ],
+            "x": 41
+          },
+          {
+            "before": [
+              2,
+              1,
+              1
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 37,
+            "proposed": [
+              {
+                "after_mask": 8,
+                "allowed": 8,
+                "before_mask": 8,
+                "observed": 2,
+                "slot": 0
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 4,
+                "observed": 1,
+                "slot": 1
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 4,
+                "observed": 1,
+                "slot": 2
+              }
+            ],
+            "x": 53
+          },
+          {
+            "before": [
+              0,
+              3,
+              3
+            ],
+            "challenge": true,
+            "committed": true,
+            "observed": 15,
+            "proposed": [
+              {
+                "after_mask": 1,
+                "allowed": 1,
+                "before_mask": 1,
+                "observed": 0,
+                "slot": 9
+              },
+              {
+                "after_mask": 4,
+                "allowed": 4,
+                "before_mask": 4,
+                "observed": 3,
+                "slot": 10
+              },
+              {
+                "after_mask": 2,
+                "allowed": 2,
+                "before_mask": 2,
+                "observed": 3,
+                "slot": 11
+              }
+            ],
+            "x": 56
+          }
+        ],
+        "status": "Verified",
+        "submissions": 1,
+        "symbol": 193
+      }
+    ],
+    "reader": "62b6c6e52fffc550214b0feea26ca5cef82f32bbf2f65df64bcd5928099fb5ef"
+  },
+  "reviews": [
+    {
+      "active": true,
+      "approved": true,
+      "cases": 12,
+      "digest": "e18f8d1230a3b873ec90fd80c823fa61ab0a7346c46a56576f277bab2833bd0e",
+      "discovery_submissions": 0,
+      "distinct_updates": 23,
+      "empty_space_witnesses": 13,
+      "extra_questions": 290,
+      "fields": [
+        12,
+        11
+      ],
+      "lessons": 13,
+      "optimizer_steps": 0,
+      "parent_questions": 96,
+      "parent_verified": 0,
+      "prefix_questions": 334,
+      "previous": null,
+      "protocol": "loom",
+      "questions": 96,
+      "review_rejections": 0,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 3,
+        "distinct_histories": 124,
+        "factorizations": 3,
+        "inconsistent_cycles": 42,
+        "partial_cells": 0,
+        "sheets": 13,
+        "unsupported_cells": 0,
+        "usable_routes": 3,
+        "variables": 12
+      },
+      "verified": 12,
+      "write_conflicts": 0
+    },
+    {
+      "active": true,
+      "approved": true,
+      "cases": 12,
+      "digest": "d2908b409333a8c4faf18ff56762d679293c6b48cb64578c7072685c70c9340e",
+      "discovery_submissions": 0,
+      "distinct_updates": 21,
+      "empty_space_witnesses": 27,
+      "extra_questions": 601,
+      "fields": [
+        9,
+        14
+      ],
+      "lessons": 27,
+      "optimizer_steps": 0,
+      "parent_questions": 96,
+      "parent_verified": 0,
+      "prefix_questions": 695,
+      "previous": null,
+      "protocol": "turn",
+      "questions": 96,
+      "review_rejections": 0,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 3,
+        "distinct_histories": 109,
+        "factorizations": 3,
+        "inconsistent_cycles": 42,
+        "partial_cells": 0,
+        "sheets": 27,
+        "unsupported_cells": 0,
+        "usable_routes": 3,
+        "variables": 12
+      },
+      "verified": 12,
+      "write_conflicts": 0
+    },
+    {
+      "active": true,
+      "approved": true,
+      "cases": 12,
+      "digest": "6a363436db6a6714816b4882bc63ca79cda2ea0aa2d709a3c63f1a8496efce79",
+      "discovery_submissions": 0,
+      "distinct_updates": 21,
+      "empty_space_witnesses": 14,
+      "extra_questions": 301,
+      "fields": [
+        12,
+        11
+      ],
+      "lessons": 14,
+      "optimizer_steps": 0,
+      "parent_questions": 144,
+      "parent_verified": 0,
+      "prefix_questions": 371,
+      "previous": null,
+      "protocol": "veil",
+      "questions": 144,
+      "review_rejections": 0,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 3,
+        "distinct_histories": 118,
+        "factorizations": 3,
+        "inconsistent_cycles": 42,
+        "partial_cells": 48,
+        "sheets": 14,
+        "unsupported_cells": 0,
+        "usable_routes": 3,
+        "variables": 12
+      },
+      "verified": 12,
+      "write_conflicts": 0
+    },
+    {
+      "active": true,
+      "approved": true,
+      "cases": 12,
+      "digest": "6dfc75ab2ce31c17470bf9ccc246b641b38f6be628c5a073859eba8aa8152b06",
+      "discovery_submissions": 0,
+      "distinct_updates": 21,
+      "empty_space_witnesses": 0,
+      "extra_questions": 774,
+      "fields": [
+        12,
+        11
+      ],
+      "lessons": 18,
+      "optimizer_steps": 0,
+      "parent_questions": 60,
+      "parent_verified": 0,
+      "prefix_questions": 90,
+      "previous": "e18f8d1230a3b873ec90fd80c823fa61ab0a7346c46a56576f277bab2833bd0e",
+      "protocol": "drift",
+      "questions": 96,
+      "review_rejections": 0,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 3,
+        "distinct_histories": 120,
+        "factorizations": 3,
+        "inconsistent_cycles": 42,
+        "partial_cells": 0,
+        "sheets": 18,
+        "unsupported_cells": 0,
+        "usable_routes": 3,
+        "variables": 12
+      },
+      "verified": 12,
+      "write_conflicts": 18
+    },
+    {
+      "active": false,
+      "approved": false,
+      "cases": 12,
+      "digest": "7edd7121b1a2c8d06092e62078d7739875f67a0dd790248ab2716a6aa192ea75",
+      "discovery_submissions": 0,
+      "distinct_updates": 23,
+      "empty_space_witnesses": 13,
+      "extra_questions": 290,
+      "fields": [
+        12,
+        11
+      ],
+      "lessons": 13,
+      "optimizer_steps": 0,
+      "parent_questions": 96,
+      "parent_verified": 0,
+      "prefix_questions": 334,
+      "previous": null,
+      "protocol": "trap",
+      "questions": 96,
+      "review_rejections": 12,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 3,
+        "distinct_histories": 124,
+        "factorizations": 3,
+        "inconsistent_cycles": 42,
+        "partial_cells": 0,
+        "sheets": 13,
+        "unsupported_cells": 0,
+        "usable_routes": 3,
+        "variables": 12
+      },
+      "verified": 0,
+      "write_conflicts": 0
+    },
+    {
+      "active": false,
+      "approved": false,
+      "cases": 12,
+      "digest": "5c57eef9d7b815124b739b8e1bae1d49062c239c914d8974193dd76844fcd2e3",
+      "discovery_submissions": 0,
+      "distinct_updates": null,
+      "empty_space_witnesses": 40,
+      "extra_questions": 946,
+      "fields": null,
+      "lessons": 40,
+      "optimizer_steps": 0,
+      "parent_questions": 96,
+      "parent_verified": 0,
+      "prefix_questions": 974,
+      "previous": null,
+      "protocol": "noise",
+      "questions": 0,
+      "review_rejections": 0,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 0,
+        "distinct_histories": 144,
+        "factorizations": 0,
+        "inconsistent_cycles": 0,
+        "partial_cells": 0,
+        "sheets": 40,
+        "unsupported_cells": 0,
+        "usable_routes": 0,
+        "variables": 144
+      },
+      "verified": 0,
+      "write_conflicts": 0
+    },
+    {
+      "active": false,
+      "approved": false,
+      "cases": 12,
+      "digest": "bf3882c45d84c70da4f6d630d367f8af2ac7bbd08349ce912cf86f7f202b7cde",
+      "discovery_submissions": 40,
+      "distinct_updates": null,
+      "empty_space_witnesses": 0,
+      "extra_questions": 0,
+      "fields": null,
+      "lessons": 40,
+      "optimizer_steps": 0,
+      "parent_questions": 96,
+      "parent_verified": 0,
+      "prefix_questions": 382,
+      "previous": null,
+      "protocol": "plain",
+      "questions": 0,
+      "review_rejections": 0,
+      "revoked": false,
+      "search": {
+        "ambiguous": false,
+        "disconnected": 0,
+        "distinct_histories": 0,
+        "factorizations": 0,
+        "inconsistent_cycles": 0,
+        "partial_cells": 0,
+        "sheets": 0,
+        "unsupported_cells": 0,
+        "usable_routes": 0,
+        "variables": 0
+      },
+      "verified": 0,
+      "write_conflicts": 0
+    }
+  ],
+  "row_order": [
+    "verified",
+    "questions",
+    "conflict",
+    "rejected",
+    "translated_resolutions"
+  ],
+  "schema": "cra-representation-v5"
+}

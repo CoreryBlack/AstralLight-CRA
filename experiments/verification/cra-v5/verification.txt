@@ -1,0 +1,15 @@
+Mon Dec 28 16:35:51 CST 2026
+rustc 1.99.0 (b940084d7 2026-09-28)
+cargo 1.99.0 (5f94df478 2026-08-27)
+-r--r--r--@ 1 coreryblack  staff  uchg   20M Dec 28 16:25 experiments/runs/cra-v5/baseline/v4.tar.gz
+experiments/runs/cra-v5/baseline/v4.tar.gz: OK
+experiments/verification/cra-v5/v4-files.sha256: OK
+experiments/verification/cra-v5/v4-code.sha256: OK
+     502
+    1047
+      54
+All 18 events and indexes, transitions and scores match
+Fresh directory with package sources, archived baseline and Cargo dependencies available offline
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+test result: ok. 544 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 1.57s
+Fresh archive replay matched scores and transitions

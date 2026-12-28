@@ -32,6 +32,12 @@ dependencies = [
 ]
 
 [[package]]
+name = "anyhow"
+version = "1.0.104"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "330a5ed07fa54e4702c9d6c4174f74427fc0ef6e214bbd677ae50a5099946470"
+
+[[package]]
 name = "base64"
 version = "0.13.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -107,6 +113,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "cra-accelerate"
+version = "0.1.0"
+
+[[package]]
+name = "cra-acquisition"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "cra-general",
+ "serde",
+ "serde_json",
+ "sha2",
+]
+
+[[package]]
 name = "cra-data"
 version = "0.1.0"
 dependencies = [
@@ -123,6 +144,9 @@ dependencies = [
 name = "cra-general"
 version = "0.1.0"
 dependencies = [
+ "cra-accelerate",
+ "cra-gpu",
+ "jpeg-decoder",
  "serde",
  "serde_json",
  "sha2",
@@ -131,6 +155,9 @@ dependencies = [
 [[package]]
 name = "cra-gpu"
 version = "0.1.0"
+dependencies = [
+ "cra-reference",
+]
 
 [[package]]
 name = "cra-models"
@@ -384,6 +411,12 @@ name = "itoa"
 version = "1.0.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
+
+[[package]]
+name = "jpeg-decoder"
+version = "0.3.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f5d4a7da358eff58addd2877a45865158f0d78c911d43a5784ceb7bbf52833b0"
 
 [[package]]
 name = "js-sys"

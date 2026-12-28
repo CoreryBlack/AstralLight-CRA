@@ -1,0 +1,192 @@
+    Checking cra-acquisition v0.1.0 (crates/cra-acquisition)
+    Finished `dev` profile [unoptimized] target(s) in 1.49s
+    Checking cra-acquisition v0.1.0 (crates/cra-acquisition)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.18s
+   Compiling cra-acquisition v0.1.0 (crates/cra-acquisition)
+    Finished `test` profile [unoptimized] target(s) in 4.73s
+     Running unittests src/lib.rs 
+
+running 68 tests
+test baselines::tests::invalid_outputs_stay_in_denominator ... ok
+test baselines::tests::equal_visibility_distinct_reset_and_world_isolation ... ok
+test baselines::tests::invalid_observations_leave_no_partial_memory ... ok
+test baselines::tests::retrieval_does_not_rank_by_output ... ok
+test control::paths::tests::intervention_identifies_occurrence_not_dispatch_time ... ok
+test control::paths::tests::dishonest_single_clamp_is_rejected ... ok
+test control::paths::tests::no_observability_or_budget_no_controller ... ok
+test control::paths::tests::longer_composition_can_veto_locally_consistent_feedback ... ok
+test control::paths::tests::transfer_without_world_labels ... ok
+test control::paths::tests::replay_rejects_altered_predictions ... ok
+test control::paths::inquiry::tests::no_clamp_and_no_partial_contrast ... ok
+test control::tests::guards_and_exact_arithmetic ... ok
+test discovery::bench::tests::feedback_limits_apply_even_after_a_wrong_answer ... ok
+test discovery::bench::tests::private_exception_and_public_shift_have_exact_support ... ok
+test control::tests::alternative_convention ... ok
+test discovery::bench::tests::public_nested_inputs_cover_all_pairs_from_source ... ok
+test discovery::operations::cover::tests::bounds_and_ambiguous_offers ... ok
+test discovery::operations::cover::tests::joint_projection_cover_reaches_the_volume_bound ... ok
+test discovery::operations::cover::tests::truncation_keeps_a_cover_search_shrinks_it ... ok
+test discovery::operations::cover::tests::all_small_covers_match_an_exhaustive_reference ... ok
+test control::paths::inquiry::tests::method_transfer_does_not_transfer_labels ... ok
+test control::paths::inquiry::tests::checker_rejects_a_plausible_but_wrong_response ... ok
+test discovery::operations::experiment::tests::contradictory_plans_stop_and_short_budgets_are_censored ... ok
+test discovery::operations::experiment::tests::sibling_exposed_after_repair_needs_fresh_adjudication ... ok
+test discovery::operations::repair::tests::learn_both_polarities_and_keep_conflicts_visible ... ok
+test control::paths::inquiry::tests::equal_values_do_not_identify_execution ... ok
+test discovery::operations::worlds::tests::illegal_questions_are_not_charged_and_clones_are_isolated ... ok
+test discovery::operations::worlds::tests::only_one_private_label_differs_and_rejection_is_terminal ... ok
+test discovery::representation::defect::tests::even_one_valid_cut_prevents_a_claim ... ok
+test discovery::representation::defect::tests::five_colours_can_be_necessary_even_without_a_five_clique ... ok
+test discovery::representation::defect::tests::private_and_malformed_observations_invalidate_the_entire_input ... ok
+test discovery::representation::defect::tests::three_cuts_are_replayable_and_tamper_evident ... ok
+test discovery::operations::worlds::tests::calculate_supports_from_the_actual_tables ... ok
+test control::tests::failed_validation_and_no_drift_preserve_controller ... ok
+test discovery::operations::experiment::tests::no_method_from_missing_censored_or_duplicated_evidence ... ok
+test discovery::representation::research::tests::one_observation_cannot_be_promoted_into_certainty ... ok
+test discovery::representation::research::tests::hidden_rejection_cannot_generate_a_new_sensor_or_a_binding ... ok
+test discovery::representation::worlds::tests::budget_and_one_shot_checks_hold_on_failed_calls ... ok
+test discovery::representation::worlds::tests::fixed_maps_are_diverse_and_bijective ... ok
+test discovery::representation::worlds::tests::roots_can_be_recovered_by_the_examiner_in_every_position ... ok
+test discovery::representation::research::tests::rederive_even_if_storage_checksum_was_recomputed ... ok
+test discovery::representation::worlds::tests::whole_tables_and_public_controls_are_distinct_except_for_traps ... ok
+test discovery::strategy::experiment::tests::reject_repeated_functions_even_with_a_different_panel_budget ... ok
+test discovery::strategy::tasks::tests::budget_and_rejection_are_final ... ok
+test discovery::strategy::tasks::tests::only_accessible_labels_are_shared_with_the_private_exception ... ok
+test discovery::representation::research::tests::prefix_witness_is_required_and_prior_costs_are_charged ... ok
+test discovery::strategy::experiment::tests::a_duplicate_episode_does_not_supply_independent_support ... ok
+test factored::tests::invalid_query_or_fact_is_an_error_even_for_unread_values ... ok
+test factored::tests::tied_or_nonfinite_logits_abstain ... ok
+test judge::tests::tightly_bounded_feedback ... ok
+test judge::tests_of_intervention::cross_check_conjectures_against_examiner_not_learner ... ok
+test judge::tests_of_intervention::exceptional_world_has_identical_public_evidence ... ok
+test discovery::strategy::tasks::tests::world_and_component_fingerprints_are_label_invariant_and_disjoint ... ok
+test memory::tests::checksum_is_not_a_structural_proof ... ok
+test factored::tests::frozen_rows_cover_every_four_state_map_and_argument ... ok
+test neural::tests::rejected_calls_never_enter_training_or_consume_budget ... ok
+test baselines::tests::read_only_forward_and_preflight_never_apply_updates ... ok
+test neural::tests::inference_is_stateless_and_stops_after_generating_eos ... ok
+test neural::tests::teacher_scoring_matches_causal_prefixes_and_answer_mask ... ok
+test neural::tests::zero_step_checkpoint_restores_logits_and_checks_profile ... ok
+test control::paths::tests::all_worlds_and_structural_holdouts ... ok
+test control::tests::blind_transfer_and_reference_order ... ok
+test discovery::representation::research::tests::challenge_old_writes_and_preserve_prior_chapters ... ok
+test transfer::tests::compare_reuse_against_reverse_and_exhaustive_search ... ok
+test neural::tests::matched_initialization_and_longest_valid_single_prediction ... ok
+test control::paths::inquiry::tests::matched_cost_and_retained_reference_graphs ... ok
+test discovery::operations::experiment::tests::live_history_is_sufficient_without_replaying_the_teacher ... ok
+test discovery::operations::experiment::tests::checksum_does_not_substitute_for_review_or_reproduction ... ok
+
+test result: ok. 68 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.28s
+
+     Running unittests src/main.rs 
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/continual.rs 
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests ../../research/cra-math-acquisition-v1/prior_evidence.rs 
+
+running 2 tests
+test tests::recovery_must_reproduce_short_observations ... ok
+test tests::controls_reject_a_changed_panel_or_second_setting ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/contract.rs 
+
+running 10 tests
+test persisted_rules_only_and_damaged_state_rejected ... ok
+test unchanged_world_needs_no_more_labels ... ok
+test replacement_invalidates_dependents_and_limits_damage ... ok
+test reconstruction_does_not_turn_rejection_into_a_label_channel ... ok
+test no_information_no_assertion ... ok
+test check_unseen_derivations_and_do_not_echo_the_last_line ... ok
+test indistinguishable_transcripts_do_not_substitute_for_proof ... ok
+test alternate_namespaces_survive_identical_symbols ... ok
+test fixed_budget_controls_share_the_ordered_exposures ... ok
+test released_fixture_is_reproducible_without_training ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.89s
+
+     Running tests/discovery.rs 
+
+running 6 tests
+test errors_and_damaged_libraries_fail_closed ... ok
+test ambiguity_is_localized_without_a_verifier_query ... ok
+test hidden_exception_never_publishes_a_guessed_binding ... ok
+test contradictions_cite_actual_prior_observations ... ok
+test latent_invention_is_required_and_reusable ... ok
+test published_controls_reproduce ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.10s
+
+     Running tests/discovery_external.rs 
+
+running 4 tests
+test unlabelled_borrow_is_reusable_as_a_result ... ok
+test unlabelled_carry_is_reusable_as_a_result ... ok
+test irregular_partitions_survive_argument_and_label_changes ... ok
+test a_single_unobservable_product_cell_blocks_consolidation ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/operations_external.rs 
+
+running 2 tests
+test hidden_exception_does_not_change_public_plan_or_publish_a_binding ... ok
+test a_completed_plan_changes_live_questions_and_revocation_restores_v3 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+
+     Running tests/process.rs 
+
+running 8 tests
+test paths_replay_without_examiner_or_key ... ok
+test cold_restart_revision_and_two_namespaces ... ok
+test latent_concept_survives_a_fresh_process_and_a_new_world ... ok
+test inquiry_cold_methods_and_replay ... ok
+test strategy_guard_persists_across_processes_and_reverts ... ok
+test representation_replays_and_old_and_new_readers_survive_a_cold_restart ... ok
+test control_cold_switch_revision_and_restore ... ok
+test frozen_operations_replay_after_restart_and_revoke_resumes_parent ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.85s
+
+     Running tests/representation_external.rs 
+
+running 1 test
+test parity_partition_transfers_to_a_fresh_six_digit_assignment ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+
+     Running tests/strategy.rs 
+
+running 4 tests
+test invalid_books_and_overlong_programs_are_refused ... ok
+test frozen_program_works_on_existing_v2_concepts ... ok
+test audit_and_rollback_restore_methods_without_erasing_evidence ... ok
+test regenerate_programs_and_all_fresh_rollouts ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.43s
+
+     Running tests/strategy_external.rs 
+
+running 3 tests
+test empty_history_preserves_v2_and_short_runs_supply_no_completion_order ... ok
+test an_external_schedule_changes_live_actions_on_new_labels_and_coordinates ... ok
+test future_answers_and_hidden_verdicts_cannot_reorder_past_questions ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+   Doc-tests cra_acquisition
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

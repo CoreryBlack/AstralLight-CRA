@@ -1,0 +1,9 @@
+859b518c1187687cafd0723dd8bdc872c07c00504247b4801b0be2d31de9af14  research/cra-v5/confirm-5.3.md
+8fa41fe49f5d6f35bdf9fd3735220aab2fe8379c282293d5b7862dd0ddb035dc  experiments/verification/cra-v5.3/risk.json
+ff88769accef4812f999cd3117f63e206745bb7cd7005466fe059c387bb26f71  crates/cra-general/examples/primary_four/internal/shared/residual/paths/history/inquiry.rs
+6605f8c0829fb7f281f77d21fcd1d689a08d5f3690d5b05a973eb620363a6a77  crates/cra-general/examples/primary_four/internal/shared/residual/paths/history/inquiry/eval.rs
+ff961068b5b1a4d92fce9d0e81ece63decbd9434fa364b1c6df663215c37e878  crates/cra-general/examples/primary_four/internal/shared/residual/paths/history/inquiry/learner.rs
+244e2abda0be140818a8c03bfd65e7af3d0633eaeac8159cec11eba677473d58  crates/cra-general/examples/primary_four/internal/shared/residual/paths/history/inquiry/views.rs
+d618ba9c30f2fd4be4ed00b1c8c65c57269957dda7f7ae44bcec5639d045b00f  crates/cra-general/examples/primary_four/internal/shared/residual/paths/history/inquiry/world.rs
+e779f8e501e8af43914735333cd668a3541f2a25b12fe7e464688489efb2cf3d  crates/cra-general/examples/primary_four/internal/shared/residual/paths/history.rs
+2bc15bbb32907557fa49eb25b76591fee89010606aa37d8058fc818564c6a075  crates/cra-general/src/core/build.rs

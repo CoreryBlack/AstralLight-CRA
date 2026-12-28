@@ -1,0 +1,26 @@
+[package]
+name = "cra-acquisition"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+default-run = "cra-acquisition"
+
+[features]
+continual-cli = []
+
+[dependencies]
+cra-general = { path = "../cra-general" }
+anyhow = "1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", features = ["float_roundtrip"] }
+sha2 = "0.10"
+
+[[bin]]
+name = "cra-prior-evidence"
+path = "../../research/cra-math-acquisition-v1/prior_evidence.rs"
+
+[[bin]]
+name = "cra-continual"
+path = "src/continual.rs"
+required-features = ["continual-cli"]

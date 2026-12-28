@@ -1,0 +1,25 @@
+[
+  "cra-revision-v9",
+  "a0a548f05a3b93fd4c5fc62e7860ac35841e81564d7d1484b97c0ef7f58fd56a",
+  {
+    "criterion": {
+      "feature": {
+        "Compare": {
+          "axis": "Rows",
+          "equal": false,
+          "inner": "Sum",
+          "outer": "Min"
+        }
+      },
+      "threshold": 3,
+      "at_least": true
+    },
+    "questions": [
+      "13+307/149-71*31",
+      "307-149*71+31*13",
+      "149-71/31*13+307",
+      "71/31+13-307*149",
+      "31*13+307-149*71"
+    ]
+  }
+]

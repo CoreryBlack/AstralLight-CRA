@@ -59,7 +59,23 @@ struct Tensor {
 /// Serial CPU reference. Each name owns exactly one tensor; shared decoder
 /// weights must supply an already-accumulated gradient under that name.
 #[derive(Debug)]
-pub struct AdamW(AdamWState);
+pub struct AdamW(AdamWState, Vec<UpdateBuffer>);
+
+#[derive(Debug, Default)]
+struct UpdateBuffer {
+    values: Vec<f64>,
+    m: Vec<f64>,
+    v: Vec<f64>,
+}
+
+impl UpdateBuffer {
+    fn prepare(&mut self, elements: usize) {
+        for buffer in [&mut self.values, &mut self.m, &mut self.v] {
+            buffer.clear();
+            buffer.reserve(elements);
+        }
+    }
+}
 
 #[derive(Debug, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -108,12 +124,15 @@ impl AdamW {
                 },
             );
         }
-        Ok(Self(AdamWState {
-            config,
-            run_sha256,
-            step: 0,
-            tensors,
-        }))
+        Ok(Self(
+            AdamWState {
+                config,
+                run_sha256,
+                step: 0,
+                tensors,
+            },
+            Vec::new(),
+        ))
     }
 
     pub fn steps(&self) -> u64 {
@@ -176,16 +195,11 @@ impl AdamW {
         let bias_v = correction(config.beta2, step);
         // Prepare all state before publishing any step so an overflow in a
         // later tensor cannot leave a partially updated checkpoint.
-        let mut next = BTreeMap::new();
-        for (name, t) in &self.0.tensors {
+        self.1
+            .resize_with(self.0.tensors.len(), UpdateBuffer::default);
+        for ((name, t), pending) in self.0.tensors.iter().zip(&mut self.1) {
             let g = &gradients[name];
-            let mut pending = Tensor {
-                shape: t.shape.clone(),
-                decay: t.decay,
-                values: Vec::with_capacity(g.len()),
-                m: Vec::with_capacity(g.len()),
-                v: Vec::with_capacity(g.len()),
-            };
+            pending.prepare(g.len());
             let multiplier = if t.decay { decay } else { 1.0 };
             for (index, &g) in g.iter().enumerate() {
                 let g = g * clip;
@@ -206,9 +220,14 @@ impl AdamW {
                 pending.m.push(m);
                 pending.v.push(v);
             }
-            next.insert(name.clone(), pending);
         }
-        self.0.tensors = next;
+        // Reuse the old committed arrays as the next update's scratch. No
+        // tensor or step changes until every prepared value has been checked.
+        for (tensor, pending) in self.0.tensors.values_mut().zip(&mut self.1) {
+            std::mem::swap(&mut tensor.values, &mut pending.values);
+            std::mem::swap(&mut tensor.m, &mut pending.m);
+            std::mem::swap(&mut tensor.v, &mut pending.v);
+        }
         self.0.step = step;
         Ok(OptimizerStep {
             step,
@@ -282,4 +301,67 @@ fn all_finite(values: &[f64]) -> bool {
 
 fn positive(x: f64) -> bool {
     x.is_finite() && x > 0.0
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn update_reuses_buffers_and_can_retry_after_late_failure() {
+        let config = AdamWConfig {
+            beta1: 0.9,
+            beta2: 0.95,
+            epsilon: 1e-8,
+            weight_decay: 0.1,
+            max_grad_norm: f64::MAX,
+        };
+        let start = || {
+            AdamW::new(
+                config,
+                [1; 32],
+                ["a", "z"]
+                    .map(|name| {
+                        (
+                            name.to_owned(),
+                            Parameter {
+                                shape: vec![2],
+                                values: vec![0.4, -0.25],
+                                decay: true,
+                            },
+                        )
+                    })
+                    .into(),
+            )
+            .unwrap()
+        };
+        let clean = BTreeMap::from([("a".into(), vec![0.2, 0.1]), ("z".into(), vec![0.0, -0.2])]);
+        let mut invalid = clean.clone();
+        invalid.get_mut("z").unwrap()[1] = 1e300;
+        let mut model = start();
+        let mut control = start();
+        let pointers = |optimizer: &AdamW| {
+            optimizer
+                .0
+                .tensors
+                .values()
+                .map(|tensor| [tensor.values.as_ptr(), tensor.m.as_ptr(), tensor.v.as_ptr()])
+                .collect::<Vec<_>>()
+        };
+        let initial = pointers(&model);
+        model.update(0.01, &clean).unwrap();
+        control.update(0.01, &clean).unwrap();
+        let first = pointers(&model);
+        assert_ne!(first, initial);
+        let before = model.checkpoint().unwrap();
+        assert!(model.update(0.01, &invalid).is_err());
+        assert_eq!(model.checkpoint().unwrap(), before);
+        assert_eq!(pointers(&model), first);
+        model.update(0.01, &clean).unwrap();
+        control.update(0.01, &clean).unwrap();
+        assert_eq!(model.checkpoint().unwrap(), control.checkpoint().unwrap());
+        assert_eq!(pointers(&model), initial);
+        model.update(0.01, &clean).unwrap();
+        assert_eq!(pointers(&model), first);
+    }
 }

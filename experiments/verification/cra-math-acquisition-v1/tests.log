@@ -1,0 +1,50 @@
+rustc 1.101.0 (4fe83d837 2026-12-22)
+cargo 1.101.0 (6b5fa4792 2026-12-16)
+passed: cargo fmt --check -p cra-acquisition
+passed: cargo check --locked --offline --workspace
+passed: cargo clippy --offline --locked -p cra-acquisition --all-targets --all-features --no-deps -- -D warnings
+running 15 tests
+test baselines::tests::equal_visibility_distinct_reset_and_world_isolation ... ok
+test baselines::tests::invalid_observations_leave_no_partial_memory ... ok
+test baselines::tests::invalid_outputs_stay_in_denominator ... ok
+test baselines::tests::read_only_forward_and_preflight_never_apply_updates ... ok
+test baselines::tests::retrieval_does_not_rank_by_output ... ok
+test judge::tests::tightly_bounded_feedback ... ok
+test judge::tests_of_intervention::cross_check_conjectures_against_examiner_not_learner ... ok
+test judge::tests_of_intervention::exceptional_world_has_identical_public_evidence ... ok
+test memory::tests::checksum_is_not_a_structural_proof ... ok
+test neural::tests::inference_is_stateless_and_stops_after_generating_eos ... ok
+test neural::tests::matched_initialization_and_longest_valid_single_prediction ... ok
+test neural::tests::rejected_calls_never_enter_training_or_consume_budget ... ok
+test neural::tests::teacher_scoring_matches_causal_prefixes_and_answer_mask ... ok
+test neural::tests::zero_step_checkpoint_restores_logits_and_checks_profile ... ok
+test transfer::tests::compare_reuse_against_reverse_and_exhaustive_search ... ok
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.55s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 2 tests
+test tests::controls_reject_a_changed_panel_or_second_setting ... ok
+test tests::recovery_must_reproduce_short_observations ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+running 10 tests
+test alternate_namespaces_survive_identical_symbols ... ok
+test check_unseen_derivations_and_do_not_echo_the_last_line ... ok
+test fixed_budget_controls_share_the_ordered_exposures ... ok
+test indistinguishable_transcripts_do_not_substitute_for_proof ... ok
+test no_information_no_assertion ... ok
+test persisted_rules_only_and_damaged_state_rejected ... ok
+test reconstruction_does_not_turn_rejection_into_a_label_channel ... ok
+test released_fixture_is_reproducible_without_training ... ok
+test replacement_invalidates_dependents_and_limits_damage ... ok
+test unchanged_world_needs_no_more_labels ... ok
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.59s
+running 1 test
+test cold_restart_revision_and_two_namespaces ... ok
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+running 0 tests
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+passed: cargo test --offline --locked -p cra-acquisition --all-features -- --test-threads=1
+OK: V3 release, 27 completed V4 pilots, six controls. No training or inference.
+passed: regenerated fixture identical

@@ -1,0 +1,3 @@
+rustc 1.85.0 (4d91de4e4 2025-02-17)
+    Checking cra-general v0.1.0 (./crates/cra-general)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.00s

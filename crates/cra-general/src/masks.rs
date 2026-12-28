@@ -23,8 +23,200 @@ pub struct Masks {
     source_rows: Vec<usize>,
     active_rows: Vec<usize>,
     pair_target_rows: Vec<usize>,
-    left_endpoint_rows: Vec<usize>,
-    right_endpoint_rows: Vec<usize>,
+    endpoint_rows: Vec<usize>,
+}
+
+/// Source-mask view used by the low-memory core path. It derives pair targets
+/// and endpoints from the source mask and never materializes `[B,T,T,T]`.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub(crate) struct CompactMasks {
+    source_mask: Mask,
+    source_rows: Vec<usize>,
+    active_rows: Vec<usize>,
+    pair_target_rows: Vec<usize>,
+    endpoint_rows: Vec<usize>,
+}
+
+/// Linear-memory mask summary for the CPU training path that consumes
+/// position attention directly from the token mask. The full source mask and
+/// edge lists are generated only at their consumers, so this value keeps
+/// storage proportional to `[B, T]` rather than `[B, T, T]`.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub(crate) struct CompactPositionMasks {
+    active_rows: Vec<usize>,
+    pair_target_rows: Vec<usize>,
+    last_source_edge: Option<usize>,
+}
+
+impl CompactPositionMasks {
+    pub(crate) fn build(valid: &Mask, causal: bool) -> Result<Self> {
+        if valid.shape().len() != 2 {
+            return Err(Error::Shape(format!(
+                "valid must have shape [B, T], got {:?}",
+                valid.shape()
+            )));
+        }
+        let batch = valid.shape()[0];
+        let tokens = valid.shape()[1];
+        // Match CompactMasks' edge-extent overflow check without allocating
+        // the corresponding `[B, T, T]` bool buffer.
+        let _ = numel(&[batch, tokens, tokens])?;
+        let mut active_rows = Vec::new();
+        let mut pair_target_rows = Vec::new();
+        let mut last_source_edge = None;
+
+        for (item, row_valid) in valid.data().chunks_exact(tokens.max(1)).enumerate() {
+            let row_base = item * tokens;
+            if causal {
+                let mut prior_count = 0usize;
+                let mut last_prior_source = None;
+                for (target, &is_valid) in row_valid.iter().enumerate() {
+                    if is_valid {
+                        let row = row_base + target;
+                        if prior_count >= 1 {
+                            active_rows.push(row);
+                            last_source_edge = Some(row * tokens + last_prior_source.unwrap());
+                        }
+                        if prior_count >= 2 {
+                            pair_target_rows.push(row);
+                        }
+                        prior_count += 1;
+                        last_prior_source = Some(target);
+                    }
+                }
+            } else {
+                let valid_count = row_valid.iter().filter(|&&value| value).count();
+                let mut highest = None;
+                let mut second_highest = None;
+                for (source, &is_valid) in row_valid.iter().enumerate() {
+                    if is_valid {
+                        second_highest = highest;
+                        highest = Some(source);
+                    }
+                }
+                for (target, &is_valid) in row_valid.iter().enumerate() {
+                    if !is_valid {
+                        continue;
+                    }
+                    let row = row_base + target;
+                    let source_count = valid_count - 1;
+                    if source_count >= 1 {
+                        active_rows.push(row);
+                        let last_source = if highest == Some(target) {
+                            second_highest.expect("a legal source exists")
+                        } else {
+                            highest.expect("a legal source exists")
+                        };
+                        last_source_edge = Some(row * tokens + last_source);
+                    }
+                    if source_count >= 2 {
+                        pair_target_rows.push(row);
+                    }
+                }
+            }
+        }
+
+        Ok(Self {
+            active_rows,
+            pair_target_rows,
+            last_source_edge,
+        })
+    }
+
+    pub(crate) fn active_rows(&self) -> &[usize] {
+        &self.active_rows
+    }
+
+    pub(crate) fn pair_target_rows(&self) -> &[usize] {
+        &self.pair_target_rows
+    }
+
+    pub(crate) fn last_source_edge(&self) -> Option<usize> {
+        self.last_source_edge
+    }
+}
+
+impl CompactMasks {
+    #[cfg(test)]
+    pub(crate) fn build(valid: &Mask, causal: bool) -> Result<Self> {
+        Self::build_targets(valid, causal, false)
+    }
+
+    pub(crate) fn build_targets(valid: &Mask, causal: bool, last_only: bool) -> Result<Self> {
+        if valid.shape().len() != 2 {
+            return Err(Error::Shape(format!(
+                "valid must have shape [B, T], got {:?}",
+                valid.shape()
+            )));
+        }
+        let batch = valid.shape()[0];
+        let tokens = valid.shape()[1];
+        let source_count = numel(&[batch, tokens, tokens])?;
+        let mut source_data = vec![false; source_count];
+        let mut source_rows = Vec::new();
+        let mut active_rows = Vec::new();
+        let mut pair_target_rows = Vec::new();
+        let mut endpoint_rows = Vec::new();
+        for item in 0..batch {
+            let first = if last_only {
+                tokens.saturating_sub(1)
+            } else {
+                0
+            };
+            for target in first..tokens {
+                let row = item * tokens + target;
+                let base = row * tokens;
+                let mut endpoints = Vec::new();
+                for source in 0..tokens {
+                    let visible = if causal {
+                        source < target
+                    } else {
+                        source != target
+                    };
+                    let legal = valid.data()[item * tokens + target]
+                        && valid.data()[item * tokens + source]
+                        && visible;
+                    source_data[base + source] = legal;
+                    if legal {
+                        source_rows.push(base + source);
+                        endpoints.push(source);
+                    }
+                }
+                if !endpoints.is_empty() {
+                    active_rows.push(row);
+                }
+                if endpoints.len() >= 2 {
+                    pair_target_rows.push(row);
+                    for &endpoint in &endpoints {
+                        endpoint_rows.push(base + endpoint);
+                    }
+                }
+            }
+        }
+        Ok(Self {
+            source_mask: Mask::new(vec![batch, tokens, tokens], source_data)?,
+            source_rows,
+            active_rows,
+            pair_target_rows,
+            endpoint_rows,
+        })
+    }
+
+    pub(crate) fn source_mask(&self) -> &Mask {
+        &self.source_mask
+    }
+    pub(crate) fn source_rows(&self) -> &[usize] {
+        &self.source_rows
+    }
+    pub(crate) fn active_rows(&self) -> &[usize] {
+        &self.active_rows
+    }
+    pub(crate) fn pair_target_rows(&self) -> &[usize] {
+        &self.pair_target_rows
+    }
+    pub(crate) fn left_endpoint_rows(&self) -> &[usize] {
+        &self.endpoint_rows
+    }
 }
 
 impl Masks {
@@ -85,40 +277,24 @@ impl Masks {
         }
 
         let mut pair_target_rows = Vec::new();
-        let mut left_endpoint_rows = Vec::new();
-        let mut right_endpoint_rows = Vec::new();
+        let mut endpoint_rows = Vec::new();
         for item in 0..batch {
             for target in 0..tokens {
                 let row = item * tokens + target;
                 let base = row * tokens;
-                let mut has_pair = false;
-                for left in 0..tokens {
-                    let mut left_used = false;
-                    for right in 0..tokens {
-                        if pair_data[(base + left) * tokens + right] {
-                            left_used = true;
-                            break;
-                        }
-                    }
-                    if left_used {
-                        left_endpoint_rows.push(base + left);
-                        has_pair = true;
-                    }
-                }
-                for right in 0..tokens {
-                    let mut right_used = false;
-                    for left in 0..tokens {
-                        if pair_data[(base + left) * tokens + right] {
-                            right_used = true;
-                            break;
-                        }
-                    }
-                    if right_used {
-                        right_endpoint_rows.push(base + right);
-                    }
-                }
-                if has_pair {
+                let count = source_data[base..base + tokens]
+                    .iter()
+                    .filter(|&&legal| legal)
+                    .count();
+                if count >= 2 {
                     pair_target_rows.push(row);
+                    endpoint_rows.extend(
+                        source_data[base..base + tokens]
+                            .iter()
+                            .enumerate()
+                            .filter(|(_, legal)| **legal)
+                            .map(|(source, _)| base + source),
+                    );
                 }
             }
         }
@@ -130,8 +306,7 @@ impl Masks {
             source_rows,
             active_rows,
             pair_target_rows,
-            left_endpoint_rows,
-            right_endpoint_rows,
+            endpoint_rows,
         })
     }
 
@@ -177,18 +352,18 @@ impl Masks {
 
     /// Flat `(b, t, l)` indices of left endpoints used by a pair, ascending.
     pub fn left_endpoint_rows(&self) -> &[usize] {
-        &self.left_endpoint_rows
+        &self.endpoint_rows
     }
 
     /// Flat `(b, t, r)` indices of right endpoints used by a pair, ascending.
     pub fn right_endpoint_rows(&self) -> &[usize] {
-        &self.right_endpoint_rows
+        &self.endpoint_rows
     }
 }
 
 #[cfg(test)]
 mod tests {
-    use super::Masks;
+    use super::{CompactMasks, CompactPositionMasks, Masks};
     use crate::tensor::Mask;
 
     fn all_valid(tokens: usize) -> Mask {
@@ -319,5 +494,64 @@ mod tests {
     fn rank_mismatch_is_rejected() {
         let mask = Mask::new(vec![3], vec![true; 3]).unwrap();
         assert!(Masks::build(&mask, true).is_err());
+    }
+
+    #[test]
+    fn compact_mask_rows_match_materialized_masks_without_pair_cube() {
+        for tokens in 1..=6 {
+            for bits in 0usize..(1usize << tokens) {
+                let valid = Mask::new(
+                    vec![1, tokens],
+                    (0..tokens).map(|index| bits & (1 << index) != 0).collect(),
+                )
+                .unwrap();
+                for causal in [false, true] {
+                    let full = Masks::build(&valid, causal).unwrap();
+                    let compact = CompactMasks::build(&valid, causal).unwrap();
+                    assert_eq!(compact.source_mask(), full.source_mask());
+                    assert_eq!(compact.source_rows(), full.source_rows());
+                    assert_eq!(compact.active_rows(), full.active_rows());
+                    assert_eq!(compact.pair_target_rows(), full.pair_target_rows());
+                    assert_eq!(compact.left_endpoint_rows(), full.left_endpoint_rows());
+                    assert_eq!(compact.left_endpoint_rows(), full.right_endpoint_rows());
+                    assert!(std::ptr::eq(
+                        full.left_endpoint_rows(),
+                        full.right_endpoint_rows()
+                    ));
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn compact_position_rows_and_overflow_bound_match_compact_masks() {
+        for tokens in 1..=5 {
+            let batch = 2;
+            for bits in 0usize..(1usize << (batch * tokens)) {
+                let valid = Mask::new(
+                    vec![batch, tokens],
+                    (0..batch * tokens)
+                        .map(|index| bits & (1 << index) != 0)
+                        .collect(),
+                )
+                .unwrap();
+                for causal in [false, true] {
+                    let full = CompactMasks::build(&valid, causal).unwrap();
+                    let compact = CompactPositionMasks::build(&valid, causal).unwrap();
+                    assert_eq!(compact.active_rows(), full.active_rows());
+                    assert_eq!(compact.pair_target_rows(), full.pair_target_rows());
+                    assert_eq!(
+                        compact.last_source_edge(),
+                        full.source_rows().last().copied()
+                    );
+                }
+            }
+        }
+
+        // Two usize row lists and one scalar: the summary owns no T² buffer.
+        assert_eq!(
+            std::mem::size_of::<CompactPositionMasks>(),
+            2 * std::mem::size_of::<Vec<usize>>() + std::mem::size_of::<Option<usize>>()
+        );
     }
 }

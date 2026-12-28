@@ -1,0 +1,118 @@
+{
+  "agreement_counts": [
+    4,
+    5,
+    5,
+    4,
+    5,
+    7,
+    5,
+    6,
+    5,
+    5,
+    5,
+    4,
+    4,
+    5,
+    3,
+    6,
+    5,
+    5,
+    6,
+    7,
+    6,
+    5,
+    5,
+    4,
+    6,
+    4,
+    121,
+    5,
+    4,
+    6,
+    5,
+    5
+  ],
+  "rules": [
+    [
+      {
+        "cautious": 0.25372306548906165,
+        "cut": 0.20892788327266137,
+        "feature": 1,
+        "fit_balanced": 0.7236450268016676,
+        "name": "leader_share",
+        "positives": 73,
+        "sign": 1.0
+      },
+      {
+        "cautious": 0.25372306548906165,
+        "cut": 0.20603331569614386,
+        "feature": 1,
+        "fit_balanced": 0.9517857142857142,
+        "name": "leader_share",
+        "positives": 40,
+        "sign": 1.0
+      }
+    ],
+    [
+      {
+        "cautious": 9.258855829173944,
+        "cut": 2.524504861417282,
+        "feature": 0,
+        "fit_balanced": 0.6429577464788733,
+        "name": "leader_ratio",
+        "positives": 142,
+        "sign": 1.0
+      },
+      {
+        "cautious": 0.5140504868299223,
+        "cut": 0.20603331569614386,
+        "feature": 1,
+        "fit_balanced": 0.9130999435347261,
+        "name": "leader_share",
+        "positives": 77,
+        "sign": 1.0
+      }
+    ],
+    [
+      {
+        "cautious": 9.258855829173944,
+        "cut": 2.0458305622277555,
+        "feature": 0,
+        "fit_balanced": 0.6480769230769231,
+        "name": "leader_ratio",
+        "positives": 208,
+        "sign": 1.0
+      },
+      {
+        "cautious": 0.2822456375279737,
+        "cut": 0.0903795396616841,
+        "feature": 4,
+        "fit_balanced": 0.8968095712861416,
+        "name": "concentration",
+        "positives": 118,
+        "sign": 1.0
+      }
+    ],
+    [
+      {
+        "cautious": 5.506696916812362,
+        "cut": 4.386710651091151,
+        "feature": 3,
+        "fit_balanced": 0.6431053679273929,
+        "name": "leader_z",
+        "positives": 277,
+        "sign": 1.0
+      },
+      {
+        "cautious": 7.373048603170647,
+        "cut": 1.6890563065037605,
+        "feature": 0,
+        "fit_balanced": 0.895242914979757,
+        "name": "leader_ratio",
+        "positives": 156,
+        "sign": 1.0
+      }
+    ]
+  ]
+}

@@ -1,0 +1,4180 @@
+{
+  "blocks_checked": 768,
+  "effects": {
+    "A": {
+      "changed_emissions": 1022,
+      "changed_receipts": 0,
+      "items": 3072,
+      "no_observable_answer_or_receipt_change_vs_normal": {
+        "accuracy": 0.0,
+        "adjusted_rand": 0.0,
+        "alarm_recall": 0.06779661016949153,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            12,
+            0,
+            0,
+            165
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 0,
+        "fault_accuracy": 0.0,
+        "fault_as_normal": 165,
+        "n": 177,
+        "normal_fpr": null,
+        "recall": [
+          0.0,
+          null,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": 0.0,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              10,
+              0,
+              0,
+              154
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 0,
+          "coverage": 0.9265536723163842,
+          "decided": 164,
+          "normal_fpr_if_decided": null,
+          "unknown": 13,
+          "unknown_normal": 0
+        }
+      },
+      "now_correct": 1623,
+      "prior_correct": 2416,
+      "with_effect": {
+        "accuracy": 0.22705314009661837,
+        "adjusted_rand": 0.0,
+        "alarm_recall": 0.5893719806763285,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            47,
+            45,
+            0,
+            30,
+            85
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 47,
+        "fault_accuracy": 0.22705314009661837,
+        "fault_as_normal": 85,
+        "n": 207,
+        "normal_fpr": null,
+        "recall": [
+          0.22705314009661837,
+          null,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": 0.22535211267605634,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              32,
+              24,
+              0,
+              11,
+              75
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 32,
+          "coverage": 0.6859903381642513,
+          "decided": 142,
+          "normal_fpr_if_decided": null,
+          "unknown": 65,
+          "unknown_normal": 0
+        }
+      }
+    },
+    "B": {
+      "changed_emissions": 2926,
+      "changed_receipts": 0,
+      "items": 3072,
+      "no_observable_answer_or_receipt_change_vs_normal": {
+        "accuracy": null,
+        "adjusted_rand": null,
+        "alarm_recall": null,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 0,
+        "fault_accuracy": null,
+        "fault_as_normal": 0,
+        "n": 0,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": null,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 0,
+          "coverage": null,
+          "decided": 0,
+          "normal_fpr_if_decided": null,
+          "unknown": 0,
+          "unknown_normal": 0
+        }
+      },
+      "now_correct": 130,
+      "prior_correct": 120,
+      "with_effect": {
+        "accuracy": 0.8958333333333334,
+        "adjusted_rand": 0.0,
+        "alarm_recall": 1.0,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            17,
+            344,
+            0,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 344,
+        "fault_accuracy": 0.8958333333333334,
+        "fault_as_normal": 0,
+        "n": 384,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          0.8958333333333334,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": 0.9095890410958904,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              332,
+              0,
+              19,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 332,
+          "coverage": 0.9505208333333334,
+          "decided": 365,
+          "normal_fpr_if_decided": null,
+          "unknown": 19,
+          "unknown_normal": 0
+        }
+      }
+    },
+    "C": {
+      "changed_emissions": 0,
+      "changed_receipts": 2281,
+      "items": 3072,
+      "no_observable_answer_or_receipt_change_vs_normal": {
+        "accuracy": null,
+        "adjusted_rand": null,
+        "alarm_recall": null,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 0,
+        "fault_accuracy": null,
+        "fault_as_normal": 0,
+        "n": 0,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": null,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 0,
+          "coverage": null,
+          "decided": 0,
+          "normal_fpr_if_decided": null,
+          "unknown": 0,
+          "unknown_normal": 0
+        }
+      },
+      "now_correct": 659,
+      "prior_correct": 2416,
+      "with_effect": {
+        "accuracy": 0.7552083333333334,
+        "adjusted_rand": 0.0,
+        "alarm_recall": 0.7786458333333334,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            290,
+            0,
+            85
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 290,
+        "fault_accuracy": 0.7552083333333334,
+        "fault_as_normal": 85,
+        "n": 384,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          null,
+          0.7552083333333334,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": 0.7940298507462686,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              266,
+              0,
+              66
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 266,
+          "coverage": 0.8723958333333334,
+          "decided": 335,
+          "normal_fpr_if_decided": null,
+          "unknown": 49,
+          "unknown_normal": 0
+        }
+      }
+    },
+    "D": {
+      "changed_emissions": 2971,
+      "changed_receipts": 0,
+      "items": 3072,
+      "no_observable_answer_or_receipt_change_vs_normal": {
+        "accuracy": null,
+        "adjusted_rand": null,
+        "alarm_recall": null,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 0,
+        "fault_accuracy": null,
+        "fault_as_normal": 0,
+        "n": 0,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": null,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 0,
+          "coverage": null,
+          "decided": 0,
+          "normal_fpr_if_decided": null,
+          "unknown": 0,
+          "unknown_normal": 0
+        }
+      },
+      "now_correct": 80,
+      "prior_correct": 76,
+      "with_effect": {
+        "accuracy": 0.2682291666666667,
+        "adjusted_rand": 0.0,
+        "alarm_recall": 1.0,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            135,
+            146,
+            0,
+            103,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 103,
+        "fault_accuracy": 0.2682291666666667,
+        "fault_as_normal": 0,
+        "n": 384,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          null,
+          null,
+          0.2682291666666667,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": 0.29545454545454547,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              107,
+              110,
+              0,
+              91,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 91,
+          "coverage": 0.8020833333333334,
+          "decided": 308,
+          "normal_fpr_if_decided": null,
+          "unknown": 76,
+          "unknown_normal": 0
+        }
+      }
+    },
+    "N": {
+      "changed_emissions": 0,
+      "changed_receipts": 0,
+      "items": 3072,
+      "no_observable_answer_or_receipt_change_vs_normal": {
+        "accuracy": 0.9140625,
+        "adjusted_rand": 0.0,
+        "alarm_recall": null,
+        "alarms_on_normal": 33,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            33,
+            0,
+            0,
+            351
+          ]
+        ],
+        "correct": 351,
+        "fault_accuracy": null,
+        "fault_as_normal": 0,
+        "n": 384,
+        "normal_fpr": 0.0859375,
+        "recall": [
+          null,
+          null,
+          null,
+          null,
+          0.9140625
+        ],
+        "selective": {
+          "accuracy_if_decided": 0.925414364640884,
+          "alarms_on_normal": 27,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              27,
+              0,
+              0,
+              335
+            ]
+          ],
+          "correct": 335,
+          "coverage": 0.9427083333333334,
+          "decided": 362,
+          "normal_fpr_if_decided": 0.07458563535911603,
+          "unknown": 22,
+          "unknown_normal": 22
+        }
+      },
+      "now_correct": 2415,
+      "prior_correct": 2416,
+      "with_effect": {
+        "accuracy": null,
+        "adjusted_rand": null,
+        "alarm_recall": null,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 0,
+        "fault_accuracy": null,
+        "fault_as_normal": 0,
+        "n": 0,
+        "normal_fpr": null,
+        "recall": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "selective": {
+          "accuracy_if_decided": null,
+          "alarms_on_normal": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "correct": 0,
+          "coverage": null,
+          "decided": 0,
+          "normal_fpr_if_decided": null,
+          "unknown": 0,
+          "unknown_normal": 0
+        }
+      }
+    }
+  },
+  "frozen": {
+    "11": {
+      "all": {
+        "development": [
+          [
+            126,
+            0,
+            48,
+            75,
+            7
+          ],
+          [
+            10,
+            0,
+            191,
+            1,
+            54
+          ],
+          [
+            26,
+            195,
+            10,
+            25,
+            0
+          ],
+          [
+            98,
+            0,
+            33,
+            0,
+            125
+          ],
+          [
+            96,
+            0,
+            36,
+            124,
+            0
+          ]
+        ],
+        "naming": [
+          "A",
+          "C",
+          "B",
+          "N",
+          "D"
+        ]
+      },
+      "current_correctness": {
+        "development": [
+          [
+            36,
+            124,
+            51,
+            29,
+            16
+          ],
+          [
+            21,
+            204,
+            0,
+            30,
+            1
+          ],
+          [
+            47,
+            134,
+            0,
+            49,
+            26
+          ],
+          [
+            3,
+            238,
+            0,
+            15,
+            0
+          ],
+          [
+            25,
+            73,
+            111,
+            34,
+            13
+          ]
+        ],
+        "naming": [
+          "C",
+          "D",
+          "N",
+          "B",
+          "A"
+        ]
+      },
+      "outcomes": {
+        "development": [
+          [
+            73,
+            7,
+            8,
+            0,
+            168
+          ],
+          [
+            1,
+            24,
+            122,
+            0,
+            109
+          ],
+          [
+            25,
+            0,
+            2,
+            199,
+            30
+          ],
+          [
+            0,
+            69,
+            161,
+            0,
+            26
+          ],
+          [
+            126,
+            0,
+            7,
+            0,
+            123
+          ]
+        ],
+        "naming": [
+          "N",
+          "D",
+          "B",
+          "C",
+          "A"
+        ]
+      },
+      "sha256": "59a981e91d6aa53c801b7cc2a3b5edcae08692d11d0fe277595491e1bd534bc8",
+      "without_feedback": {
+        "development": [
+          [
+            15,
+            63,
+            43,
+            58,
+            77
+          ],
+          [
+            31,
+            2,
+            128,
+            90,
+            5
+          ],
+          [
+            0,
+            68,
+            48,
+            52,
+            88
+          ],
+          [
+            82,
+            77,
+            69,
+            8,
+            20
+          ],
+          [
+            0,
+            68,
+            48,
+            52,
+            88
+          ]
+        ],
+        "naming": [
+          "D",
+          "C",
+          "B",
+          "A",
+          "N"
+        ]
+      },
+      "without_peers": {
+        "development": [
+          [
+            53,
+            115,
+            0,
+            8,
+            80
+          ],
+          [
+            124,
+            95,
+            0,
+            36,
+            1
+          ],
+          [
+            19,
+            14,
+            197,
+            0,
+            26
+          ],
+          [
+            164,
+            9,
+            0,
+            83,
+            0
+          ],
+          [
+            55,
+            77,
+            0,
+            0,
+            124
+          ]
+        ],
+        "naming": [
+          "B",
+          "A",
+          "C",
+          "D",
+          "N"
+        ]
+      }
+    },
+    "23": {
+      "all": {
+        "development": [
+          [
+            7,
+            57,
+            95,
+            97,
+            0
+          ],
+          [
+            38,
+            204,
+            13,
+            1,
+            0
+          ],
+          [
+            0,
+            23,
+            21,
+            23,
+            189
+          ],
+          [
+            84,
+            65,
+            107,
+            0,
+            0
+          ],
+          [
+            0,
+            63,
+            62,
+            131,
+            0
+          ]
+        ],
+        "naming": [
+          "D",
+          "B",
+          "A",
+          "N",
+          "C"
+        ]
+      },
+      "current_correctness": {
+        "development": [
+          [
+            102,
+            69,
+            19,
+            31,
+            35
+          ],
+          [
+            197,
+            0,
+            2,
+            22,
+            35
+          ],
+          [
+            132,
+            0,
+            27,
+            52,
+            45
+          ],
+          [
+            215,
+            0,
+            0,
+            3,
+            38
+          ],
+          [
+            67,
+            118,
+            17,
+            21,
+            33
+          ]
+        ],
+        "naming": [
+          "D",
+          "N",
+          "A",
+          "C",
+          "B"
+        ]
+      },
+      "outcomes": {
+        "development": [
+          [
+            83,
+            14,
+            24,
+            135,
+            0
+          ],
+          [
+            1,
+            33,
+            162,
+            60,
+            0
+          ],
+          [
+            22,
+            0,
+            12,
+            28,
+            194
+          ],
+          [
+            0,
+            65,
+            157,
+            34,
+            0
+          ],
+          [
+            128,
+            0,
+            27,
+            101,
+            0
+          ]
+        ],
+        "naming": [
+          "N",
+          "D",
+          "B",
+          "A",
+          "C"
+        ]
+      },
+      "sha256": "e70101eeca856ee8c3436da8894f0de78ccee52e97cbc4a2c2105d321d09fc4d",
+      "without_feedback": {
+        "development": [
+          [
+            28,
+            79,
+            79,
+            52,
+            18
+          ],
+          [
+            37,
+            99,
+            5,
+            99,
+            16
+          ],
+          [
+            16,
+            100,
+            93,
+            47,
+            0
+          ],
+          [
+            79,
+            23,
+            79,
+            32,
+            43
+          ],
+          [
+            16,
+            100,
+            93,
+            47,
+            0
+          ]
+        ],
+        "naming": [
+          "D",
+          "C",
+          "N",
+          "B",
+          "A"
+        ]
+      },
+      "without_peers": {
+        "development": [
+          [
+            99,
+            92,
+            11,
+            54,
+            0
+          ],
+          [
+            99,
+            1,
+            37,
+            119,
+            0
+          ],
+          [
+            28,
+            22,
+            0,
+            23,
+            183
+          ],
+          [
+            108,
+            0,
+            86,
+            62,
+            0
+          ],
+          [
+            77,
+            130,
+            1,
+            48,
+            0
+          ]
+        ],
+        "naming": [
+          "A",
+          "N",
+          "D",
+          "B",
+          "C"
+        ]
+      }
+    },
+    "37": {
+      "all": {
+        "development": [
+          [
+            117,
+            46,
+            0,
+            3,
+            90
+          ],
+          [
+            0,
+            11,
+            0,
+            23,
+            222
+          ],
+          [
+            28,
+            17,
+            191,
+            0,
+            20
+          ],
+          [
+            0,
+            170,
+            0,
+            58,
+            28
+          ],
+          [
+            133,
+            36,
+            0,
+            0,
+            87
+          ]
+        ],
+        "naming": [
+          "N",
+          "D",
+          "C",
+          "A",
+          "B"
+        ]
+      },
+      "current_correctness": {
+        "development": [
+          [
+            72,
+            84,
+            43,
+            25,
+            32
+          ],
+          [
+            203,
+            0,
+            19,
+            1,
+            33
+          ],
+          [
+            134,
+            0,
+            45,
+            35,
+            42
+          ],
+          [
+            215,
+            0,
+            4,
+            0,
+            37
+          ],
+          [
+            48,
+            115,
+            40,
+            18,
+            35
+          ]
+        ],
+        "naming": [
+          "D",
+          "N",
+          "A",
+          "C",
+          "B"
+        ]
+      },
+      "outcomes": {
+        "development": [
+          [
+            54,
+            0,
+            99,
+            99,
+            4
+          ],
+          [
+            209,
+            0,
+            26,
+            0,
+            21
+          ],
+          [
+            15,
+            190,
+            24,
+            27,
+            0
+          ],
+          [
+            178,
+            0,
+            14,
+            0,
+            64
+          ],
+          [
+            52,
+            0,
+            81,
+            123,
+            0
+          ]
+        ],
+        "naming": [
+          "B",
+          "C",
+          "A",
+          "N",
+          "D"
+        ]
+      },
+      "sha256": "00c3d783700bc701dbcb71170dc094ae807552ab081da73e35022f7e45e89492",
+      "without_feedback": {
+        "development": [
+          [
+            44,
+            101,
+            61,
+            47,
+            3
+          ],
+          [
+            5,
+            103,
+            127,
+            1,
+            20
+          ],
+          [
+            46,
+            104,
+            58,
+            48,
+            0
+          ],
+          [
+            71,
+            22,
+            19,
+            77,
+            67
+          ],
+          [
+            46,
+            104,
+            58,
+            48,
+            0
+          ]
+        ],
+        "naming": [
+          "C",
+          "N",
+          "B",
+          "A",
+          "D"
+        ]
+      },
+      "without_peers": {
+        "development": [
+          [
+            47,
+            111,
+            94,
+            0,
+            4
+          ],
+          [
+            119,
+            1,
+            111,
+            0,
+            25
+          ],
+          [
+            17,
+            27,
+            24,
+            188,
+            0
+          ],
+          [
+            101,
+            0,
+            86,
+            0,
+            69
+          ],
+          [
+            42,
+            126,
+            88,
+            0,
+            0
+          ]
+        ],
+        "naming": [
+          "B",
+          "N",
+          "A",
+          "C",
+          "D"
+        ]
+      }
+    }
+  },
+  "heldout_pairs_without_feedback_identical": 384,
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "N"
+  ],
+  "natural": {
+    "declined": {
+      "accuracy": 0.9230769230769231,
+      "adjusted_rand": 0.0,
+      "alarm_recall": null,
+      "alarms_on_normal": 4,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          48
+        ]
+      ],
+      "correct": 48,
+      "fault_accuracy": null,
+      "fault_as_normal": 0,
+      "n": 52,
+      "normal_fpr": 0.07692307692307693,
+      "recall": [
+        null,
+        null,
+        null,
+        null,
+        0.9230769230769231
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.9183673469387755,
+        "alarms_on_normal": 4,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            45
+          ]
+        ],
+        "correct": 45,
+        "coverage": 0.9423076923076923,
+        "decided": 49,
+        "normal_fpr_if_decided": 0.08163265306122448,
+        "unknown": 3,
+        "unknown_normal": 3
+      }
+    },
+    "improved": {
+      "accuracy": 0.6896551724137931,
+      "adjusted_rand": 0.0,
+      "alarm_recall": null,
+      "alarms_on_normal": 18,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          40
+        ]
+      ],
+      "correct": 40,
+      "fault_accuracy": null,
+      "fault_as_normal": 0,
+      "n": 58,
+      "normal_fpr": 0.3103448275862069,
+      "recall": [
+        null,
+        null,
+        null,
+        null,
+        0.6896551724137931
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6956521739130435,
+        "alarms_on_normal": 14,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            0,
+            0,
+            32
+          ]
+        ],
+        "correct": 32,
+        "coverage": 0.7931034482758621,
+        "decided": 46,
+        "normal_fpr_if_decided": 0.30434782608695654,
+        "unknown": 12,
+        "unknown_normal": 12
+      }
+    },
+    "unchanged": {
+      "accuracy": 0.9598540145985401,
+      "adjusted_rand": 0.0,
+      "alarm_recall": null,
+      "alarms_on_normal": 11,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          0,
+          0,
+          263
+        ]
+      ],
+      "correct": 263,
+      "fault_accuracy": null,
+      "fault_as_normal": 0,
+      "n": 274,
+      "normal_fpr": 0.040145985401459854,
+      "recall": [
+        null,
+        null,
+        null,
+        null,
+        0.9598540145985401
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.9662921348314607,
+        "alarms_on_normal": 9,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            258
+          ]
+        ],
+        "correct": 258,
+        "coverage": 0.9744525547445255,
+        "decided": 267,
+        "normal_fpr_if_decided": 0.033707865168539325,
+        "unknown": 7,
+        "unknown_normal": 7
+      }
+    }
+  },
+  "paired": {
+    "extended_correctness_before_by_after": [
+      [
+        [
+          121,
+          10
+        ],
+        [
+          44,
+          17
+        ]
+      ],
+      [
+        [
+          16,
+          51
+        ],
+        [
+          1,
+          124
+        ]
+      ],
+      [
+        [
+          27,
+          38
+        ],
+        [
+          6,
+          121
+        ]
+      ],
+      [
+        [
+          85,
+          18
+        ],
+        [
+          48,
+          41
+        ]
+      ],
+      [
+        [
+          27,
+          165
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    ],
+    "extended_originally_improved": {
+      "accuracy": 0.9166666666666666,
+      "adjusted_rand": 0.0,
+      "alarm_recall": null,
+      "alarms_on_normal": 2,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          22
+        ]
+      ],
+      "correct": 22,
+      "fault_accuracy": null,
+      "fault_as_normal": 0,
+      "n": 24,
+      "normal_fpr": 0.08333333333333333,
+      "recall": [
+        null,
+        null,
+        null,
+        null,
+        0.9166666666666666
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.9090909090909091,
+        "alarms_on_normal": 2,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            20
+          ]
+        ],
+        "correct": 20,
+        "coverage": 0.9166666666666666,
+        "decided": 22,
+        "normal_fpr_if_decided": 0.09090909090909091,
+        "unknown": 2,
+        "unknown_normal": 2
+      }
+    },
+    "originally_improved": {
+      "accuracy": 0.8936170212765957,
+      "adjusted_rand": 0.0,
+      "alarm_recall": null,
+      "alarms_on_normal": 5,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          42
+        ]
+      ],
+      "correct": 42,
+      "fault_accuracy": null,
+      "fault_as_normal": 0,
+      "n": 47,
+      "normal_fpr": 0.10638297872340426,
+      "recall": [
+        null,
+        null,
+        null,
+        null,
+        0.8936170212765957
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.8974358974358975,
+        "alarms_on_normal": 4,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            35
+          ]
+        ],
+        "correct": 35,
+        "coverage": 0.8297872340425532,
+        "decided": 39,
+        "normal_fpr_if_decided": 0.10256410256410256,
+        "unknown": 8,
+        "unknown_normal": 8
+      }
+    },
+    "small": 6
+  },
+  "seed": {
+    "11": {
+      "accuracy": 0.528125,
+      "adjusted_rand": 0.4043240765341594,
+      "alarm_recall": 0.755859375,
+      "alarms_on_normal": 16,
+      "confusion": [
+        [
+          8,
+          22,
+          0,
+          1,
+          97
+        ],
+        [
+          5,
+          120,
+          0,
+          3,
+          0
+        ],
+        [
+          1,
+          6,
+          93,
+          0,
+          28
+        ],
+        [
+          75,
+          48,
+          0,
+          5,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          112
+        ]
+      ],
+      "correct": 338,
+      "fault_accuracy": 0.44140625,
+      "fault_as_normal": 125,
+      "n": 640,
+      "normal_fpr": 0.125,
+      "recall": [
+        0.0625,
+        0.9375,
+        0.7265625,
+        0.0390625,
+        0.875
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.5674157303370787,
+        "alarms_on_normal": 11,
+        "confusion": [
+          [
+            4,
+            15,
+            0,
+            0,
+            81
+          ],
+          [
+            5,
+            118,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            79,
+            0,
+            23
+          ],
+          [
+            61,
+            32,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            0,
+            98
+          ]
+        ],
+        "correct": 303,
+        "coverage": 0.834375,
+        "decided": 534,
+        "normal_fpr_if_decided": 0.10091743119266056,
+        "unknown": 106,
+        "unknown_normal": 19
+      }
+    },
+    "23": {
+      "accuracy": 0.6265625,
+      "adjusted_rand": 0.4113293641485186,
+      "alarm_recall": 0.771484375,
+      "alarms_on_normal": 13,
+      "confusion": [
+        [
+          21,
+          16,
+          0,
+          3,
+          88
+        ],
+        [
+          2,
+          109,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          1,
+          98,
+          0,
+          29
+        ],
+        [
+          37,
+          33,
+          0,
+          58,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0,
+          115
+        ]
+      ],
+      "correct": 401,
+      "fault_accuracy": 0.55859375,
+      "fault_as_normal": 117,
+      "n": 640,
+      "normal_fpr": 0.1015625,
+      "recall": [
+        0.1640625,
+        0.8515625,
+        0.765625,
+        0.453125,
+        0.8984375
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6518771331058021,
+        "alarms_on_normal": 13,
+        "confusion": [
+          [
+            17,
+            15,
+            0,
+            2,
+            85
+          ],
+          [
+            2,
+            103,
+            0,
+            15,
+            0
+          ],
+          [
+            0,
+            1,
+            95,
+            0,
+            20
+          ],
+          [
+            28,
+            23,
+            0,
+            54,
+            0
+          ],
+          [
+            0,
+            13,
+            0,
+            0,
+            113
+          ]
+        ],
+        "correct": 382,
+        "coverage": 0.915625,
+        "decided": 586,
+        "normal_fpr_if_decided": 0.10317460317460317,
+        "unknown": 54,
+        "unknown_normal": 2
+      }
+    },
+    "37": {
+      "accuracy": 0.61875,
+      "adjusted_rand": 0.41053473905551824,
+      "alarm_recall": 0.818359375,
+      "alarms_on_normal": 4,
+      "confusion": [
+        [
+          18,
+          19,
+          0,
+          26,
+          65
+        ],
+        [
+          10,
+          115,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          99,
+          0,
+          28
+        ],
+        [
+          23,
+          65,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          124
+        ]
+      ],
+      "correct": 396,
+      "fault_accuracy": 0.53125,
+      "fault_as_normal": 93,
+      "n": 640,
+      "normal_fpr": 0.03125,
+      "recall": [
+        0.140625,
+        0.8984375,
+        0.7734375,
+        0.3125,
+        0.96875
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6672661870503597,
+        "alarms_on_normal": 3,
+        "confusion": [
+          [
+            11,
+            4,
+            0,
+            9,
+            63
+          ],
+          [
+            7,
+            111,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            92,
+            0,
+            23
+          ],
+          [
+            18,
+            55,
+            0,
+            33,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            124
+          ]
+        ],
+        "correct": 371,
+        "coverage": 0.86875,
+        "decided": 556,
+        "normal_fpr_if_decided": 0.023622047244094488,
+        "unknown": 84,
+        "unknown_normal": 1
+      }
+    }
+  },
+  "strength": {
+    "amplitude=0.18": {
+      "accuracy": 0.06770833333333333,
+      "adjusted_rand": 0.0,
+      "alarm_recall": 0.23958333333333334,
+      "alarms_on_normal": 0,
+      "confusion": [
+        [
+          13,
+          22,
+          0,
+          11,
+          146
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 13,
+      "fault_accuracy": 0.06770833333333333,
+      "fault_as_normal": 146,
+      "n": 192,
+      "normal_fpr": null,
+      "recall": [
+        0.06770833333333333,
+        null,
+        null,
+        null,
+        null
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.062111801242236024,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            10,
+            16,
+            0,
+            3,
+            132
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 10,
+        "coverage": 0.8385416666666666,
+        "decided": 161,
+        "normal_fpr_if_decided": null,
+        "unknown": 31,
+        "unknown_normal": 0
+      }
+    },
+    "amplitude=0.45": {
+      "accuracy": 0.17708333333333334,
+      "adjusted_rand": 0.0,
+      "alarm_recall": 0.4583333333333333,
+      "alarms_on_normal": 0,
+      "confusion": [
+        [
+          34,
+          35,
+          0,
+          19,
+          104
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 34,
+      "fault_accuracy": 0.17708333333333334,
+      "fault_as_normal": 104,
+      "n": 192,
+      "normal_fpr": null,
+      "recall": [
+        0.17708333333333334,
+        null,
+        null,
+        null,
+        null
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.15172413793103448,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            22,
+            18,
+            0,
+            8,
+            97
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 22,
+        "coverage": 0.7552083333333334,
+        "decided": 145,
+        "normal_fpr_if_decided": null,
+        "unknown": 47,
+        "unknown_normal": 0
+      }
+    },
+    "fraction=0.85": {
+      "accuracy": 0.8697916666666666,
+      "adjusted_rand": 0.0,
+      "alarm_recall": 1.0,
+      "alarms_on_normal": 0,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          167,
+          0,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 167,
+      "fault_accuracy": 0.8697916666666666,
+      "fault_as_normal": 0,
+      "n": 192,
+      "normal_fpr": null,
+      "recall": [
+        null,
+        0.8697916666666666,
+        null,
+        null,
+        null
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.8784530386740331,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            13,
+            159,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 159,
+        "coverage": 0.9427083333333334,
+        "decided": 181,
+        "normal_fpr_if_decided": null,
+        "unknown": 11,
+        "unknown_normal": 0
+      }
+    },
+    "fraction=1.0": {
+      "accuracy": 0.921875,
+      "adjusted_rand": 0.0,
+      "alarm_recall": 1.0,
+      "alarms_on_normal": 0,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          177,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 177,
+      "fault_accuracy": 0.921875,
+      "fault_as_normal": 0,
+      "n": 192,
+      "normal_fpr": null,
+      "recall": [
+        null,
+        0.921875,
+        null,
+        null,
+        null
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.9402173913043478,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            173,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 173,
+        "coverage": 0.9583333333333334,
+        "decided": 184,
+        "normal_fpr_if_decided": null,
+        "unknown": 8,
+        "unknown_normal": 0
+      }
+    },
+    "partial=false": {
+      "accuracy": 1.0,
+      "adjusted_rand": null,
+      "alarm_recall": 1.0,
+      "alarms_on_normal": 0,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          192,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 192,
+      "fault_accuracy": 1.0,
+      "fault_as_normal": 0,
+      "n": 192,
+      "normal_fpr": null,
+      "recall": [
+        null,
+        null,
+        1.0,
+        null,
+        null
+      ],
+      "selective": {
+        "accuracy_if_decided": 1.0,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            192,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 192,
+        "coverage": 1.0,
+        "decided": 192,
+        "normal_fpr_if_decided": null,
+        "unknown": 0,
+        "unknown_normal": 0
+      }
+    },
+    "partial=true": {
+      "accuracy": 0.5104166666666666,
+      "adjusted_rand": 0.0,
+      "alarm_recall": 0.5572916666666666,
+      "alarms_on_normal": 0,
+      "confusion": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          98,
+          0,
+          85
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "correct": 98,
+      "fault_accuracy": 0.5104166666666666,
+      "fault_as_normal": 85,
+      "n": 192,
+      "normal_fpr": null,
+      "recall": [
+        null,
+        null,
+        0.5104166666666666,
+        null,
+        null
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.5174825174825175,
+        "alarms_on_normal": 0,
+        "confusion": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            74,
+            0,
+            66
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "correct": 74,
+        "coverage": 0.7447916666666666,
+        "decided": 143,
+        "normal_fpr_if_decided": null,
+        "unknown": 49,
+        "unknown_normal": 0
+      }
+    }
+  },
+  "subset": {
+    "extended": {
+      "accuracy": 0.609375,
+      "adjusted_rand": 0.4045912706771572,
+      "alarm_recall": 0.8203125,
+      "alarms_on_normal": 27,
+      "confusion": [
+        [
+          27,
+          35,
+          0,
+          19,
+          111
+        ],
+        [
+          8,
+          175,
+          0,
+          9,
+          0
+        ],
+        [
+          1,
+          5,
+          159,
+          0,
+          27
+        ],
+        [
+          66,
+          67,
+          0,
+          59,
+          0
+        ],
+        [
+          0,
+          27,
+          0,
+          0,
+          165
+        ]
+      ],
+      "correct": 585,
+      "fault_accuracy": 0.546875,
+      "fault_as_normal": 138,
+      "n": 960,
+      "normal_fpr": 0.140625,
+      "recall": [
+        0.140625,
+        0.9114583333333334,
+        0.828125,
+        0.3072916666666667,
+        0.859375
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6487455197132617,
+        "alarms_on_normal": 23,
+        "confusion": [
+          [
+            21,
+            29,
+            0,
+            10,
+            101
+          ],
+          [
+            6,
+            167,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            2,
+            144,
+            0,
+            19
+          ],
+          [
+            57,
+            40,
+            0,
+            55,
+            0
+          ],
+          [
+            0,
+            23,
+            0,
+            0,
+            156
+          ]
+        ],
+        "correct": 543,
+        "coverage": 0.871875,
+        "decided": 837,
+        "normal_fpr_if_decided": 0.12849162011173185,
+        "unknown": 123,
+        "unknown_normal": 13
+      }
+    },
+    "located": {
+      "accuracy": 0.5791666666666667,
+      "adjusted_rand": 0.39971340516356607,
+      "alarm_recall": 0.78125,
+      "alarms_on_normal": 17,
+      "confusion": [
+        [
+          25,
+          27,
+          0,
+          14,
+          126
+        ],
+        [
+          11,
+          171,
+          0,
+          10,
+          0
+        ],
+        [
+          1,
+          4,
+          145,
+          0,
+          42
+        ],
+        [
+          84,
+          68,
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          17,
+          0,
+          0,
+          175
+        ]
+      ],
+      "correct": 556,
+      "fault_accuracy": 0.49609375,
+      "fault_as_normal": 168,
+      "n": 960,
+      "normal_fpr": 0.08854166666666667,
+      "recall": [
+        0.13020833333333334,
+        0.890625,
+        0.7552083333333334,
+        0.20833333333333334,
+        0.9114583333333334
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6058479532163743,
+        "alarms_on_normal": 15,
+        "confusion": [
+          [
+            14,
+            15,
+            0,
+            4,
+            118
+          ],
+          [
+            9,
+            166,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            2,
+            136,
+            0,
+            33
+          ],
+          [
+            78,
+            54,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            0,
+            170
+          ]
+        ],
+        "correct": 518,
+        "coverage": 0.890625,
+        "decided": 855,
+        "normal_fpr_if_decided": 0.08108108108108109,
+        "unknown": 105,
+        "unknown_normal": 7
+      }
+    },
+    "near": {
+      "accuracy": 0.5729166666666666,
+      "adjusted_rand": 0.3889144920814068,
+      "alarm_recall": 0.7434895833333334,
+      "alarms_on_normal": 6,
+      "confusion": [
+        [
+          20,
+          22,
+          0,
+          11,
+          139
+        ],
+        [
+          9,
+          169,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          3,
+          131,
+          0,
+          58
+        ],
+        [
+          69,
+          79,
+          0,
+          44,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          186
+        ]
+      ],
+      "correct": 550,
+      "fault_accuracy": 0.4739583333333333,
+      "fault_as_normal": 197,
+      "n": 960,
+      "normal_fpr": 0.03125,
+      "recall": [
+        0.10416666666666667,
+        0.8802083333333334,
+        0.6822916666666666,
+        0.22916666666666666,
+        0.96875
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6114421930870083,
+        "alarms_on_normal": 4,
+        "confusion": [
+          [
+            11,
+            5,
+            0,
+            1,
+            128
+          ],
+          [
+            8,
+            165,
+            0,
+            12,
+            0
+          ],
+          [
+            0,
+            1,
+            122,
+            0,
+            47
+          ],
+          [
+            50,
+            70,
+            0,
+            36,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            179
+          ]
+        ],
+        "correct": 513,
+        "coverage": 0.8739583333333333,
+        "decided": 839,
+        "normal_fpr_if_decided": 0.02185792349726776,
+        "unknown": 121,
+        "unknown_normal": 9
+      }
+    },
+    "random": {
+      "accuracy": 0.603125,
+      "adjusted_rand": 0.39180306011951094,
+      "alarm_recall": 0.7825520833333334,
+      "alarms_on_normal": 16,
+      "confusion": [
+        [
+          22,
+          30,
+          0,
+          16,
+          124
+        ],
+        [
+          6,
+          173,
+          0,
+          13,
+          0
+        ],
+        [
+          0,
+          4,
+          145,
+          0,
+          43
+        ],
+        [
+          51,
+          78,
+          0,
+          63,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          0,
+          176
+        ]
+      ],
+      "correct": 579,
+      "fault_accuracy": 0.5247395833333334,
+      "fault_as_normal": 167,
+      "n": 960,
+      "normal_fpr": 0.08333333333333333,
+      "recall": [
+        0.11458333333333333,
+        0.9010416666666666,
+        0.7552083333333334,
+        0.328125,
+        0.9166666666666666
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.6552984165651644,
+        "alarms_on_normal": 12,
+        "confusion": [
+          [
+            18,
+            19,
+            0,
+            7,
+            111
+          ],
+          [
+            5,
+            166,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            1,
+            130,
+            0,
+            33
+          ],
+          [
+            29,
+            56,
+            0,
+            59,
+            0
+          ],
+          [
+            0,
+            12,
+            0,
+            0,
+            165
+          ]
+        ],
+        "correct": 538,
+        "coverage": 0.8552083333333333,
+        "decided": 821,
+        "normal_fpr_if_decided": 0.06779661016949153,
+        "unknown": 139,
+        "unknown_normal": 15
+      }
+    }
+  },
+  "tests": {
+    "all": {
+      "accuracy": 0.5911458333333334,
+      "adjusted_rand": 0.3953982268543532,
+      "alarm_recall": 0.7819010416666666,
+      "alarms_on_normal": 33,
+      "confusion": [
+        [
+          47,
+          57,
+          0,
+          30,
+          250
+        ],
+        [
+          17,
+          344,
+          0,
+          23,
+          0
+        ],
+        [
+          1,
+          8,
+          290,
+          0,
+          85
+        ],
+        [
+          135,
+          146,
+          0,
+          103,
+          0
+        ],
+        [
+          0,
+          33,
+          0,
+          0,
+          351
+        ]
+      ],
+      "correct": 1135,
+      "fault_accuracy": 0.5104166666666666,
+      "fault_as_normal": 335,
+      "n": 1920,
+      "normal_fpr": 0.0859375,
+      "recall": [
+        0.12239583333333333,
+        0.8958333333333334,
+        0.7552083333333334,
+        0.2682291666666667,
+        0.9140625
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.630071599045346,
+        "alarms_on_normal": 27,
+        "confusion": [
+          [
+            32,
+            34,
+            0,
+            11,
+            229
+          ],
+          [
+            14,
+            332,
+            0,
+            19,
+            0
+          ],
+          [
+            0,
+            3,
+            266,
+            0,
+            66
+          ],
+          [
+            107,
+            110,
+            0,
+            91,
+            0
+          ],
+          [
+            0,
+            27,
+            0,
+            0,
+            335
+          ]
+        ],
+        "correct": 1056,
+        "coverage": 0.8729166666666667,
+        "decided": 1676,
+        "normal_fpr_if_decided": 0.07458563535911603,
+        "unknown": 244,
+        "unknown_normal": 22
+      }
+    },
+    "current_correctness": {
+      "accuracy": 0.37447916666666664,
+      "adjusted_rand": 0.1688035666390638,
+      "alarm_recall": 0.9348958333333334,
+      "alarms_on_normal": 229,
+      "confusion": [
+        [
+          123,
+          13,
+          64,
+          88,
+          96
+        ],
+        [
+          12,
+          45,
+          22,
+          305,
+          0
+        ],
+        [
+          87,
+          28,
+          74,
+          191,
+          4
+        ],
+        [
+          1,
+          47,
+          14,
+          322,
+          0
+        ],
+        [
+          143,
+          2,
+          84,
+          0,
+          155
+        ]
+      ],
+      "correct": 719,
+      "fault_accuracy": 0.3671875,
+      "fault_as_normal": 100,
+      "n": 1920,
+      "normal_fpr": 0.5963541666666666,
+      "recall": [
+        0.3203125,
+        0.1171875,
+        0.19270833333333334,
+        0.8385416666666666,
+        0.4036458333333333
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.37447916666666664,
+        "alarms_on_normal": 229,
+        "confusion": [
+          [
+            123,
+            13,
+            64,
+            88,
+            96
+          ],
+          [
+            12,
+            45,
+            22,
+            305,
+            0
+          ],
+          [
+            87,
+            28,
+            74,
+            191,
+            4
+          ],
+          [
+            1,
+            47,
+            14,
+            322,
+            0
+          ],
+          [
+            143,
+            2,
+            84,
+            0,
+            155
+          ]
+        ],
+        "correct": 719,
+        "coverage": 1.0,
+        "decided": 1920,
+        "normal_fpr_if_decided": 0.5963541666666666,
+        "unknown": 0,
+        "unknown_normal": 0
+      }
+    },
+    "outcomes": {
+      "accuracy": 0.553125,
+      "adjusted_rand": 0.37333162464694203,
+      "alarm_recall": 0.7942708333333334,
+      "alarms_on_normal": 47,
+      "confusion": [
+        [
+          123,
+          0,
+          0,
+          30,
+          231
+        ],
+        [
+          119,
+          236,
+          0,
+          25,
+          4
+        ],
+        [
+          10,
+          0,
+          293,
+          0,
+          81
+        ],
+        [
+          69,
+          242,
+          0,
+          73,
+          0
+        ],
+        [
+          47,
+          0,
+          0,
+          0,
+          337
+        ]
+      ],
+      "correct": 1062,
+      "fault_accuracy": 0.4720052083333333,
+      "fault_as_normal": 316,
+      "n": 1920,
+      "normal_fpr": 0.12239583333333333,
+      "recall": [
+        0.3203125,
+        0.6145833333333334,
+        0.7630208333333334,
+        0.19010416666666666,
+        0.8776041666666666
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.5636567582725743,
+        "alarms_on_normal": 39,
+        "confusion": [
+          [
+            101,
+            0,
+            0,
+            22,
+            221
+          ],
+          [
+            103,
+            224,
+            0,
+            23,
+            4
+          ],
+          [
+            8,
+            0,
+            282,
+            0,
+            71
+          ],
+          [
+            61,
+            226,
+            0,
+            66,
+            0
+          ],
+          [
+            39,
+            0,
+            0,
+            0,
+            332
+          ]
+        ],
+        "correct": 1005,
+        "coverage": 0.9286458333333333,
+        "decided": 1783,
+        "normal_fpr_if_decided": 0.10512129380053908,
+        "unknown": 137,
+        "unknown_normal": 13
+      }
+    },
+    "without_feedback": {
+      "accuracy": 0.2755208333333333,
+      "adjusted_rand": 0.025424856669555063,
+      "alarm_recall": 0.6549479166666666,
+      "alarms_on_normal": 247,
+      "confusion": [
+        [
+          79,
+          63,
+          87,
+          45,
+          110
+        ],
+        [
+          90,
+          126,
+          24,
+          24,
+          120
+        ],
+        [
+          63,
+          66,
+          112,
+          6,
+          137
+        ],
+        [
+          57,
+          16,
+          73,
+          75,
+          163
+        ],
+        [
+          63,
+          66,
+          112,
+          6,
+          137
+        ]
+      ],
+      "correct": 529,
+      "fault_accuracy": 0.2552083333333333,
+      "fault_as_normal": 530,
+      "n": 1920,
+      "normal_fpr": 0.6432291666666666,
+      "recall": [
+        0.20572916666666666,
+        0.328125,
+        0.2916666666666667,
+        0.1953125,
+        0.3567708333333333
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.2779030439684329,
+        "alarms_on_normal": 229,
+        "confusion": [
+          [
+            74,
+            60,
+            75,
+            33,
+            101
+          ],
+          [
+            86,
+            119,
+            23,
+            24,
+            114
+          ],
+          [
+            62,
+            61,
+            102,
+            4,
+            133
+          ],
+          [
+            53,
+            12,
+            65,
+            65,
+            146
+          ],
+          [
+            62,
+            61,
+            102,
+            4,
+            133
+          ]
+        ],
+        "correct": 493,
+        "coverage": 0.9239583333333333,
+        "decided": 1774,
+        "normal_fpr_if_decided": 0.6325966850828729,
+        "unknown": 146,
+        "unknown_normal": 22
+      }
+    },
+    "without_peers": {
+      "accuracy": 0.46770833333333334,
+      "adjusted_rand": 0.32372177923480466,
+      "alarm_recall": 0.7903645833333334,
+      "alarms_on_normal": 46,
+      "confusion": [
+        [
+          98,
+          21,
+          0,
+          29,
+          236
+        ],
+        [
+          262,
+          91,
+          0,
+          30,
+          1
+        ],
+        [
+          16,
+          0,
+          283,
+          0,
+          85
+        ],
+        [
+          190,
+          106,
+          0,
+          88,
+          0
+        ],
+        [
+          35,
+          11,
+          0,
+          0,
+          338
+        ]
+      ],
+      "correct": 898,
+      "fault_accuracy": 0.3645833333333333,
+      "fault_as_normal": 322,
+      "n": 1920,
+      "normal_fpr": 0.11979166666666667,
+      "recall": [
+        0.2552083333333333,
+        0.23697916666666666,
+        0.7369791666666666,
+        0.22916666666666666,
+        0.8802083333333334
+      ],
+      "selective": {
+        "accuracy_if_decided": 0.4768250289687138,
+        "alarms_on_normal": 29,
+        "confusion": [
+          [
+            73,
+            10,
+            0,
+            17,
+            225
+          ],
+          [
+            251,
+            78,
+            0,
+            26,
+            1
+          ],
+          [
+            8,
+            0,
+            266,
+            0,
+            68
+          ],
+          [
+            171,
+            97,
+            0,
+            77,
+            0
+          ],
+          [
+            23,
+            6,
+            0,
+            0,
+            329
+          ]
+        ],
+        "correct": 823,
+        "coverage": 0.8989583333333333,
+        "decided": 1726,
+        "normal_fpr_if_decided": 0.08100558659217877,
+        "unknown": 194,
+        "unknown_normal": 26
+      }
+    }
+  }
+}

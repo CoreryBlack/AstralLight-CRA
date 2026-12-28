@@ -6,9 +6,9 @@
 //! * [`CORE_PARAM_ORDER`] — the 27 `named_parameters()` names of
 //!   `GeneralCRACore`, in Python registration order.
 //! * A core [`Weights`] holds exactly those 27 relative names.
-//! * An LM [`Weights`] holds 31 `torch` `state_dict` keys: the 27 core tensors
-//!   prefixed with `core.` plus `token_embedding.weight`,
-//!   `position_embedding.weight`, `lm_head.weight`, and `lm_head.bias`.
+//! * A one-layer LM [`Weights`] holds the 31 historical keys: the 27 core
+//!   tensors prefixed with `core.` plus embeddings and head. Multi-layer models
+//!   use `core.layers.{i}.` prefixes for each untied core.
 //!
 //! Initialization follows the calibrated scheme exactly: each tensor gets an
 //! independent SplitMix64 stream seeded with
@@ -20,6 +20,7 @@
 //! finiteness (the forward pass reports non-finite *parameters* separately).
 
 use std::collections::BTreeMap;
+use std::sync::Arc;
 
 use crate::config::{CoreConfig, LmConfig};
 use crate::error::{Error, Result};
@@ -57,6 +58,12 @@ pub const CORE_PARAM_ORDER: [&str; 27] = [
     "output.weight",
 ];
 
+// The trainer checkpoint decoder bounds the serialized parameter count. Keep
+// model construction within the same limit so every accepted model can be
+// saved and resumed.
+pub(crate) const MAX_LM_PARAMETER_COUNT: usize = 1024;
+pub(crate) const MAX_LM_LAYERS: usize = (MAX_LM_PARAMETER_COUNT - 4) / CORE_PARAM_ORDER.len();
+
 fn core_shapes(config: &CoreConfig) -> Vec<(String, Vec<usize>)> {
     let d = config.input_width;
     let w = config.width;
@@ -92,12 +99,31 @@ fn core_shapes(config: &CoreConfig) -> Vec<(String, Vec<usize>)> {
     ]
 }
 
+#[cfg(test)]
 fn lm_shapes(config: &LmConfig) -> Vec<(String, Vec<usize>)> {
+    lm_shapes_with_layers(config, 1).expect("single-layer LM parameter count is valid")
+}
+
+pub(crate) fn lm_shapes_with_layers(
+    config: &LmConfig,
+    layers: usize,
+) -> Result<Vec<(String, Vec<usize>)>> {
+    config.validate()?;
+    let parameter_count = lm_parameter_count(layers)?;
     let core = config.core();
-    let mut shapes: Vec<(String, Vec<usize>)> = core_shapes(&core)
-        .into_iter()
-        .map(|(name, shape)| (format!("core.{name}"), shape))
-        .collect();
+    let mut shapes: Vec<(String, Vec<usize>)> = Vec::with_capacity(parameter_count);
+    for layer in 0..layers {
+        let prefix = if layers == 1 {
+            "core.".to_owned()
+        } else {
+            format!("core.layers.{layer}.")
+        };
+        shapes.extend(
+            core_shapes(&core)
+                .into_iter()
+                .map(|(name, shape)| (format!("{prefix}{name}"), shape)),
+        );
+    }
     let w = config.width;
     shapes.push((
         "token_embedding.weight".to_owned(),
@@ -109,7 +135,26 @@ fn lm_shapes(config: &LmConfig) -> Vec<(String, Vec<usize>)> {
     ));
     shapes.push(("lm_head.weight".to_owned(), vec![config.vocab_size, w]));
     shapes.push(("lm_head.bias".to_owned(), vec![config.vocab_size]));
-    shapes
+    Ok(shapes)
+}
+
+pub(crate) fn lm_parameter_count(layers: usize) -> Result<usize> {
+    if layers == 0 {
+        return Err(Error::Config(
+            "layers must be a positive integer".to_owned(),
+        ));
+    }
+    let count = CORE_PARAM_ORDER
+        .len()
+        .checked_mul(layers)
+        .and_then(|core_count| core_count.checked_add(4))
+        .ok_or_else(|| Error::Overflow("LM parameter count overflows usize".into()))?;
+    if count > MAX_LM_PARAMETER_COUNT {
+        return Err(Error::Config(format!(
+            "layers exceeds the supported maximum of {MAX_LM_LAYERS}"
+        )));
+    }
+    Ok(count)
 }
 
 /// Initialization bound for one core parameter name.
@@ -147,11 +192,30 @@ fn lm_bound(name: &str, _vocab: usize, d: usize, w: usize) -> Option<f64> {
     match name {
         "token_embedding.weight" | "position_embedding.weight" => Some(0.04),
         "lm_head.weight" | "lm_head.bias" => Some(1.0 / (w as f64).sqrt()),
-        _ => {
-            let core_name = name.strip_prefix("core.")?;
-            core_bound(core_name, d, w)
+        _ => core_bound(core_relative_name(name)?, d, w),
+    }
+}
+
+fn core_relative_name(name: &str) -> Option<&str> {
+    let name = name.strip_prefix("core.")?;
+    if let Some(layer_name) = name.strip_prefix("layers.") {
+        let (_, relative) = layer_name.split_once('.')?;
+        Some(relative)
+    } else {
+        Some(name)
+    }
+}
+
+fn lm_seed_name(name: &str) -> String {
+    if let Some(layer_name) = name.strip_prefix("core.layers.") {
+        if let Some((layer, relative)) = layer_name.split_once('.') {
+            if layer == "0" {
+                return relative.to_owned();
+            }
+            return format!("layers.{layer}.{relative}");
         }
     }
+    name.strip_prefix("core.").unwrap_or(name).to_owned()
 }
 
 fn init_tensor(seed_name: &str, shape: &[usize], seed: u64, bound: f64) -> Tensor {
@@ -164,28 +228,40 @@ fn init_tensor(seed_name: &str, shape: &[usize], seed: u64, bound: f64) -> Tenso
 /// Named parameter tensors.
 #[derive(Debug, Clone, Default, PartialEq)]
 pub struct Weights {
-    tensors: BTreeMap<String, Tensor>,
+    tensors: BTreeMap<String, Arc<Tensor>>,
 }
 
 impl Weights {
     /// Wrap an explicit name-to-tensor map without validation.
     pub fn from_tensors(tensors: BTreeMap<String, Tensor>) -> Self {
-        Self { tensors }
+        Self {
+            tensors: tensors
+                .into_iter()
+                .map(|(name, tensor)| (name, Arc::new(tensor)))
+                .collect(),
+        }
     }
 
     /// Read a tensor by name.
     pub fn tensor(&self, name: &str) -> Option<&Tensor> {
-        self.tensors.get(name)
+        self.tensors.get(name).map(Arc::as_ref)
     }
 
     /// Mutate a tensor by name.
     pub fn tensor_mut(&mut self, name: &str) -> Option<&mut Tensor> {
-        self.tensors.get_mut(name)
+        self.tensors.get_mut(name).map(Arc::make_mut)
+    }
+
+    /// Clone a tensor handle without copying its numeric buffer.
+    pub(crate) fn shared_tensor(&self, name: &str) -> Option<Arc<Tensor>> {
+        self.tensors.get(name).cloned()
     }
 
     /// Iterate over `(name, tensor)` in sorted name order.
     pub fn iter(&self) -> impl Iterator<Item = (&String, &Tensor)> {
-        self.tensors.iter()
+        self.tensors
+            .iter()
+            .map(|(name, tensor)| (name, tensor.as_ref()))
     }
 
     /// Iterate over names in sorted order.
@@ -205,12 +281,19 @@ impl Weights {
 
     /// Require exactly the 27 core keys with their expected shapes.
     pub fn validate_core(&self, config: &CoreConfig) -> Result<()> {
+        config.validate()?;
         self.validate_against(&core_shapes(config))
     }
 
     /// Require exactly the 31 LM keys (`core.*` plus embeddings and head).
     pub fn validate_lm(&self, config: &LmConfig) -> Result<()> {
-        self.validate_against(&lm_shapes(config))
+        self.validate_lm_with_layers(config, 1)
+    }
+
+    /// Require exactly the parameters for `layers` untied CRA cores and the
+    /// shared embedding/head tensors.
+    pub fn validate_lm_with_layers(&self, config: &LmConfig, layers: usize) -> Result<()> {
+        self.validate_against(&lm_shapes_with_layers(config, layers)?)
     }
 
     fn validate_against(&self, expected: &[(String, Vec<usize>)]) -> Result<()> {
@@ -243,34 +326,46 @@ pub fn init_core(config: &CoreConfig, seed: u64) -> Weights {
             .expect("every core parameter has a bound");
         tensors.insert(name.clone(), init_tensor(&name, &shape, seed, bound));
     }
-    Weights { tensors }
+    Weights::from_tensors(tensors)
 }
 
-/// Build the 31 LM tensors with the deterministic initialization scheme.
+/// Build the 31 single-layer LM tensors with the deterministic initialization
+/// scheme.
 ///
 /// Core tensors are keyed with the `core.` prefix, but their seed name strips
 /// that prefix, so `core.init_target.weight` and a standalone core
 /// `init_target.weight` share the same stream.
 pub fn init_lm(config: &LmConfig, seed: u64) -> Weights {
-    let core = config.core();
-    let d = core.input_width;
-    let w = core.width;
+    init_lm_with_layers(config, 1, seed).expect("single-layer LM configuration is valid")
+}
+
+/// Build LM tensors for `layers` untied CRA cores and a shared embedding/head.
+///
+/// One layer preserves the historical `core.*` keys and initialization stream.
+/// Multi-layer models use `core.layers.{i}.*`; layer zero starts from the
+/// historical core initialization while deeper layers use layer-specific
+/// streams to avoid identical layers.
+pub fn init_lm_with_layers(config: &LmConfig, layers: usize, seed: u64) -> Result<Weights> {
+    let d = config.width;
+    let w = config.width;
     let mut tensors = BTreeMap::new();
-    for (name, shape) in lm_shapes(config) {
-        let seed_name = name.strip_prefix("core.").unwrap_or(&name);
+    for (name, shape) in lm_shapes_with_layers(config, layers)? {
+        let seed_name = lm_seed_name(&name);
         let bound =
             lm_bound(&name, config.vocab_size, d, w).expect("every LM parameter has a bound");
-        tensors.insert(name.clone(), init_tensor(seed_name, &shape, seed, bound));
+        tensors.insert(name.clone(), init_tensor(&seed_name, &shape, seed, bound));
     }
-    Weights { tensors }
+    Ok(Weights::from_tensors(tensors))
 }
 
 #[cfg(test)]
 mod tests {
     use std::collections::BTreeMap;
+    use std::sync::Arc;
 
     use super::{
-        CORE_PARAM_ORDER, Weights, core_bound, core_shapes, init_core, init_lm, lm_bound, lm_shapes,
+        CORE_PARAM_ORDER, Weights, core_bound, core_shapes, init_core, init_lm,
+        init_lm_with_layers, lm_bound, lm_shapes,
     };
     use crate::config::{CoreConfig, LmConfig};
     use crate::error::Error;
@@ -400,6 +495,70 @@ mod tests {
     }
 
     #[test]
+    fn multi_layer_initialization_is_untied_and_preserves_layer_zero_stream() {
+        let config = LmConfig::new(7, 3, 2, 2, 6).unwrap();
+        let single = init_lm(&config, 11);
+        let multi = init_lm_with_layers(&config, 2, 11).unwrap();
+
+        assert_eq!(multi.len(), 58);
+        multi.validate_lm_with_layers(&config, 2).unwrap();
+        for name in CORE_PARAM_ORDER {
+            let historical = single.tensor(&format!("core.{name}")).unwrap();
+            let layer_zero = multi.tensor(&format!("core.layers.0.{name}")).unwrap();
+            let layer_one = multi.tensor(&format!("core.layers.1.{name}")).unwrap();
+            assert_eq!(bits(historical), bits(layer_zero), "layer zero {name}");
+            assert_ne!(bits(layer_zero), bits(layer_one), "layers tied at {name}");
+        }
+        for name in [
+            "token_embedding.weight",
+            "position_embedding.weight",
+            "lm_head.weight",
+            "lm_head.bias",
+        ] {
+            assert_eq!(
+                bits(single.tensor(name).unwrap()),
+                bits(multi.tensor(name).unwrap())
+            );
+        }
+    }
+
+    #[test]
+    fn multi_layer_parameter_count_is_bounded_by_checkpoint_limit() {
+        let config = LmConfig::new(7, 3, 2, 2, 6).unwrap();
+        assert!(matches!(
+            init_lm_with_layers(&config, 0, 1),
+            Err(Error::Config(_))
+        ));
+        assert!(matches!(
+            init_lm_with_layers(&config, 38, 1),
+            Err(Error::Config(_))
+        ));
+    }
+
+    #[test]
+    fn public_weight_apis_reject_overflowing_caller_built_configurations() {
+        let config = LmConfig {
+            vocab_size: 8,
+            width: usize::MAX,
+            slots: 1,
+            pair_cap: 1,
+            max_tokens: 4,
+        };
+        assert!(matches!(
+            init_lm_with_layers(&config, 2, 1),
+            Err(Error::Overflow(_))
+        ));
+        assert!(matches!(
+            Weights::default().validate_lm_with_layers(&config, 2),
+            Err(Error::Overflow(_))
+        ));
+        assert!(matches!(
+            Weights::default().validate_lm(&config),
+            Err(Error::Overflow(_))
+        ));
+    }
+
+    #[test]
     fn lm_core_tensors_share_the_standalone_core_stream() {
         let lm_config = LmConfig::new(7, 3, 2, 2, 6).unwrap();
         let core_config = lm_config.core();
@@ -474,6 +633,55 @@ mod tests {
         weights.tensor_mut("init_target.bias").unwrap().data_mut()[0] = 42.0;
         assert_eq!(weights.tensor("init_target.bias").unwrap().data()[0], 42.0);
         assert!(weights.tensor_mut("missing").is_none());
+    }
+
+    #[test]
+    fn cloned_weights_share_read_only_storage_and_copy_only_mutated_tensors() {
+        let config = CoreConfig::new(2, 2, 1, 1, 1).unwrap();
+        let original = init_core(&config, 11);
+        let mut clone = original.clone();
+        let names = ["init_target.weight", "slot_ids", "output.weight"];
+        let original_values: Vec<Vec<f64>> = names
+            .iter()
+            .map(|name| original.tensor(name).unwrap().data().to_vec())
+            .collect();
+
+        for name in names {
+            let left = original.shared_tensor(name).unwrap();
+            let right = clone.shared_tensor(name).unwrap();
+            assert!(
+                Arc::ptr_eq(&left, &right),
+                "{name} should share before mutation"
+            );
+        }
+
+        clone.tensor_mut(names[0]).unwrap().data_mut()[0] += 1.0;
+        clone.tensor_mut(names[1]).unwrap().data_mut()[0] -= 1.0;
+
+        assert_eq!(
+            original.tensor(names[0]).unwrap().data(),
+            original_values[0]
+        );
+        assert_eq!(
+            original.tensor(names[1]).unwrap().data(),
+            original_values[1]
+        );
+        assert_ne!(
+            clone.tensor(names[0]).unwrap().data(),
+            original.tensor(names[0]).unwrap().data()
+        );
+        assert_ne!(
+            clone.tensor(names[1]).unwrap().data(),
+            original.tensor(names[1]).unwrap().data()
+        );
+        assert!(Arc::ptr_eq(
+            &original.shared_tensor(names[2]).unwrap(),
+            &clone.shared_tensor(names[2]).unwrap()
+        ));
+        assert!(!Arc::ptr_eq(
+            &original.shared_tensor(names[0]).unwrap(),
+            &clone.shared_tensor(names[0]).unwrap()
+        ));
     }
 
     #[test]

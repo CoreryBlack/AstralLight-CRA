@@ -1,0 +1,21 @@
+experiments/runs/cra-v5/baseline/v4.tar.gz: OK
+experiments/verification/cra-v5/v4-files.sha256: OK
+experiments/verification/cra-v5/v4-code.sha256: OK
+{"arm":"parent","frames":6701,"rich":231,"seed":"11","verified":926}
+{"arm":"uniform","frames":6756,"rich":231,"seed":"11","verified":926}
+{"arm":"focus","frames":6781,"rich":231,"seed":"11","verified":926}
+{"arm":"located","frames":6654,"rich":231,"seed":"11","verified":926}
+{"arm":"random","frames":6703,"rich":231,"seed":"11","verified":926}
+{"arm":"cpu","frames":6726,"rich":231,"seed":"11","verified":926}
+{"arm":"parent","frames":7157,"rich":231,"seed":"23","verified":926}
+{"arm":"uniform","frames":6885,"rich":231,"seed":"23","verified":926}
+{"arm":"focus","frames":6724,"rich":231,"seed":"23","verified":926}
+{"arm":"located","frames":7262,"rich":231,"seed":"23","verified":926}
+{"arm":"random","frames":7107,"rich":231,"seed":"23","verified":926}
+{"arm":"cpu","frames":6893,"rich":231,"seed":"23","verified":926}
+{"arm":"parent","frames":7282,"rich":231,"seed":"37","verified":926}
+{"arm":"uniform","frames":7245,"rich":231,"seed":"37","verified":926}
+{"arm":"focus","frames":7220,"rich":231,"seed":"37","verified":926}
+{"arm":"located","frames":7156,"rich":231,"seed":"37","verified":926}
+{"arm":"random","frames":7145,"rich":231,"seed":"37","verified":926}
+{"arm":"cpu","frames":7239,"rich":231,"seed":"37","verified":926}

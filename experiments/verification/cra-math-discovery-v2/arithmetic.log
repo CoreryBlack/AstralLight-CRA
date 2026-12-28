@@ -1,0 +1,14 @@
+running 4 tests
+test a_single_unobservable_product_cell_blocks_consolidation ... unresolved [Decision { op: 97, status: Indistinguishable, observations: 48, challenges: 0, surviving_views: [3, 33, 1], leading_views: [1, 1, 1], uncovered_cells: [Some(0), Some(1), Some(0)], unresolved_private_inputs: [[], [62], []], new_concepts: 0, reused_outputs: 0, nested_outputs: 0, latent_outputs: 0 }]
+ok
+test irregular_partitions_survive_argument_and_label_changes ... ok
+test unlabelled_borrow_is_reusable_as_a_result ... active [Decision { op: 97, status: Verified, observations: 24, challenges: 4, surviving_views: [3, 1, 1], leading_views: [1, 1, 1], uncovered_cells: [Some(0), Some(0), Some(0)], unresolved_private_inputs: [[], [], []], new_concepts: 3, reused_outputs: 0, nested_outputs: 0, latent_outputs: 1 }]
+active [Decision { op: 18, status: Verified, observations: 11, challenges: 4, surviving_views: [18, 23, 19], leading_views: [1, 1, 1], uncovered_cells: [Some(0), Some(0), Some(0)], unresolved_private_inputs: [[], [], []], new_concepts: 0, reused_outputs: 2, nested_outputs: 0, latent_outputs: 0 }]
+roots [Decision { op: 18, status: Budget, observations: 11, challenges: 0, surviving_views: [10, 14, 11], leading_views: [1, 3, 1], uncovered_cells: [Some(0), Some(6), Some(0)], unresolved_private_inputs: [[], [0, 7, 10, 13, 19, 22, 25, 34, 37, 40, 47, 49, 52, 59, 62], []], new_concepts: 0, reused_outputs: 0, nested_outputs: 0, latent_outputs: 0 }]
+ok
+test unlabelled_carry_is_reusable_as_a_result ... active [Decision { op: 97, status: Verified, observations: 27, challenges: 4, surviving_views: [3, 1, 1], leading_views: [1, 1, 1], uncovered_cells: [Some(0), Some(0), Some(0)], unresolved_private_inputs: [[], [], []], new_concepts: 3, reused_outputs: 0, nested_outputs: 0, latent_outputs: 1 }]
+active [Decision { op: 18, status: Verified, observations: 11, challenges: 4, surviving_views: [10, 21, 12], leading_views: [1, 1, 1], uncovered_cells: [Some(0), Some(0), Some(0)], unresolved_private_inputs: [[], [], []], new_concepts: 0, reused_outputs: 2, nested_outputs: 0, latent_outputs: 0 }]
+roots [Decision { op: 18, status: Budget, observations: 11, challenges: 0, surviving_views: [9, 9, 10], leading_views: [1, 2, 1], uncovered_cells: [Some(0), Some(6), Some(0)], unresolved_private_inputs: [[], [7, 10, 19, 25, 28, 34, 37, 49, 52, 59], []], new_concepts: 0, reused_outputs: 0, nested_outputs: 0, latent_outputs: 0 }]
+ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s

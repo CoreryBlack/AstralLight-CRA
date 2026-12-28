@@ -1,0 +1,11 @@
+language	split	id	sha256	title	source
+en	fit	1661	b9c105a5c0cf9fcb37c7d0211658851ed56074519c9455d15e20f04c0c5a3174	The Adventures of Sherlock Holmes	https://www.gutenberg.org/files/1661/1661-0.txt
+en	fit	1342	81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500	Pride and Prejudice	https://www.gutenberg.org/files/1342/1342-0.txt
+en	fit	2701	f12eb530502755ef2b8f535e2ecef3e95802eab584e60ac7992ccf856256fdbe	Moby Dick	https://www.gutenberg.org/files/2701/2701-0.txt
+en	fit	74	fe74f3e43a7c0a0d0189b40ce966ce73795559b63076ccc0ea2e8ba2b9a9b213	The Adventures of Tom Sawyer	https://www.gutenberg.org/files/74/74-0.txt
+en	dev	12	4b4733954ef0679d22ee1b811ed6f5553a39bb53bd0da40cc8e6e7f95de15ea5	Through the Looking-Glass	https://www.gutenberg.org/files/12/12-0.txt
+en	confirm	84	06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77	Frankenstein	https://www.gutenberg.org/files/84/84-0.txt
+zh	fit	23950	c8ca016d417dbd9540ed854ed02c97cf3d7aca13dd88b7e08555ffd2c0e5e2c3	三國志演義	https://www.gutenberg.org/files/23950/23950-0.txt
+zh	fit	23962	04795538e4c2fe40779387952d1addf65a089dcc9b4baf80bbb698a3f20de406	西遊記	https://www.gutenberg.org/files/23962/23962-0.txt
+zh	dev	24264	824b0baead58b4bb1c9f6cd365d8323e4799065f4864170db964b1dfa981f557	紅樓夢	https://www.gutenberg.org/files/24264/24264-0.txt
+zh	confirm	25187	a2f9cb7cefeb5c8e7a87b315b8b92b7cc91c4626700d81ae8eba2bd94c5539a9	花月痕	https://www.gutenberg.org/files/25187/25187-0.txt

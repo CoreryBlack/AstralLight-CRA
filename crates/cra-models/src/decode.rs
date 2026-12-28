@@ -92,7 +92,7 @@ impl DecoderStream<'_> {
             }
             let read = match cache {
                 Cache::Dense(dense, history) => dense.stream_step(history, segment, &normalized),
-                Cache::Cra(history) => history.push(Some((segment, &normalized)))?.increment,
+                Cache::Cra(history) => history.push_increment(Some((segment, &normalized)))?,
             };
             state.iter_mut().zip(read).for_each(|(x, y)| *x += y);
             block.apply_ffn(&mut state);

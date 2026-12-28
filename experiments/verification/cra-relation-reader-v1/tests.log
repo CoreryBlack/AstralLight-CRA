@@ -1,0 +1,128 @@
+cargo test --locked -p cra-general
+     Running unittests src/lib.rs (target/debug/deps/cra_general-5964080385bc722d)
+test data::bpe_sparse::tests::stream_only_32k_vocabulary_benchmark ... ignored, manual stream-only benchmark: 32K vocabulary and 32K-byte samples
+test data::bpe_train::tests::profile_one_mib_english_sample_at_32k_vocabulary ... ignored, measures the bounded 1 MiB sample / 32K vocabulary BPE fit cost
+test data::bpe_train::tests::profile_one_mib_high_entropy_sample_at_32k_vocabulary ... ignored, measures workspace for a high-entropy bounded BPE sample
+test relation::tests::exported_snapshot_round_trips_and_rejects_bad_shapes ... ok
+test relation::tests::greedy_matches_manual_one_hop_rollout ... ok
+test relation::tests::rejects_invalid_inputs_without_updating ... ok
+test relation::tests::full_final_query_matches_causal_core_and_all_parameter_gradients ... ok
+test relation::tests::folded_reader_matches_updates_and_keeps_its_snapshot ... ok
+test relation::tests::shared_multihop_gradient_matches_central_differences ... ok
+test result: ok. 415 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 14.23s
+     Running unittests src/bin/bdd100k_mlp_control.rs (target/debug/deps/bdd100k_mlp_control-5ad609307e94e03d)
+test result: ok. 31 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+     Running unittests src/bin/bdd100k_weather.rs (target/debug/deps/bdd100k_weather-e15cc841e56af648)
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+     Running unittests src/bin/bdd_text_probe.rs (target/debug/deps/bdd_text_probe-fcd329ec3213e029)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/cognitive-baselines.rs (target/debug/deps/cognitive_baselines-6ef6948000683f3e)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.08s
+     Running unittests src/bin/cognitive-conditional-baseline.rs (target/debug/deps/cognitive_conditional_baseline-716f9a621468be24)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/cognitive-policy.rs (target/debug/deps/cognitive_policy-8df23fc53360c58d)
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.28s
+     Running unittests src/bin/cognitive-probe.rs (target/debug/deps/cognitive_probe-64396b360d5add73)
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/cognitive-reward-audit.rs (target/debug/deps/cognitive_reward_audit-1c880349de0f9194)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running unittests src/main.rs (target/debug/deps/cra_general-6c9a94efc66f27e8)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/eval-text.rs (target/debug/deps/eval_text-c35b132449097cdf)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/export-inference.rs (target/debug/deps/export_inference-c09a4155cc03b635)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/fashion_mnist.rs (target/debug/deps/fashion_mnist-5732306f974c2b82)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/generate-text.rs (target/debug/deps/generate_text-83613690fa7d3852)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/bin/object-binding.rs (target/debug/deps/object_binding-90f5ac0068e096c2)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.47s
+     Running unittests src/bin/relation-probe.rs (target/debug/deps/relation_probe-3b024581fc4822fc)
+test tests::held_keys_never_enter_training_and_every_continuation_is_scored ... ok
+test tests::one_step_training_transfers_to_unseen_pairs_and_paths ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.51s
+     Running unittests src/bin/train-text.rs (target/debug/deps/train_text-0b7f812849f637b9)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/accumulation.rs (target/debug/deps/accumulation-33d8747e573c8f94)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/adamw_parity.rs (target/debug/deps/adamw_parity-73c84685429020b2)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/candidate_score_auxiliary_gradient.rs (target/debug/deps/candidate_score_auxiliary_gradient-d52865ff94eca7b9)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/checkpoint.rs (target/debug/deps/checkpoint-133e7372b221f595)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+     Running tests/cognitive_probe.rs (target/debug/deps/cognitive_probe-d8c682f83075be2e)
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+     Running tests/conditional_env.rs (target/debug/deps/conditional_env-49dd75253ec8e8d7)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.29s
+     Running tests/conditional_env_audit.rs (target/debug/deps/conditional_env_audit-da1db23a140c776a)
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/contract.rs (target/debug/deps/contract-d92bd73ae256532c)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_lm.rs (target/debug/deps/cuda_lm-69f0abd0186cdb28)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_multilayer.rs (target/debug/deps/cuda_multilayer-3f7b9225e778b1c9)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_multilayer_cli.rs (target/debug/deps/cuda_multilayer_cli-05a142f9f826697e)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_partitioned_inference.rs (target/debug/deps/cuda_partitioned_inference-2e15cbf982d190be)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_partitioned_text_cli.rs (target/debug/deps/cuda_partitioned_text_cli-4744c48c4493834c)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_text_cli.rs (target/debug/deps/cuda_text_cli-9e053d178e0c4590)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cuda_weight_cache.rs (target/debug/deps/cuda_weight_cache-1b618d2c2a30f066)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/data_cursor.rs (target/debug/deps/data_cursor-53b67e29f01d2b11)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running tests/data_stream.rs (target/debug/deps/data_stream-9ba45cd9abdde17f)
+test bpe_fit_one_mib_sample_supports_32k_vocabulary ... ignored, fits a maximum-size high-entropy sample and uses about 200 MiB of RAM
+test result: ok. 22 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.53s
+     Running tests/eval_cli.rs (target/debug/deps/eval_cli-eed69dc743344196)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.63s
+     Running tests/fixture_manifest.rs (target/debug/deps/fixture_manifest-8ffef150998015f4)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running tests/fixtures_math.rs (target/debug/deps/fixtures_math-59f7584b03533a01)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/forward_parity.rs (target/debug/deps/forward_parity-d6c3628fd91ab211)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/generation.rs (target/debug/deps/generation-5e020b0083cad95d)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.34s
+     Running tests/gpu_linear.rs (target/debug/deps/gpu_linear-69e9cdc244962f00)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/gradcheck.rs (target/debug/deps/gradcheck-5fe67fe3586b7324)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.72s
+     Running tests/gradient_parity.rs (target/debug/deps/gradient_parity-f883edffc2fcd293)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/inference_bundle.rs (target/debug/deps/inference_bundle-09a7d69fdc1082aa)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+     Running tests/lm_parity.rs (target/debug/deps/lm_parity-445567a7b7c912ba)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running tests/low_memory.rs (target/debug/deps/low_memory-5b19fee9d649d75d)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests/multilayer.rs (target/debug/deps/multilayer-e65745288fe68bf4)
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running tests/multilayer_cli.rs (target/debug/deps/multilayer_cli-0abada4ba3d8c6ed)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+     Running tests/paired_binding_masked_ce_gradient.rs (target/debug/deps/paired_binding_masked_ce_gradient-04042c7132cebaeb)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/policy_checkpoint_eval_parity.rs (target/debug/deps/policy_checkpoint_eval_parity-93931cdb353dabc2)
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+     Running tests/prefix_causal.rs (target/debug/deps/prefix_causal-ff2c34a11c502439)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/run_checkpoint_selector_modes.rs (target/debug/deps/run_checkpoint_selector_modes-d20379cb357ec50a)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+     Running tests/shuffle_training.rs (target/debug/deps/shuffle_training-3c46e9f426f0337a)
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 15.42s
+     Running tests/streamed_training.rs (target/debug/deps/streamed_training-affb7d9a76575e3b)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+     Running tests/text_cli.rs (target/debug/deps/text_cli-a6f07ae708664b27)
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+     Running tests/training_smoke.rs (target/debug/deps/training_smoke-36aefc12c54ed5af)
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.82s
+   Doc-tests cra_general
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+cargo check --locked -p cra-general --features cuda --lib
+    Checking cra-general v0.1.0 (./crates/cra-general)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.47s

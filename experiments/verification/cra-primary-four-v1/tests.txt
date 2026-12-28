@@ -1,0 +1,9 @@
+
+running 4 tests
+test tests::answers_only_supervision ... ok
+test tests::only_training_episodes_are_accepted ... ok
+test tests::disjoint_families_and_labels ... ok
+test tests::ambiguous_relation_abstains_and_names_are_exchangeable ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

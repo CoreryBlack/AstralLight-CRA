@@ -1,0 +1,7 @@
+{
+  "schema_version": "cra-math-v1-score/1",
+  "task": "v1_integer_reference",
+  "ref": "42",
+  "output": "42\n",
+  "output_truncated": false
+}

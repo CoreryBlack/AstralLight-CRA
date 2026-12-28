@@ -270,6 +270,10 @@ impl Decoder {
             return Err(ModelError::Invalid("token index or context length"));
         }
         let d = self.config.width;
+        let segments = tokens
+            .iter()
+            .map(|row| row.map(|row| row.segment))
+            .collect::<Vec<_>>();
         let mut states = tokens
             .iter()
             .map(|input| {
@@ -285,10 +289,6 @@ impl Decoder {
                 .iter()
                 .map(|row| block.norm_attention.apply(row))
                 .collect::<Vec<_>>();
-            let segments = tokens
-                .iter()
-                .map(|row| row.map(|row| row.segment))
-                .collect::<Vec<_>>();
             let attended = match &block.attention {
                 Attention::Dense(mha) => mha.forward(&normalized, &segments),
                 Attention::Cra(cra) => {
@@ -302,9 +302,9 @@ impl Decoder {
                             })
                         })
                         .collect::<Vec<_>>();
-                    let trace = cra.forward(&[&rows])?.pop().expect("one input sample");
                     #[cfg(test)]
                     if let Some(ledger) = pair_ledger.as_mut() {
+                        let trace = cra.forward(&[&rows])?.pop().expect("one input sample");
                         ledger.extend(
                             trace
                                 .tokens
@@ -314,8 +314,12 @@ impl Decoder {
                                 .flatten()
                                 .map(|read| read.pairs.clone()),
                         );
+                        trace.tokens.into_iter().map(|row| row.increment).collect()
+                    } else {
+                        cra.forward_increments(&rows)?
                     }
-                    trace.tokens.into_iter().map(|row| row.increment).collect()
+                    #[cfg(not(test))]
+                    cra.forward_increments(&rows)?
                 }
             };
             for ((state, read), token) in states.iter_mut().zip(attended).zip(tokens) {

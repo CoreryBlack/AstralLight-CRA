@@ -1,0 +1,14 @@
+
+running 9 tests
+test internal::field::tests::synthetic_relation_follows_learned_weights ... ok
+test internal::field::tests::local_derivatives_are_consistent ... ok
+test tests::answers_only_supervision ... ok
+test internal::tests::judgment_label_cannot_leak_into_prefix ... ok
+test tests::disjoint_families_and_labels ... ok
+test internal::tests::no_prompt_or_inverse_family_leaks ... ok
+test internal::tests::product_control_matches_prior_readout_on_demos ... ok
+test tests::only_training_episodes_are_accepted ... ok
+test tests::ambiguous_relation_abstains_and_names_are_exchangeable ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

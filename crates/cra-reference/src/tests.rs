@@ -289,6 +289,15 @@ fn fixed_cache_matches_every_pair_read_and_write_in_the_packed_prefix() {
         Token::Padding,
     ];
     let full = layer.forward(&[&first]).unwrap().pop().unwrap();
+    let increments = layer.forward_increments(&first).unwrap();
+    assert!(layer.forward_increments(&[]).unwrap().is_empty());
+    assert_eq!(
+        increments,
+        full.tokens
+            .iter()
+            .map(|t| t.increment.clone())
+            .collect::<Vec<_>>()
+    );
     let mut stream = layer.stream(first.len()).unwrap();
     let mut valid_rows = 0;
     assert!(layer.stream(0).is_err());

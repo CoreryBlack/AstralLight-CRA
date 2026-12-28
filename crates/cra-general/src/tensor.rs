@@ -2,13 +2,18 @@
 //!
 //! The crate only supports `f64`, CPU, and row-major layout; there is no
 //! `f32`, device, or dtype abstraction. A [`Tensor`] stores an explicit shape
-//! and a flat `Vec<f64>` whose length is the checked product of the shape.
+//! and contiguous row-major values whose length is the checked product of the
+//! shape. Internal reshape views may share that storage until mutation.
+//! Internal reshape views promote that buffer to shared storage on demand;
+//! mutable access detaches it first.
 //!
 //! Zero-element shapes are allowed (they back internal zero `Const` nodes and
 //! all-padding rows). [`Tensor::zeros`] and [`Tensor::from_vec`] reject shapes
 //! whose element count overflows `usize` with [`Error`](crate::error::Error).
 
 use crate::error::{Error, Result};
+use std::fmt::{Debug, Formatter};
+use std::sync::Arc;
 
 /// Checked element count of a row-major shape.
 ///
@@ -52,10 +57,34 @@ pub(crate) fn offset(shape: &[usize], index: &[usize]) -> Option<usize> {
 }
 
 /// A dense row-major `f64` tensor.
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Clone)]
 pub struct Tensor {
     shape: Vec<usize>,
-    data: Vec<f64>,
+    data: TensorData,
+}
+
+impl Debug for Tensor {
+    fn fmt(&self, formatter: &mut Formatter<'_>) -> std::fmt::Result {
+        formatter
+            .debug_struct("Tensor")
+            .field("shape", &self.shape)
+            .field("data", &self.data())
+            .finish()
+    }
+}
+
+/// Ordinary tensors keep contiguous values inline in a Vec. Only tensors
+/// participating in reshape views use Arc storage.
+#[derive(Debug, Clone)]
+enum TensorData {
+    Owned(Vec<f64>),
+    Shared(Arc<Vec<f64>>),
+}
+
+impl PartialEq for Tensor {
+    fn eq(&self, other: &Self) -> bool {
+        self.shape == other.shape && self.data() == other.data()
+    }
 }
 
 impl Tensor {
@@ -64,7 +93,7 @@ impl Tensor {
         let count = numel(&shape)?;
         Ok(Self {
             shape,
-            data: vec![0.0; count],
+            data: TensorData::Owned(vec![0.0; count]),
         })
     }
 
@@ -77,7 +106,10 @@ impl Tensor {
                 data.len()
             )));
         }
-        Ok(Self { shape, data })
+        Ok(Self {
+            shape,
+            data: TensorData::Owned(data),
+        })
     }
 
     /// Shape, outermost dimension first.
@@ -87,22 +119,87 @@ impl Tensor {
 
     /// Flat row-major values.
     pub fn data(&self) -> &[f64] {
-        &self.data
+        match &self.data {
+            TensorData::Owned(data) => data,
+            TensorData::Shared(data) => data.as_slice(),
+        }
     }
 
     /// Mutable flat row-major values.
     pub fn data_mut(&mut self) -> &mut [f64] {
-        &mut self.data
+        let storage = std::mem::replace(&mut self.data, TensorData::Owned(Vec::new()));
+        let values = match storage {
+            TensorData::Owned(values) => values,
+            TensorData::Shared(shared) => {
+                Arc::try_unwrap(shared).unwrap_or_else(|shared| shared.as_ref().clone())
+            }
+        };
+        self.data = TensorData::Owned(values);
+        match &mut self.data {
+            TensorData::Owned(data) => data,
+            TensorData::Shared(_) => unreachable!("mutable access always detaches shared storage"),
+        }
+    }
+
+    /// Consume an internal tensor, moving its data when the backing buffer is unique.
+    pub(crate) fn into_data(self) -> Vec<f64> {
+        match self.data {
+            TensorData::Owned(data) => data,
+            TensorData::Shared(shared) => {
+                Arc::try_unwrap(shared).unwrap_or_else(|shared| shared.as_ref().clone())
+            }
+        }
+    }
+
+    /// Build a contiguous reshape view that shares the immutable backing data.
+    /// A later mutable access to either tensor detaches through copy-on-write.
+    pub(crate) fn reshape_view(&mut self, shape: Vec<usize>) -> Result<Self> {
+        let expected = numel(&shape)?;
+        if expected != self.data().len() {
+            return Err(Error::Shape(format!(
+                "tensor has {} values for shape {shape:?} (expected {expected})",
+                self.data().len()
+            )));
+        }
+        let storage = std::mem::replace(&mut self.data, TensorData::Owned(Vec::new()));
+        let shared = match storage {
+            TensorData::Owned(values) => Arc::new(values),
+            TensorData::Shared(shared) => shared,
+        };
+        let view = Arc::clone(&shared);
+        self.data = TensorData::Shared(shared);
+        Ok(Self {
+            shape,
+            data: TensorData::Shared(view),
+        })
+    }
+
+    /// Reshape an immutable source. Owned model-parameter storage is copied;
+    /// storage already shared internally keeps its Arc backing. Activation
+    /// reshape paths use `reshape_view` and promote owned storage in place.
+    pub(crate) fn reshape_from_shared_parent(&self, shape: Vec<usize>) -> Result<Self> {
+        let expected = numel(&shape)?;
+        if expected != self.data().len() {
+            return Err(Error::Shape(format!(
+                "tensor has {} values for shape {shape:?} (expected {expected})",
+                self.data().len()
+            )));
+        }
+        let data = match &self.data {
+            TensorData::Owned(data) => TensorData::Owned(data.clone()),
+            TensorData::Shared(data) => TensorData::Shared(Arc::clone(data)),
+        };
+        Ok(Self { shape, data })
     }
 
     /// Number of elements.
     pub fn numel(&self) -> usize {
-        self.data.len()
+        self.data().len()
     }
 
     /// Whether every element is finite (neither `NaN` nor `±Infinity`).
     pub fn is_finite(&self) -> bool {
-        self.data.iter().all(|value| value.is_finite())
+        self.data().iter().all(|value| value.is_finite())
     }
 
     /// Read one element by multi-dimensional index.
@@ -110,7 +207,7 @@ impl Tensor {
     /// Returns `None` for a rank mismatch or any out-of-bounds coordinate,
     /// including every coordinate of a zero-element tensor.
     pub fn get(&self, index: &[usize]) -> Option<f64> {
-        offset(&self.shape, index).map(|flat| self.data[flat])
+        offset(&self.shape, index).map(|flat| self.data()[flat])
     }
 }
 
@@ -157,7 +254,7 @@ impl Mask {
 
 #[cfg(test)]
 mod tests {
-    use super::{Mask, Tensor, numel, offset};
+    use super::{Mask, Tensor, TensorData, numel, offset};
     use crate::error::Error;
 
     #[test]
@@ -206,6 +303,63 @@ mod tests {
             Mask::new(vec![3], vec![true, false]),
             Err(Error::Shape(_))
         ));
+    }
+
+    #[test]
+    fn clones_and_reshape_views_share_until_mutated() {
+        let mut original =
+            Tensor::from_vec(vec![2, 3], vec![0.0, 1.0, 2.0, 3.0, 4.0, 5.0]).unwrap();
+        let cloned = original.clone();
+        let mut viewed = original.reshape_view(vec![3, 2]).unwrap();
+        assert!(!matches!(&original.data, TensorData::Owned(_)));
+        assert!(matches!(&cloned.data, TensorData::Owned(_)));
+        let shared_storage = match (&original.data, &viewed.data) {
+            (TensorData::Shared(original), TensorData::Shared(view)) => {
+                std::sync::Arc::ptr_eq(original, view)
+            }
+            _ => false,
+        };
+        assert!(shared_storage);
+        assert_eq!(original, cloned);
+
+        let mut viewed_clone = viewed.clone();
+        viewed_clone.data_mut()[1] = 8.0;
+        assert_eq!(viewed.data()[1], 1.0);
+        assert_eq!(original.data()[1], 1.0);
+
+        viewed.data_mut()[0] = 9.0;
+        assert_eq!(viewed.data(), &[9.0, 1.0, 2.0, 3.0, 4.0, 5.0]);
+        assert_eq!(original.data(), &[0.0, 1.0, 2.0, 3.0, 4.0, 5.0]);
+        assert_eq!(cloned.data(), original.data());
+        assert!(matches!(&viewed.data, TensorData::Owned(_)));
+
+        let mut cloned = cloned;
+        cloned.data_mut()[1] = -1.0;
+        assert_eq!(cloned.data()[1], -1.0);
+        assert_eq!(original.data()[1], 1.0);
+    }
+
+    #[test]
+    fn into_data_moves_unique_storage_and_copies_shared_storage() {
+        let unique = Tensor::from_vec(vec![3], vec![1.0, 2.0, 3.0]).unwrap();
+        let unique_ptr = unique.data().as_ptr();
+        let moved = unique.into_data();
+        assert_eq!(moved.as_ptr(), unique_ptr);
+
+        let mut parent = Tensor::from_vec(vec![3], vec![4.0, 5.0, 6.0]).unwrap();
+        let shared = parent.reshape_view(vec![1, 3]).unwrap();
+        drop(parent);
+        let shared_ptr = shared.data().as_ptr();
+        let moved = shared.into_data();
+        assert_eq!(moved.as_ptr(), shared_ptr);
+
+        let mut parent = Tensor::from_vec(vec![3], vec![4.0, 5.0, 6.0]).unwrap();
+        let shared = parent.reshape_view(vec![1, 3]).unwrap();
+        let shared_ptr = shared.data().as_ptr();
+        let other = shared.clone();
+        let moved = shared.into_data();
+        assert_ne!(moved.as_ptr(), shared_ptr);
+        assert_eq!(other.data(), &[4.0, 5.0, 6.0]);
     }
 
     #[test]

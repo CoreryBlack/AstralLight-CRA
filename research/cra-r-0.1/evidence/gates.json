@@ -1,0 +1,34 @@
+{
+  "task_id": "cra-next-20261202-local-cpu",
+  "scope": "independent CRA-R/0.1 prototype, synthetic CPU only",
+  "allowed_statuses": ["PASS", "FAIL", "PARTIAL", "NOT_RUN"],
+  "gates": {
+    "A01": {"status": "PASS", "scope": "local physical/environment/process isolation only", "evidence": ["isolation.json", "isolation-after.json"], "limit": "Formal host runtime was not accessed or re-attested; package inputs and archived metadata unchanged across local checks."},
+    "A02": {"status": "PARTIAL", "evidence": ["../AUDIT.md", "isolation-after.json"], "remaining": "Obtain a separately published frozen source bundle; reviewed local package does not match formal archived package digest."},
+    "A03": {"status": "PASS", "scope": "fixed-route gradient, read/value shared paths and continuous score path on locally inspected code", "evidence": ["../AUDIT.md", "../tests/test_cpu.py", "../logs/final-local-cpu-v2.log"]},
+    "A04": {"status": "PASS", "scope": "CRA-R/0.1 mathematical definition", "evidence": ["../DESIGN.md"]},
+    "A05": {"status": "PASS", "scope": "minimal variant and intervention matrix, only CRA-R implemented", "evidence": ["../DESIGN.md", "../EXPERIMENTS.md"]},
+    "A06": {"status": "PASS", "scope": "independent scalar vs FP64 PyTorch head forward and ledgers", "evidence": ["../cra_next/scalar.py", "../logs/final-local-cpu-v2.log"]},
+    "A07": {"status": "PASS", "scope": "selected-logit analytic gradient, input/parameter directional finite differences at fixed support, auxiliary score gradients", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A08": {"status": "PASS", "scope": "prototype on CPU: packed documents, batch, prefix and gradient isolation; no cache implementation", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A09": {"status": "PASS", "scope": "empty-pair degeneration, dense SDPA equivalence, zero write retention, bounded 12-round fixture states", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A10": {"status": "PARTIAL", "evidence": ["../DATA.md", "../data_adapter/records.py"], "remaining": "Research-local contract is versioned; producer and architecture owners have not jointly frozen alignment/visibility semantics."},
+    "A11": {"status": "PASS", "scope": "fixture byte offsets, Unicode, partial/same-token spans, variable binding and multiple paths; no production tokenizer parity", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A12": {"status": "PASS", "scope": "fixture supervision, auxiliary target never enters model forward", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A13": {"status": "PASS", "scope": "prototype LM only; absent metadata/zero-weight bypass, not full 12M/T0/L0 deployment", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A14": {"status": "PASS", "scope": "analytical parameter/compute/activation/IO deltas and two scale ledgers, not measured GPU cost", "evidence": ["../DESIGN.md", "../configs/scales.json"]},
+    "A15": {"status": "PASS", "scope": "new trusted local CPU format including fresh-process reload and exact optimizer next update; no formal checkpoint compatibility claim", "evidence": ["../cra_next/checkpoint.py", "../logs/final-local-cpu-v2.log"]},
+    "A16": {"status": "PASS", "scope": "two seed synthetic CPU update/resume, not learnability superiority nor composition generalization", "evidence": ["../logs/final-local-cpu-v2.log"]},
+    "A17": {"status": "PARTIAL", "scope": "Rust reference for directed candidate pool/order, score blend and fixed-support forward", "evidence": ["../rust-reference/src/lib.rs", "../logs/final-local-cpu-v2.log"], "remaining": "Full Rust head forward, independent VJP and streaming cache parity."},
+    "A18": {"status": "PARTIAL", "evidence": ["../DATA.md", "../tests/test_data_adapter.py"], "remaining": "Test real research release/actual tokenizer/structured labels; HV-COMPACT and HV-MATCHED not consumed."},
+    "A19": {"status": "NOT_RUN", "evidence": ["../EXPERIMENTS.md"], "remaining": "Separate GPU authorization and executable target-scale integration."},
+    "A20": {"status": "NOT_RUN", "evidence": ["../EXPERIMENTS.md"], "remaining": "Resource approval, budget, preregistration and release-hash freeze."}
+  },
+  "readiness": {
+    "NEXT_CRA_DESIGN_READY": "PARTIAL",
+    "NEXT_CRA_CPU_REFERENCE_READY": "PASS",
+    "NEXT_CRA_DATA_ADAPTER_READY": "PARTIAL",
+    "NEXT_CRA_GPU_VALIDATION_READY": "NOT_RUN",
+    "NEXT_CRA_EXPERIMENT_READY": "NOT_RUN"
+  }
+}

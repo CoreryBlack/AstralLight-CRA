@@ -1,0 +1,62 @@
+
+start=2026-12-02T07:14:51Z cwd=<prototype> command=.venv/bin/python --version 
+Python 3.12.15
+end=2026-12-02T07:14:51Z elapsed_s=0 exit=0
+
+start=2026-12-02T07:14:51Z cwd=<prototype> command=uv pip check --offline --python <prototype>/.venv/bin/python 
+Checked 10 packages in 1ms
+All installed packages are compatible
+end=2026-12-02T07:14:51Z elapsed_s=0 exit=0
+
+start=2026-12-02T07:14:51Z cwd=<prototype> command=cargo --version 
+cargo 1.99.0 (5f94df478 2026-08-27)
+end=2026-12-02T07:14:51Z elapsed_s=0 exit=0
+
+start=2026-12-02T07:14:51Z cwd=<prototype> command=cargo fmt --manifest-path rust-reference/Cargo.toml -- --check 
+end=2026-12-02T07:14:51Z elapsed_s=0 exit=0
+
+start=2026-12-02T07:14:51Z cwd=<prototype> command=cargo test --offline --locked --manifest-path rust-reference/Cargo.toml 
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.00s
+     Running unittests src/lib.rs (tmp/cargo-target/debug/deps/cra_next_selector_reference-91ed254591beae23)
+
+running 3 tests
+test tests::exact_ties_keep_lexicographic_endpoint_order ... ok
+test tests::continuous_score_never_reorders_hard_support ... ok
+test tests::analytic_fixed_pool_fixture ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests cra_next_selector_reference
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+end=2026-12-02T07:14:51Z elapsed_s=0 exit=0
+
+start=2026-12-02T07:14:51Z cwd=<prototype> command=.venv/bin/python -B -m unittest discover -s tests -v 
+<prototype>/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:279: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:81.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+test_auxiliary_labels_and_rejected_candidates (test_cpu.CraReferenceTests.test_auxiliary_labels_and_rejected_candidates) ... ok
+test_causality_document_batch_and_prefix (test_cpu.CraReferenceTests.test_causality_document_batch_and_prefix) ... ok
+test_empty_relations_attention_and_retention (test_cpu.CraReferenceTests.test_empty_relations_attention_and_retention) ... ok
+test_independent_scalar_f64_and_ledgers (test_cpu.CraReferenceTests.test_independent_scalar_f64_and_ledgers) ... ok
+test_input_and_parameter_finite_differences (test_cpu.CraReferenceTests.test_input_and_parameter_finite_differences) ... ok
+test_manual_read_and_direct_gradients (test_cpu.CraReferenceTests.test_manual_read_and_direct_gradients) ... ok
+test_state_is_finite_with_active_multi_slot_recursion (test_cpu.CraReferenceTests.test_state_is_finite_with_active_multi_slot_recursion) ... ok
+test_cpu_update_resume_and_learning (test_cpu.SyntheticTrainingTests.test_cpu_update_resume_and_learning) ... ok
+test_cross_process_checkpoint_restores_rng_cursor_parameters (test_cpu.SyntheticTrainingTests.test_cross_process_checkpoint_restores_rng_cursor_parameters) ... ok
+test_mode_a_and_c_information_boundaries (test_cpu.SyntheticTrainingTests.test_mode_a_and_c_information_boundaries) ... ok
+test_branch_merge_multi_path_and_packed_document (test_data_adapter.AdapterTests.test_branch_merge_multi_path_and_packed_document) ... ok
+test_formal_candidate_mapping_is_fail_closed (test_data_adapter.AdapterTests.test_formal_candidate_mapping_is_fail_closed) ... ok
+test_hv_research_sidecars_remain_data_not_supervision (test_data_adapter.AdapterTests.test_hv_research_sidecars_remain_data_not_supervision) ... ok
+test_plain_text_needs_no_auxiliary_fields (test_data_adapter.AdapterTests.test_plain_text_needs_no_auxiliary_fields) ... ok
+test_utf8_split_occurrence_and_shared_bpe_token (test_data_adapter.AdapterTests.test_utf8_split_occurrence_and_shared_bpe_token) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.884s
+
+OK
+synthetic fixture seed=71: first=5.247904 last=0.777290, resume=exact
+synthetic fixture seed=72: first=9.573003 last=0.205053, resume=exact
+end=2026-12-02T07:14:59Z elapsed_s=8 exit=0
