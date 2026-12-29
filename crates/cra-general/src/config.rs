@@ -1,9 +1,8 @@
 //! Validated model configurations.
 //!
-//! [`CoreConfig`] mirrors `GeneralCRACore.__init__` and [`LmConfig`] mirrors
-//! `GeneralCRAReferenceLM.__init__`. Every numeric field must be a positive
-//! integer; the constructors report the same field names and message text as
-//! the Python reference (`{field} must be a positive integer`).
+//! Fresh models use a dynamic layout with no slot or pair-grid extents.
+//! In the fixed reference layout both extents are positive. Mixed layouts
+//! are rejected. All other dimensions must be positive.
 //!
 //! The fields are public so fixtures and tests can read them directly. They
 //! are validated by [`CoreConfig::new`]/[`LmConfig::new`]; consumers that accept
@@ -12,6 +11,10 @@
 
 use crate::error::{Error, Result};
 
+/// Maximum number of shared-parameter state-refinement rounds in one core.
+/// This also bounds work when loading an untrusted checkpoint.
+pub const MAX_LM_ROUNDS: usize = 16;
+
 /// Configuration for one `GeneralCra` core.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub struct CoreConfig {
@@ -19,7 +22,7 @@ pub struct CoreConfig {
     pub input_width: usize,
     /// Internal address/content/slot width (`W`).
     pub width: usize,
-    /// Number of target-conditioned slots (`S`).
+    /// Fixed slots, zero together with pair_cap for the dynamic core.
     pub slots: usize,
     /// Maximum number of selected ordered pairs per target and slot (`K` cap).
     pub pair_cap: usize,
@@ -28,6 +31,16 @@ pub struct CoreConfig {
 }
 
 impl CoreConfig {
+    /// A recurrent core with an evolving population. No fixed slots or pair grid.
+    pub fn dynamic(input_width: usize, width: usize, max_tokens: usize) -> Result<Self> {
+        Self::new(input_width, width, 0, 0, max_tokens)
+    }
+
+    /// Both fixed-grid extents are absent in this layout.
+    pub fn is_dynamic(&self) -> bool {
+        self.slots == 0 && self.pair_cap == 0
+    }
+
     /// Build and validate a core configuration.
     pub fn new(
         input_width: usize,
@@ -56,10 +69,11 @@ impl CoreConfig {
             ("pair_cap", self.pair_cap),
             ("max_tokens", self.max_tokens),
         ] {
-            if value == 0 {
+            if value == 0 && !(self.is_dynamic() && matches!(field, "slots" | "pair_cap")) {
                 return Err(Error::Config(format!("{field} must be a positive integer")));
             }
         }
+        validate_core_parameter_dimensions(self.input_width, self.width, self.slots)?;
         Ok(())
     }
 }
@@ -71,7 +85,7 @@ pub struct LmConfig {
     pub vocab_size: usize,
     /// Core width and input width (`W`, with `D == W`).
     pub width: usize,
-    /// Number of target-conditioned slots (`S`).
+    /// Fixed slots, zero together with pair_cap for the dynamic core.
     pub slots: usize,
     /// Maximum number of selected ordered pairs per target and slot.
     pub pair_cap: usize,
@@ -80,6 +94,16 @@ pub struct LmConfig {
 }
 
 impl LmConfig {
+    /// A recurrent core with an evolving population. No fixed slots or pair grid.
+    pub fn dynamic(vocab_size: usize, width: usize, max_tokens: usize) -> Result<Self> {
+        Self::new(vocab_size, width, 0, 0, max_tokens)
+    }
+
+    /// Both fixed-grid extents are absent in this layout.
+    pub fn is_dynamic(&self) -> bool {
+        self.slots == 0 && self.pair_cap == 0
+    }
+
     /// Build and validate an LM configuration.
     pub fn new(
         vocab_size: usize,
@@ -108,19 +132,23 @@ impl LmConfig {
             ("pair_cap", self.pair_cap),
             ("max_tokens", self.max_tokens),
         ] {
-            if value == 0 {
+            if value == 0 && !(self.is_dynamic() && matches!(field, "slots" | "pair_cap")) {
                 return Err(Error::Config(format!("{field} must be a positive integer")));
             }
         }
+        validate_core_parameter_dimensions(self.width, self.width, self.slots)?;
+        self.vocab_size
+            .checked_mul(self.width)
+            .and_then(|_| self.max_tokens.checked_mul(self.width))
+            .ok_or_else(|| {
+                Error::Overflow("language-model parameter dimensions overflow".into())
+            })?;
         Ok(())
     }
 
     /// Derive the embedded core configuration with `input_width == width`.
     ///
-    /// This is infallible: it copies already-validated fields. If the
-    /// configuration was assembled directly and contains zeros, the derived
-    /// core configuration inherits them and will be rejected by
-    /// [`CoreConfig::validate`].
+    /// This preserves the layout, including the slot-free dynamic configuration.
     pub fn core(&self) -> CoreConfig {
         CoreConfig {
             input_width: self.width,
@@ -130,6 +158,33 @@ impl LmConfig {
             max_tokens: self.max_tokens,
         }
     }
+}
+
+/// Check every derived extent used by the core parameter shapes before those
+/// shapes are built or used to allocate tensors.
+fn validate_core_parameter_dimensions(
+    input_width: usize,
+    width: usize,
+    slots: usize,
+) -> Result<()> {
+    let twice_width = width
+        .checked_mul(2)
+        .ok_or_else(|| Error::Overflow("core parameter dimensions overflow".into()))?;
+    let read_gate_width = input_width
+        .checked_add(width)
+        .ok_or_else(|| Error::Overflow("core parameter dimensions overflow".into()))?;
+    let write_gate_width = input_width
+        .checked_add(twice_width)
+        .ok_or_else(|| Error::Overflow("core parameter dimensions overflow".into()))?;
+    width
+        .checked_mul(input_width)
+        .and_then(|_| slots.checked_mul(width))
+        .and_then(|_| width.checked_mul(width))
+        .and_then(|_| width.checked_mul(twice_width))
+        .and_then(|_| width.checked_mul(read_gate_width))
+        .and_then(|_| width.checked_mul(write_gate_width))
+        .ok_or_else(|| Error::Overflow("core parameter tensor dimensions overflow".into()))?;
+    Ok(())
 }
 
 #[cfg(test)]
@@ -201,5 +256,21 @@ mod tests {
             config.validate(),
             Err(Error::Config("width must be a positive integer".into()))
         );
+    }
+
+    #[test]
+    fn configs_reject_derived_shape_overflow() {
+        assert!(matches!(
+            CoreConfig::new(usize::MAX, 1, 1, 1, 1),
+            Err(Error::Overflow(_))
+        ));
+        assert!(matches!(
+            CoreConfig::new(1, usize::MAX, 1, 1, 1),
+            Err(Error::Overflow(_))
+        ));
+        assert!(matches!(
+            LmConfig::new(8, usize::MAX, 1, 1, 1),
+            Err(Error::Overflow(_))
+        ));
     }
 }

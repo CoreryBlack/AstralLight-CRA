@@ -107,6 +107,10 @@ dependencies = [
 ]
 
 [[package]]
+name = "cra-accelerate"
+version = "0.1.0"
+
+[[package]]
 name = "cra-data"
 version = "0.1.0"
 dependencies = [
@@ -123,6 +127,8 @@ dependencies = [
 name = "cra-general"
 version = "0.1.0"
 dependencies = [
+ "cra-accelerate",
+ "cra-gpu",
  "serde",
  "serde_json",
  "sha2",
@@ -131,6 +137,9 @@ dependencies = [
 [[package]]
 name = "cra-gpu"
 version = "0.1.0"
+dependencies = [
+ "cra-reference",
+]
 
 [[package]]
 name = "cra-models"

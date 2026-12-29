@@ -11,9 +11,19 @@ mod cuda;
 mod ffi;
 #[cfg(unix)]
 pub use cuda::{
-    Device, DeviceBuffer, Element, Event, Gemm, Matrix, PairKernel, PairOutput, PairShape,
-    RMS_NORM_EPSILON, RmsNorm, RmsNormBackward, RmsNormShape, Stream,
+    CraRead, CraReadVjp, CraSlots, Device, DeviceAdamW, DeviceAdamWConfig, DeviceAdamWStats,
+    DeviceBuffer, DeviceGradientNorm, Element, Event, FixedHead, FixedHeadGradients, FixedHeadOps,
+    FixedHeadShape, FixedHeadTape, FixedHeadVjp, FixedHeadWeights, FixedRoundTrace, Gemm,
+    GlobalPairSelect, GlobalPairSelectF64, GlobalPairSelection, GlobalPairSelectionF64, Matrix,
+    PairKernel, PairOutput, PairShape, PoolInput, PoolOutput, PoolShape, PoolVjp,
+    ProjectedWriteInput, ProjectedWriteScratch, ProjectedWriteShape, ProjectedWriteWeights,
+    RMS_NORM_EPSILON, ReadGradients, ReadInput, ReadOutput, ReadShape, RmsNorm, RmsNormBackward,
+    RmsNormShape, Stream, TrustedGeneralAdamwPtx, TrustedGeneralPairPartitionedPtx,
+    TrustedGeneralPairPtx, WriteInput, WriteOutput, WriteVjp,
 };
+
+#[cfg(all(unix, feature = "v02-parity-probe"))]
+pub use cuda::v02_probe;
 
 #[derive(Debug, PartialEq, Eq)]
 pub enum Error {

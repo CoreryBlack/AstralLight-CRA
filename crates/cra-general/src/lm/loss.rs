@@ -132,7 +132,6 @@ fn loss_and_cotangent_parts(logits: &Tensor, ids: &[i64], valid: &Mask) -> Resul
         )));
     }
     let vocab = logits_shape[2];
-    let values = logits.data();
 
     // Collect supervised `(batch, position, label)` triples first so shape,
     // label-range, and empty-target errors are reported deterministically. The
@@ -158,6 +157,46 @@ fn loss_and_cotangent_parts(logits: &Tensor, ids: &[i64], valid: &Mask) -> Resul
         ));
     }
 
+    cross_entropy(logits, pairs)
+}
+
+/// Full-vocabulary next-token loss for one external answer per prefix.
+/// The label is never appended to the model input. Only the last valid
+/// position in each row contributes, even with non-contiguous masks.
+pub fn terminal_loss(logits: &Tensor, valid: &Mask, labels: &[i64]) -> Result<LmLoss> {
+    let [batch, tokens, vocab] = *logits.shape() else {
+        return Err(Error::Shape(
+            "terminal loss needs [batch, tokens, vocabulary]".into(),
+        ));
+    };
+    if valid.shape() != [batch, tokens] || labels.len() != batch || batch == 0 || tokens == 0 {
+        return Err(Error::Shape(
+            "terminal loss needs a matching mask and one label per prefix".into(),
+        ));
+    }
+    let mut pairs = Vec::with_capacity(batch);
+    for (b, (&label, row)) in labels
+        .iter()
+        .zip(valid.data().chunks_exact(tokens))
+        .enumerate()
+    {
+        if label < 0 || label as usize >= vocab {
+            return Err(Error::Index("terminal label outside vocabulary".into()));
+        }
+        let t = row
+            .iter()
+            .rposition(|&v| v)
+            .ok_or_else(|| Error::Value("empty query prefix".into()))?;
+        pairs.push((b, t, label as usize));
+    }
+    cross_entropy(logits, pairs)
+}
+
+// Both callers have checked all positions/labels and require at least one target.
+fn cross_entropy(logits: &Tensor, pairs: Vec<(usize, usize, usize)>) -> Result<LmLoss> {
+    let logits_shape = logits.shape();
+    let (tokens, vocab) = (logits_shape[1], logits_shape[2]);
+    let values = logits.data();
     let supervised = pairs.len();
     let scale = 1.0 / supervised as f64;
     let mut cotangent = vec![0.0f64; values.len()];

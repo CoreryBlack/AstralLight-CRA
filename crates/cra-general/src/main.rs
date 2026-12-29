@@ -15,14 +15,12 @@
 use std::env;
 use std::process::ExitCode;
 
+use cra_general::Mask;
 use cra_general::lm::{GeneralCraLm, TokenBatch};
 use cra_general::train::{TrainConfig, Trainer};
-use cra_general::{LmConfig, Mask, init_lm};
 
 const VOCAB: usize = 16;
 const WIDTH: usize = 8;
-const SLOTS: usize = 1;
-const PAIR_CAP: usize = 2;
 const TOKENS: usize = 16;
 const TRAIN_SEQUENCES: usize = 12;
 const LEARNING_RATE: f64 = 0.05;
@@ -88,9 +86,7 @@ fn parse_args() -> Result<(usize, u64), String> {
 
 fn run() -> Result<(), String> {
     let (steps, seed) = parse_args()?;
-    let config = LmConfig::new(VOCAB, WIDTH, SLOTS, PAIR_CAP, TOKENS)
-        .map_err(|error| format!("configuration: {error}"))?;
-    let model = GeneralCraLm::new(config, init_lm(&config, seed))
+    let model = GeneralCraLm::fresh(VOCAB, WIDTH, TOKENS, seed)
         .map_err(|error| format!("model: {error}"))?;
     let train = batch(0..TRAIN_SEQUENCES);
     let (initial, supervised) = model

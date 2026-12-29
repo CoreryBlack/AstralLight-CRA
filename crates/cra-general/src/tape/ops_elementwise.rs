@@ -38,26 +38,27 @@ pub(crate) fn broadcast_shape(a: &[usize], b: &[usize]) -> Result<Vec<usize>> {
 /// Flat offset into `target` for one flat index of `out_shape`, applying
 /// right-aligned singleton broadcasting.
 fn broadcast_offset(flat: usize, out_shape: &[usize], target: &[usize]) -> usize {
-    let out_rank = out_shape.len();
-    let target_rank = target.len();
-    let mut remainder = flat;
-    let mut coordinates = vec![0usize; out_rank];
-    for position in (0..out_rank).rev() {
-        let dim = out_shape[position];
-        if dim != 0 {
-            coordinates[position] = remainder % dim;
-            remainder /= dim;
+    // No heap allocations per scalar. The common [rows, 1] gate is
+    // shared over the last axis and has a contiguous row index.
+    if out_shape == target {
+        return flat;
+    }
+    if let ([m, n], [r, 1]) = (out_shape, target) {
+        if m == r && *n != 0 {
+            return flat / n;
         }
     }
-    let strides = tensor::strides(target);
-    let mut offset = 0usize;
-    for position in 0..target_rank {
-        let coordinate = if target[position] == 1 {
-            0
-        } else {
-            coordinates[out_rank - target_rank + position]
-        };
-        offset += coordinate * strides[position];
+    let mut remainder = flat;
+    let mut offset = 0;
+    let mut stride = 1;
+    for (&src, &dst) in out_shape.iter().rev().zip(target.iter().rev()) {
+        if src != 0 {
+            if dst != 1 {
+                offset += (remainder % src) * stride;
+            }
+            remainder /= src;
+        }
+        stride *= dst;
     }
     offset
 }
@@ -257,8 +258,25 @@ pub(crate) fn sigmoid(tape: &mut Tape, label: &str, check: &Check, x: NodeId) ->
     tape.push(label, check, shape, value, Vjp::Sigmoid { x })
 }
 
+/// Single-pass elementwise function and its local derivative.
+pub(crate) fn pointwise(
+    tape: &mut Tape,
+    label: &str,
+    check: &Check,
+    x: NodeId,
+    f: impl Fn(f64) -> (f64, f64),
+) -> Result<NodeId> {
+    let shape = tape.node_shape(x).to_vec();
+    let (value, derivative) = tape.node_value(x).data().iter().copied().map(f).unzip();
+    tape.push(label, check, shape, value, Vjp::Pointwise { x, derivative })
+}
+
 /// Elementwise exact GELU.
 pub(crate) fn gelu(tape: &mut Tape, label: &str, check: &Check, x: NodeId) -> Result<NodeId> {
+    #[cfg(all(feature = "accelerate", target_os = "macos"))]
+    if tape.accelerate {
+        return pointwise(tape, label, check, x, math::erf::gelu_pair);
+    }
     let shape = tape.node_shape(x).to_vec();
     let value: Vec<f64> = tape
         .node_value(x)
@@ -623,6 +641,50 @@ mod tests {
     use crate::tape::{Check, Tape};
 
     const TOLERANCE: f64 = 1e-9;
+
+    #[test]
+    fn flat_broadcast_offsets_and_reduction() {
+        for i in 0..24 {
+            assert_eq!(
+                super::broadcast_offset(i, &[2, 3, 4], &[1, 3, 1]),
+                i / 4 % 3
+            );
+            assert_eq!(super::broadcast_offset(i, &[2, 3, 4], &[3, 4]), i % 12);
+            assert_eq!(
+                super::broadcast_offset(i, &[2, 3, 4], &[2, 1, 4]),
+                i / 12 * 4 + i % 4
+            );
+            assert_eq!(super::broadcast_offset(i, &[6, 4], &[6, 1]), i / 4);
+            assert_eq!(super::broadcast_offset(i, &[6, 4], &[]), 0);
+        }
+        assert_eq!(
+            super::sum_to_shape(&[1.; 24], &[6, 4], &[6, 1]),
+            vec![4.; 6]
+        );
+        assert_eq!(super::sum_to_shape(&[], &[0, 4], &[1, 4]), vec![0.; 4]);
+    }
+
+    #[cfg(all(feature = "accelerate", target_os = "macos"))]
+    #[test]
+    fn gelu_cache_preserves_outputs_and_gradients() {
+        let run = |fast| {
+            let mut tape = Tape::default();
+            tape.accelerate = fast;
+            let mut data = (-512..=512).map(|i| i as f64 / 32.).collect::<Vec<_>>();
+            data.extend([f64::MIN_POSITIVE, -0., f64::from_bits(1)]);
+            let n = data.len();
+            let x = tape.constant(vec![n], data).unwrap();
+            let y = gelu(&mut tape, "gelu", &Check::Full, x).unwrap();
+            let g = tape
+                .backward(&[(y, (0..n).map(|i| (i as f64).cos()).collect())])
+                .unwrap();
+            (
+                tape.node_value(y).data().to_vec(),
+                g[x.index()].clone().unwrap(),
+            )
+        };
+        assert_eq!(run(false), run(true));
+    }
 
     #[test]
     fn add_scale_affine_mul_gradients() {

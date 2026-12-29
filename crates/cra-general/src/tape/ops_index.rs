@@ -21,8 +21,36 @@ pub(crate) fn reshape(
              ({out_count} elements) changes the element count"
         )));
     }
-    let value = tape.node_value(x).data().to_vec();
-    tape.push(label, check, new_shape, value, Vjp::Reshape { x, in_shape })
+    tape.push_reshape_view(label, check, x, new_shape, Vjp::Reshape { x, in_shape })
+}
+
+/// Exact copy for the two common cases [batch, a, b, ...] to
+/// [batch, b, a, ...]. Forward and pullback use the same involution.
+fn swap_middle(src: &[f64], dest: &mut [f64], shape: &[usize], perm: &[usize]) -> bool {
+    if perm != [0, 2, 1] && perm != [0, 2, 1, 3] {
+        return false;
+    }
+    if src.is_empty() {
+        return true;
+    }
+    let (a, b, w) = (shape[1], shape[2], shape.get(3).copied().unwrap_or(1));
+    let block = a * b * w;
+    for (from, to) in src.chunks_exact(block).zip(dest.chunks_exact_mut(block)) {
+        if w == 1 {
+            for (i, row) in from.chunks_exact(b).enumerate() {
+                for (j, &v) in row.iter().enumerate() {
+                    to[j * a + i] = v;
+                }
+            }
+        } else {
+            for (i, row) in from.chunks_exact(b * w).enumerate() {
+                for (j, v) in row.chunks_exact(w).enumerate() {
+                    to[(j * a + i) * w..][..w].copy_from_slice(v);
+                }
+            }
+        }
+    }
+    true
 }
 
 /// Permute axes. `perm[i]` is the input axis placed at output axis `i`.
@@ -52,8 +80,8 @@ pub(crate) fn permute(
     let out_strides = tensor::strides(&out_shape);
     let count = tensor::numel(&out_shape)?;
     let mut value = vec![0.0f64; count];
-    {
-        let data = tape.node_value(x).data();
+    let data = tape.node_value(x).data();
+    if !swap_middle(data, &mut value, &in_shape, &perm) {
         for (flat, slot) in value.iter_mut().enumerate() {
             let mut remainder = flat;
             let mut in_flat = 0usize;
@@ -320,6 +348,10 @@ pub(crate) fn vjp_permute(
     let out_strides = tensor::strides(&out_shape);
     let count = tensor::numel(&in_shape)?;
     let mut dx = vec![0.0f64; count];
+    if swap_middle(delta, &mut dx, &out_shape, perm) {
+        accumulate(grads, x, &dx);
+        return Ok(());
+    }
     for (flat, gradient) in delta.iter().enumerate() {
         let mut remainder = flat;
         let mut in_flat = 0usize;
@@ -462,6 +494,90 @@ mod tests {
                 }
             }
         }
+    }
+
+    #[test]
+    fn contiguous_swaps_are_involutions_for_scalar_and_wide_rows() {
+        use super::swap_middle;
+        for w in [1, 3, 11] {
+            let shape = [2, 3, 7, w];
+            let mut input = (0..42 * w).map(|i| i as f64).collect::<Vec<_>>();
+            let mut output = vec![0.; input.len()];
+            let p = if w == 1 {
+                &[0, 2, 1][..]
+            } else {
+                &[0, 2, 1, 3][..]
+            };
+            assert!(swap_middle(&input, &mut output, &shape[..p.len()], p));
+            for (i, &v) in output.iter().enumerate() {
+                let k = i / w;
+                assert_eq!(
+                    v,
+                    (((k / 21) * 21 + (k % 3) * 7 + k / 3 % 7) * w + i % w) as f64
+                );
+            }
+            assert!(swap_middle(
+                &output,
+                &mut input,
+                &[2, 7, 3, w][..p.len()],
+                p
+            ));
+            assert!(input.iter().enumerate().all(|(k, &v)| v == k as f64));
+        }
+        assert!(swap_middle(&[], &mut [], &[0, usize::MAX, 2], &[0, 2, 1]));
+    }
+
+    #[test]
+    fn reshape_reuses_storage_and_preserves_identity_gradient() {
+        let mut tape = Tape::new();
+        let input = tape
+            .leaf(
+                "input",
+                &Check::Full,
+                vec![2, 3],
+                vec![0.5, -1.0, 2.0, 3.0, -4.0, 5.0],
+            )
+            .unwrap();
+        let view = reshape(&mut tape, "view", &Check::Full, input, vec![3, 2]).unwrap();
+        assert_eq!(
+            tape.value(view).unwrap().data(),
+            tape.value(input).unwrap().data()
+        );
+        assert_eq!(
+            tape.value(view).unwrap().data().as_ptr(),
+            tape.value(input).unwrap().data().as_ptr()
+        );
+
+        let cotangent = vec![1.0, -2.0, 3.0, -4.0, 5.0, -6.0];
+        let gradients = tape.backward(&[(view, cotangent.clone())]).unwrap();
+        assert_eq!(
+            gradients[input.index()].as_deref(),
+            Some(cotangent.as_slice())
+        );
+    }
+
+    #[test]
+    fn reshape_of_shared_parameter_does_not_mutate_or_alias_model_storage() {
+        let parameter = std::sync::Arc::new(
+            crate::tensor::Tensor::from_vec(vec![2, 3], vec![1.0, 2.0, 3.0, 4.0, 5.0, 6.0])
+                .unwrap(),
+        );
+        let parameter_ptr = parameter.data().as_ptr();
+        let mut tape = Tape::new();
+        let leaf = tape
+            .leaf_shared("parameter", &Check::Full, std::sync::Arc::clone(&parameter))
+            .unwrap();
+        let view = reshape(&mut tape, "view", &Check::Full, leaf, vec![3, 2]).unwrap();
+        assert_eq!(tape.value(view).unwrap().data(), parameter.data());
+        assert_ne!(tape.value(view).unwrap().data().as_ptr(), parameter_ptr);
+        assert_eq!(parameter.data().as_ptr(), parameter_ptr);
+
+        let cotangent = vec![6.0, 5.0, 4.0, 3.0, 2.0, 1.0];
+        let gradients = tape.backward(&[(view, cotangent.clone())]).unwrap();
+        assert_eq!(
+            gradients[leaf.index()].as_deref(),
+            Some(cotangent.as_slice())
+        );
     }
 
     #[test]

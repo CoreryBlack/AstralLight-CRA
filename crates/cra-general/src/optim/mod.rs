@@ -7,5 +7,7 @@
 //! `cra_general::optim::{AdamW, AdamWConfig, Moments, Parameter, StepStats}`.
 
 pub mod adamw;
+pub mod layout;
 
 pub use adamw::{AdamW, AdamWConfig, Moments, Parameter, StepStats};
+pub use layout::{ParameterLayout, ParameterLayoutEntry, ParameterLayoutSpec};

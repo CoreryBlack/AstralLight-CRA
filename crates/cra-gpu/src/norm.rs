@@ -151,7 +151,7 @@ impl RmsNorm {
         row_status.initialized.set(false);
         let (x_ptr, weight_ptr, y_ptr, status_ptr) = (x.ptr, weight.ptr, y.ptr, row_status.ptr);
         let width = shape.width as i32;
-        self.module.ctx.with(|api| {
+        self.module.ctx.with_pending(|api| {
             queue(
                 api,
                 stream,
@@ -209,7 +209,7 @@ impl RmsNorm {
         let (rows, width) = (shape.rows as i32, shape.width as i32);
         let (dx, dw, inv) = (output.d_x.ptr, output.d_weight.ptr, output.inverse.ptr);
         let (row_status, weight_status) = (output.row_status.ptr, output.weight_status.ptr);
-        self.module.ctx.with(|api| {
+        self.module.ctx.with_pending(|api| {
             queue(
                 api,
                 stream,

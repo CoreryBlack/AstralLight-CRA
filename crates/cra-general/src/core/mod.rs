@@ -3,7 +3,7 @@
 //! This module owns the public [`GeneralCra`] model wrapper, the [`Batch`]
 //! input bundle, the [`Forward`] handle returned by a successful forward pass,
 //! and the [`SelectionTrace`] of the discrete ordered-pair top-k selection.
-//! The dense forward math lives in the crate-private `build` module and the
+//! The slot-free scan lives in `stream`, the fixed grid in `build` and the
 //! reverse pass lives in the crate-private `backward` module; this file only
 //! validates inputs, creates the cleaned input leaf, invokes the builder, and
 //! exposes the resulting tape.
@@ -19,7 +19,7 @@
 //!
 //! 1. `x` rank and shape: `[B, T, D]`, `B > 0`, `T > 0`, `D == input_width`,
 //!    `T <= max_tokens`;
-//! 2. every parameter in [`CORE_PARAM_ORDER`] is finite, reported as
+//! 2. every parameter in the layout parameter order is finite, reported as
 //!    [`Error::NonFiniteParam`] with the Python-relative name (no `core.`
 //!    prefix);
 //! 3. the optional validity mask has shape `[B, T]`;
@@ -42,14 +42,13 @@
 //! * `output: NodeId` — the final residual output node;
 //! * `names: BTreeMap<String, NodeId>` — every registered forward node name
 //!   (prefixed with `prefix` by the builder);
-//! * `params: BTreeMap<String, NodeId>` — the 27 parameter leaves keyed by the
+//! * `params: BTreeMap<String, NodeId>` — the layout parameter leaves keyed by the
 //!   Python-relative name (the builder creates them as `Check::None` leaves
 //!   after this module has validated them);
 //! * `selection` — the discrete selection of the ordered-pair grid, either a
 //!   [`Selection`] or an already-built [`SelectionTrace`].
 //!
-//! `params` is what makes [`Gradients::params`] and the LM's 31-key gradient
-//! map possible; it is the field required by the design review.
+//! `params` supplies [`Gradients::params`] for either layout.
 //!
 //! `backward::finish` then receives `(tape, output, input, param_ids, names,
 //! valid, cotangent)` and returns the dense [`Gradients`].
@@ -62,10 +61,16 @@ use crate::math;
 use crate::select::Selection;
 use crate::tape::{Check, NodeId, Tape};
 use crate::tensor::{Mask, Tensor};
-use crate::weights::{CORE_PARAM_ORDER, Weights};
+use crate::weights::Weights;
 
 pub(crate) mod backward;
 pub(crate) mod build;
+pub mod evolution;
+pub mod experience;
+pub(crate) mod pair;
+mod stream;
+use evolution::{Evolution, ReadMode};
+pub(crate) mod incremental;
 
 pub use backward::Gradients;
 
@@ -155,6 +160,7 @@ impl IntoSelectionTrace for SelectionTrace {
 /// the tape that produced it.
 #[derive(Debug)]
 pub struct Forward {
+    history: evolution::History,
     tape: Tape,
     output: NodeId,
     input: NodeId,
@@ -165,6 +171,11 @@ pub struct Forward {
 }
 
 impl Forward {
+    /// The dependencies actually used at a target, if a persistent unit fired.
+    pub fn circuit(&self, row: usize, token: usize) -> Option<&evolution::Circuit> {
+        self.history.circuit(row, token)
+    }
+
     /// Final residual output `[B, T, D]` (padding rows are exact zeros).
     pub fn output(&self) -> &Tensor {
         self.tape
@@ -198,7 +209,7 @@ impl Forward {
         &self.names
     }
 
-    /// The discrete ordered-pair selection.
+    /// Fixed-grid selection. Dynamic cores return an empty [B,T,0,0] trace.
     pub fn selection(&self) -> &SelectionTrace {
         &self.selection
     }
@@ -221,27 +232,38 @@ impl Forward {
     }
 }
 
-/// One-round CRA core with validated configuration and parameters.
+/// A CRA core with validated configuration and parameters.
 ///
-/// Construction checks the configuration and the exact 27-key core weight set
+/// Construction checks the configuration and the layout-specific weight set
 /// (names and shapes) but deliberately does not check parameter finiteness;
 /// [`GeneralCra::forward`] reports non-finite parameters with the exact Python
 /// message and the relative parameter name.
 #[derive(Debug, Clone)]
 pub struct GeneralCra {
+    evolution: Evolution,
     config: CoreConfig,
     weights: Weights,
 }
 
 impl GeneralCra {
-    /// Build a core from a validated configuration and the 27 core tensors.
+    /// Start a slot-free individual with freshly initialized parameters and no experiences.
+    pub fn fresh(input_width: usize, width: usize, max_tokens: usize, seed: u64) -> Result<Self> {
+        let c = CoreConfig::dynamic(input_width, width, max_tokens)?;
+        Self::new(c, crate::init_core(&c, seed))
+    }
+
+    /// Build a core with the exact parameter set for this configuration.
     ///
     /// Errors are [`Error::Config`] for invalid configuration fields and
     /// [`Error::Shape`] for a missing/extra/mis-shaped parameter.
     pub fn new(config: CoreConfig, weights: Weights) -> Result<Self> {
         config.validate()?;
         weights.validate_core(&config)?;
-        Ok(Self { config, weights })
+        Ok(Self {
+            config,
+            weights,
+            evolution: Evolution::default(),
+        })
     }
 
     /// The configuration this core was built with.
@@ -254,11 +276,176 @@ impl GeneralCra {
         &self.weights
     }
 
+    /// The bounded, mutable part of this individual. Parameter tensors
+    /// remain frozen. Reading this view or calling forward cannot write it.
+    pub fn evolution(&self) -> &Evolution {
+        &self.evolution
+    }
+
+    /// Choose the acquisition control before the first real observation.
+    pub fn set_discovery(&mut self, policy: evolution::Discovery) -> Result<()> {
+        self.evolution.discovery_policy(policy)
+    }
+
+    fn identity(&self) -> [u8; 32] {
+        let c = self.config;
+        evolution::identity(
+            &self.weights,
+            b"cra-general/sensory/v1",
+            &[c.input_width, c.width, c.slots, c.pair_cap, c.max_tokens],
+        )
+    }
+
+    /// Save committed structure only. Pending predictions are intentionally transient.
+    pub fn snapshot(&self) -> Result<Vec<u8>> {
+        self.evolution.encode(self.identity())
+    }
+
+    /// Restore a matching individual's state, invalidating pending receipts.
+    pub fn restore(&mut self, bytes: &[u8]) -> Result<()> {
+        self.evolution = Evolution::decode(self.identity(), &self.config, bytes)?;
+        Ok(())
+    }
+
+    /// Commit the actual next sensory vector for one causal history.
+    /// The last valid target must not already contain the observed result.
+    /// Uses the last 32 valid inputs, with at least two required. An external
+    /// slot message or a noncausal read cannot authorize a receipt.
+    pub fn observe(&mut self, mut forward: Forward, observed: &[f64]) -> Result<evolution::Report> {
+        if forward.valid.shape()[0] != 1 {
+            return Err(Error::Shape("one history per feedback event".into()));
+        }
+        let data = forward.tape.node_value(forward.input);
+        let inputs = data
+            .data()
+            .chunks_exact(data.shape()[2])
+            .zip(forward.valid.data())
+            .filter(|(_, v)| **v)
+            .flat_map(|(row, _)| row.iter().copied())
+            .collect::<Vec<_>>();
+        let projection = evolution::Projection::new(&forward.param_ids, "")?;
+        self.evolution.observe(
+            &forward.history,
+            &inputs,
+            projection,
+            observed,
+            observed,
+            &mut forward.tape,
+        )
+    }
+
+    /// Reorder unlabeled materials to test an open binding or an inferred
+    /// order near a previous failure.
+    /// At most budget single-row forwards, no state change until settlement.
+    pub fn challenge(
+        &self,
+        materials: &[Batch],
+        budget: usize,
+    ) -> Result<Option<evolution::Challenge<Batch>>> {
+        self.evolution.challenge(
+            materials,
+            budget,
+            |b, order| {
+                let [1, n, d] = *b.x.shape() else {
+                    return Err(Error::Shape(
+                        "expected one row of challenge material".into(),
+                    ));
+                };
+                if d != self.config.input_width
+                    || b.valid.as_ref().is_some_and(|m| m.shape() != [1, n])
+                {
+                    return Err(Error::Shape("invalid challenge material".into()));
+                }
+                let positions = (0..n)
+                    .filter(|&i| b.valid.as_ref().is_none_or(|m| m.data()[i]))
+                    .collect::<Vec<_>>();
+                if positions.len() != order.len() {
+                    return Ok(None);
+                }
+                let values = order
+                    .iter()
+                    .flat_map(|&i| {
+                        let k = positions[i] * d;
+                        &b.x.data()[k..k + d]
+                    })
+                    .copied()
+                    .collect();
+                Ok(Some(Batch::new(
+                    Tensor::from_vec(vec![1, order.len(), d], values)?,
+                    None,
+                )))
+            },
+            |q| {
+                let f = self.forward_low_memory(q, true)?;
+                if !f.history.has_transfer() {
+                    return Ok(None);
+                }
+                self.defer(f).map(Some)
+            },
+        )
+    }
+
+    /// Detach a real competition without recording a success or keeping a tape.
+    pub fn defer(&self, forward: Forward) -> Result<evolution::Pending> {
+        self.evolution.defer(&forward.history, &forward.tape)
+    }
+
+    /// Attribute a late consequence to the original contacts only.
+    /// Use observe for direct sensory acquisition.
+    pub fn settle(
+        &mut self,
+        pending: evolution::Pending,
+        observed: &[f64],
+    ) -> Result<evolution::DelayedReport> {
+        self.evolution.settle(pending, observed, self.config.width)
+    }
+
+    /// An intervention changes one read only. Its output cannot be observed.
+    pub fn forward_controlled(
+        &self,
+        batch: &Batch,
+        causal: bool,
+        mode: ReadMode,
+    ) -> Result<Forward> {
+        self.forward_impl(batch, causal, true, None, mode)
+    }
+
     /// Apply one target-local CRA round and return the tape-backed forward
     /// handle.
     ///
     /// See the module docs for the exact validation order and messages.
     pub fn forward(&self, batch: &Batch, causal: bool) -> Result<Forward> {
+        self.forward_impl(batch, causal, false, None, ReadMode::Full)
+    }
+
+    /// Apply the same core using a source-mask and selected-pair tape path.
+    /// This omits the `[B,T,S,T,T]` pair-score node and its slot-expanded mask;
+    /// `Forward::value("pair_scores")` is therefore unavailable in this mode.
+    pub fn forward_low_memory(&self, batch: &Batch, causal: bool) -> Result<Forward> {
+        self.forward_impl(batch, causal, true, None, ReadMode::Full)
+    }
+
+    /// Apply a detached signal from prior events to the initial slot states.
+    /// `message` has shape `[B, T, S, W]`. Only active targets are accessed. It is
+    /// the caller's responsibility to use evidence available before the query.
+    /// For the causal token interface use [crate::lm::experience::Session].
+    pub fn forward_with_slot_message(
+        &self,
+        batch: &Batch,
+        causal: bool,
+        message: &Tensor,
+    ) -> Result<Forward> {
+        self.forward_impl(batch, causal, true, Some(message), ReadMode::Full)
+    }
+
+    fn forward_impl(
+        &self,
+        batch: &Batch,
+        causal: bool,
+        low_memory_pairs: bool,
+        message: Option<&Tensor>,
+        mode: ReadMode,
+    ) -> Result<Forward> {
         let input_width = self.config.input_width;
         let shape = batch.x.shape();
 
@@ -285,7 +472,7 @@ impl GeneralCra {
 
         // 2. Parameters, in the Python registration order used by
         //    `named_parameters()`. Names stay relative (no `core.` prefix).
-        for name in CORE_PARAM_ORDER {
+        for &name in self.config.parameter_names() {
             let parameter = self.weights.tensor(name).ok_or_else(|| {
                 Error::Shape(format!(
                     "missing parameter {name}; call Weights::validate_core first"
@@ -349,11 +536,17 @@ impl GeneralCra {
         let built = build::build(
             &mut tape,
             &self.weights,
-            "",
             &self.config,
             input,
             &valid,
-            causal,
+            1,
+            build::Options {
+                causal,
+                low_memory_pairs,
+                slot_message: message,
+                evolution: self.evolution.context(mode, None),
+                ..Default::default()
+            },
         )?;
 
         // `Built.selection` is either the raw `Selection` or an already-shaped
@@ -363,6 +556,10 @@ impl GeneralCra {
         let selection = built.selection.into_trace(selection_shape);
 
         Ok(Forward {
+            history: self.evolution.history(
+                built.pulses,
+                mode == ReadMode::Full && message.is_none() && causal,
+            ),
             tape,
             output: built.output,
             input,

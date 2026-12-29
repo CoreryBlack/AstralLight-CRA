@@ -116,6 +116,10 @@ pub struct Gemm {
 }
 
 impl Gemm {
+    pub(super) fn is_bound_to(&self, stream: &Stream) -> bool {
+        Rc::ptr_eq(&self.stream, &stream.0)
+    }
+
     pub fn new(stream: &Stream) -> Result<Self> {
         let blas = Blas::load()?;
         let handle = stream.0.ctx.with(|_| {
@@ -173,7 +177,7 @@ impl Gemm {
         let b_ptr = std::ptr::without_provenance::<c_void>(b.ptr as usize);
         let c_ptr = std::ptr::without_provenance_mut::<c_void>(c.ptr as usize);
         c.initialized.set(false);
-        self.stream.ctx.with(|_| {
+        self.stream.ctx.with_pending(|_| {
             let handle = self.handle.as_ptr();
             let status = if p.batch == 1 {
                 unsafe {

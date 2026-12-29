@@ -31,14 +31,20 @@
 #![allow(dead_code)]
 
 use std::collections::BTreeMap;
+use std::sync::Arc;
+use std::sync::OnceLock;
 
 use crate::error::{Error, Result};
 use crate::tensor::Tensor;
 
 pub(crate) mod ops_elementwise;
+pub(crate) mod ops_endpoint;
 pub(crate) mod ops_index;
+pub(crate) mod ops_layernorm;
 pub(crate) mod ops_linear;
 pub(crate) mod ops_pair;
+pub(crate) mod ops_position_cuda;
+pub(crate) mod ops_selected_endpoint;
 
 /// Opaque identifier of a node inside one [`Tape`].
 ///
@@ -112,6 +118,18 @@ pub(crate) enum Vjp {
     Gelu {
         x: NodeId,
     },
+    Pointwise {
+        x: NodeId,
+        derivative: Vec<f64>,
+    },
+    LayerNorm {
+        input: NodeId,
+        scale: NodeId,
+        bias: NodeId,
+        normalized: Vec<f64>,
+        inverse_std: Vec<f64>,
+        width: usize,
+    },
     ConcatLast {
         a: NodeId,
         b: NodeId,
@@ -160,6 +178,54 @@ pub(crate) enum Vjp {
         right: NodeId,
         mask: Vec<bool>,
     },
+    /// Gather valid additive pair scores directly from endpoint vectors.
+    SelectedPairSums {
+        left: NodeId,
+        right: NodeId,
+        indices: Vec<u32>,
+        valid: Vec<bool>,
+        side: usize,
+    },
+    Mix(crate::multimodal::mix::Saved),
+    PatchPool(crate::multimodal::patch::Saved),
+    Workspace(crate::multimodal::workspace::Saved),
+    /// Causal masked softmax over position scores followed by a weighted
+    /// content read, evaluated one query row at a time.
+    PositionAttention {
+        query: NodeId,
+        address: NodeId,
+        content: NodeId,
+        valid: Vec<bool>,
+        causal: bool,
+    },
+    /// Chunked CUDA FP32 position read with host-side f64 score/softmax.
+    #[cfg(all(feature = "cuda", unix))]
+    PositionAttentionCudaChunked {
+        query: NodeId,
+        address: NodeId,
+        content: NodeId,
+        valid: Vec<bool>,
+        causal: bool,
+        target_chunk_rows: usize,
+    },
+    /// Fused edge-only endpoint score grid for ordered pair proposals.
+    EndpointScores {
+        query: NodeId,
+        address: NodeId,
+        valid: Vec<bool>,
+        causal: bool,
+    },
+    /// Recompute only selected ordered-pair sums from query and role addresses.
+    SelectedEndpointPairSums {
+        query: NodeId,
+        left_address: NodeId,
+        right_address: NodeId,
+        valid: Vec<bool>,
+        causal: bool,
+        indices: Vec<u32>,
+        selected_valid: Vec<bool>,
+        side: usize,
+    },
     Linear {
         input: NodeId,
         weight: NodeId,
@@ -177,6 +243,9 @@ impl Vjp {
     ) -> Result<()> {
         match self {
             Self::Leaf | Self::Const => Ok(()),
+            Self::Mix(saved) => saved.backward(tape, delta, grads),
+            Self::PatchPool(saved) => saved.backward(tape, delta, grads),
+            Self::Workspace(saved) => saved.backward(tape, delta, grads),
             Self::Add { a, b } => ops_elementwise::vjp_add(tape, delta, *a, *b, grads),
             Self::Scale { x, k } => ops_elementwise::vjp_scale(tape, delta, *x, *k, grads),
             Self::Affine { x, k, .. } => ops_elementwise::vjp_scale(tape, delta, *x, *k, grads),
@@ -193,6 +262,33 @@ impl Vjp {
             Self::Tanh { x } => ops_elementwise::vjp_tanh(tape, delta, *x, grads),
             Self::Sigmoid { x } => ops_elementwise::vjp_sigmoid(tape, delta, *x, grads),
             Self::Gelu { x } => ops_elementwise::vjp_gelu(tape, delta, *x, grads),
+            Self::Pointwise { x, derivative } => {
+                let dx = delta
+                    .iter()
+                    .zip(derivative)
+                    .map(|(g, d)| g * d)
+                    .collect::<Vec<_>>();
+                accumulate(grads, *x, &dx);
+                Ok(())
+            }
+            Self::LayerNorm {
+                input,
+                scale,
+                bias,
+                normalized,
+                inverse_std,
+                width,
+            } => ops_layernorm::vjp_layer_norm(
+                tape,
+                delta,
+                *input,
+                *scale,
+                *bias,
+                normalized,
+                inverse_std,
+                *width,
+                grads,
+            ),
             Self::ConcatLast { a, b } => {
                 ops_elementwise::vjp_concat_last(tape, delta, *a, *b, grads)
             }
@@ -216,6 +312,73 @@ impl Vjp {
             Self::OuterAddMasked { left, right, mask } => {
                 ops_pair::vjp_outer_add_masked(tape, delta, *left, *right, mask, grads)
             }
+            Self::SelectedPairSums {
+                left,
+                right,
+                indices,
+                valid,
+                side,
+            } => ops_pair::vjp_selected_pair_sums(
+                tape, delta, *left, *right, indices, valid, *side, grads,
+            ),
+            Self::PositionAttention {
+                query,
+                address,
+                content,
+                valid,
+                causal,
+            } => ops_pair::vjp_position_attention(
+                tape, delta, *query, *address, *content, valid, *causal, grads,
+            ),
+            #[cfg(all(feature = "cuda", unix))]
+            Self::PositionAttentionCudaChunked {
+                query,
+                address,
+                content,
+                valid,
+                causal,
+                target_chunk_rows,
+            } => ops_position_cuda::vjp_position_attention_cuda_chunked(
+                tape,
+                delta,
+                *query,
+                *address,
+                *content,
+                valid,
+                *causal,
+                *target_chunk_rows,
+                grads,
+            ),
+            Self::EndpointScores {
+                query,
+                address,
+                valid,
+                causal,
+            } => ops_endpoint::vjp_endpoint_scores(
+                tape, delta, *query, *address, valid, *causal, grads,
+            ),
+            Self::SelectedEndpointPairSums {
+                query,
+                left_address,
+                right_address,
+                valid,
+                causal,
+                indices,
+                selected_valid,
+                side,
+            } => ops_selected_endpoint::vjp_selected_endpoint_pair_sums(
+                tape,
+                delta,
+                *query,
+                *left_address,
+                *right_address,
+                valid,
+                *causal,
+                indices,
+                selected_valid,
+                *side,
+                grads,
+            ),
             Self::Linear {
                 input,
                 weight,
@@ -229,21 +392,50 @@ impl Vjp {
 #[derive(Debug)]
 struct Node {
     label: String,
-    value: Tensor,
+    value: NodeValue,
     vjp: Vjp,
+}
+
+/// Tensor values may be owned by this graph or shared read-only with a
+/// persistent model parameter store.
+#[derive(Debug)]
+enum NodeValue {
+    Owned(Tensor),
+    Shared(Arc<Tensor>),
+}
+
+impl NodeValue {
+    fn tensor(&self) -> &Tensor {
+        match self {
+            Self::Owned(value) => value,
+            Self::Shared(value) => value,
+        }
+    }
 }
 
 /// Reverse-mode tape of dense row-major tensors.
 #[derive(Debug, Default)]
 pub struct Tape {
+    #[cfg(all(feature = "accelerate", target_os = "macos"))]
+    pub(crate) accelerate: bool,
     nodes: Vec<Node>,
     names: BTreeMap<String, NodeId>,
+    #[cfg(all(feature = "cuda", unix))]
+    pub(crate) cuda: Option<crate::gpu::CudaBackend>,
 }
 
 impl Tape {
     /// Create an empty tape.
     pub fn new() -> Self {
         Self::default()
+    }
+
+    #[cfg(all(feature = "cuda", unix))]
+    pub(crate) fn with_cuda(cuda: crate::gpu::CudaBackend) -> Self {
+        Self {
+            cuda: Some(cuda),
+            ..Self::default()
+        }
     }
 
     /// Number of recorded nodes.
@@ -270,16 +462,48 @@ impl Tape {
         vjp: Vjp,
     ) -> Result<NodeId> {
         let tensor = Tensor::from_vec(shape, value)?;
+        self.push_tensor(label, check, tensor, vjp)
+    }
+
+    /// Record a tensor value that already owns a valid shape and storage.
+    fn push_tensor(
+        &mut self,
+        label: &str,
+        check: &Check,
+        tensor: Tensor,
+        vjp: Vjp,
+    ) -> Result<NodeId> {
         if matches!(check, Check::Full) && !tensor.is_finite() {
             return Err(Error::NonFinite(label.to_owned()));
         }
         let id = NodeId(self.nodes.len());
         self.nodes.push(Node {
             label: label.to_owned(),
-            value: tensor,
+            value: NodeValue::Owned(tensor),
             vjp,
         });
         Ok(id)
+    }
+
+    /// Record a contiguous reshape alias of an owned node without copying its
+    /// values. Immutable model-parameter leaves use an isolated reshape copy so
+    /// tape construction never mutates persistent weights.
+    pub(crate) fn push_reshape_view(
+        &mut self,
+        label: &str,
+        check: &Check,
+        x: NodeId,
+        shape: Vec<usize>,
+        vjp: Vjp,
+    ) -> Result<NodeId> {
+        let tensor = match &mut self.nodes[x.0].value {
+            NodeValue::Owned(value) => value.reshape_view(shape)?,
+            // Model parameters are immutable Arc<Tensor> leaves and must not
+            // be promoted by mutating the persistent weights. Reshaping one
+            // is rare in the LM graph; preserve safety with an isolated copy.
+            NodeValue::Shared(value) => value.reshape_from_shared_parent(shape)?,
+        };
+        self.push_tensor(label, check, tensor, vjp)
     }
 
     /// Record a graph input.
@@ -293,6 +517,25 @@ impl Tape {
         self.push(label, check, shape, value, Vjp::Leaf)
     }
 
+    /// Record an immutable parameter tensor while sharing its backing storage.
+    pub(crate) fn leaf_shared(
+        &mut self,
+        label: &str,
+        check: &Check,
+        value: Arc<Tensor>,
+    ) -> Result<NodeId> {
+        if matches!(check, Check::Full) && !value.is_finite() {
+            return Err(Error::NonFinite(label.to_owned()));
+        }
+        let id = NodeId(self.nodes.len());
+        self.nodes.push(Node {
+            label: label.to_owned(),
+            value: NodeValue::Shared(value),
+            vjp: Vjp::Leaf,
+        });
+        Ok(id)
+    }
+
     /// Record a constant tensor. Constants are always checked for finiteness.
     pub(crate) fn constant(&mut self, shape: Vec<usize>, value: Vec<f64>) -> Result<NodeId> {
         self.push("constant", &Check::Full, shape, value, Vjp::Const)
@@ -300,12 +543,12 @@ impl Tape {
 
     /// Value of a node.
     pub fn value(&self, id: NodeId) -> Option<&Tensor> {
-        self.nodes.get(id.0).map(|node| &node.value)
+        self.nodes.get(id.0).map(|node| node.value.tensor())
     }
 
     /// Shape of a node.
     pub fn shape(&self, id: NodeId) -> Option<&[usize]> {
-        self.nodes.get(id.0).map(|node| node.value.shape())
+        self.nodes.get(id.0).map(|node| node.value.tensor().shape())
     }
 
     /// Label of a node.
@@ -357,7 +600,7 @@ impl Tape {
                     self.nodes.len()
                 ))
             })?;
-            let expected = node.value.numel();
+            let expected = node.value.tensor().numel();
             if seed.len() != expected {
                 return Err(Error::Shape(format!(
                     "seed for node {} has {} values, expected {expected}",
@@ -380,22 +623,419 @@ impl Tape {
             }
             let node = &self.nodes[index];
             node.vjp
-                .backward(self, node.value.shape(), &delta, &mut grads)?;
+                .backward(self, node.value.tensor().shape(), &delta, &mut grads)?;
             grads[index] = Some(delta);
         }
         Ok(grads)
     }
 
+    /// Backpropagate one owned seed while retaining only requested adjoints.
+    ///
+    /// Training only needs parameter gradients. Releasing every other
+    /// adjoint immediately after its VJP avoids retaining the full set of
+    /// intermediate gradients until the end of the reverse sweep. The public
+    /// diagnostic `backward` path remains unchanged.
+    pub(crate) fn backward_retaining(
+        &self,
+        seed_id: NodeId,
+        seed: Vec<f64>,
+        retained: impl IntoIterator<Item = NodeId>,
+    ) -> Result<Vec<Option<Vec<f64>>>> {
+        let seed_node = self.nodes.get(seed_id.0).ok_or_else(|| {
+            Error::Shape(format!(
+                "seed references node {} but the tape has {} nodes",
+                seed_id.0,
+                self.nodes.len()
+            ))
+        })?;
+        let expected = seed_node.value.tensor().numel();
+        if seed.len() != expected {
+            return Err(Error::Shape(format!(
+                "seed for node {} has {} values, expected {expected}",
+                seed_id.0,
+                seed.len()
+            )));
+        }
+        let mut keep = vec![false; self.nodes.len()];
+        for id in retained {
+            let flag = keep.get_mut(id.0).ok_or_else(|| {
+                Error::Shape(format!("retained node {} is not on the tape", id.0))
+            })?;
+            *flag = true;
+        }
+        let mut grads = vec![None; self.nodes.len()];
+        if !seed.iter().all(|value| *value == 0.0) {
+            grads[seed_id.0] = Some(seed);
+        }
+        for index in (0..self.nodes.len()).rev() {
+            let Some(delta) = grads[index].take() else {
+                continue;
+            };
+            if !delta.iter().all(|value| *value == 0.0) {
+                let node = &self.nodes[index];
+                node.vjp
+                    .backward(self, node.value.tensor().shape(), &delta, &mut grads)?;
+            }
+            if keep[index] {
+                grads[index] = Some(delta);
+            }
+        }
+        Ok(grads)
+    }
+
+    /// Apply the language-model output projection without recording its large
+    /// `[rows, vocab]` result on the tape. Training uses bounded row chunks;
+    /// this keeps CUDA on the same strict FP32 backend as regular linear ops.
+    pub(crate) fn linear_forward_values(
+        &self,
+        input: &[f64],
+        weight: &[f64],
+        bias: &[f64],
+        rows: usize,
+        input_width: usize,
+        output_width: usize,
+    ) -> Result<Vec<f64>> {
+        let input_len = rows.checked_mul(input_width).ok_or_else(|| {
+            Error::Overflow("language-model head input size overflows usize".to_owned())
+        })?;
+        let weight_len = output_width.checked_mul(input_width).ok_or_else(|| {
+            Error::Overflow("language-model head weight size overflows usize".to_owned())
+        })?;
+        let _output_len = rows.checked_mul(output_width).ok_or_else(|| {
+            Error::Overflow("language-model head output size overflows usize".to_owned())
+        })?;
+        if input.len() != input_len || weight.len() != weight_len || bias.len() != output_width {
+            return Err(Error::Shape(
+                "language-model head operands have inconsistent extents".to_owned(),
+            ));
+        }
+
+        #[cfg(all(feature = "cuda", unix))]
+        if let Some(cuda) = self
+            .cuda
+            .as_ref()
+            .filter(|_| rows > 0 && input_width > 0 && output_width > 0)
+        {
+            return cuda
+                .linear(input, weight, Some(bias), rows, input_width, output_width)
+                .map_err(|error| Error::Value(format!("CUDA language model head: {error}")));
+        }
+
+        let workers = cpu_linear_worker_count(rows, input_width, output_width);
+        Ok(cpu_linear_forward_with_workers(
+            input,
+            weight,
+            Some(bias),
+            rows,
+            input_width,
+            output_width,
+            workers,
+        ))
+    }
+
+    /// CUDA-only LM-head entry point. It pins a cache-oversized head weight
+    /// for the duration of chunked output processing when the full operation
+    /// fits the configured device budget.
+    #[cfg(all(feature = "cuda", unix))]
+    pub(crate) fn linear_head_forward_values(
+        &self,
+        input: &[f64],
+        weight: &[f64],
+        bias: &[f64],
+        rows: usize,
+        max_rows: usize,
+        input_width: usize,
+        output_width: usize,
+        session_capability: Option<crate::gpu::CudaLinearHeadSessionCapability>,
+        session: &mut Option<crate::gpu::CudaLinearHeadSession>,
+    ) -> Result<Vec<f64>> {
+        if let Some(session) = session.as_ref() {
+            session
+                .validate_capability(session_capability)
+                .map_err(|error| Error::Value(format!("CUDA language model head: {error}")))?;
+            return session
+                .linear_forward(input, rows)
+                .map_err(|error| Error::Value(format!("CUDA language model head: {error}")));
+        }
+        if let Some(cuda) = self
+            .cuda
+            .as_ref()
+            .filter(|_| rows > 0 && input_width > 0 && output_width > 0)
+        {
+            let (output, candidate) = cuda
+                .linear_head_forward(
+                    input,
+                    weight,
+                    bias,
+                    rows,
+                    max_rows,
+                    input_width,
+                    output_width,
+                    session_capability,
+                )
+                .map_err(|error| Error::Value(format!("CUDA language model head: {error}")))?;
+            *session = candidate;
+            return Ok(output);
+        }
+        self.linear_forward_values(input, weight, bias, rows, input_width, output_width)
+    }
+
+    /// VJP for a chunked language-model output projection. The ordinary path
+    /// accumulates parameter gradients into the caller's full-size f64 buffers.
+    /// An oversized CUDA head session retains dW on-device across chunks and
+    /// returns only chunk-local dX/db here.
+    pub(crate) fn linear_vjp_accumulate(
+        &self,
+        input: &[f64],
+        weight: &[f64],
+        grad_output: &[f64],
+        rows: usize,
+        input_width: usize,
+        output_width: usize,
+        grad_weight: &mut [f64],
+        grad_bias: &mut [f64],
+        #[cfg(all(feature = "cuda", unix))] head_session: Option<
+            &crate::gpu::CudaLinearHeadSession,
+        >,
+    ) -> Result<Vec<f64>> {
+        let input_len = rows.checked_mul(input_width).ok_or_else(|| {
+            Error::Overflow("language-model head input size overflows usize".to_owned())
+        })?;
+        let weight_len = output_width.checked_mul(input_width).ok_or_else(|| {
+            Error::Overflow("language-model head weight size overflows usize".to_owned())
+        })?;
+        let output_len = rows.checked_mul(output_width).ok_or_else(|| {
+            Error::Overflow("language-model head output size overflows usize".to_owned())
+        })?;
+        if input.len() != input_len
+            || weight.len() != weight_len
+            || grad_output.len() != output_len
+            || grad_weight.len() != weight_len
+            || grad_bias.len() != output_width
+        {
+            return Err(Error::Shape(
+                "language-model head VJP operands have inconsistent extents".to_owned(),
+            ));
+        }
+
+        #[cfg(all(feature = "cuda", unix))]
+        if let Some(cuda) = self
+            .cuda
+            .as_ref()
+            .filter(|_| rows > 0 && input_width > 0 && output_width > 0)
+        {
+            if let Some(session) = head_session {
+                let result = session
+                    .linear_vjp_accumulate_weight(input, grad_output, rows, true)
+                    .map_err(|error| Error::Value(format!("CUDA linear backward: {error}")))?;
+                if let Some(values) = result.bias {
+                    for (dst, value) in grad_bias.iter_mut().zip(values) {
+                        *dst += f64::from(value);
+                    }
+                }
+                return Ok(result.input.into_iter().map(f64::from).collect());
+            }
+
+            let result = cuda
+                .linear_vjp(
+                    input,
+                    weight,
+                    grad_output,
+                    rows,
+                    input_width,
+                    output_width,
+                    true,
+                )
+                .map_err(|error| Error::Value(format!("CUDA linear backward: {error}")))?;
+            for (dst, value) in grad_weight.iter_mut().zip(result.weight) {
+                *dst += f64::from(value);
+            }
+            if let Some(values) = result.bias {
+                for (dst, value) in grad_bias.iter_mut().zip(values) {
+                    *dst += f64::from(value);
+                }
+            }
+            return Ok(result.input.into_iter().map(f64::from).collect());
+        }
+
+        let mut grad_input = vec![0.0f64; input_len];
+        for row in 0..rows {
+            for out in 0..output_width {
+                let gradient = grad_output[row * output_width + out];
+                for inner in 0..input_width {
+                    grad_input[row * input_width + inner] +=
+                        gradient * weight[out * input_width + inner];
+                }
+            }
+        }
+
+        for row in 0..rows {
+            for out in 0..output_width {
+                let gradient = grad_output[row * output_width + out];
+                grad_bias[out] += gradient;
+                for inner in 0..input_width {
+                    grad_weight[out * input_width + inner] +=
+                        gradient * input[row * input_width + inner];
+                }
+            }
+        }
+        Ok(grad_input)
+    }
+
+    pub(crate) fn uses_cuda_linear(&self) -> bool {
+        #[cfg(all(feature = "cuda", unix))]
+        {
+            self.cuda.is_some()
+        }
+        #[cfg(not(all(feature = "cuda", unix)))]
+        {
+            false
+        }
+    }
+
     /// Internal unchecked node value; operators only pass identifiers produced
     /// by this tape.
     pub(crate) fn node_value(&self, id: NodeId) -> &Tensor {
-        &self.nodes[id.0].value
+        self.nodes[id.0].value.tensor()
     }
 
     /// Internal unchecked node shape.
     pub(crate) fn node_shape(&self, id: NodeId) -> &[usize] {
-        self.nodes[id.0].value.shape()
+        self.nodes[id.0].value.tensor().shape()
     }
+}
+
+const CPU_LINEAR_PARALLEL_MIN_OPS: usize = 8_000_000;
+const CPU_LINEAR_DEFAULT_MAX_THREADS: usize = 8;
+
+/// Resolve the CPU linear worker limit once so hot training loops do not
+/// repeatedly query process settings. Set `CRA_GENERAL_CPU_LINEAR_THREADS=1`
+/// to force the deterministic scalar path; larger values are capped by the
+/// process CPU quota.
+fn cpu_linear_thread_limit() -> usize {
+    static THREAD_LIMIT: OnceLock<usize> = OnceLock::new();
+    *THREAD_LIMIT.get_or_init(|| {
+        let available = std::thread::available_parallelism()
+            .map(|count| count.get())
+            .unwrap_or(1)
+            .max(1);
+        let default = available.min(CPU_LINEAR_DEFAULT_MAX_THREADS);
+        std::env::var("CRA_GENERAL_CPU_LINEAR_THREADS")
+            .ok()
+            .and_then(|value| value.parse::<usize>().ok())
+            .filter(|&value| value > 0)
+            .map_or(default, |requested| requested.min(available))
+    })
+}
+
+/// Pick the worker count only for large operations with enough independent
+/// output values to amortize creating a scoped worker group.
+pub(crate) fn cpu_linear_worker_count(
+    rows: usize,
+    input_width: usize,
+    output_width: usize,
+) -> usize {
+    let operation_count = rows
+        .saturating_mul(input_width)
+        .saturating_mul(output_width);
+    if operation_count < CPU_LINEAR_PARALLEL_MIN_OPS {
+        return 1;
+    }
+    cpu_linear_thread_limit().min(rows.saturating_mul(output_width).max(1))
+}
+
+/// Run deterministic, independent output work over disjoint contiguous
+/// chunks. Each output keeps its caller-defined reduction order.
+pub(crate) fn for_each_linear_output_chunk(
+    output: &mut [f64],
+    workers: usize,
+    compute: impl Fn(usize, &mut [f64]) + Sync,
+) {
+    if output.is_empty() {
+        return;
+    }
+    let workers = workers.max(1).min(output.len());
+    if workers == 1 {
+        compute(0, output);
+        return;
+    }
+    let chunk_len = output.len().div_ceil(workers);
+    std::thread::scope(|scope| {
+        let mut remaining = output;
+        let mut start = 0;
+        while remaining.len() > chunk_len {
+            let (chunk, tail) = remaining.split_at_mut(chunk_len);
+            let chunk_start = start;
+            let compute = &compute;
+            scope.spawn(move || compute(chunk_start, chunk));
+            start += chunk_len;
+            remaining = tail;
+        }
+        compute(start, remaining);
+    });
+}
+
+/// Partition a row-major output by whole rows so kernels with contiguous inner
+/// dimensions preserve their cache-friendly access pattern when parallelized.
+pub(crate) fn for_each_linear_row_chunk(
+    output: &mut [f64],
+    row_width: usize,
+    workers: usize,
+    compute: impl Fn(usize, &mut [f64]) + Sync,
+) {
+    if row_width == 0 || output.is_empty() {
+        return;
+    }
+    debug_assert_eq!(output.len() % row_width, 0);
+    let rows = output.len() / row_width;
+    let workers = workers.max(1).min(rows);
+    if workers == 1 {
+        compute(0, output);
+        return;
+    }
+    let rows_per_chunk = rows.div_ceil(workers);
+    let chunk_len = rows_per_chunk * row_width;
+    std::thread::scope(|scope| {
+        let mut remaining = output;
+        let mut start_row = 0;
+        while remaining.len() > chunk_len {
+            let (chunk, tail) = remaining.split_at_mut(chunk_len);
+            let chunk_start = start_row;
+            let compute = &compute;
+            scope.spawn(move || compute(chunk_start, chunk));
+            start_row += rows_per_chunk;
+            remaining = tail;
+        }
+        compute(start_row, remaining);
+    });
+}
+
+/// CPU implementation shared by the taped linear op and chunked LM head.
+/// Parallelism only partitions output values; the inner product still adds
+/// dimensions in ascending order exactly as the scalar implementation does.
+pub(crate) fn cpu_linear_forward_with_workers(
+    input: &[f64],
+    weight: &[f64],
+    bias: Option<&[f64]>,
+    rows: usize,
+    input_width: usize,
+    output_width: usize,
+    workers: usize,
+) -> Vec<f64> {
+    let mut output = vec![0.0; rows * output_width];
+    for_each_linear_output_chunk(&mut output, workers, |start, values| {
+        for (offset, value) in values.iter_mut().enumerate() {
+            let flat = start + offset;
+            let row = flat / output_width;
+            let out = flat % output_width;
+            let mut sum = bias.map_or(0.0, |bias| bias[out]);
+            for inner in 0..input_width {
+                sum += input[row * input_width + inner] * weight[out * input_width + inner];
+            }
+            *value = sum;
+        }
+    });
+    output
 }
 
 /// Accumulate one contribution into a node's adjoint.
@@ -419,8 +1059,60 @@ pub(crate) fn accumulate(grads: &mut [Option<Vec<f64>>], id: NodeId, contributio
 
 #[cfg(test)]
 mod tests {
-    use super::{Check, NodeId, Tape, ops_elementwise};
+    use std::sync::Arc;
+
+    use super::{
+        Check, NodeId, Tape, cpu_linear_forward_with_workers, cpu_linear_worker_count,
+        ops_elementwise,
+    };
     use crate::error::Error;
+    use crate::tensor::Tensor;
+
+    #[test]
+    fn shared_leaf_reuses_parameter_buffer() {
+        let value = Arc::new(Tensor::from_vec(vec![2], vec![1.25, -2.5]).unwrap());
+        let handle = Arc::clone(&value);
+        let mut tape = Tape::new();
+        let leaf = tape
+            .leaf_shared("parameter", &Check::None, Arc::clone(&value))
+            .unwrap();
+
+        assert_eq!(Arc::strong_count(&value), 3);
+        assert_eq!(tape.value(leaf).unwrap().data(), &[1.25, -2.5]);
+        assert!(Arc::ptr_eq(&value, &handle));
+    }
+
+    #[test]
+    fn parallel_cpu_lm_head_matches_scalar_bits() {
+        let (rows, width, vocab) = (7, 11, 19);
+        let input: Vec<f64> = (0..rows * width)
+            .map(|i| ((i % 13) as f64 - 6.0) * 0.03125)
+            .collect();
+        let weight: Vec<f64> = (0..vocab * width)
+            .map(|i| ((i % 17) as f64 - 8.0) * 0.015625)
+            .collect();
+        let bias: Vec<f64> = (0..vocab).map(|i| (i as f64 - 9.0) * 0.125).collect();
+        let scalar =
+            cpu_linear_forward_with_workers(&input, &weight, Some(&bias), rows, width, vocab, 1);
+        let parallel =
+            cpu_linear_forward_with_workers(&input, &weight, Some(&bias), rows, width, vocab, 4);
+        assert_eq!(
+            scalar
+                .iter()
+                .map(|value| value.to_bits())
+                .collect::<Vec<_>>(),
+            parallel
+                .iter()
+                .map(|value| value.to_bits())
+                .collect::<Vec<_>>()
+        );
+    }
+
+    #[test]
+    fn small_cpu_linear_work_stays_sequential() {
+        assert_eq!(cpu_linear_worker_count(1, 8, 8), 1);
+        assert_eq!(cpu_linear_worker_count(8, 8, 8), 1);
+    }
 
     #[test]
     fn chain_rule_matches_closed_form() {
@@ -448,6 +1140,25 @@ mod tests {
         );
         assert_eq!(tape.label(squared), Some("square"));
         assert_eq!(tape.shape(squared), Some(&[3][..]));
+    }
+
+    #[test]
+    fn retaining_backward_preserves_requested_adjoint_and_discards_intermediates() {
+        let mut tape = Tape::new();
+        let x = tape
+            .leaf("x", &Check::Full, vec![2], vec![1.0, -2.0])
+            .unwrap();
+        let y = ops_elementwise::scale(&mut tape, "y", &Check::Full, x, 3.0).unwrap();
+        let z = ops_elementwise::mul(&mut tape, "z", &Check::Full, y, y).unwrap();
+        let expected = tape.backward(&[(z, vec![1.0, 1.0])]).unwrap();
+        let retained = tape.backward_retaining(z, vec![1.0, 1.0], [x]).unwrap();
+        assert_eq!(retained[x.index()], expected[x.index()]);
+        assert!(retained[y.index()].is_none());
+        assert!(retained[z.index()].is_none());
+        assert!(tape.backward_retaining(z, vec![1.0], [x]).is_err());
+        let zeros = tape.backward_retaining(z, vec![-0.0, 0.0], [z, x]).unwrap();
+        assert!(zeros[z.index()].is_none());
+        assert!(zeros[x.index()].is_none());
     }
 
     #[test]

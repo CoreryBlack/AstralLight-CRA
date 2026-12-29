@@ -142,3 +142,39 @@ fn fp32_gemm_forward_vjp_and_batched_reuse_on_sm80() {
         initial.0, after.0
     );
 }
+
+#[cfg(feature = "cleanup-pending-fence")]
+#[test]
+#[ignore = "requires an authorized idle SM80 Linux device with CUDA driver and cuBLAS"]
+fn event_sync_does_not_release_inputs_used_by_later_gemm() {
+    let ordinal = std::env::var("CRA_GPU_DEVICE")
+        .map(|s| s.parse().unwrap())
+        .unwrap_or(0);
+    let device = Device::open_with_budget(ordinal, 4096).unwrap();
+    assert_eq!(device.compute_capability(), (8, 0));
+    let stream = device.stream().unwrap();
+    let mut gemm = Gemm::new(&stream).unwrap();
+    let a = device.upload(&[1.0_f32, 2.0, 3.0, 4.0]).unwrap();
+    let b = device.upload(&[5.0_f32, 6.0, 7.0, 8.0]).unwrap();
+    let mut c = device.allocate::<f32>(4).unwrap();
+    let shape = matrix(2, 2, 1, false);
+
+    gemm.multiply((&a, shape), (&b, shape), (&mut c, shape), 1.0, 0.0)
+        .unwrap();
+    let before_later_gemm = stream.record().unwrap();
+    gemm.multiply((&a, shape), (&b, shape), (&mut c, shape), 1.0, 0.0)
+        .unwrap();
+
+    // This waits only through the marker above. The second GEMM can still be
+    // using `a` and `b`, so releasing either buffer must retain a cleanup fence.
+    before_later_gemm.synchronize().unwrap();
+    drop((a, b));
+
+    stream.synchronize().unwrap();
+    let mut actual = [0.0_f32; 4];
+    c.download(&mut actual).unwrap();
+    close(&actual, &[19.0, 22.0, 43.0, 50.0]);
+
+    drop((c, before_later_gemm, gemm, stream));
+    assert_eq!(device.explicit_bytes(), 0);
+}

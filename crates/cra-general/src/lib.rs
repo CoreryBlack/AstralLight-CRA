@@ -1,27 +1,41 @@
 #![forbid(unsafe_code)]
-//! `cra-general` — a Rust reference implementation of the single-round,
-//! task-agnostic CRA core and its causal LM integration.
+//! Task-independent CRA, causal language modeling and execution of acquired
+//! relations.
 //!
 //! # Scope
 //!
-//! * One `GeneralCra` round: target-local address/content reads, ordered-pair
+//! * [`core::GeneralCra::fresh`] and [`lm::GeneralCraLm::fresh`] use recurrent
+//!   activity and persistent units, without fixed-slot parameters or selection.
+//! * Fixed reference layout: target-local address/content reads, ordered-pair
 //!   proposal scores, stable top-k selection, a selected-pair MLP, gated
 //!   read/write, and a pooled residual update.
 //! * A causal LM head trained with next-token cross-entropy, AdamW, and a
-//!   deterministic small-batch trainer (later waves).
-//! * `f64`, CPU, row-major layout only. There is no `f32`, GPU/CUDA, Python
-//!   FFI, `build.rs`, or `extern "C"` surface. Python-only failures such as
-//!   dtype/device mismatch or enabled autocast are not applicable here.
-//! * One core round only: no multi-round slot iteration, no RoPE, no packed
-//!   document boundary isolation, no incremental cache or generation, and no
-//!   weight tying. `Trainer` provides self-contained binary checkpoint/resume.
+//!   deterministic small-batch trainer.
+//! * [`core::evolution`] is a bounded population owned by each core or LM.
+//!   Ordinary forwards read it. Explicit observations can change the next
+//!   computation without changing the parameters. The optional separate
+//!   [`lm::experience`] session retains its original associative interface.
+//! * [`cognition`] executes programs over ordered input roles. Neural reads
+//!   can prioritize ready operations without changing their dependencies.
+//! * The default model is `f64`, CPU and row-major. The optional `cuda`
+//!   feature also provides a hybrid path: linear and batched matrix products
+//!   and their VJPs run in FP32 on CUDA. Other ops and the model mirror remain
+//!   host f64; an explicit optional FP32 CUDA AdamW keeps its moments on the
+//!   device. The model transfers data per operation and is not fully device-resident.
+//! * Layers and rounds are configurable. `Trainer` provides self-contained
+//!   binary checkpoints. Active model populations travel with inference
+//!   bundles. Independent sessions save their state separately.
 //!
 //! # Semantics
 //!
-//! A target token `t` may read strictly earlier valid sources in causal mode
+//! A dynamic scan passes activity between valid positions in a row, with
+//! a reverse scan as well when noncausal. Each new row starts at zero.
+//! In the fixed layout a target may read earlier valid sources in causal mode
 //! (`s < t`) or any non-self valid source otherwise (`s != t`). Padding tokens
 //! never participate in an edge. The pair grid is ordered: `(left, right)` and
 //! `(right, left)` are distinct candidates, and the diagonal is excluded.
+//! The dynamic population also sees the current target as a local query
+//! along with its prefix. No unseen outcome or future input is included.
 //!
 //! Forward values, named intermediate nodes, input gradients, and parameter
 //! gradients are exposed through a tensor-level reverse-mode tape. A single
@@ -30,11 +44,11 @@
 //!
 //! # Complexity
 //!
-//! The ordered pair grid has shape `[B, T, S, T, T]`, so storage is
-//! `O(B * S * T^3)` and selection costs up to `O(B * S * T^3 * log(T^2))`
-//! comparisons. Only selected pairs are evaluated by the pair MLP. `max_tokens`
-//! is the only hard limit; there is deliberately no additional memory guard, so
-//! large `T` can exhaust memory.
+//! The fixed diagnostic path materializes `[B, T, S, T, T]` pair scores. The
+//! low-memory path avoids the cubic pair mask and score grid; CPU selection
+//! merges ordered candidate streams and can still degrade for many tied
+//! scores. Other tensors can grow quadratically with T;
+//! `max_tokens` is not a memory budget, so large inputs can exhaust memory.
 //!
 //! # Check policy
 //!
@@ -74,27 +88,46 @@
 //! assert_eq!(mask.count(), 3);
 //! ```
 
+pub mod cognition;
+pub mod cognitive_probe;
+pub mod cognitive_reward;
+pub mod conditional_env;
 pub mod config;
 pub mod core;
+pub mod data;
 pub mod error;
+#[cfg(all(feature = "cuda", unix))]
+pub mod gpu;
+pub mod inference_checkpoint;
 pub mod lm;
 pub mod masks;
 pub mod math;
+pub mod multimodal;
 pub mod optim;
+pub mod policy_gradient;
+pub mod relation;
 pub mod rng;
+pub mod run_checkpoint;
 pub mod select;
 pub mod tape;
 pub mod tensor;
 pub mod train;
+pub mod transformer;
 pub mod weights;
 
 mod checkpoint;
 
-pub use config::{CoreConfig, LmConfig};
+pub use config::{CoreConfig, LmConfig, MAX_LM_ROUNDS};
+pub use data::{
+    BYTE_VOCAB_SIZE, BatchConfig, BytePairTokenizer, ByteTokenizer, DataError, DocumentFormat,
+    LmBatchCursor, LmBatchStream, TextTokenizer,
+};
 pub use error::{Error, Result};
 pub use masks::Masks;
 pub use optim::Parameter;
 pub use select::{Selection, select};
 pub use tape::{NodeId, Tape};
 pub use tensor::{Mask, Tensor};
-pub use weights::{CORE_PARAM_ORDER, Weights, init_core, init_lm};
+pub use weights::{
+    CORE_PARAM_ORDER, DYNAMIC_PARAM_ORDER, Weights, init_core, init_lm, init_lm_with_layers,
+};
