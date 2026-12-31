@@ -1,0 +1,11 @@
+   Compiling cra-general v0.1.0 (/Users/coreryblack/Code/cra-unified-benchmark/round3/vendor/cra-general)
+   Compiling cra-ucb v1.0.0 (/Users/coreryblack/Code/cra-unified-benchmark/round3)
+    Finished `release` profile [optimized] target(s) in 14.33s
+     Running `../target/release/probe`
+A 207102
+B 207102
+C 207102
+D 208830
+E 262543
+F 572856
+G 18661

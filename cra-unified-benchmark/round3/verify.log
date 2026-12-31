@@ -1,0 +1,7 @@
+   Compiling cra-ucb v1.0.0 (/Users/coreryblack/Code/cra-unified-benchmark/round3)
+    Finished `release` profile [optimized] target(s) in 0.82s
+     Running `../target/release/check3 confirm`
+257928 predictions, graph flags, abstentions and bypass outputs match. Peak 1588972 instructions.
+    Finished `release` profile [optimized] target(s) in 0.10s
+     Running `../target/release/stats3 dev/run confirm rechecked`
+verified

@@ -1,4 +1,5 @@
 [workspace]
+exclude = ["cra-unified-benchmark"]
 members = ["crates/cra-accelerate", "crates/cra-data", "crates/cra-general", "crates/cra-gpu", "crates/cra-models", "crates/cra-reference"]
 resolver = "3"
 

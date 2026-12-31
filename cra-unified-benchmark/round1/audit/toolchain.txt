@@ -1,0 +1,48 @@
+rustc 1.101.0 (4fe83d837 2026-12-22)
+binary: rustc
+commit-hash: 4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25
+commit-date: 2026-12-22
+host: aarch64-apple-darwin
+release: 1.101.0
+LLVM version: 23.1.8
+cargo 1.101.0 (6b5fa4792 2026-12-16)
+Darwin 27.3.0 arm64
+Apple M5
+cra-ucb v1.0.0 (/Users/coreryblack/Code/cra-unified-benchmark/round1)
+├── bincode v1.3.3
+│   └── serde v1.0.229
+│       ├── serde_core v1.0.229
+│       └── serde_derive v1.0.229 (proc-macro)
+│           ├── proc-macro2 v1.0.107
+│           │   └── unicode-ident v1.0.27
+│           ├── quote v1.0.47
+│           │   └── proc-macro2 v1.0.107 (*)
+│           └── syn v3.0.10
+│               ├── proc-macro2 v1.0.107 (*)
+│               ├── quote v1.0.47 (*)
+│               └── unicode-ident v1.0.27
+├── cra-general v0.1.0 (/Users/coreryblack/Code/cra-unified-benchmark/round1/vendor/cra-general)
+│   ├── jpeg-decoder v0.3.1
+│   ├── serde v1.0.229 (*)
+│   ├── serde_json v1.0.154
+│   │   ├── itoa v1.0.19
+│   │   ├── memchr v2.8.3
+│   │   ├── serde_core v1.0.229
+│   │   └── zmij v1.0.23
+│   └── sha2 v0.10.9
+│       ├── cfg-if v1.0.5
+│       ├── cpufeatures v0.2.17
+│       │   └── libc v0.2.191
+│       └── digest v0.10.7
+│           ├── block-buffer v0.10.4
+│           │   └── generic-array v0.14.7
+│           │       └── typenum v1.20.1
+│           │       [build-dependencies]
+│           │       └── version_check v0.9.5
+│           └── crypto-common v0.1.7
+│               ├── generic-array v0.14.7 (*)
+│               └── typenum v1.20.1
+├── libc v0.2.191
+├── serde v1.0.229 (*)
+├── serde_json v1.0.154 (*)
+└── sha2 v0.10.9 (*)

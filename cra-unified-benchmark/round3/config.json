@@ -1,0 +1,1 @@
+{"seeds":[101,211,307],"train":8401317,"val":9700319,"test":11609117,"warm":2000000000,"compute":24000000,"feedback":500000000,"inference":15000000,"storage":1048576,"target":0.9,"boot":10000}

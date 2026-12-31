@@ -1,0 +1,871 @@
+{
+ "format": "cra-general-fixture-manifest-v1",
+ "encoding": "f64-sentinel-v1",
+ "dtype": "f64",
+ "files": {
+  "forward.json": {
+   "sha256": "d55f642d894cd47913e782a0b8e15771ef4775714bfa83b15dc64ac4cbb9065e",
+   "bytes": 207520,
+   "case_count": 16
+  },
+  "gradients.json": {
+   "sha256": "bb5325367c9f217b763c6140078a88a99064bc520251e79c03e8b60b23ef28d4",
+   "bytes": 180712,
+   "case_count": 4
+  },
+  "lm.json": {
+   "sha256": "fb9f72c2c95537de8d40f233d7e0ed7517b2e33ea10dd8b3fff84bc7f4214551",
+   "bytes": 243407,
+   "case_count": 4
+  },
+  "adamw.json": {
+   "sha256": "d47291c9f43306a14f686a0824805264355e858457f2c9348bf8fc188cfcbdaa",
+   "bytes": 5765,
+   "step_count": 4
+  },
+  "erf_table.json": {
+   "sha256": "550809dd4142ea0cdd6b18c255f99f3cfbd98eae3679c39e8a987c967a6dabc7",
+   "bytes": 7735,
+   "points": 201
+  },
+  "lm_init.json": {
+   "sha256": "cdeb482ca197dea63817a2ad1a240e4b889aed584335b5c35e3c6c50b8abaed0",
+   "bytes": 10099,
+   "tensor_count": 31
+  },
+  "training_calibration.json": {
+   "sha256": "2dc73ade8582ad71bb4845693aa14100d9419838bdb9b9a513df8fd8b7555769",
+   "bytes": 631,
+   "steps": 100,
+   "marks": [
+    "initial",
+    "step50",
+    "step100"
+   ]
+  }
+ },
+ "cases": [
+  {
+   "case": "f01_core_forward_noncausal",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 3,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": false,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "f02_core_forward_causal",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 3,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "f03_core_forward_causal_padding",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 3,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "f04_core_forward_noncausal_padding",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 3,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": false,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "v09_core_selected_weights",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 2,
+    "width": 2,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "v10_core_negative_pair_scores",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 4,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "v12_core_edge_only_no_overflow",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 2,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "v13_core_padding_mlp_skipped",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 2,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "v13b_core_padding_mlp_skipped_padded",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 2,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {}
+  },
+  {
+   "case": "e01_err_param_nonfinite",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 2
+   },
+   "causal": false,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "FloatingPointError",
+     "message": "non-finite values in parameter init_target.weight"
+    }
+   }
+  },
+  {
+   "case": "e02_err_valid_x_nan",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 2
+   },
+   "causal": false,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "ValueError",
+     "message": "valid tokens must contain only finite values"
+    }
+   }
+  },
+  {
+   "case": "e03_err_init_overflow",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 2
+   },
+   "causal": false,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "FloatingPointError",
+     "message": "non-finite values in slot initialization sum"
+    }
+   }
+  },
+  {
+   "case": "e04_err_read_gate_overflow",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "FloatingPointError",
+     "message": "non-finite values in read gate projection"
+    }
+   }
+  },
+  {
+   "case": "e05_err_softmax_shift_overflow",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 2,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "FloatingPointError",
+     "message": "non-finite values in valid softmax shifts"
+    }
+   }
+  },
+  {
+   "case": "e06_err_pair_value_overflow",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 3
+   },
+   "causal": true,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "FloatingPointError",
+     "message": "non-finite values in pair value pre-activation"
+    }
+   }
+  },
+  {
+   "case": "e07_err_output_overflow",
+   "file": "forward.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 1,
+    "pair_cap": 1,
+    "max_tokens": 2
+   },
+   "causal": false,
+   "node_aliases": {},
+   "expect": {
+    "error": {
+     "kind": "FloatingPointError",
+     "message": "non-finite values in residual output projection"
+    }
+   }
+  },
+  {
+   "case": "g01_core_grad_noncausal",
+   "file": "gradients.json",
+   "model": "core",
+   "config": {
+    "input_width": 3,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": false,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {
+    "zero_grad_parameters": [],
+    "nonzero_grad_parameters": [
+     "slot_ids",
+     "pair_left_role",
+     "pair_right_role",
+     "init_target.weight",
+     "init_target.bias",
+     "address.weight",
+     "content.weight",
+     "position_query_x.weight",
+     "position_query_state.weight",
+     "pair_query_x.weight",
+     "pair_query_state.weight",
+     "pair_left_address.weight",
+     "pair_right_address.weight",
+     "pair_value.0.weight",
+     "pair_value.0.bias",
+     "pair_value.2.weight",
+     "pair_value.2.bias",
+     "read_gate.weight",
+     "read_gate.bias",
+     "write_gate.weight",
+     "write_gate.bias",
+     "write_delta.weight",
+     "pool_query.weight",
+     "pool_state.weight",
+     "read_payload.weight",
+     "state_payload.weight",
+     "output.weight"
+    ],
+    "exact_zero_nodes": []
+   }
+  },
+  {
+   "case": "g02_core_grad_causal_padding",
+   "file": "gradients.json",
+   "model": "core",
+   "config": {
+    "input_width": 3,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": true,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {
+    "zero_grad_parameters": [],
+    "nonzero_grad_parameters": [
+     "slot_ids",
+     "pair_left_role",
+     "pair_right_role",
+     "init_target.weight",
+     "init_target.bias",
+     "address.weight",
+     "content.weight",
+     "position_query_x.weight",
+     "position_query_state.weight",
+     "pair_query_x.weight",
+     "pair_query_state.weight",
+     "pair_left_address.weight",
+     "pair_right_address.weight",
+     "pair_value.0.weight",
+     "pair_value.0.bias",
+     "pair_value.2.weight",
+     "pair_value.2.bias",
+     "read_gate.weight",
+     "read_gate.bias",
+     "write_gate.weight",
+     "write_gate.bias",
+     "write_delta.weight",
+     "pool_query.weight",
+     "pool_state.weight",
+     "read_payload.weight",
+     "state_payload.weight",
+     "output.weight"
+    ],
+    "exact_zero_nodes": []
+   }
+  },
+  {
+   "case": "v07_core_cap1_grad",
+   "file": "gradients.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 2,
+    "pair_cap": 1,
+    "max_tokens": 3
+   },
+   "causal": false,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {
+    "zero_grad_parameters": [
+     "pair_query_x.weight",
+     "pair_query_state.weight",
+     "pair_left_address.weight",
+     "pair_right_address.weight"
+    ],
+    "nonzero_grad_parameters": [
+     "slot_ids",
+     "pair_left_role",
+     "pair_right_role",
+     "init_target.weight",
+     "init_target.bias",
+     "address.weight",
+     "content.weight",
+     "position_query_x.weight",
+     "position_query_state.weight",
+     "pair_value.0.weight",
+     "pair_value.0.bias",
+     "pair_value.2.weight",
+     "pair_value.2.bias",
+     "read_gate.weight",
+     "read_gate.bias",
+     "write_gate.weight",
+     "write_gate.bias",
+     "write_delta.weight",
+     "pool_query.weight",
+     "pool_state.weight",
+     "read_payload.weight",
+     "state_payload.weight",
+     "output.weight"
+    ],
+    "exact_zero_nodes": [
+     "pair_scores",
+     "selected_scores"
+    ]
+   }
+  },
+  {
+   "case": "v08_core_cap2_grad",
+   "file": "gradients.json",
+   "model": "core",
+   "config": {
+    "input_width": 1,
+    "width": 1,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 3
+   },
+   "causal": false,
+   "node_aliases": {
+    "pair_gate": "core.pair_gate",
+    "pair_scores": "core.pair_scores",
+    "pool_weights": "core.pool_weights",
+    "position_scores": "core.position_scores",
+    "position_weights": "core.position_weights",
+    "selected_indices": "core.selected_indices",
+    "selected_scores": "core.selected_scores",
+    "selected_valid": "core.selected_valid",
+    "selected_weights": "core.selected_weights"
+   },
+   "expect": {
+    "zero_grad_parameters": [],
+    "nonzero_grad_parameters": [
+     "slot_ids",
+     "pair_left_role",
+     "pair_right_role",
+     "init_target.weight",
+     "init_target.bias",
+     "address.weight",
+     "content.weight",
+     "position_query_x.weight",
+     "position_query_state.weight",
+     "pair_query_x.weight",
+     "pair_query_state.weight",
+     "pair_left_address.weight",
+     "pair_right_address.weight",
+     "pair_value.0.weight",
+     "pair_value.0.bias",
+     "pair_value.2.weight",
+     "pair_value.2.bias",
+     "read_gate.weight",
+     "read_gate.bias",
+     "write_gate.weight",
+     "write_gate.bias",
+     "write_delta.weight",
+     "pool_query.weight",
+     "pool_state.weight",
+     "read_payload.weight",
+     "state_payload.weight",
+     "output.weight"
+    ],
+    "exact_zero_nodes": []
+   }
+  },
+  {
+   "case": "lm01_lm_forward_loss",
+   "file": "lm.json",
+   "model": "lm",
+   "config": {
+    "input_width": 4,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": true,
+   "node_aliases": {
+    "core.pair_gate": "core.pair_gate",
+    "core.pair_scores": "core.pair_scores",
+    "core.pool_weights": "core.pool_weights",
+    "core.position_scores": "core.position_scores",
+    "core.position_weights": "core.position_weights",
+    "core.selected_indices": "core.selected_indices",
+    "core.selected_scores": "core.selected_scores",
+    "core.selected_valid": "core.selected_valid",
+    "core.selected_weights": "core.selected_weights",
+    "logits": "logits"
+   },
+   "expect": {
+    "zero_grad_parameters": [],
+    "nonzero_grad_parameters": [
+     "core.slot_ids",
+     "core.pair_left_role",
+     "core.pair_right_role",
+     "core.init_target.weight",
+     "core.init_target.bias",
+     "core.address.weight",
+     "core.content.weight",
+     "core.position_query_x.weight",
+     "core.position_query_state.weight",
+     "core.pair_query_x.weight",
+     "core.pair_query_state.weight",
+     "core.pair_left_address.weight",
+     "core.pair_right_address.weight",
+     "core.pair_value.0.weight",
+     "core.pair_value.0.bias",
+     "core.pair_value.2.weight",
+     "core.pair_value.2.bias",
+     "core.read_gate.weight",
+     "core.read_gate.bias",
+     "core.write_gate.weight",
+     "core.write_gate.bias",
+     "core.write_delta.weight",
+     "core.pool_query.weight",
+     "core.pool_state.weight",
+     "core.read_payload.weight",
+     "core.state_payload.weight",
+     "core.output.weight",
+     "token_embedding.weight",
+     "position_embedding.weight",
+     "lm_head.weight",
+     "lm_head.bias"
+    ],
+    "exact_zero_nodes": []
+   }
+  },
+  {
+   "case": "lm02_lm_padding_loss",
+   "file": "lm.json",
+   "model": "lm",
+   "config": {
+    "input_width": 4,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": true,
+   "node_aliases": {
+    "core.pair_gate": "core.pair_gate",
+    "core.pair_scores": "core.pair_scores",
+    "core.pool_weights": "core.pool_weights",
+    "core.position_scores": "core.position_scores",
+    "core.position_weights": "core.position_weights",
+    "core.selected_indices": "core.selected_indices",
+    "core.selected_scores": "core.selected_scores",
+    "core.selected_valid": "core.selected_valid",
+    "core.selected_weights": "core.selected_weights",
+    "logits": "logits"
+   },
+   "expect": {
+    "zero_grad_parameters": [],
+    "nonzero_grad_parameters": [
+     "core.slot_ids",
+     "core.pair_left_role",
+     "core.pair_right_role",
+     "core.init_target.weight",
+     "core.init_target.bias",
+     "core.address.weight",
+     "core.content.weight",
+     "core.position_query_x.weight",
+     "core.position_query_state.weight",
+     "core.pair_query_x.weight",
+     "core.pair_query_state.weight",
+     "core.pair_left_address.weight",
+     "core.pair_right_address.weight",
+     "core.pair_value.0.weight",
+     "core.pair_value.0.bias",
+     "core.pair_value.2.weight",
+     "core.pair_value.2.bias",
+     "core.read_gate.weight",
+     "core.read_gate.bias",
+     "core.write_gate.weight",
+     "core.write_gate.bias",
+     "core.write_delta.weight",
+     "core.pool_query.weight",
+     "core.pool_state.weight",
+     "core.read_payload.weight",
+     "core.state_payload.weight",
+     "core.output.weight",
+     "token_embedding.weight",
+     "position_embedding.weight",
+     "lm_head.weight",
+     "lm_head.bias"
+    ],
+    "exact_zero_nodes": []
+   }
+  },
+  {
+   "case": "lm03_lm_zero_logits_loss",
+   "file": "lm.json",
+   "model": "lm",
+   "config": {
+    "input_width": 4,
+    "width": 4,
+    "slots": 2,
+    "pair_cap": 2,
+    "max_tokens": 6
+   },
+   "causal": true,
+   "node_aliases": {
+    "core.pair_gate": "core.pair_gate",
+    "core.pair_scores": "core.pair_scores",
+    "core.pool_weights": "core.pool_weights",
+    "core.position_scores": "core.position_scores",
+    "core.position_weights": "core.position_weights",
+    "core.selected_indices": "core.selected_indices",
+    "core.selected_scores": "core.selected_scores",
+    "core.selected_valid": "core.selected_valid",
+    "core.selected_weights": "core.selected_weights",
+    "logits": "logits"
+   },
+   "expect": {
+    "zero_grad_parameters": [
+     "core.slot_ids",
+     "core.pair_left_role",
+     "core.pair_right_role",
+     "core.init_target.weight",
+     "core.init_target.bias",
+     "core.address.weight",
+     "core.content.weight",
+     "core.position_query_x.weight",
+     "core.position_query_state.weight",
+     "core.pair_query_x.weight",
+     "core.pair_query_state.weight",
+     "core.pair_left_address.weight",
+     "core.pair_right_address.weight",
+     "core.pair_value.0.weight",
+     "core.pair_value.0.bias",
+     "core.pair_value.2.weight",
+     "core.pair_value.2.bias",
+     "core.read_gate.weight",
+     "core.read_gate.bias",
+     "core.write_gate.weight",
+     "core.write_gate.bias",
+     "core.write_delta.weight",
+     "core.pool_query.weight",
+     "core.pool_state.weight",
+     "core.read_payload.weight",
+     "core.state_payload.weight",
+     "core.output.weight",
+     "token_embedding.weight",
+     "position_embedding.weight",
+     "lm_head.weight"
+    ],
+    "nonzero_grad_parameters": [
+     "lm_head.bias"
+    ],
+    "exact_zero_nodes": [
+     "core.position_scores",
+     "core.position_weights",
+     "core.pair_scores",
+     "core.selected_scores",
+     "core.selected_weights",
+     "core.pool_weights"
+    ]
+   }
+  },
+  {
+   "case": "lm05_lm_all_padding",
+   "file": "lm.json",
+   "model": "lm",
+   "config": {
+    "input_width": 2,
+    "width": 2,
+    "slots": 1,
+    "pair_cap": 2,
+    "max_tokens": 4
+   },
+   "causal": true,
+   "node_aliases": {
+    "core.pair_gate": "core.pair_gate",
+    "core.pair_scores": "core.pair_scores",
+    "core.pool_weights": "core.pool_weights",
+    "core.position_scores": "core.position_scores",
+    "core.position_weights": "core.position_weights",
+    "core.selected_indices": "core.selected_indices",
+    "core.selected_scores": "core.selected_scores",
+    "core.selected_valid": "core.selected_valid",
+    "core.selected_weights": "core.selected_weights",
+    "logits": "logits"
+   },
+   "expect": {
+    "error": {
+     "kind": "ValueError",
+     "message": "next-token loss requires at least one adjacent valid pair"
+    }
+   }
+  }
+ ]
+}

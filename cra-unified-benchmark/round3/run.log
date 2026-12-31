@@ -1,0 +1,13 @@
+    Finished `release` profile [optimized] target(s) in 0.31s
+val 101 feedback
+val 101 compute
+val 211 feedback
+val 211 compute
+val 307 feedback
+val 307 compute
+test 101 feedback
+test 101 compute
+test 211 feedback
+test 211 compute
+test 307 feedback
+test 307 compute

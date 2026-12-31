@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · **English**　|　[V2 report (Chinese)](experiments/verification/cra-native-training-v2/README.md) · [Rust core](crates/cra-general/) · [Apache 2.0](LICENSE)
 
+[CRA-UCB V1 · Three development rounds and reproduction](cra-unified-benchmark/README.md#english) · [T6–T7 results (Chinese)](cra-unified-benchmark/round3/README.md)
+
 AstralLight-CRA is a Rust research project on general cognitive architectures. Can a model form connections from experience, use them in its next computation, and revise the way it computes when new evidence arrives? We study these questions through mathematics and synthetic symbolic worlds.
 
 ## CRA N stable research snapshot · `cra-n-stable`

@@ -2,6 +2,8 @@
 
 **简体中文** · [English](README.en.md)　|　[V2 实验报告](experiments/verification/cra-native-training-v2/README.md) · [Rust 核心](crates/cra-general/) · [Apache 2.0](LICENSE)
 
+[CRA-UCB V1 · 三轮开发实验与复核](cra-unified-benchmark/README.md) · [T6–T7 结构扩展与证据边界](cra-unified-benchmark/round3/README.md)
+
 AstralLight-CRA 是一个用 Rust 实现的通用认知架构研究项目。我们想知道，模型能否从经历中建立关联，在下一次推理中用到这些关联，并在新证据出现时调整自己的计算过程。数学和人工符号世界是目前的验证环境。
 
 ## CRA N 稳定研究版 · `cra-n-stable`

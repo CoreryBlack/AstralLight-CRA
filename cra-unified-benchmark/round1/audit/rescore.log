@@ -1,0 +1,4 @@
+   Compiling cra-ucb v1.0.0 (/Users/coreryblack/Code/cra-unified-benchmark/round1)
+    Finished `release` profile [optimized] target(s) in 1.32s
+distinct_tasks=45 identical_checkpoints=3141 replicated_predictions=42336 inference_overruns=0 changed_compute_cuts=3/126
+All scores, traces and counterfactuals reproduced.
