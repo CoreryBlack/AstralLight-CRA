@@ -4,6 +4,17 @@
 
 AstralLight-CRA is a Rust research project on general cognitive architectures. Can a model form connections from experience, use them in its next computation, and revise the way it computes when new evidence arrives? We study these questions through mathematics and synthetic symbolic worlds.
 
+## CRA N stable research snapshot · `cra-n-stable`
+
+[Report and reproduction instructions (Chinese)](experiments/verification/cra-novelty-v1/README.md) · [Operation discovery](crates/cra-general/src/reversible/fold/circuit/morph/novelty.rs) · [Paired records](experiments/verification/cra-novelty-v1/results.jsonl)
+
+N keeps 8,478 neural parameters frozen and stores operation graphs derived from failures at runtime. Each of three individuals passed 522 of 558 groups across 31 synthetic task families. No group passed in the absolute-value or three-condition families. The V2 working memory baseline follows below.
+
+```sh
+cargo fetch --locked
+bash experiments/verification/cra-novelty-v1/run.sh experiments/runs/cra-n-replay
+```
+
 ## A worked example
 
 The model computes three intermediate results. Only later does it learn which one it needs. This example comes from the [recorded V2 predictions](experiments/verification/cra-native-training-v2/results.json) for seed 211, under `first_case`. Arithmetic wraps around the numbers 0 through 7, so subtracting 1 from 0 gives 7.

@@ -221,6 +221,7 @@ fn validate_feedback_seen_mask(feedback_seen: &Mask, valid: &Mask) -> Result<()>
 /// core layers.
 #[derive(Debug, Clone)]
 pub struct GeneralCraLm {
+    event_default: working::WorkingMode,
     evolution: Evolution,
     config: LmConfig,
     layer_count: usize,
@@ -281,6 +282,7 @@ impl GeneralCraLm {
         }
         weights.validate_lm_with_layers(&config, layer_count)?;
         Ok(Self {
+            event_default: working::WorkingMode::Learned,
             evolution: Evolution::default(),
             config,
             layer_count,

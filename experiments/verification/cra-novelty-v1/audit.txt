@@ -1,0 +1,57 @@
+seed failures methods control bytes 101 16 2 0 2125
+nodes [2, 2, 2, 2]
+nodes [2, 2, 2, 2]
+seed failures methods control bytes 211 16 2 0 2125
+nodes [2, 2, 2, 2]
+nodes [2, 2, 2, 2]
+seed failures methods control bytes 307 16 2 0 2125
+nodes [2, 2, 2, 2]
+nodes [2, 2, 2, 2]
+tasks arm total full issued_wrong abstain correct_points total_points
+all N 1674 1566 43 65 102705 107136
+challenge signed true_accept true_reject altered_reject altered_accept total_each 102810 166 102976 0 102976
+all Direct 1674 1566 7 101 100626 107136
+all Mixed 1674 1566 15 93 101078 107136
+all NoCheck 1674 1566 108 0 103680 107136
+all Disjoint 1674 1188 43 443 78513 107136
+all Raw 1674 0 0 1674 0 107136
+all Flat 1674 0 0 1674 0 107136
+all Shuffled 1674 0 0 1674 0 107136
+composition N 1566 1566 0 0 100224 100224
+challenge signed true_accept true_reject altered_reject altered_accept total_each 100224 0 100224 0 100224
+composition Direct 1566 1566 0 0 100224 100224
+composition Mixed 1566 1566 0 0 100224 100224
+composition NoCheck 1566 1566 0 0 100224 100224
+composition Disjoint 1566 1188 0 378 76032 100224
+composition Raw 1566 0 0 1566 0 100224
+composition Flat 1566 0 0 1566 0 100224
+composition Shuffled 1566 0 0 1566 0 100224
+new N 216 216 0 0 13824 13824
+challenge signed true_accept true_reject altered_reject altered_accept total_each 13824 0 13824 0 13824
+new Direct 216 216 0 0 13824 13824
+new Mixed 216 216 0 0 13824 13824
+new NoCheck 216 216 0 0 13824 13824
+new Disjoint 216 108 0 108 6912 13824
+new Raw 216 0 0 216 0 13824
+new Flat 216 0 0 216 0 13824
+new Shuffled 216 0 0 216 0 13824
+abs N 54 0 0 54 0 3456
+challenge signed true_accept true_reject altered_reject altered_accept total_each 0 0 0 0 0
+abs Direct 54 0 0 54 0 3456
+abs Mixed 54 0 0 54 0 3456
+abs NoCheck 54 0 54 0 339 3456
+abs Disjoint 54 0 0 54 0 3456
+abs Raw 54 0 0 54 0 3456
+abs Flat 54 0 0 54 0 3456
+abs Shuffled 54 0 0 54 0 3456
+conditional N 54 0 43 11 2481 3456
+challenge signed true_accept true_reject altered_reject altered_accept total_each 2586 166 2752 0 2752
+conditional Direct 54 0 7 47 402 3456
+conditional Mixed 54 0 15 39 854 3456
+conditional NoCheck 54 0 54 0 3117 3456
+conditional Disjoint 54 0 43 11 2481 3456
+conditional Raw 54 0 0 54 0 3456
+conditional Flat 54 0 0 54 0 3456
+conditional Shuffled 54 0 0 54 0 3456
+fresh8 10907 18432
+fresh32 10847 18432

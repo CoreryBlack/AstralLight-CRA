@@ -17,6 +17,7 @@ mod kv;
 mod lag;
 mod loss;
 pub use loss::PairLoss;
+pub mod observation;
 pub mod planning;
 pub use knowledge::Knowledge;
 mod direct;

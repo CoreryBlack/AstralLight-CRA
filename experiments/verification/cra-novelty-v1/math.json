@@ -1,0 +1,146 @@
+{
+  "full": {
+    "n": 7341,
+    "answered": 7341,
+    "correct": 7341,
+    "steps": 40177,
+    "hit": 40177,
+    "plan": 7341,
+    "full": 7341
+  },
+  "101": {
+    "n": 2447,
+    "answered": 2447,
+    "correct": 2447,
+    "steps": 13393,
+    "hit": 13393,
+    "plan": 2447,
+    "full": 2447
+  },
+  "A": {
+    "n": 4269,
+    "answered": 4269,
+    "correct": 4269,
+    "steps": 24817,
+    "hit": 24817,
+    "plan": 4269,
+    "full": 4269
+  },
+  "other": {
+    "n": 6891,
+    "answered": 6891,
+    "correct": 6891,
+    "steps": 38521,
+    "hit": 38521,
+    "plan": 6891,
+    "full": 6891
+  },
+  "serial": {
+    "n": 7341,
+    "answered": 7341,
+    "correct": 3193,
+    "steps": 40177,
+    "hit": 24475,
+    "plan": 3088,
+    "full": 3088
+  },
+  "permute": {
+    "n": 7341,
+    "answered": 7278,
+    "correct": 15,
+    "steps": 40177,
+    "hit": 936,
+    "plan": 7278,
+    "full": 0
+  },
+  "no_wrap": {
+    "n": 7341,
+    "answered": 1746,
+    "correct": 1746,
+    "steps": 40177,
+    "hit": 7848,
+    "plan": 1746,
+    "full": 1746
+  },
+  "no_contact": {
+    "n": 7341,
+    "answered": 6861,
+    "correct": 6861,
+    "steps": 40177,
+    "hit": 38416,
+    "plan": 6861,
+    "full": 6861
+  },
+  "no_series": {
+    "n": 7341,
+    "answered": 6891,
+    "correct": 6891,
+    "steps": 40177,
+    "hit": 38521,
+    "plan": 6891,
+    "full": 6891
+  },
+  "no_transition": {
+    "n": 7341,
+    "answered": 7341,
+    "correct": 6893,
+    "steps": 40177,
+    "hit": 38832,
+    "plan": 7341,
+    "full": 6893
+  },
+  "identity": {
+    "n": 7341,
+    "answered": 7341,
+    "correct": 7341,
+    "steps": 40177,
+    "hit": 40177,
+    "plan": 7341,
+    "full": 7341
+  },
+  "B": {
+    "n": 1536,
+    "answered": 1536,
+    "correct": 1536,
+    "steps": 7680,
+    "hit": 7680,
+    "plan": 1536,
+    "full": 1536
+  },
+  "C": {
+    "n": 1536,
+    "answered": 1536,
+    "correct": 1536,
+    "steps": 7680,
+    "hit": 7680,
+    "plan": 1536,
+    "full": 1536
+  },
+  "power": {
+    "n": 450,
+    "answered": 450,
+    "correct": 450,
+    "steps": 1656,
+    "hit": 1656,
+    "plan": 450,
+    "full": 450
+  },
+  "211": {
+    "n": 2446,
+    "answered": 2446,
+    "correct": 2446,
+    "steps": 13381,
+    "hit": 13381,
+    "plan": 2446,
+    "full": 2446
+  },
+  "307": {
+    "n": 2448,
+    "answered": 2448,
+    "correct": 2448,
+    "steps": 13403,
+    "hit": 13403,
+    "plan": 2448,
+    "full": 2448
+  }
+}

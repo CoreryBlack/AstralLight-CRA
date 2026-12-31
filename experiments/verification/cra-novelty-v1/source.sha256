@@ -1,0 +1,9 @@
+ae1d44cf8860eb0013b7c5a4b1ee101a78f7880808e46af50d94ad0efc0f6058  crates/cra-general/src/reversible/fold/circuit/morph/novelty.rs
+7372c37f15d176f9f73c583cae1ea1907eb0db32aea182f2260a28e3ec522ad0  crates/cra-general/examples/novelty.rs
+af1d5094091ec4d964c4bcb740487df13f83f1f8b18457bc46793f4adc629923  crates/cra-general/src/reversible/fold/circuit/morph.rs
+953e1a7091ce73518df14625f0116f163e6e350966aaf0a41c3c30c7da25cd32  experiments/verification/cra-novelty-v1/archive-101.json
+dea72e37c9235419b1974cbd31f015d5db7f4d54057a572101647225ac6b5f44  experiments/verification/cra-novelty-v1/archive-211.json
+7f5075dd4baa7926898df6191f0edddd2d9dceb70c437fcef96cec02b8f7191b  experiments/verification/cra-novelty-v1/archive-307.json
+358a8ec2936bdea956f2d49f2c81b149daca5a99d6910d294f0e0f572bfcf370  experiments/verification/cra-novelty-v1/baseline/state-101.ckpt
+612f7cee8496ebe82fc78cc7daed433f75717f4fabd6ab5e79530a10693a3af0  experiments/verification/cra-novelty-v1/baseline/state-211.ckpt
+54705e1ee56e2749644c82526a5cb44f167ce4365fa0b73203bee679f316ec7f  experiments/verification/cra-novelty-v1/baseline/state-307.ckpt

@@ -4,6 +4,17 @@
 
 AstralLight-CRA 是一个用 Rust 实现的通用认知架构研究项目。我们想知道，模型能否从经历中建立关联，在下一次推理中用到这些关联，并在新证据出现时调整自己的计算过程。数学和人工符号世界是目前的验证环境。
 
+## CRA N 稳定研究版 · `cra-n-stable`
+
+[实验报告与复现说明](experiments/verification/cra-novelty-v1/README.md) · [操作生成](crates/cra-general/src/reversible/fold/circuit/morph/novelty.rs) · [逐组记录](experiments/verification/cra-novelty-v1/results.jsonl)
+
+这一版冻结 8,478 个神经参数，在运行时从失败经历中形成并保存操作图。三个个体在 31 类合成任务中各通过 522/558 组。含绝对值和三重条件的两类任务仍未整组通过。下文保留 V2 工作记忆基线。
+
+```sh
+cargo fetch --locked
+bash experiments/verification/cra-novelty-v1/run.sh experiments/runs/cra-n-replay
+```
+
 ## 先看一道题
 
 模型先算出三个中间结果，直到几步之后才知道要用哪一个。下面这组题来自 V2 的[实际预测记录](experiments/verification/cra-native-training-v2/results.json)（种子 211，`first_case`）。运算在 0 到 7 之间循环，所以 0 减 1 等于 7。

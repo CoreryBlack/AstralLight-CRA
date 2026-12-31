@@ -592,6 +592,58 @@ impl Trainer {
         Ok(learner)
     }
 
+    /// Binary action policy gradient from a sampled action and its scalar
+    /// consequence. No correct answer, memory label or alternative reward.
+    pub fn act_and_learn<F: FnOnce(&[u32]) -> Vec<f64>>(
+        &mut self,
+        batch: &crate::lm::working::EventBatch,
+        mode: crate::lm::working::WorkingMode,
+        actions: [u32; 2],
+        draws: &[f64],
+        lr: f64,
+        feedback: F,
+    ) -> Result<Vec<u32>> {
+        self.reject_cpu_update_with_device_optimizer()?;
+        validate_lr(lr)?;
+        let n = self.model.config().vocab_size;
+        if actions[0] == actions[1]
+            || actions.iter().any(|&a| a as usize >= n)
+            || draws.iter().any(|x| !(0.0..1.0).contains(x))
+            || batch.steps.first().map(Vec::len) != Some(draws.len())
+        {
+            return Err(Error::Value("invalid action batch".into()));
+        }
+        let f = self
+            .model
+            .forward_events(batch, crate::core::evolution::ReadMode::Full, mode)?;
+        let [a, b] = actions.map(|i| i as usize);
+        let ps = f
+            .logits()
+            .data()
+            .chunks_exact(n)
+            .map(|r| 1. / (1. + (r[b] - r[a]).exp()))
+            .collect::<Vec<_>>();
+        let chosen = ps
+            .iter()
+            .zip(draws)
+            .map(|(p, d)| actions[usize::from(d >= p)])
+            .collect::<Vec<_>>();
+        let rewards = feedback(&chosen);
+        if rewards.len() != chosen.len() {
+            return Err(Error::Shape("feedback count".into()));
+        }
+        let mut grad = vec![0.; n * draws.len()];
+        for (i, r) in rewards.into_iter().enumerate() {
+            let g = r * (ps[i] - f64::from(chosen[i] == actions[0])) / draws.len() as f64;
+            grad[i * n + a] = g;
+            grad[i * n + b] = -g;
+        }
+        let gradients = f.action_gradient(grad)?;
+        self.optimizer
+            .step_linked(lr, &gradients, self.model.weights_mut())?;
+        Ok(chosen)
+    }
+
     /// One terminal label per stream. Backpropagate across every event and
     /// its token encoding, never across the construction of the support state.
     pub fn train_events(
@@ -1918,6 +1970,37 @@ mod tests {
         }
     }
 
+    #[test]
+    fn terminal_action_feedback_is_signed_and_validated() -> crate::Result<()> {
+        use crate::{
+            core::evolution::ReadMode,
+            lm::working::{EventBatch, WorkingMode},
+        };
+        let m = GeneralCraLm::fresh(10, 6, 5, 31)?;
+        let batch = EventBatch {
+            events: TokenBatch::from_i64(vec![3, 1], vec![2, 3, 4], None)?,
+            steps: vec![vec![0], vec![1], vec![2]],
+        };
+        let mode = WorkingMode::Adaptive;
+        let margin = |m: &GeneralCraLm| -> crate::Result<f64> {
+            let f = m.forward_events(&batch, ReadMode::Full, mode)?;
+            Ok(f.logits().data()[1] - f.logits().data()[2])
+        };
+        for reward in [-1., 1.] {
+            let mut t = Trainer::new(m.clone(), train_config(1e-5))?;
+            for bad in [vec![], vec![f64::NAN]] {
+                assert!(
+                    t.act_and_learn(&batch, mode, [1, 2], &[0.], 1e-5, |_| bad)
+                        .is_err()
+                );
+                assert_eq!(t.step_count(), 0);
+            }
+            let chosen = t.act_and_learn(&batch, mode, [1, 2], &[0.], 1e-5, |_| vec![reward])?;
+            assert_eq!(chosen, [1]);
+            assert!((margin(t.model())? - margin(&m)?) * reward > 0.);
+        }
+        Ok(())
+    }
     fn tiny_config() -> LmConfig {
         LmConfig::new(4, 2, 1, 1, 4).expect("valid tiny configuration")
     }

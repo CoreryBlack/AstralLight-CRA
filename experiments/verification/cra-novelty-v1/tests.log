@@ -1,0 +1,4 @@
+test reversible::fold::circuit::morph::novelty::tests::a_surviving_explanation_prevents_growth ... ok
+test reversible::fold::circuit::morph::novelty::tests::failed_probe_never_commits_partial_methods ... ok
+test reversible::fold::circuit::morph::novelty::tests::recovered_methods_survive_channel_reordering_and_reload ... ok
+test result: ok. 604 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 1.60s

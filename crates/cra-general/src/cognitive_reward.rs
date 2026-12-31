@@ -22,3 +22,5 @@ pub fn conditional_terminal_reward(outcome: &SelectedOutcome) -> f64 {
         1.0 - outcome.objective_with_interaction_cost / CONDITIONAL_WORK_REWARD_SCALE
     }
 }
+
+pub mod outcomes;

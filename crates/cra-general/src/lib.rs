@@ -112,6 +112,9 @@ pub mod select;
 pub mod tape;
 pub mod tensor;
 pub mod train;
+pub mod reuse;
+pub mod review;
+pub mod reversible;
 pub mod transformer;
 pub mod weights;
 
