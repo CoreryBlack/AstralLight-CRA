@@ -1,0 +1,21 @@
+PASS 339926741 resume 43 unchanged records among 45
+PASS 339926741 exact 83 unchanged records among 84
+PASS 339926741 current_a 50 unchanged records among 84
+PASS 339926741 current_b 56 unchanged records among 84
+PASS 339926741 future 63 unchanged records among 84
+PASS changed prefix rejected 339926741
+independent 339926741 matches 83
+PASS 2394384490 resume 43 unchanged records among 45
+PASS 2394384490 exact 83 unchanged records among 84
+PASS 2394384490 current_a 50 unchanged records among 84
+PASS 2394384490 current_b 56 unchanged records among 84
+PASS 2394384490 future 63 unchanged records among 84
+PASS changed prefix rejected 2394384490
+independent 2394384490 matches 83
+PASS 1941500271 resume 43 unchanged records among 45
+PASS 1941500271 exact 83 unchanged records among 84
+PASS 1941500271 current_a 50 unchanged records among 84
+PASS 1941500271 current_b 56 unchanged records among 84
+PASS 1941500271 future 63 unchanged records among 84
+PASS changed prefix rejected 1941500271
+independent 1941500271 matches 83

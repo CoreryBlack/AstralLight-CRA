@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>同一道题为什么会先对后错 · CRA 008</title>
+<style>
+:root{color-scheme:light;--ink:#102e2a;--muted:#516763;--border:#cfdfd8;--green:#076453;--teal:#0d8071;--red:#a6361d;--paper:#fcfdfb;--wash:#f1f5f1;--bg:#f3f5f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:15px/1.65 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft Yahei',sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1200px;margin:auto;padding:26px 36px 46px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3.3vw,37px);font-weight:650;line-height:1.3;letter-spacing:-.04em}
+h2{font-size:20px;letter-spacing:-.015em;line-height:1.45}a{color:var(--green);text-underline-offset:4px}
+small,footer,.subtitle,.caption,label{font-size:13px;color:var(--muted)}.subtitle{font-size:15px;max-width:780px;margin-top:9px}
+header,nav,.bar,.headline,.menu,.choices,.actions,.each,.badge,.key{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.bar,.headline,.each{justify-content:space-between}
+header{padding-bottom:12px;border-bottom:1px solid var(--border);font-size:13px}nav{gap:22px}
+.eyebrow{font:600 12px/1.6 ui-monospace,SFMono-Regular,monospace;letter-spacing:.09em;color:var(--muted)}
+.headline{padding:27px 0 19px;align-items:flex-start}.menu{gap:8px}.menu label{display:flex;flex-direction:column;gap:4px}
+select,button,input{font:inherit;accent-color:var(--green);color:inherit}select,button{border:1px solid var(--border);border-radius:8px;background:white;font-weight:550;font-size:14px;color:var(--ink);min-height:36px;padding:6px 12px;cursor:pointer}
+:focus-visible{outline:3px solid #6793bf;outline-offset:2px}button:not(:disabled):hover{background:#f0f6f3;border-color:#79aaa2}
+button:disabled{opacity:.43;cursor:default}.dark button{border-color:#52706c;background:#254744;color:white}
+.dark button:not(:disabled):hover{background:#345852}
+.dark button.execute{background:#ceefc7;color:var(--ink);min-width:86px;border-color:transparent}
+.dark button.execute:hover{background:#dff8db}
+.dark{color:#fbfffb;border:1px solid #143f3a;border-radius:18px;padding:22px 25px 18px;background:#103c38;box-shadow:0 3px 11px #133d3611}
+.dark .eyebrow,.dark small,.dark .caption{color:#c1dcd6}.dark .actions{gap:6px}
+.dark h2{font-size:22px;font-weight:600}.counter{font:600 26px/1.4 ui-monospace,monospace;color:#d4f0c0}
+.dark .tot{font:500 16px/1.4 ui-monospace,monospace;color:#d7e2e0}
+.dark .bar{margin-bottom:15px}.strip{display:grid;grid-template-columns:136px 1fr;gap:14px;align-items:center;margin-bottom:9px}
+.stroke{position:relative;min-width:0;overflow:hidden;border-radius:3px;line-height:0}.strip svg{width:100%;display:block;overflow:hidden;cursor:crosshair}
+.strip span{font-size:14px}.range{width:100%;margin:0;cursor:pointer;accent-color:#d0edb9}
+.tick{position:absolute;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 0 1px #1d3932;pointer-events:none}
+.key{gap:17px;justify-content:end;line-height:1.5}.key b{font-weight:500;display:inline-flex;align-items:center;gap:6px}.key i{background:#7edabc;display:inline-block;width:9px;height:9px;border-radius:2px}.key b+b i{background:#f7a079}.key b+b+b i{background:#fff}
+.readers{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
+article,section.sheet{border:1px solid var(--border);border-radius:16px;padding:19px 23px 18px;background:var(--paper)}
+.equation{display:flex;align-items:center;gap:12px;font:600 clamp(24px,2.6vw,32px)/1.4 ui-monospace,SFMono-Regular,monospace;letter-spacing:-.05em}
+.tag{font-size:13px;background:#e2f4e9;color:var(--green);padding:4px 10px;border-radius:6px;font-weight:600;line-height:1.55}
+.good{color:var(--green)}.bad{color:var(--red)}.bad .tag{color:var(--red);background:#f8e6dd}
+.steps{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:14px 0}
+.unit{background:var(--wash);padding:10px 13px;border-radius:9px;display:flex;flex-direction:column;gap:2px}
+.unit b{font-size:17px;line-height:1.4;font-weight:600}.unit small{font-size:12px}.arrow{font-size:18px;color:var(--muted)}
+.exampleinfo{padding:8px 0 13px;border-bottom:1px solid var(--border);font-size:14px}
+details{margin-top:10px}summary{color:var(--green);cursor:pointer;font-size:14px;font-weight:550}details p{margin-top:5px;font-size:13px;color:var(--muted)}
+.rows{margin-top:8px}.rows>div{display:flex;gap:12px;justify-content:space-between;border-top:1px solid #e5ede9;padding:5px 0;font-size:13px}
+.rows b{font-family:ui-monospace,monospace;font-weight:500;display:block;text-align:right}.jump{font-size:12px;padding:3px 7px;min-height:28px}
+.sheet{margin:14px 0}.caption{line-height:1.6}.sheet .bar{margin:0 0 8px}
+.exams{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:5px;margin:14px 0 7px}.exams button{padding:7px;font-size:13px;border:1px solid transparent;background:var(--wash)}
+.exams button[aria-pressed=true]{background:#e0eee7;border-color:#17806e;color:var(--green)}
+.metric{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:14px;margin:15px 0 3px}.metric>div{border-left:2px solid #bdd9cf;padding:0 10px}.metric b{display:block;font-size:23px;line-height:1.4;font-weight:600}
+.metric span{font-size:13px;color:var(--muted)}
+footer{padding-top:4px}footer p+p{margin:7px 0 0}
+@media(max-width:840px){
+ main{padding:20px}.dark{padding:18px}.readers{grid-template-columns:1fr}.headline{padding:20px 0 16px}
+ .strip{grid-template-columns:99px minmax(0,1fr);gap:9px}.strip span{font-size:13px}.metric{grid-template-columns:1fr 1fr;row-gap:12px}
+ .exams{grid-template-columns:repeat(5,minmax(0,1fr))}.dark .actions{row-gap:7px}.dark button{padding:5px 10px}
+}
+@media(max-width:510px){
+ body{font-size:14px}main{padding:14px 12px 30px}header{gap:5px}.headline{gap:14px}
+ .dark{border-radius:13px;padding:14px}.dark h2{font-size:17px}.dark .bar{margin-bottom:12px;gap:9px}
+ .dark button.execute{min-width:64px}.dark button{padding:5px 7px;font-size:13px;min-height:32px}
+ .dark .actions{gap:4px}.strip{grid-template-columns:81px minmax(0,1fr);gap:7px}.strip span{font-size:12px}
+ .key{justify-content:start;gap:12px}.key b{font-size:12px}article,section.sheet{padding:14px;border-radius:12px}
+ .equation{gap:9px;font-size:23px}.each{gap:6px}.metric b{font-size:19px}.metric span{font-size:12px}
+ .unit{padding:9px}.steps{gap:7px;margin:12px 0 7px}.unit b{font-size:15px}.menu{width:100%}.menu select{font-size:14px}
+ .subtitle{font-size:14px}h2{font-size:18px}.headline{padding-top:19px}.tag{padding:3px 6px}nav{gap:15px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span class="eyebrow">CRA / 008 &nbsp;·&nbsp; LEARNING DYNAMICS</span>
+<nav><a href="explorer.html">结构选择</a><a href="TAIL.md">复习分析</a><a href="FINDINGS.md">研究结论</a></nav></header>
+<div class="headline">
+<div><h1>交换加数，答案会变吗？</h1><p class="subtitle">同一个 CRA 在最后一轮选图之后继续复习。沿着每次真实更新，看它对两道题的回答。</p></div>
+<div class="menu">
+<label>独立批次<select id="group" aria-label="独立批次"></select></label>
+<label>训练个体<select id="person" aria-label="训练个体"></select></label>
+</div></div>
+<section class="dark" aria-label="训练轨迹">
+<div class="bar">
+<div><div class="eyebrow">等计算预算 · 双运算 · 末段更新</div><div><span class="counter" id="now"></span><span class="tot" id="total"></span></div></div>
+<div class="actions"><button class="execute" id="play">播放</button><button id="prev">上一步</button><button id="next">下一步</button><button id="back">上次变化</button><button id="forward">下次变化</button></div>
+</div>
+<div class="strip"><span>局部题答对<br><strong id="correct"></strong> / 400</span><div class="stroke" id="curve"></div></div>
+<div class="strip"><span>06 ＋ 03</span><div class="stroke" id="track0"></div></div>
+<div class="strip"><span>03 ＋ 06</span><div class="stroke" id="track1"></div></div>
+<div class="strip"><span>第 0 步起</span><input aria-label="选择复习步数" id="step" class="range" type="range" min="0" max="10" step="1"></div>
+<div class="bar" style="margin-bottom:0"><small id="minmax"></small><div class="key"><b><i></i>答对</b><b><i></i>答错</b><b><i></i>当前位置</b></div></div>
+</section>
+<div class="readers"><article id="p0"></article><article id="p1"></article></div>
+<section class="sheet">
+<div class="bar"><h2>短题答对，长题也会对吗？</h2><div class="caption" id="snap"></div></div>
+<p class="caption">完整试卷只在下方九个时点重测。选择某个时点可跳到准确的更新步。其余位置显示此前最近一次实测，不补点。</p>
+<div class="exams" id="exams"></div>
+<div id="metrics" class="metric"></div>
+</section>
+<footer>
+<p id="story"></p>
+<p>读法　先看个位输出和状态码。下一位会读到这一码。编码由模型学习，状态码 1 的含义要结合当前模型与输入判断。每条色带含全部更新，像素有限时窄条会混色，拖动滑杆或逐步查看即为原始结果。</p>
+<p>资料　CRA 008 的补充检查，训练、超参数、模型选择和原有验收均已冻结。400 条局部题用来找反例，不参与排名。历史读数来自已经核对原始权重和末次输出的独立进程，当前页面只回放已测数据。<a href="LOCAL.md">探针说明</a> · <a href="COMPONENTS.md">分项检查</a></p>
+</footer>
+</main>
+<script>
+'use strict';
+const archive=/*SERIES*/;
+const $=k=>document.getElementById(k);
+const groupName={main:'主检验',replica:'独立复核',dev:'开发组'};
+const groups=[...new Set(archive.map(a=>a.h))];
+const option=(v,k)=>new Option(k,v);
+const int2=n=>String(n).padStart(2,'0');
+const val=n=>n===0?'0':((Math.abs(n)<0.001||Math.abs(n)>1e3)?n.toExponential(3):String(+n.toPrecision(5)));
+const plus=n=>(n>0?'+':'')+val(n);
+let p,i=0,timer=0,changes,refs;
+for(let h of groups)$('group').add(option(h,groupName[h]));
+function selectBatch(){
+ const group=$('group').value,arr=archive.filter(q=>q.h===group);
+ $('person').replaceChildren();
+ arr.forEach((q,index)=>$('person').add(option(q.seed,int2(index+1)+'  ·  '+q.seed)));
+ choose();
+}
+function bar(k,d,n,h){
+ let el=$(k),svg='<svg height="'+h+'" viewBox="0 0 '+n+' '+h+'" preserveAspectRatio="none" aria-hidden="true">'+d+'</svg>';
+ el.innerHTML=svg+'<div class="tick"></div>';
+ el.onclick=e=>{let r=el.getBoundingClientRect();jump(Math.floor((e.clientX-r.left)*n/r.width))};
+}
+function panelAt(panel,j){
+ const v='a'+j+'-',t0=int2(panel.a),t1=int2(panel.b),direction=t0+' + '+t1;
+ const rate=(100*panel.hits/(p.n+1)).toFixed(1),q=$('p'+j);
+ q.innerHTML='<div class="each" id="'+v+'row"><div class="equation"><span style="color:var(--ink)">'+direction+' =</span><strong id="'+v+'result"></strong></div><span class="tag" id="'+v+'words"></span></div>'+
+ '<div class="steps"><div class="unit"><small>① 个位读到 '+panel.a+'、'+panel.b+'</small><b id="'+v+'low"></b></div><span class="arrow">→</span><div class="unit"><small id="'+v+'second"></small><b id="'+v+'high"></b></div></div>'+
+ '<div class="each exampleinfo"><span>'+panel.changes.length+' 次对错变化 · '+rate+'% 时点答对</span><button class="jump" id="'+v+'event">跳到首次答错</button></div>'+
+ '<details><summary>查看个位的模型读数</summary><div class="rows" id="'+v+'data"></div><p>符号差为正确数字 9 的得分减去其他数字的最高分。正值支持 9。原始得分及差值为近似显示，未经概率归一化。状态码直接取自当前步第二个端口。</p></details>'+
+ '<p class="caption" style="margin-top:9px">'+(panel.hold?'个位输入组合在训练中留出':'个位输入组合在允许训练的范围内')+'</p>';
+ let first=panel.logs.findIndex(x=>x[0]!==9);
+ $(v+'event').disabled=first===-1;
+ if(first===-1)$(v+'event').textContent='全程答对';
+ $(v+'event').onclick=()=>jump(first);
+}
+function setBoard(){
+ let n=p.n+1,lo=Math.max(0,Math.min(...p.steps)-2),hi=400;
+ let pts=p.steps.map((s,t)=>(t+.5)+','+(4+49*(hi-s)/(hi-lo)).toFixed(2)).join(' ');
+ bar('curve','<rect width="'+n+'" height="58" fill="#1e524e"/><polyline points="'+pts+'" fill="none" stroke="#d5ffdc" stroke-width="1.5" vector-effect="non-scaling-stroke"/>',n,58);
+ $('minmax').textContent='上图纵轴 '+lo+'–400 题 · 共 '+n+' 个实测时点';
+ p.panels.forEach((q,j)=>{
+   let marks=[0,...q.changes,n],d='';
+   for(let r=0;r<marks.length-1;r++){
+     let x=marks[r],end=marks[r+1],v=q.logs[x][0]===9;
+     d+='<rect x="'+x+'" width="'+(end-x)+'" height="14" fill="'+(v?'#7edabc':'#f7a079')+'"/>';
+   }
+   bar('track'+j,d,n,14);panelAt(q,j);
+ });
+ let q=$('exams');q.replaceChildren();
+ for(let mark of p.markers){let t=document.createElement('button');t.textContent=mark[0]+' 步';t.onclick=()=>jump(mark[0]);q.append(t)}
+}
+function show(q,j){
+ let [ans,c,next,diff,q0,q1,comp,high,other]=q.logs[i],v='a'+j+'-',good=ans===9;
+ $(v+'result').textContent=int2(ans);
+ $(v+'row').className='each '+(good?'good':'bad');
+ $(v+'words').textContent=good?'✓ 正确':'参考答案 09';
+ $(v+'low').textContent='写 '+ans%10+' · 传 '+c;
+ $(v+'second').textContent='② 十位读 0、0 和 '+c;
+ $(v+'high').textContent='写 '+Math.floor(ans/10)+' · 传 '+next;
+ if($(v+'data').parentNode.open)
+  $(v+'data').innerHTML=[
+    ['输入码 · 情境 / 左 / 右 / 状态',[...q.codes,0].join(' / ')],
+    ['最高 · 数字 '+ans%10+'（码 '+p.glyph[ans%10]+'）',val(high)],['次高 · 数字 '+comp,val(other)],
+    ['符号差 · 数字 9',plus(diff)],['状态 0 / 1',val(q0)+' / '+val(q1)]
+   ].map(l=>'<div><span>'+l[0]+'</span><b>'+l[1]+'</b></div>').join('');
+}
+function refresh(){
+ $('step').value=i;$('now').textContent=i;$('correct').textContent=p.steps[i];
+ document.querySelectorAll('.tick').forEach(x=>x.style.left='calc('+100*(i+.5)/(p.n+1)+'% - 1px)');
+ $('prev').disabled=i===0;$('next').disabled=i===p.n;
+ $('back').disabled=!changes.some(k=>k<i);$('forward').disabled=!changes.some(k=>k>i);
+ p.panels.forEach(show);
+ let r=p.markers.filter(k=>k[0]<=i).length-1;
+ if(refs!==r){
+  refs=r;
+  let mark=p.markers[r];$('snap').textContent='以下为第 '+mark[0]+' 步实测';
+  [...$('exams').children].forEach((q,j)=>q.setAttribute('aria-pressed',String(j===r)));
+  $('metrics').innerHTML=['连续进借位 L','随机长题 X','延迟读回 R','读回后计算 CL'].map((key,j)=>{
+    let n=[144,160,160,144][j],ok=mark[j+1];
+    return '<div><span>'+key+'</span><b>'+(100*ok/n).toFixed(2)+'%</b><small>'+ok+' / '+n+' 题</small></div>';
+  }).join('');
+ }
+}
+function pause(){clearInterval(timer);timer=0;$('play').textContent='播放'}
+function jump(t){pause();i=Math.min(p.n,Math.max(0,t));refresh()}
+function choose(){
+ p=archive.find(q=>q.seed===$('person').value);
+ refs=-1;changes=[...new Set(p.panels.flatMap(q=>q.changes))].sort((a,b)=>a-b);
+ $('step').max=p.n;$('total').textContent=' / '+p.n;
+ $('story').textContent='当前个体为'+groupName[p.h]+'种子 '+p.seed+'。第 0 步表示第四轮结构选择与巩固已完成，后续没有新题反馈。符号按该个体的随机编码显示为数字。';
+ setBoard();jump(p.n);
+ document.querySelectorAll('article details').forEach(x=>x.ontoggle=()=>p.panels.forEach(show));
+}
+$('step').oninput=e=>jump(+e.target.value);
+$('back').onclick=()=>jump(changes.filter(x=>x<i).pop()??0);
+$('forward').onclick=()=>jump(changes.find(x=>x>i)??p.n);
+$('prev').onclick=()=>jump(i-1);$('next').onclick=()=>jump(i+1);
+$('group').onchange=selectBatch;$('person').onchange=choose;
+$('play').onclick=()=>{
+ if(timer){pause();return}
+ if(i===p.n)jump(0);
+ $('play').textContent='暂停';
+ timer=setInterval(()=>{if(i>=p.n){pause();return}i++;refresh();if(i===p.n)pause()},55);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+if(groups.includes('replica'))$('group').value='replica';
+selectBatch();
+</script>
+</body>
+</html>

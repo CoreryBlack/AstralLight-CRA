@@ -1,0 +1,23 @@
+Fri Jan  1 04:10:36 UTC 2027
+hw.model: Mac17,4
+hw.memsize: 17179869184
+hw.ncpu: 10
+machdep.cpu.brand_string: Apple M5
+ProductName:		macOS
+ProductVersion:		27.3.1
+BuildVersion:		26C91
+rustc 1.101.0 (4fe83d837 2026-12-22)
+binary: rustc
+commit-hash: 4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25
+commit-date: 2026-12-22
+host: aarch64-apple-darwin
+release: 1.101.0
+LLVM version: 23.1.8
+cargo 1.101.0 (6b5fa4792 2026-12-16)
+Python 3.9.6
+96f5b1827da79107d6daecdb6e9390769be48a71
+8807d16caf36f63a03d572ad51483dfb220c085e
+c96fe8f85730f3f813e61750be03f047bf5fbaae12986e59b7b6a853e8dd50ce  -
+No GPU. proc_pid_rusage(4) inside measured blocks. Max threads for formal run 6.
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   379Gi    50Gi    89%    3.0M  521M    1%   /System/Volumes/Data

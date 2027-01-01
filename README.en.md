@@ -6,6 +6,12 @@
 
 AstralLight-CRA is a Rust research project on general cognitive architectures. Can a model form connections from experience, use them in its next computation, and revise the way it computes when new evidence arrives? We study these questions through mathematics and synthetic symbolic worlds.
 
+## CRA 008 · Long-horizon structure selection
+
+[Training and direct inference](cra-n-limits/phase03-horizon/README.en.md) · [Findings in Chinese](cra-n-limits/phase03-horizon/reports/FINDINGS.md) · [Individual failures](cra-n-limits/phase03-horizon/reports/CASES.md)
+
+This standalone Rust snapshot compares short trials, longer trials, selection from personal history and Transformers using the same graph. Two cohorts of 20 seeds each confirmed noninferiority on 7 of 24 generalization comparisons at the same instruction budget. Four also met the superiority criterion. Overall parity remains unconfirmed.
+
 ## CRA N stable research snapshot · `cra-n-stable`
 
 [Report and reproduction instructions (Chinese)](experiments/verification/cra-novelty-v1/README.md) · [Operation discovery](crates/cra-general/src/reversible/fold/circuit/morph/novelty.rs) · [Paired records](experiments/verification/cra-novelty-v1/results.jsonl)

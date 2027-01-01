@@ -1,0 +1,10 @@
+seed,task,could_improve,could_harm,flat,revisions,B_conflicts,B_correct,B_ties,later_conflicts,later_correct,later_ties,end_conflicts,end_correct,end_ties,revised_L_saved,revised_L_lost,revised_X_saved,revised_X_lost,revised_R_saved,revised_R_lost,revised_CL_saved,revised_CL_lost,revised_old_L_saved,revised_old_L_lost,revised_new_Mixed_saved,revised_new_Mixed_lost
+339926741,math,0,0,1,0,0,0,0,1,0,2,0,0,4,0,0,0,0,0,0,0,0,,,,
+339926741,switch,0,1,0,0,0,0,0,0,0,2,0,0,3,,,,,0,0,,,0,0,0,0
+339926741,late,0,1,0,0,1,0,0,0,0,2,0,0,2,,,,,0,0,,,0,0,0,0
+2394384490,math,0,1,0,2,0,0,1,1,1,0,1,1,3,6,0,36,0,1,0,13,0,,,,
+2394384490,switch,0,1,0,0,0,0,0,0,0,0,0,0,3,,,,,0,0,,,0,0,0,0
+2394384490,late,0,1,0,0,0,0,0,0,0,2,0,0,3,,,,,0,0,,,0,0,0,0
+1941500271,math,0,1,0,0,0,0,0,0,0,1,0,0,3,0,0,0,0,0,0,0,0,,,,
+1941500271,switch,0,1,0,0,0,0,0,0,0,1,0,0,3,,,,,0,0,,,0,0,0,0
+1941500271,late,0,1,0,0,3,1,0,1,1,3,1,1,3,,,,,0,0,,,0,0,0,0

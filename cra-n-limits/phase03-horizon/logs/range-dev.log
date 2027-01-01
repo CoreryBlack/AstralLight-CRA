@@ -1,0 +1,19 @@
+Fri Jan  1 09:23:38 UTC 2027
+Traceback (most recent call last):
+  File "<HOME>/Code/cra-n-limits/phase03-horizon/scripts/rangeview.py", line 81, in <module>
+    for worker in workers:worker.result()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 445, in result
+    return self.__get_result()
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/_base.py", line 390, in __get_result
+    raise self._exception
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/concurrent/futures/thread.py", line 52, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "<HOME>/Code/cra-n-limits/phase03-horizon/scripts/rangeview.py", line 68, in one
+    bank=ins(ck,a,b);write(sub/'edges',bank)
+  File "<HOME>/Code/cra-n-limits/phase03-horizon/scripts/rangeview.py", line 36, in ins
+    if ans.returncode:raise RuntimeError(ans.stderr.decode())
+RuntimeError: 
+thread 'main' (16919626) panicked at src/main.rs:13:5:
+assertion failed: y.len() == 2 && y[0] < 10 && y[1] < 2
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>CRA 008 · 泛化与结构选择</title>
+<style>
+:root{color-scheme:light;--ink:#12312e;--soft:#4e6763;--accent:#007461;--line:#d8e1de;--bg:#f5f6f3;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1320px;margin:auto;padding:32px 40px 50px}header,.apart,nav,#selectors,#legend,.tip{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header,.apart{justify-content:space-between}header{padding-bottom:12px;border-bottom:1px solid var(--line)}a{color:var(--accent);text-underline-offset:3px}
+small,.cap,label{font-weight:550;font-size:13px;color:var(--soft)}.cap{font:600 12px/2 ui-monospace,monospace;letter-spacing:.06em}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.035em;line-height:1.32;margin:26px 0 7px}
+h2{font-size:20px;line-height:1.4}p{color:var(--soft);max-width:995px}.panel{background:var(--paper);border:1px solid var(--line);padding:22px 24px;border-radius:15px;margin-top:18px}
+#selectors{margin:24px 0 4px;gap:12px}#selectors label{display:flex;flex:1 1 155px;flex-direction:column;gap:4px}
+select,button{font:inherit;color:var(--ink);background:#fff;padding:8px 11px;border:1px solid #c6d4ce;border-radius:7px;cursor:pointer}select{font-size:15px;min-height:40px}
+button{font-size:13px;font-weight:550}button:focus-visible,select:focus-visible{outline:3px solid #93bcb5;outline-offset:2px}
+#legend{gap:8px;margin:20px 0 2px}#legend button{padding:5px 10px;border-radius:12px}#legend button[aria-pressed=false]{color:#526861!important;text-decoration:line-through;border-style:dashed;opacity:.65}#legend b{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+svg{width:100%;height:auto;vertical-align:top;overflow:visible}#plot{margin:9px 0 4px}.plotbox{position:relative}.tip{font-size:14px;color:var(--soft);min-height:38px;padding-top:7px;border-top:1px solid var(--line)}
+.hl{font-weight:600;color:var(--accent)}.note{font-size:13px;margin-top:12px;color:var(--soft)}.tag{background:#e4f1ed;color:#005c4e;border-radius:8px;padding:4px 10px;font-size:13px;font-weight:550}
+.scroll{overflow-x:auto;margin-top:14px}table{border-collapse:collapse;white-space:nowrap;width:100%;font-size:14px}th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e9eeeb}th,th:first-child{background:#f1f5f3;font-size:13px;color:var(--soft);font-weight:520}th:first-child,td:first-child{text-align:left;position:sticky;left:0}td:first-child{font-weight:550;background:var(--paper)}
+tr:last-child td{border-bottom:0}tr:hover td{background:#f7faf8}tr.chosen td{background:#edfaf5;color:#005444}tr td.bad{color:#9e3a3e}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}.two>.panel{min-width:0}
+#seedPicker{font-size:13px}#trialPanel p{margin-top:10px}.badge{display:inline-block;padding:3px 8px;border-radius:5px;background:#eef3f2;color:#456361;font-size:13px}footer{margin-top:24px;color:var(--soft);font-size:13px}
+@media(max-width:900px){main{padding:17px}.two{grid-template-columns:1fr;gap:0}.panel{padding:16px}.tip{font-size:12px}#selectors label{flex:1 1 135px}th,td{font-size:13px}}
+@media(max-width:500px){main{padding:12px}.panel{padding:14px 12px}header{font-size:13px}body{font-size:14px}#legend button{font-size:12px;padding:5px 7px}#selectors{gap:8px}h2{font-size:18px}}
+#branchBox{margin-top:18px;padding:18px 16px;border:1px solid var(--line);border-radius:10px;background:#fbfcfa}
+#branchBox .two{align-items:center;grid-template-columns:minmax(0,1.45fr) minmax(220px,1fr);gap:22px;margin-top:12px}
+#branchBox h3{font-size:17px;font-weight:620;margin:0}
+#branchBox .two>div{min-width:0}#branchBox strong{font-weight:640}
+#branchBox .note{margin-top:7px}#branchBox button{background:var(--paper)}
+#branchBox button[aria-pressed=true]{border-color:#006d5e;background:#006d5e;color:white}
+#branchButtons{display:flex;gap:5px;flex-wrap:wrap}#branchButtons button{padding:6px 12px}
+#branchTag{font-size:13px;color:#466862}
+#branchBox .tally{display:flex;gap:12px;justify-content:space-between;font-size:14px;font-weight:600;align-items:center;flex-wrap:wrap}
+#branchBox .baseline{color:#32629f}#branchBox .challenger{color:#a04c0f}#verdict{font-size:15px;line-height:1.65}
+#stepHits{display:grid;grid-template-columns:58px repeat(4,1fr);gap:4px;font-size:13px;text-align:center;margin-top:8px}
+#stepHits span{display:block;background:#edf3f1;border-radius:4px;padding:4px 0}
+#stepHits span:nth-child(5n+1){text-align:left;background:transparent;font-weight:600}
+#branchBox .score{font:600 12px ui-monospace,Menlo,monospace;color:var(--soft)}
+#branchBox .advice{font-size:14px}#branchBox .readout{border-top:1px solid var(--line);padding-top:11px;margin-top:14px}
+#branchBox .arrows{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-top:12px}
+#branchBox small{font-weight:500}
+@media(max-width:855px){#branchBox .two{grid-template-columns:minmax(0,1fr);gap:14px}#branchBox{padding:13px 11px}#branchButtons button{padding:5px 9px}}
+</style></head>
+<body><main>
+<header><span class="cap">CRA / 008 &nbsp;·&nbsp; GENERALIZATION</span><nav><a href="stability.html">逐步回放</a><a href="REPORT.md">研究报告</a><a href="../cfg/PREREGISTRATION.md">预登记</a><a id="source">逐种子表</a></nav></header>
+<h1>学习得快，能决定以后学得好吗？</h1>
+<p>沿着同一批个体的训练过程，比较计算结构、工作记忆和换课后的泛化。再回到同一次选择，查看两条路径继续训练后的实际差异。</p>
+<div id="selectors">
+<label>批次<select id="batch"></select></label>
+<label>资源条件<select id="budget"><option value="K">K · 相同指令上限</option><option value="F">F · 相同活动更新</option></select></label>
+<label>学习经历<select id="task"><option value="math">匿名加减法</option><option value="switch">早换课</option><option value="late">晚换课</option></select></label>
+<label>观察指标<select id="metric"></select></label>
+<label>配对个体<select id="unit"></select></label>
+</div>
+<section class="panel"><div class="apart"><h2 id="title">整题正确率</h2><span class="tag" id="population"></span></div>
+<div id="legend"></div><div class="plotbox"><svg id="plot" role="img" aria-label="六个已保存时点的正确率折线"></svg></div><div class="tip" id="tip" aria-live="polite"></div>
+<p class="note">点按图例可显隐曲线，至少保留一条。最后两次读出使用同样多的反馈，差异来自继续训练。所有曲线都是训练结束后在同一套未标注题上的独立读出，曲线中的测试结果不反馈给模型。</p>
+<div class="scroll" id="matrix"></div></section>
+<section class="panel"><div class="apart"><h2>最终检查点</h2><span class="badge" id="scope"></span></div><div id="final" class="scroll"></div>
+<p class="note">L 需要整道连续进借位全对。X 为 6 至 64 位的独立随机长题。R 同时查两个对象，XR 延迟到 40 与 58。CL 要求从延迟记忆中读出的操作数和长题答案都正确。换课后继续考原数学规则和新匿名机器。TF 同图和写前键版本使用同一结构选择机制，直接版本没有外接认知图。</p></section>
+<section class="panel" id="trialPanel"><div class="apart"><h2>只改变这一次选择</h2><label>检查个体 <select id="seedPicker"></select></label></div>
+<p id="about"></p><div id="branchBox">
+<div class="apart"><h3>同一份考卷上的两条路径</h3><div id="branchButtons" role="group" aria-label="结构比较轮次"></div></div>
+<div class="two">
+<div>
+<div class="tally"><span id="oldName" class="baseline"></span><span id="newName" class="challenger"></span><span id="countName" class="score"></span></div>
+<svg id="branch" role="img" aria-label="四次训练读出的原图与候选图整题正确数"></svg>
+<div id="stepHits"></div>
+</div>
+<div aria-live="polite"><span id="branchTag"></span>
+<p id="verdict"></p><p class="advice" id="sentence"></p>
+<p class="advice readout" id="finish"></p>
+</div></div>
+<div class="arrows"><button type="button" id="jumpOrder">下一个反超</button><button type="button" id="jumpRevision">下一次历史改判</button><small id="crossTotal"></small></div>
+<p class="note">曲线用独立考试的答对题数，横轴只标实测时点。阴影段在第 232 步选完后才发生。模型只看到训练反馈。反超指第 8 步和第 376 步严格异号。按种子原始顺序循环查找。</p>
+</div>
+<div class="scroll" id="path"></div>
+<p class="note">原图和候选图都从同一个神经状态继续学习。两位开关分别决定两个上下文是否使用二阶交互。数字是候选减原图的百分点差，正值表示候选较好。第 8、88、232、376 步只用独立盲测整题。A 观察来自训练反馈，B 是承诺后才揭晓的四项后果均值。末列单独比较实际继承路径与只反转这个决定后各自继续学习到最后的整题差。</p>
+<div class="scroll" id="vote"></div><p class="note">表中「改」表示采用候选，「留」表示保留原图。B 的四项是新序列、新记忆、旧题保持、旧记忆保持。首轮没有历史，某项没有合格锚点时该项差值记零。不同轮次共享此前的经历，不能作为独立实验样本。</p>
+</section>
+<section class="panel"><div class="apart"><h2>预登记的逐项对照</h2><span class="badge" id="statsNote"></span></div>
+<p class="note">统计用本批所有独立配对种子。差值为 CRA 延迟减去对照，单位为百分点。非劣界限为 −2 个百分点，严格胜出以 0 为界。显示配对 Bootstrap 95% 区间与族内 Holm 校正后的双侧 p。切换单个种子不改变此表。</p>
+<div class="scroll" id="test"></div></section>
+<footer>CRAN-B-270101-001　·　离线只读，所有数值已内嵌。图表用于检查，原始精度和完整检验族请参阅逐种子资料及研究报告。</footer>
+</main>
+<script>
+'use strict';
+const archive=/*ARCHIVE*/;
+const $=id=>document.getElementById(id),D=archive.data,C=archive.colors,N=archive.methods;
+const words={L:'连续进借位 L',H3:'含留出位置 H3',Mixed:'混合长题',R:'双问记忆 R',Near:'近距记忆',new_Mixed:'新任务混合长题',new_H3:'新任务短题',old_L:'旧任务长题',old_H3:'旧任务短题'};
+const names=['初学','第 1 轮','第 2 轮','第 3 轮','第 4 轮','终局'];
+const opts=(values,labels)=>values.map((v,i)=>'<option value="'+v+'">'+labels[i]+'</option>').join('');
+const mean=a=>a.reduce((b,v)=>b+v,0)/a.length;
+const val=(a,s,u)=>u==='mean'?mean(a):a[s.seeds.indexOf(u)];
+const pct=v=>(v*100).toFixed(2)+'%';
+const delta=v=>(v>0?'+':'')+(v*100).toFixed(2);
+const perf=v=>v>=.0001?v.toFixed(4):'&lt;0.0001';
+const tab=(headers,rows)=>'<table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map((r,i)=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+let visible=[true,true,false,true,true,true,false],samples=null;
+const batch=()=>D[$('batch').value], mode=()=>$('budget').value+'-'+$('task').value;
+$('batch').innerHTML=opts(Object.keys(D),Object.values(D).map(v=>v.label+' · '+v.seeds.length+' 个体'));
+function selectSeeds(){let a=batch().seeds;$('unit').innerHTML=opts(['mean',...a],['全部种子均值',...a]);$('seedPicker').innerHTML=opts(a,a)}
+function metrics(){let keys=Object.keys(batch().curves[mode()]);$('metric').innerHTML=opts(keys,keys.map(k=>words[k]))}
+function showTip(j){
+ let s=batch(),x=s.seen[$('task').value][j];
+ $('tip').innerHTML='<strong>'+names[j]+' · '+x+' 反馈</strong>'+N.map((n,i)=>visible[i]?'<span style="color:'+C[i]+'">'+n+' '+pct(samples[i][j])+'</span>':'').join('')
+}
+function graph(){
+ let a=$('plot'),w=Math.max(314,a.clientWidth||860),h=w<520?240:312;
+ a.setAttribute('viewBox','0 0 '+w+' '+h);
+ let x=i=>45+(w-78)*i/5,y=v=>h-36-(h-56)*v;
+ let text=(x,y,t,anchor='middle')=>'<text x="'+x+'" y="'+y+'" fill="#536d68" text-anchor="'+anchor+'" font-size="'+(w<560?10:12)+'">'+t+'</text>';
+ let s='<rect x="'+x(4)+'" width="'+(x(5)-x(4))+'" y="12" height="'+(h-48)+'" fill="#ecf3ed"/>';
+ [0,.25,.5,.75,1].forEach(v=>{s+='<path d="M '+x(0)+' '+y(v)+' H '+x(5)+'" stroke="#dbe4e1"/>'+text(x(0)-9,y(v)+4,(v*100)+'%','end')});
+ for(let i=0;i<6;i++)s+=text(x(i),h-10,w<500?['初学','1','2','3','4','终局'][i]:names[i]);
+ for(let i=N.length-1;i>=0;i--){
+   if(!visible[i])continue;
+   let a=samples[i];
+   s+='<polyline points="'+a.map((v,j)=>x(j)+','+y(v)).join(' ')+'" stroke="'+C[i]+'" stroke-width="'+(i===0?3.7:2.4)+'" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="'+['none','7 3','3 3','3 5','12 4','8 3 2 3','2 2'][i]+'"/>';
+   s+=a.map((v,j)=>'<circle cx="'+x(j)+'" cy="'+y(v)+'" fill="'+C[i]+'" stroke="#fff" stroke-width="1.5" r="'+(i?3.4:4.5)+'"/>').join('');
+ }
+ a.innerHTML=s;
+ a.onpointermove=e=>showTip(Math.min(5,Math.max(0,Math.round((e.clientX-a.getBoundingClientRect().left-45)*5/(w-78)))));
+ a.onpointerleave=()=>showTip(5);showTip(5)
+}
+let round=0;
+const changed=v=>v.post!==v.chosen, crossed=v=>v.gap_8*v.gap_376<0;
+function branches(){
+ const t=$('task').value, z=batch().log[t],id=$('seedPicker').value;
+ const r=z.find(v=>v.s===id&&v.i===round);
+ const [n,keep,edit]=r.trials;
+ const el=$('branch'),w=Math.max(el.clientWidth||440,260),h=w<410?175:190;
+ el.setAttribute('viewBox','0 0 '+w+' '+h);
+ const xs=[8,88,232,376], x=i=>33+(w-51)*i/3, y=v=>h-24-(h-45)*v/n;
+ let graph='<rect x="'+x(2)+'" width="'+(x(3)-x(2))+'" y="14" height="'+(h-34)+'" fill="#edf1e9"/>';
+ const tag=(cx,cy,v,a)=>'<text x="'+cx+'" y="'+cy+'" text-anchor="'+a+'" font-size="11" fill="#506664">'+v+'</text>';
+ for(let q of [0,n/2,n]){
+    graph+='<path d="M'+x(0)+' '+y(q)+'H'+x(3)+'" stroke="#d3ddda"/>'+tag(x(0)-8,y(q)+4,q,'end');
+ }
+ xs.forEach((v,i)=>{graph+=tag(x(i),h-3,v,'middle')});
+ [[keep,'#32629f'],[edit,'#a04c0f']].forEach(([seq,col],j)=>{
+    graph+='<polyline fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" stroke="'+col+'" stroke-dasharray="'+(j?'6 4':'none')+'" points="'+seq.map((v,i)=>x(i)+','+y(v)).join(' ')+'"/>';
+    graph+=seq.map((v,i)=>'<circle stroke="#fbfcfa" stroke-width="1" fill="'+col+'" r="'+(j?3.5:5.6)+'" cx="'+x(i)+'" cy="'+y(v)+'"/>').join('');
+ });
+ el.innerHTML=graph;
+ $('branchButtons').innerHTML=xs.map((_,i)=>'<button type="button" aria-pressed="'+(round===i)+'">第 '+(i+1)+' 轮</button>').join('');
+ [...$('branchButtons').children].forEach((el,i)=>el.onclick=()=>{round=i; branches(); $('branchButtons').children[round].focus({preventScroll:true})});
+ $('stepHits').innerHTML=['步数',...xs,'原图',...keep,'候选',...edit].map((x,i)=>'<span class="'+(i>9?'challenger':i>4?'baseline':'')+'">'+x+'</span>').join('');
+ $('countName').textContent='共 '+n+' 题';
+ $('oldName').textContent='━ 原图 '+r.b;
+ $('newName').textContent='┄ 候选 '+r.e;
+ const side=p=>p?'候选':'原图', lead=d=>d===0?'双方持平':side(d>0)+'领先 '+Math.abs(d)+' 题';
+ const u=edit[0]-keep[0],v=edit[3]-keep[3];
+ $('branchTag').textContent='第 '+(round+1)+' 轮 · '+(t==='late'&&round<2?'尚未训练新任务':crossed(r)?'两路发生反超':u===0||v===0?'一端或两端打平':'领先方向未变');
+ $('verdict').innerHTML='<strong>第 8 步'+lead(u)+'，第 376 步'+lead(v)+'。</strong>';
+ $('sentence').textContent='短判选'+side(r.quick)+'，长试训选'+side(r.post)+'。'+(changed(r)?'个人历史改变了判断，最终选':'历史没有改判，选')+side(r.chosen)+'。';
+ const gap=Math.round(n*(r.terminal_value-r.terminal_flipped));
+ $('finish').textContent='继续训练到底，实际路径答对 '+Math.round(n*r.terminal_value)+' 题，单点反转答对 '+Math.round(n*r.terminal_flipped)+' 题。'+(gap===0?'终局持平。':('原选择'+(gap>0?'多':'少')+'答对 '+Math.abs(gap)+' 题。'));
+ $('crossTotal').textContent='该批 '+z.length+' 次决定中，反超 '+z.filter(crossed).length+' 次，改判 '+z.filter(changed).length+' 次';
+ for(let [b,fn] of [['jumpOrder',crossed],['jumpRevision',changed]]){
+    let pos=z.indexOf(r), button=$(b),next=z.slice(pos+1).concat(z.slice(0,pos+1)).find(fn);
+    button.disabled=!next;
+    button.onclick=()=>{if(next){$('seedPicker').value=next.s;round=next.i;detail()}};
+ }
+}
+function detail(){
+ const s=batch(),t=$('task').value,who=$('seedPicker').value;let rec=s.log[t].filter(a=>a.s===who);
+ branches();
+ const vote=x=>x?'改':'留', num=x=>'<span class="'+(x<0?'bad':'')+'">'+delta(x)+'</span>';
+ $('about').textContent='这部分固定观察等计算 K 的一个 CRA 个体。种子 '+who+'，观察'+(t==='math'?'连续进借位整题 L':'新机器混合长题')+'。改变上方预算不改变本表。';
+ $('path').innerHTML=tab(['轮次','原图 → 候选','采用','8 步','88 步','232 步','376 步','实际终局','反转终局','实际 − 反转'],rec.map(a=>[a.i+1,a.b+' → '+a.e,'<span class="hl">'+a.route+'</span>',...[8,88,232,376].map(k=>num(a['gap_'+k])),pct(a.terminal_value),pct(a.terminal_flipped),num(a.terminal_value-a.terminal_flipped)]));
+ $('vote').innerHTML=tab(['轮次','短判','长试训','历史','A 末次均差','经验预测均差','B 均差','新序列','新记忆','旧序列','旧记忆'],rec.map(a=>[a.i+1,vote(a.quick),vote(a.post),vote(a.chosen),...[a.late_score/4,a.forecast/4,a.b_actual,a.b_new,a.b_wm,a.b_old,a.b_wm_old].map(num)]));
+ [...$('vote').querySelectorAll('tbody tr')].forEach((tr,i)=>tr.classList.toggle('chosen',rec[i].post!==rec[i].chosen))
+}
+function refresh(){
+ const s=batch(),k=$('metric').value,u=$('unit').value,t=$('task').value,m=mode(),a=s.curves[m][k],y=s.final[m];
+ $('source').href='analysis/'+$('batch').value+'/by_seed.csv';
+ $('population').textContent=s.label+' · '+(u==='mean'?s.seeds.length+' 个体均值':'种子 '+u);
+ $('title').textContent=words[k]+' · 正确率';
+ $('scope').textContent=$('budget').value==='K'?'计算上限 480 亿条':'活动更新 2,048 次 / 任务';
+ $('legend').innerHTML=N.map((name,i)=>'<button type="button" aria-pressed="'+visible[i]+'" style="color:'+C[i]+'"><b style="background:'+C[i]+'"></b>'+name+'</button>').join('');
+ [...$('legend').children].forEach((btn,i)=>btn.onclick=()=>{if(visible[i]&&visible.filter(Boolean).length===1)return;visible[i]=!visible[i];refresh();$('legend').children[i].focus({preventScroll:true})});
+ samples=a.map(r=>names.map((_,j)=>val(r.map(v=>v[j]),s,u)));
+ graph();
+ $('matrix').innerHTML=tab(['反馈数',...names.map((n,j)=>n+' · '+s.seen[t][j])],N.map((n,i)=>['<span style="color:'+C[i]+'">'+n+'</span>',...samples[i].map(pct)]).filter((r,i)=>visible[i]));
+ $('final').innerHTML=tab(['方法',...Object.keys(y).map(v=>v==='instructions'?'训练 G':v==='tail'?'尾部步':v)],N.map((n,i)=>[n,...Object.keys(y).map(v=>{let raw=val(y[v][i],s,u);return v==='instructions'?(raw/1e9).toFixed(2):v==='tail'?raw.toFixed(1):pct(raw)})]));
+ $('statsNote').textContent=s.label+' · '+s.seeds.length+' 个体';
+ const tests=s.evidence[m],rows=[];
+ for(let field of Object.keys(tests))for(let [method,group,d,lo,hi,p,verdict] of tests[field]){
+   rows.push([field,method,{parity:'非劣',superiority:'严格胜出',history:'历史对比',own_history:'选择策略'}[group],delta(d),'['+delta(lo)+', '+delta(hi)+']',perf(p),{pass:'通过',below:'低于界限',open:'未定'}[verdict]])
+ }
+ $('test').innerHTML=tab(['指标','对照','假设','差','95% 区间','校正 p','判断'],rows);
+ if(u!=='mean')$('seedPicker').value=u;
+ detail();
+}
+$('batch').onchange=()=>{selectSeeds();refresh()};$('task').onchange=()=>{metrics();refresh()};
+$('budget').onchange=$('metric').onchange=$('unit').onchange=refresh;$('seedPicker').onchange=detail;
+window.onresize=()=>{if(samples){graph();branches()}};selectSeeds();metrics();refresh();
+</script></body></html>

@@ -1,0 +1,16 @@
+[package]
+name="cra-tail-timeline"
+version="0.1.0"
+edition="2024"
+publish=false
+
+[dependencies]
+cra-structure={path="../.."}
+cra-general={path="../../vendor/cra-general"}
+serde={version="1",features=["derive"]}
+serde_json={version="1",features=["float_roundtrip"]}
+bincode="1.3"
+
+[profile.release]
+incremental=false
+strip="debuginfo"

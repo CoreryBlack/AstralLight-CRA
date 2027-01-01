@@ -1,0 +1,40 @@
+{
+  "id": "CRAN-B-270101-001",
+  "init_stream": {"first": 0, "machine": 4},
+  "budgets": ["K","F"],
+  "feedback": [1024,512],
+  "state": 1048576,
+  "deployment": 32768,
+  "peak_rss": 33554432,
+  "K": 24000000000,
+  "limit": 48000000000,
+  "min_ratio": 0.98,
+  "inference": 12000000000,
+  "margin": 0.02,
+  "bootstrap": 10000,
+  "stats_seed": 8763449,
+  "primary": "LongContrast@ScopeDelayed",
+  "rounds": 4,
+  "long": [8,80,144,144],
+  "medium": [8,56,96,96],
+  "brief": [8,40,48,48],
+  "reference": ["Locked-Trace","Locked-Mean","E-Trace","E-Mean","Inherited-Trace","Inherited-Mean","Locked-Graph","Locked-Recall","Adaptive007","Speed007","Stay007"],
+  "math": ["TapeTemporal","Temporal"],
+  "math_K": ["LongContrastHomeDelayed","LongContrastHomeHold","LongContrastHomeQuick","LongContrastHomePost","LongContrastAwayDelayed","LongContrastAwayHold","LongContrastAwayQuick","LongContrastAwayPost"],
+  "transfer": ["LongContrast@OtherOnFree","LongContrast@SeenOnFree"],
+  "shared": [
+    "LongContrast@ScopeDelayed","LongContrast@ScopePost","LongContrast@ScopeQuick",
+    "LongContrast@ScopeHold","LongContrast@Free","LongContrast@ScopeFirst",
+    "LongContrast@ScopeDelayNegated","LongContrast@ScopeDelayShuffled","LongContrast@ScopeDelayFrozen",
+    "LongContrast@ScopeCoin","LongContrast@ScopeHindsight","LongContrast@ScopeTemporal",
+    "LongContrast@ScopeCalibrated","LongContrast@Delayed","Long@ScopeDelayed","Long@Free",
+    "MidContrast@ScopeDelayed","LongContrast@BothOnFree",
+    "TfLong@FlatDirect","TfLongContrast@Free","TfPriorLongContrast@Free",
+    "TfLongContrast@ScopeDelayed","TfPriorLongContrast@ScopeDelayed",
+    "TfLongContrast@ScopePost","TfPriorLongContrast@ScopePost"
+  ],
+  "shared_K": [
+    "LongLocal@ScopeDelayed","LongContrast@ScopeResidual",
+    "LongContrast@ScopeFixedAfterTwo","LongContrast@ScopeNoLater","LongContrast@ScopeReversed"
+  ]
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>CRA 008 · 两条路径各自能解哪些题</title>
+<style>
+:root{--ink:#0d312e;--main:#086d5b;--alt:#ac451f;--soft:#526b64;--base:#f4f6f3;--line:#d2dfd9;--overlap:#79a8bc;--win:#0b9579;--lose:#e0804e;--both:#e0e7e6;color-scheme:light}
+*{box-sizing:border-box}
+body{font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink);margin:0;background:var(--base);font-variant-numeric:tabular-nums}
+main{max-width:1240px;margin:0 auto;padding:24px 36px 50px}
+a{color:var(--main);text-underline-offset:4px}
+p,h1,h2,h3{margin:0}h1{font-weight:650;font-size:clamp(26px,3.6vw,36px);letter-spacing:-.04em;line-height:1.3}h2{font-size:19px;line-height:1.5}h3{font-size:16px}
+header,.row,nav,.toolbar,.key,.tip{display:flex;gap:12px;flex-wrap:wrap;align-items:center}header,.row{justify-content:space-between}
+header{border-bottom:1px solid var(--line);font-size:13px;padding:0 0 12px}
+nav{gap:22px}.cap{font:600 12px/1.6 ui-monospace,monospace;letter-spacing:.08em;color:var(--soft)}
+.hero{padding:21px 0 17px;gap:12px}.hero p{color:var(--soft);margin-top:6px}
+button,select{background:white;color:inherit;font:inherit;border:1px solid #bccfc8;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:14px;min-height:38px}
+select{display:block;width:100%;margin-top:4px}
+label,small,.foot,p.note{font-size:13px;color:var(--soft)}
+button:hover:not(:disabled){border-color:var(--main);background:#e8f5ef}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #498cb4;outline-offset:2px}
+button:disabled{cursor:default;opacity:.45}button[hidden]{display:none}
+.toolbar{gap:10px;margin-bottom:12px}.toolbar label{flex:1 1 130px;min-width:120px}.toolbar label.grow{flex:1.32 1 168px}
+.panel{border:1px solid var(--line);background:#fff;border-radius:16px;padding:19px 22px;margin-top:12px}
+#cohort{background:#113e38;color:white;padding:19px 22px 18px;border-radius:16px}
+#cohort small,#cohort p{color:#cde0d9}#cohort p{font-size:13px}
+#people{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:5px;margin:12px 0}
+#people button{white-space:nowrap;font:600 12px/1.4 ui-monospace,monospace;min-width:0;padding:7px 1px;color:#12352f;border:none;border-radius:6px}
+#people button[aria-pressed=true]{outline:2px solid #fff;outline-offset:2px}#people button:hover{filter:brightness(.83)}
+#people button.gain{background:#9ce0c7}#people button.loss{background:#ffc49d}#people button.same{background:#d4e2e1}#people button.mixed{background:#dbceff}
+.row .focus{background:#e0f1dc;color:var(--ink);border-color:#c4d8c1;font-weight:600}
+#cohort .key{gap:12px;font-size:14px}
+.split{display:grid;grid-template-columns:1.18fr 1fr;gap:12px}.split>*{min-width:0}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:10px;margin:15px 0}
+.kpi strong{display:block;font-weight:600;font-size:clamp(16px,2vw,23px);line-height:1.45}
+.sw{display:inline-block;border-radius:3px;background:var(--c);margin-right:5px;width:10px;height:10px}
+.bar{display:flex;width:100%;height:16px;overflow:hidden;border-radius:4px;background:#f6f6f5;box-shadow:inset 0 0 0 1px #dae4df}
+.bar i{display:block;height:100%;background:var(--c)}
+#bars{display:grid;gap:3px}
+#bars button{display:grid;grid-template-columns:41px 1fr 67px 67px;align-items:center;gap:9px;text-align:right;border:1px solid transparent;min-height:28px;padding:4px 7px;line-height:1.3;font-size:13px;min-width:0;width:100%}
+#bars button[aria-pressed=true]{background:#edf5f2;border-color:#91baae}
+#bars .axis{min-height:21px;color:var(--soft);opacity:1}
+.proof{border-radius:11px;background:#f1f5f2;padding:12px 14px;margin-top:10px}
+.proof p{color:var(--soft);font-size:13px}
+.proof code{font:600 19px/1.45 ui-monospace,monospace;color:var(--ink);overflow-wrap:anywhere}
+.proof .raw{font:500 13px/1.6 ui-monospace,monospace;overflow-wrap:anywhere;margin-top:4px}
+.proof .answer{font-size:15px;font-weight:600;line-height:1.45;overflow-wrap:anywhere}
+.pass{color:var(--main)}.miss{color:var(--alt)}
+.tag{color:#335f54;background:#e0f2ed;border-radius:8px;padding:4px 11px;font-weight:550;font-size:13px}
+details summary{cursor:pointer;color:var(--main);font-size:13px;margin:10px 0}
+.exact{overflow-wrap:anywhere;font:13px/1.5 ui-monospace,monospace}
+.note{margin-top:10px}.foot p{margin-top:6px}.foot{padding-top:10px}
+#trade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#trade strong{font-size:17px;font-weight:600;display:block}
+#trade .explain{grid-column:1/-1}
+#example{color:var(--main);font-weight:600}
+@media(max-width:890px){main{padding:20px}.split{grid-template-columns:minmax(0,1fr)}.toolbar label{flex-basis:23%}#people{grid-template-columns:repeat(10,minmax(0,1fr))}}
+@media(max-width:540px){main{padding:15px 12px 34px}.hero{padding:16px 0 14px}.panel,#cohort{padding:15px 14px;border-radius:12px}.toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}nav{gap:13px}#bars button{padding:5px 3px;gap:5px;grid-template-columns:34px 1fr 60px 60px;font-size:12px}.kpi{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:7px;margin:10px 0}.kpi strong{font-size:19px}.proof code{font-size:17px}#trade{grid-template-columns:repeat(2,minmax(0,1fr))}.row{gap:8px}#cohort .key{font-size:13px}#people{gap:6px;grid-template-columns:repeat(5,minmax(0,1fr))}#people button{font-size:12px;min-height:32px}h2{font-size:18px}}
+</style></head><body>
+<main>
+<header><span class="cap">CRA / 008 &nbsp; · &nbsp; PAIRED TESTS</span><nav><a href="explorer.html">训练曲线</a><a href="stability.html">逐步回放</a><a href="SETS.md">核验表</a><a href="FINDINGS.md">结论</a></nav></header>
+<div class="row hero"><div><h1>两条路径各自能解哪些题</h1><p>逐题对照两个冻结模型，查看哪些题双方都会，哪些只有一方会。</p></div>
+<button id="example" type="button">看一次有得有失的改判 ↘</button></div>
+<div class="toolbar">
+<label>批次<select id="batch"></select></label>
+<label>课程<select id="task"><option value="math">加减法</option><option value="switch">早换课</option><option value="late">晚换课</option></select></label>
+<label>对照方式<select id="mode"><option value="K">等指令上限</option><option value="F">等活动更新</option><option value="flip">只反转一次 K</option></select></label>
+<label class="grow" id="peerLabel">对照模型<select id="peer"></select></label>
+<label id="stageLabel" hidden>比较时点<select id="stage"><option value="0">终局</option><option value="8">第 8 步</option><option value="88">第 88 步</option><option value="232">第 232 步</option><option value="376">第 376 步</option></select></label>
+<label>关系<select id="context"></select></label>
+<label>输入对<select id="domain"><option value="all">全部 100 种</option><option value="held">留出 22 种</option></select></label>
+</div>
+<section id="cohort">
+<div class="row"><h2 id="comparison"></h2><button class="focus" id="jump">下一组有差异的个体 →</button></div>
+<div id="people" aria-label="选择种子"></div>
+<div class="row"><div class="key" id="summary"></div><small>每个色块代表一位个体，比较当前关系下 1 至 64 位正确题集</small></div>
+<p id="meaning" style="margin-top:7px"></p>
+</section>
+<div class="split">
+<section class="panel">
+<div class="row"><h2>输入长度与正确率</h2><span class="tag" id="person"></span></div>
+<div class="kpi" id="kpi"></div><div id="bars" aria-label="按长度检查"></div>
+<p class="note">点选任一长度查看四类题的比例。分母为该长度全部合法输入。极少量的差异可能不足一个像素。</p>
+<details><summary id="opening"></summary><div class="exact" id="number"></div></details>
+</section>
+<section class="panel" aria-live="polite" id="cases">
+<div class="row"><h2>最短区分题</h2><span id="kind" class="tag"></span></div>
+<p class="note" id="hint"></p>
+<div id="proofs"></div>
+<p class="note">方向按整题正确性判断。内部状态编号可以变化，彼此不同的内部码仍可能写出相同答案。</p>
+</section>
+</div>
+<section class="panel" id="trade"></section>
+<footer class="foot"><p>这是冻结后的能力检查。甲为 CRA 延迟选择的主模型或它实际选中的分支。每位只从同一组允许的数字对中取。加减按定宽、无溢出、允许前导零计，新机器允许两种终态。图中七个宽度来自逐宽精确整数计数，1 至 64 位的全部宽度均用于判定题集关系。</p>
+<p>新题均由原始模型从初态独立作答。页面只读取离线记录。已实答的最短例子随当前任务、个体、比较与输入范围变化，独立于左侧选择的图表长度。R 和 CL 使用原试卷。未重训或选择新模型。</p></footer>
+</main>
+<script>
+'use strict';
+const archive=/*MEASURES*/;
+const $=id=>document.getElementById(id);
+const palette=['var(--overlap)','var(--win)','var(--lose)','var(--both)'];
+const names=['都答对','仅甲对','仅乙对','都答错'];
+const signs={gain:['甲多且不丢题','＋'],same:['题集相同','＝'],loss:['乙多且不丢题','−'],mixed:['互有得失','±']};
+const colors={gain:'#9ce0c7',same:'#d4e2e1',loss:'#ffc49d',mixed:'#dbceff'};
+const hs={main:'主检验',replica:'独立复核',dev:'开发'};
+const contexts={math:{add:'加法',sub:'减法'},switch:{new:'新任务',old:'旧算术'},late:{new:'新任务',old:'旧算术'}};
+const html=(k,v)=>$(k).innerHTML=v;
+const value=k=>$(k).value;
+const say=(k,v)=>$(k).textContent=v;
+function fill(k,opts){ $(k).replaceChildren(...opts.map(([i,x])=>new Option(x,i))); }
+const peerMethods=archive.people[0].pairs.filter(e=>e.t==='math' && e.k==='peer' && e.b==='K').map(x=>x.m);
+const batches=[...new Set(archive.people.map(x=>x.batch))];
+let people=[],cases=[],person=0,width=6;
+function setup(mode=true,task=true){
+ if(mode){
+  const isFlip=value('mode')==='flip'; $('stageLabel').hidden=!isFlip;
+  $('peerLabel').firstChild.nodeValue=isFlip?'第几次决定':'对照模型';
+  const previous=value('peer');
+  fill('peer',isFlip?[1,2,3,4].map(x=>[String(x),'第 '+x+' 轮']):peerMethods.map(x=>[x,x]));
+  if([...$('peer').options].some(o=>o.value===previous))$('peer').value=previous;
+  else if(!isFlip)$('peer').value=peerMethods[4];
+  $('stage').value='0';
+ }
+ if(task)fill('context',Object.entries(contexts[value('task')]));
+}
+function selected(record){
+ if(record.t!==value('task'))return false;
+ if(value('mode')==='flip')return record.k!=='peer' && record.n===+value('peer') && record.i===+value('stage');
+ return record.k==='peer' && record.b===value('mode') && record.m===value('peer')
+}
+function axis(r){return r.where[value('context')+'_'+value('domain')]}
+function relation(r){
+ const q=axis(r)[5];
+ return q.gain?(q.loss?'mixed':'gain'):(q.loss?'loss':'same')
+}
+function update(){
+ people=archive.people.filter(x=>x.batch===value('batch'));
+ cases=people.map(x=>x.pairs.find(selected));
+ if(person>=people.length)person=0;
+ const flip=cases[0].k!=='peer';
+ say('comparison',flip?(cases[0].k==='flip'?'甲 · 实际选择的终局　与　乙 · 反转后的终局':'甲 · 后来选中的分支　与　乙 · 同轮另一分支'):'甲 · CRA 延迟　与　乙 · '+value('peer'));
+ say('meaning',flip?'只用各次决定当时的共同起点。分叉后两个模型都接受真实反馈，终局还包括后续选择。':'配对种子与相同任务，两条路径分别完成训练。甲通过个人经历调整长试训的选择。正负号只表示集合包含关系。');
+ $('jump').disabled=cases.every(r=>relation(r)==='same');
+ html('summary',Object.keys(signs).map(k=>'<span><i class="sw" style="--c:'+colors[k]+'"></i>'+signs[k][0]+' '+cases.filter(r=>relation(r)===k).length+'</span>').join(''));
+ html('people',cases.map((r,j)=>'<button class="'+relation(r)+'" title="种子 '+people[j].seed+'　'+signs[relation(r)][0]+'" aria-label="个体 '+(j+1)+'　'+signs[relation(r)][0]+'" aria-pressed="false">'+String(j+1).padStart(2,'0')+' '+signs[relation(r)][1]+'</button>').join(''));
+ [...$('people').children].forEach((b,j)=>b.onclick=()=>choose(j));
+ choose(person);
+}
+const ratio=(x,y)=>Number(x)/Number(y);
+function pc(x,y){
+ if(x===0n)return '0%';
+ if(x===y)return '100%';
+ const p=ratio(x,y)*100;
+ if(p>=99.995)return '>99.99%';
+ if(p<.005)return '<0.01%';
+ return p.toFixed(2)+'%';
+}
+function measure(r,j){
+ let a=axis(r);const [n,c,u,v]=a.slice(1,5).map(x=>BigInt(archive.series[x][j]));
+ return {n,counts:[c,u,v,n-c-u-v],p:c+u,q:c+v};
+}
+function chart(){
+ const r=cases[person],selected=measure(r,width),size=archive.widths[width];
+ [...$('bars').children].slice(1).forEach((x,i)=>x.setAttribute('aria-pressed',i===width?'true':'false'));
+ html('kpi',names.map((x,i)=>'<div><small><i class="sw" style="--c:'+palette[i]+'"></i>'+x+'</small><strong>'+pc(selected.counts[i],selected.n)+'</strong></div>').join(''));
+ say('opening','查看 '+size+' 位的精确题数');
+ html('number',['合法题数',...names].map((k,i)=>'<p>'+k+'　'+(i===0?selected.n:selected.counts[i-1]).toString()+'</p>').join(''))
+}
+function bars(){
+ const r=cases[person];
+ const y=archive.widths.map((n,j)=>{
+  const m=measure(r,j);
+  return '<button aria-pressed="false" title="查看 '+n+' 位"><span>'+n+' 位</span><span class="bar">'+m.counts.map((x,i)=>'<i style="--c:'+palette[i]+';width:'+100*ratio(x,m.n)+'%"></i>').join('')+'</span><b class="pass">'+pc(m.p,m.n)+'</b><b class="miss">'+pc(m.q,m.n)+'</b></button>'
+ });
+ html('bars','<button class="axis" disabled><span>长度</span><span></span><span>甲答对</span><span>乙答对</span></button>'+y.join(''));
+ [...$('bars').children].slice(1).forEach((x,i)=>x.onclick=()=>{width=i;chart()});
+ chart()
+}
+function proof(name,q,op,isMachine){
+ const gain=name==='gain',first=gain?'甲':'乙',second=gain?'乙':'甲';
+ if(!q)return '<div class="proof"><h3>仅'+first+'答对</h3><p>1 至 64 位中没有这一方向的题。'+first+'能解出的题，'+second+'也能解出。</p></div>';
+ const [a,b,y,u,v,p,t]=q;
+ const show=x=>isMachine?x:[...x].reverse().join('');
+ const line=isMachine?'左 '+a+'　右 '+b+' → '+y:show(a)+(op===0?' ＋ ':' − ')+show(b)+' ＝ '+show(y);
+ const d=(code,o)=>'<span class="answer '+(o===y?'pass':'miss')+'">'+code+'　'+show(o)+(o===y?'　✓':'　×')+'</span>';
+ return '<div class="proof"><div class="row"><h3>仅'+first+'答对</h3><small>'+a.length+' 位</small></div><code>'+line+'</code><div class="row">'+d('甲',u)+d('乙',v)+'</div><div class="raw">状态　甲 0→'+p.split('').join('→')+'　乙 0→'+t.split('').join('→')+'</div></div>';
+}
+function choose(j){
+ person=j;
+ const r=cases[j],[op,n,x,z,l,s]=axis(r),isMachine=value('context')==='new';
+ [...$('people').children].forEach((e,k)=>e.setAttribute('aria-pressed',k===j?'true':'false'));
+ say('person','个体 '+String(j+1).padStart(2,'0')+'　'+people[j].seed);
+ say('kind',signs[relation(r)][0]);
+ say('hint',isMachine?'左、右分别是解码的输入符号串。新机器按左至右处理。':'题面按照日常写法展示，模型从个位开始。下方按实际执行顺序列出状态。');
+ html('proofs',proof('gain',s.gain,op,isMachine)+proof('loss',s.loss,op,isMachine));
+ bars();
+ const side=[];
+ if(r.k!=='peer')side.push('<div class="explain"><strong>第 '+r.n+' 轮　'+(r.pick?'采用改动':'保留原图')+'</strong><small>'+(r.rev?'个人历史改变了长试训的决定。':'本次决定与长试训一致。')+'选择在第 232 步提交，后续反馈无法回改当次决定。</small></div>');
+ if(r.k==='branch'){
+  side.push('<p class="explain note">当前展示两条训练中路径的同一时点。切回终局可以比较当时保留不同路径之后，哪些计算题和原始记忆题最终仍然正确。</p>')
+ }else{
+  const number=value('task')==='math'?144:48;
+  const gap=Math.round(r.diff*number);
+  side.push('<div><small>甲相对乙 · '+(number===144?'连续进借位 L':'新任务混合整题')+'</small><strong>'+(gap>0?'+':'')+gap+' / '+number+' 题</strong></div>');
+  for(const code of ['R','CL'])if(code+'_gain' in r)side.push('<div><small>'+(code==='R'?'延迟双问 R · 160 组':'读取后计算 CL · 144 题')+'</small><strong>甲独有 '+r[code+'_gain']+'　乙独有 '+r[code+'_loss']+'</strong></div>');
+  side.push('<p class="explain note">本栏始终按原试卷计数。L 同时考加减，换课始终看新关系。双问和组合按同一道题的正确性配对，不随上方的关系、输入对和长度选择改变。</p>')
+ }
+ html('trade',side.join(''));
+}
+function tradeExample(){
+ $('batch').value='replica';$('task').value='math';$('mode').value='flip';setup();
+ $('peer').value='4';$('context').value='add';$('domain').value='held';
+ person=archive.people.filter(p=>p.batch==='replica').findIndex(x=>x.seed==='600969726');width=6;update()
+}
+fill('batch',batches.map(v=>[v,hs[v]]));
+$('example').hidden=!batches.includes('replica');
+$('example').onclick=tradeExample;
+$('jump').onclick=()=>{for(let k=1;k<=cases.length;k++){let next=(person+k)%cases.length;if(relation(cases[next])!=='same'){choose(next);break}}};
+for(const id of ['batch','task','mode','peer','stage','context','domain']){
+ $(id).onchange=()=>{if(id==='batch')person=0;setup(id==='mode',id==='task');update()}
+}
+setup();update();
+if(location.hash==="#case" && batches.includes("replica"))tradeExample();
+</script></body></html>

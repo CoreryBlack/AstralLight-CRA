@@ -6,6 +6,12 @@
 
 AstralLight-CRA 是一个用 Rust 实现的通用认知架构研究项目。我们想知道，模型能否从经历中建立关联，在下一次推理中用到这些关联，并在新证据出现时调整自己的计算过程。数学和人工符号世界是目前的验证环境。
 
+## CRA 008 · 长期结构选择
+
+[复训与直接推理](cra-n-limits/phase03-horizon/README.md) · [研究结论](cra-n-limits/phase03-horizon/reports/FINDINGS.md) · [逐个体失败案例](cra-n-limits/phase03-horizon/reports/CASES.md)
+
+这份独立 Rust 快照比较了短期试训、长期试训、基于个人历史的选择和同图 Transformer。两批各 20 个种子，等指令预算下 24 项泛化比较有 7 项共同通过非劣检验，其中 4 项严格优胜。整体追平仍缺少证据。
+
 ## CRA N 稳定研究版 · `cra-n-stable`
 
 [实验报告与复现说明](experiments/verification/cra-novelty-v1/README.md) · [操作生成](crates/cra-general/src/reversible/fold/circuit/morph/novelty.rs) · [逐组记录](experiments/verification/cra-novelty-v1/results.jsonl)
